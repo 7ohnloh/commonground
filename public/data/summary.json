@@ -1,0 +1,3114 @@
+{
+  "generated_at": "2026-11-10T08:18:30+00:00",
+  "sample": true,
+  "thresholds": {
+    "value_public_min": 10,
+    "area_public_min": 30,
+    "common_public_min": 3,
+    "common_expert_min": 1
+  },
+  "buildings": {
+    "bishan-amk-park": {
+      "public_total": 39,
+      "expert_total": 7,
+      "removed": 3,
+      "removed_by_reason": {
+        "too_short": 2,
+        "duplicate": 1
+      },
+      "award_count": 4,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 7,
+            "neg": 1,
+            "total": 8,
+            "share": 0.2051
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "common",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 2,
+            "neg": 4,
+            "total": 6,
+            "share": 0.1538
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 7,
+            "neg": 1,
+            "total": 8,
+            "share": 0.2051
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 4,
+            "neg": 2,
+            "total": 6,
+            "share": 0.1538
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0256
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 6,
+            "neg": 2,
+            "total": 8,
+            "share": 0.2051
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "common",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0256
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 5,
+            "neg": 4,
+            "total": 9,
+            "share": 0.2308
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0256
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "kampung-admiralty": {
+      "public_total": 51,
+      "expert_total": 9,
+      "removed": 4,
+      "removed_by_reason": {
+        "too_short": 3,
+        "spam": 1
+      },
+      "award_count": 2,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 17,
+            "neg": 6,
+            "total": 23,
+            "share": 0.451
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3333
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 10,
+            "neg": 6,
+            "total": 16,
+            "share": 0.3137
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1111
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0196
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 3,
+            "neg": 4,
+            "total": 7,
+            "share": 0.1373
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2222
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0196
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 7,
+            "neg": 2,
+            "total": 9,
+            "share": 0.1765
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 6,
+            "neg": 2,
+            "total": 8,
+            "share": 0.1569
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1111
+          },
+          "status": "common",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0196
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0196
+          },
+          "expert": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.6667
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "pinnacle-duxton": {
+      "public_total": 73,
+      "expert_total": 7,
+      "removed": 1,
+      "removed_by_reason": {
+        "spam": 1
+      },
+      "award_count": 2,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 4,
+            "neg": 3,
+            "total": 7,
+            "share": 0.0959
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.7143
+          },
+          "status": "common",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 13,
+            "neg": 18,
+            "total": 31,
+            "share": 0.4247
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 11,
+            "neg": 4,
+            "total": 15,
+            "share": 0.2055
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "social": {
+          "public": {
+            "pos": 10,
+            "neg": 4,
+            "total": 14,
+            "share": 0.1918
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.0274
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.0411
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "common",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 6,
+            "neg": 4,
+            "total": 10,
+            "share": 0.137
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 9,
+            "neg": 3,
+            "total": 12,
+            "share": 0.1644
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "common",
+          "thin": false
+        },
+        "technical": {
+          "public": {
+            "pos": 2,
+            "neg": 2,
+            "total": 4,
+            "share": 0.0548
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "common",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "jewel-changi": {
+      "public_total": 81,
+      "expert_total": 2,
+      "removed": 6,
+      "removed_by_reason": {
+        "spam": 3,
+        "duplicate": 1,
+        "too_short": 1,
+        "off_topic": 1
+      },
+      "award_count": 2,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 23,
+            "neg": 5,
+            "total": 28,
+            "share": 0.3457
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.5
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 10,
+            "neg": 11,
+            "total": 21,
+            "share": 0.2593
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 1.0
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 2,
+            "neg": 2,
+            "total": 4,
+            "share": 0.0494
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 15,
+            "neg": 4,
+            "total": 19,
+            "share": 0.2346
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0123
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 1.0
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0123
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.5
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 9,
+            "neg": 2,
+            "total": 11,
+            "share": 0.1358
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 8,
+            "neg": 4,
+            "total": 12,
+            "share": 0.1481
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "technical": {
+          "public": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.037
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.0247
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "esplanade": {
+      "public_total": 40,
+      "expert_total": 15,
+      "removed": 2,
+      "removed_by_reason": {
+        "off_topic": 1,
+        "spam": 1
+      },
+      "award_count": 8,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 11,
+            "neg": 6,
+            "total": 17,
+            "share": 0.425
+          },
+          "expert": {
+            "pos": 8,
+            "neg": 0,
+            "total": 8,
+            "share": 0.5333
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 6,
+            "neg": 5,
+            "total": 11,
+            "share": 0.275
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.2
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.05
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 4,
+            "neg": 3,
+            "total": 7,
+            "share": 0.175
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0667
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.2667
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.05
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.3333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 5,
+            "neg": 3,
+            "total": 8,
+            "share": 0.2
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0667
+          },
+          "status": "common",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 3,
+            "neg": 1,
+            "total": 4,
+            "share": 0.1
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0667
+          },
+          "status": "common",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.05
+          },
+          "expert": {
+            "pos": 8,
+            "neg": 0,
+            "total": 8,
+            "share": 0.5333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1333
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "national-gallery": {
+      "public_total": 25,
+      "expert_total": 10,
+      "removed": 3,
+      "removed_by_reason": {
+        "off_topic": 1,
+        "too_short": 2
+      },
+      "award_count": 2,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 7,
+            "neg": 3,
+            "total": 10,
+            "share": 0.4
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 2,
+            "neg": 3,
+            "total": 5,
+            "share": 0.2
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2
+          },
+          "status": "common",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 2,
+            "neg": 1,
+            "total": 3,
+            "share": 0.12
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 3,
+            "neg": 1,
+            "total": 4,
+            "share": 0.16
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.04
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.04
+          },
+          "expert": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.6
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 3,
+            "neg": 1,
+            "total": 4,
+            "share": 0.16
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 3,
+            "neg": 2,
+            "total": 5,
+            "share": 0.2
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.08
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.5
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 2,
+            "total": 2,
+            "share": 0.08
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": true
+    },
+    "oasia-downtown": {
+      "public_total": 42,
+      "expert_total": 7,
+      "removed": 4,
+      "removed_by_reason": {
+        "spam": 1,
+        "off_topic": 2,
+        "too_short": 1
+      },
+      "award_count": 1,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 14,
+            "neg": 7,
+            "total": 21,
+            "share": 0.5
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 3,
+            "neg": 6,
+            "total": 9,
+            "share": 0.2143
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "common",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 1,
+            "neg": 2,
+            "total": 3,
+            "share": 0.0714
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 2,
+            "neg": 1,
+            "total": 3,
+            "share": 0.0714
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0238
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.0476
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 5,
+            "neg": 4,
+            "total": 9,
+            "share": 0.2143
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 3,
+            "neg": 6,
+            "total": 9,
+            "share": 0.2143
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0238
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "the-interlace": {
+      "public_total": 34,
+      "expert_total": 14,
+      "removed": 1,
+      "removed_by_reason": {
+        "too_short": 1
+      },
+      "award_count": 6,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 9,
+            "neg": 4,
+            "total": 13,
+            "share": 0.3824
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.5
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 4,
+            "neg": 9,
+            "total": 13,
+            "share": 0.3824
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.2143
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.0882
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0714
+          },
+          "status": "common",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 2,
+            "neg": 3,
+            "total": 5,
+            "share": 0.1471
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.2857
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0294
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.5
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.0588
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.2857
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 3,
+            "neg": 2,
+            "total": 5,
+            "share": 0.1471
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.0588
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.2143
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0294
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0714
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "skyville-dawson": {
+      "public_total": 46,
+      "expert_total": 7,
+      "removed": 2,
+      "removed_by_reason": {
+        "too_short": 2
+      },
+      "award_count": 2,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 7,
+            "neg": 3,
+            "total": 10,
+            "share": 0.2174
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 7,
+            "neg": 8,
+            "total": 15,
+            "share": 0.3261
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 6,
+            "neg": 4,
+            "total": 10,
+            "share": 0.2174
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "social": {
+          "public": {
+            "pos": 6,
+            "neg": 1,
+            "total": 7,
+            "share": 0.1522
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0217
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0217
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 8,
+            "neg": 1,
+            "total": 9,
+            "share": 0.1957
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 3,
+            "neg": 1,
+            "total": 4,
+            "share": 0.087
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0217
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0217
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2857
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "gardens-by-the-bay": {
+      "public_total": 60,
+      "expert_total": 17,
+      "removed": 3,
+      "removed_by_reason": {
+        "spam": 1,
+        "duplicate": 2
+      },
+      "award_count": 9,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 4,
+            "neg": 5,
+            "total": 9,
+            "share": 0.15
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.2353
+          },
+          "status": "common",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 6,
+            "neg": 5,
+            "total": 11,
+            "share": 0.1833
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.4118
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 8,
+            "neg": 2,
+            "total": 10,
+            "share": 0.1667
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0588
+          },
+          "status": "common",
+          "thin": false
+        },
+        "social": {
+          "public": {
+            "pos": 10,
+            "neg": 2,
+            "total": 12,
+            "share": 0.2
+          },
+          "expert": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.3529
+          },
+          "status": "common",
+          "thin": false
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0588
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 8,
+            "neg": 5,
+            "total": 13,
+            "share": 0.2167
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.4118
+          },
+          "status": "common",
+          "thin": false
+        },
+        "economic": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.0333
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 15,
+            "neg": 6,
+            "total": 21,
+            "share": 0.35
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1176
+          },
+          "status": "common",
+          "thin": false
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0167
+          },
+          "expert": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.3529
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 8,
+            "neg": 0,
+            "total": 8,
+            "share": 0.4706
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "our-tampines-hub": {
+      "public_total": 62,
+      "expert_total": 8,
+      "removed": 6,
+      "removed_by_reason": {
+        "duplicate": 3,
+        "too_short": 1,
+        "off_topic": 1,
+        "spam": 1
+      },
+      "award_count": 2,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.0323
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.125
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 9,
+            "neg": 11,
+            "total": 20,
+            "share": 0.3226
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.375
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.0484
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 14,
+            "neg": 14,
+            "total": 28,
+            "share": 0.4516
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.375
+          },
+          "status": "common",
+          "thin": false
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.0323
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.125
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 2,
+            "neg": 1,
+            "total": 3,
+            "share": 0.0484
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5
+          },
+          "status": "common",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 8,
+            "neg": 1,
+            "total": 9,
+            "share": 0.1452
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 7,
+            "neg": 2,
+            "total": 9,
+            "share": 0.1452
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 1,
+            "neg": 2,
+            "total": 3,
+            "share": 0.0484
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.375
+          },
+          "status": "common",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.125
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "tiong-bahru-market": {
+      "public_total": 11,
+      "expert_total": 13,
+      "removed": 2,
+      "removed_by_reason": {
+        "too_short": 1,
+        "off_topic": 1
+      },
+      "award_count": 9,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 8,
+            "neg": 0,
+            "total": 8,
+            "share": 0.6154
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1538
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 3,
+            "neg": 1,
+            "total": 4,
+            "share": 0.3636
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0769
+          },
+          "status": "common",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1818
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1538
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 2,
+            "total": 3,
+            "share": 0.2727
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0769
+          },
+          "status": "common",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.3846
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 2,
+            "neg": 1,
+            "total": 3,
+            "share": 0.2727
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.2308
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.3077
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.2308
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": true
+    },
+    "toa-payoh-hub": {
+      "public_total": 11,
+      "expert_total": 7,
+      "removed": 2,
+      "removed_by_reason": {
+        "too_short": 2
+      },
+      "award_count": 7,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 1,
+            "neg": 2,
+            "total": 3,
+            "share": 0.2727
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "common",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 0,
+            "neg": 2,
+            "total": 2,
+            "share": 0.1818
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 2,
+            "neg": 2,
+            "total": 4,
+            "share": 0.3636
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "common",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1818
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1429
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.4286
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.5714
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": true
+    },
+    "lasalle": {
+      "public_total": 11,
+      "expert_total": 15,
+      "removed": 1,
+      "removed_by_reason": {
+        "too_short": 1
+      },
+      "award_count": 10,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 4,
+            "neg": 0,
+            "total": 4,
+            "share": 0.3636
+          },
+          "expert": {
+            "pos": 8,
+            "neg": 0,
+            "total": 8,
+            "share": 0.5333
+          },
+          "status": "common",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 0,
+            "neg": 2,
+            "total": 2,
+            "share": 0.1818
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 0,
+            "neg": 1,
+            "total": 1,
+            "share": 0.0909
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1333
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.4667
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 0,
+            "neg": 2,
+            "total": 2,
+            "share": 0.1818
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 2,
+            "neg": 2,
+            "total": 4,
+            "share": 0.3636
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1333
+          },
+          "status": "common",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.4667
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.4
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": true
+    },
+    "marina-bay-sands": {
+      "public_total": 71,
+      "expert_total": 12,
+      "removed": 7,
+      "removed_by_reason": {
+        "off_topic": 2,
+        "spam": 3,
+        "too_short": 2
+      },
+      "award_count": 4,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 15,
+            "neg": 9,
+            "total": 24,
+            "share": 0.338
+          },
+          "expert": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.5
+          },
+          "status": "common",
+          "thin": false
+        },
+        "functional": {
+          "public": {
+            "pos": 15,
+            "neg": 9,
+            "total": 24,
+            "share": 0.338
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.25
+          },
+          "status": "common",
+          "thin": false
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 4,
+            "neg": 2,
+            "total": 6,
+            "share": 0.0845
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0833
+          },
+          "status": "common",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 7,
+            "neg": 8,
+            "total": 15,
+            "share": 0.2113
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.25
+          },
+          "status": "common",
+          "thin": false
+        },
+        "cultural": {
+          "public": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.0282
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.1667
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 1,
+            "neg": 1,
+            "total": 2,
+            "share": 0.0282
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.25
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 10,
+            "neg": 5,
+            "total": 15,
+            "share": 0.2113
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": false
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 4,
+            "neg": 3,
+            "total": 7,
+            "share": 0.0986
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 7,
+            "neg": 0,
+            "total": 7,
+            "share": 0.5833
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.4167
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": false
+    },
+    "punggol-waterway": {
+      "public_total": 26,
+      "expert_total": 9,
+      "removed": 3,
+      "removed_by_reason": {
+        "duplicate": 1,
+        "spam": 2
+      },
+      "award_count": 4,
+      "dims": {
+        "aesthetic": {
+          "public": {
+            "pos": 3,
+            "neg": 1,
+            "total": 4,
+            "share": 0.1538
+          },
+          "expert": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.1111
+          },
+          "status": "common",
+          "thin": true
+        },
+        "functional": {
+          "public": {
+            "pos": 0,
+            "neg": 3,
+            "total": 3,
+            "share": 0.1154
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2222
+          },
+          "status": "common",
+          "thin": true
+        },
+        "place_attachment": {
+          "public": {
+            "pos": 6,
+            "neg": 0,
+            "total": 6,
+            "share": 0.2308
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "social": {
+          "public": {
+            "pos": 3,
+            "neg": 3,
+            "total": 6,
+            "share": 0.2308
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3333
+          },
+          "status": "common",
+          "thin": true
+        },
+        "cultural": {
+          "public": {
+            "pos": 1,
+            "neg": 0,
+            "total": 1,
+            "share": 0.0385
+          },
+          "expert": {
+            "pos": 2,
+            "neg": 0,
+            "total": 2,
+            "share": 0.2222
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "environmental": {
+          "public": {
+            "pos": 6,
+            "neg": 2,
+            "total": 8,
+            "share": 0.3077
+          },
+          "expert": {
+            "pos": 3,
+            "neg": 0,
+            "total": 3,
+            "share": 0.3333
+          },
+          "status": "common",
+          "thin": true
+        },
+        "economic": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "none",
+          "thin": true
+        },
+        "wellbeing": {
+          "public": {
+            "pos": 5,
+            "neg": 4,
+            "total": 9,
+            "share": 0.3462
+          },
+          "expert": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "status": "public_only",
+          "thin": true
+        },
+        "technical": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.5556
+          },
+          "status": "expert_only",
+          "thin": true
+        },
+        "contextual": {
+          "public": {
+            "pos": 0,
+            "neg": 0,
+            "total": 0,
+            "share": 0.0
+          },
+          "expert": {
+            "pos": 5,
+            "neg": 0,
+            "total": 5,
+            "share": 0.5556
+          },
+          "status": "expert_only",
+          "thin": true
+        }
+      },
+      "thin": true
+    }
+  },
+  "areas": {
+    "Bishan": {
+      "public_total": 39,
+      "expert_total": 7,
+      "buildings": 1,
+      "awards": 4,
+      "thin": false
+    },
+    "Woodlands": {
+      "public_total": 51,
+      "expert_total": 9,
+      "buildings": 1,
+      "awards": 2,
+      "thin": false
+    },
+    "Bukit Merah": {
+      "public_total": 118,
+      "expert_total": 34,
+      "buildings": 3,
+      "awards": 17,
+      "thin": false
+    },
+    "Changi": {
+      "public_total": 81,
+      "expert_total": 2,
+      "buildings": 1,
+      "awards": 2,
+      "thin": false
+    },
+    "Downtown Core": {
+      "public_total": 178,
+      "expert_total": 44,
+      "buildings": 4,
+      "awards": 15,
+      "thin": false
+    },
+    "Queenstown": {
+      "public_total": 46,
+      "expert_total": 7,
+      "buildings": 1,
+      "awards": 2,
+      "thin": false
+    },
+    "Marina South": {
+      "public_total": 60,
+      "expert_total": 17,
+      "buildings": 1,
+      "awards": 9,
+      "thin": false
+    },
+    "Tampines": {
+      "public_total": 62,
+      "expert_total": 8,
+      "buildings": 1,
+      "awards": 2,
+      "thin": false
+    },
+    "Toa Payoh": {
+      "public_total": 11,
+      "expert_total": 7,
+      "buildings": 1,
+      "awards": 7,
+      "thin": true
+    },
+    "Rochor": {
+      "public_total": 11,
+      "expert_total": 15,
+      "buildings": 1,
+      "awards": 10,
+      "thin": true
+    },
+    "Punggol": {
+      "public_total": 26,
+      "expert_total": 9,
+      "buildings": 1,
+      "awards": 4,
+      "thin": true
+    }
+  },
+  "award_trend": [
+    {
+      "year": 2008,
+      "citations": 4,
+      "aesthetic": 0.75,
+      "functional": 0.0,
+      "place_attachment": 0.0,
+      "social": 0.25,
+      "cultural": 0.0,
+      "environmental": 0.5,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.75,
+      "contextual": 0.0
+    },
+    {
+      "year": 2009,
+      "citations": 4,
+      "aesthetic": 1.0,
+      "functional": 0.0,
+      "place_attachment": 0.0,
+      "social": 0.0,
+      "cultural": 0.0,
+      "environmental": 0.25,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 1.0,
+      "contextual": 0.5
+    },
+    {
+      "year": 2010,
+      "citations": 3,
+      "aesthetic": 0.3333,
+      "functional": 0.6667,
+      "place_attachment": 0.0,
+      "social": 0.0,
+      "cultural": 0.3333,
+      "environmental": 0.0,
+      "economic": 0.3333,
+      "wellbeing": 0.0,
+      "technical": 0.6667,
+      "contextual": 0.3333
+    },
+    {
+      "year": 2011,
+      "citations": 4,
+      "aesthetic": 0.75,
+      "functional": 0.0,
+      "place_attachment": 0.25,
+      "social": 0.0,
+      "cultural": 0.25,
+      "environmental": 0.25,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.25,
+      "contextual": 0.25
+    },
+    {
+      "year": 2012,
+      "citations": 5,
+      "aesthetic": 0.6,
+      "functional": 0.2,
+      "place_attachment": 0.2,
+      "social": 0.0,
+      "cultural": 0.2,
+      "environmental": 0.6,
+      "economic": 0.0,
+      "wellbeing": 0.4,
+      "technical": 0.4,
+      "contextual": 0.0
+    },
+    {
+      "year": 2013,
+      "citations": 3,
+      "aesthetic": 0.6667,
+      "functional": 0.0,
+      "place_attachment": 0.0,
+      "social": 0.0,
+      "cultural": 0.3333,
+      "environmental": 0.3333,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.6667,
+      "contextual": 0.3333
+    },
+    {
+      "year": 2014,
+      "citations": 5,
+      "aesthetic": 0.4,
+      "functional": 0.2,
+      "place_attachment": 0.4,
+      "social": 0.0,
+      "cultural": 0.6,
+      "environmental": 0.4,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.4,
+      "contextual": 0.2
+    },
+    {
+      "year": 2015,
+      "citations": 3,
+      "aesthetic": 0.6667,
+      "functional": 0.0,
+      "place_attachment": 0.0,
+      "social": 0.3333,
+      "cultural": 0.0,
+      "environmental": 0.0,
+      "economic": 0.3333,
+      "wellbeing": 0.0,
+      "technical": 0.6667,
+      "contextual": 0.0
+    },
+    {
+      "year": 2016,
+      "citations": 5,
+      "aesthetic": 0.6,
+      "functional": 0.2,
+      "place_attachment": 0.0,
+      "social": 0.4,
+      "cultural": 0.2,
+      "environmental": 0.2,
+      "economic": 0.0,
+      "wellbeing": 0.2,
+      "technical": 0.4,
+      "contextual": 0.2
+    },
+    {
+      "year": 2017,
+      "citations": 5,
+      "aesthetic": 0.4,
+      "functional": 0.4,
+      "place_attachment": 0.0,
+      "social": 0.2,
+      "cultural": 0.2,
+      "environmental": 0.2,
+      "economic": 0.0,
+      "wellbeing": 0.2,
+      "technical": 0.4,
+      "contextual": 0.2
+    },
+    {
+      "year": 2018,
+      "citations": 3,
+      "aesthetic": 0.0,
+      "functional": 0.3333,
+      "place_attachment": 0.0,
+      "social": 0.3333,
+      "cultural": 0.3333,
+      "environmental": 0.6667,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.0,
+      "contextual": 0.3333
+    },
+    {
+      "year": 2019,
+      "citations": 5,
+      "aesthetic": 0.4,
+      "functional": 0.2,
+      "place_attachment": 0.0,
+      "social": 0.6,
+      "cultural": 0.2,
+      "environmental": 0.2,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.4,
+      "contextual": 0.4
+    },
+    {
+      "year": 2020,
+      "citations": 4,
+      "aesthetic": 0.25,
+      "functional": 0.0,
+      "place_attachment": 0.0,
+      "social": 0.0,
+      "cultural": 0.25,
+      "environmental": 0.25,
+      "economic": 0.0,
+      "wellbeing": 0.5,
+      "technical": 0.25,
+      "contextual": 1.0
+    },
+    {
+      "year": 2021,
+      "citations": 3,
+      "aesthetic": 0.3333,
+      "functional": 0.3333,
+      "place_attachment": 0.0,
+      "social": 0.6667,
+      "cultural": 0.0,
+      "environmental": 0.3333,
+      "economic": 0.0,
+      "wellbeing": 0.3333,
+      "technical": 0.0,
+      "contextual": 0.3333
+    },
+    {
+      "year": 2022,
+      "citations": 5,
+      "aesthetic": 0.2,
+      "functional": 0.2,
+      "place_attachment": 0.0,
+      "social": 0.2,
+      "cultural": 0.0,
+      "environmental": 0.6,
+      "economic": 0.0,
+      "wellbeing": 0.6,
+      "technical": 0.2,
+      "contextual": 0.6
+    },
+    {
+      "year": 2023,
+      "citations": 4,
+      "aesthetic": 0.25,
+      "functional": 0.0,
+      "place_attachment": 0.25,
+      "social": 0.5,
+      "cultural": 0.25,
+      "environmental": 0.75,
+      "economic": 0.0,
+      "wellbeing": 0.25,
+      "technical": 0.25,
+      "contextual": 0.0
+    },
+    {
+      "year": 2024,
+      "citations": 5,
+      "aesthetic": 0.4,
+      "functional": 0.2,
+      "place_attachment": 0.0,
+      "social": 0.0,
+      "cultural": 0.4,
+      "environmental": 0.4,
+      "economic": 0.0,
+      "wellbeing": 0.0,
+      "technical": 0.2,
+      "contextual": 0.6
+    },
+    {
+      "year": 2025,
+      "citations": 4,
+      "aesthetic": 0.75,
+      "functional": 0.25,
+      "place_attachment": 0.0,
+      "social": 0.25,
+      "cultural": 0.25,
+      "environmental": 0.25,
+      "economic": 0.0,
+      "wellbeing": 0.5,
+      "technical": 0.0,
+      "contextual": 0.0
+    }
+  ]
+}

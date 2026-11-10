@@ -1,0 +1,668 @@
+[
+  {
+    "id": "a001",
+    "award": "SIA Architectural Design Awards",
+    "year": 2008,
+    "category": "Design Award",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a002",
+    "award": "SIA Architectural Design Awards",
+    "year": 2008,
+    "category": "Design Award",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a003",
+    "award": "SIA Architectural Design Awards",
+    "year": 2008,
+    "category": "Honourable Mention",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a004",
+    "award": "President's Design Award",
+    "year": 2008,
+    "category": "Building of the Year",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a005",
+    "award": "SIA Architectural Design Awards",
+    "year": 2009,
+    "category": "Honourable Mention",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a006",
+    "award": "President's Design Award",
+    "year": 2009,
+    "category": "Honourable Mention",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a007",
+    "award": "SIA Architectural Design Awards",
+    "year": 2009,
+    "category": "Building of the Year",
+    "building_id": "pinnacle-duxton",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a008",
+    "award": "President's Design Award",
+    "year": 2009,
+    "category": "Honourable Mention",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a009",
+    "award": "President's Design Award",
+    "year": 2010,
+    "category": "Design Award",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a010",
+    "award": "President's Design Award",
+    "year": 2010,
+    "category": "Design Award",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a011",
+    "award": "President's Design Award",
+    "year": 2010,
+    "category": "Design Award",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a012",
+    "award": "SIA Architectural Design Awards",
+    "year": 2011,
+    "category": "Design Award",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a013",
+    "award": "SIA Architectural Design Awards",
+    "year": 2011,
+    "category": "Honourable Mention",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a014",
+    "award": "President's Design Award",
+    "year": 2011,
+    "category": "Building of the Year",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a015",
+    "award": "President's Design Award",
+    "year": 2011,
+    "category": "Building of the Year",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a016",
+    "award": "SIA Architectural Design Awards",
+    "year": 2012,
+    "category": "Honourable Mention",
+    "building_id": "punggol-waterway",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a017",
+    "award": "SIA Architectural Design Awards",
+    "year": 2012,
+    "category": "Design Award",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a018",
+    "award": "SIA Architectural Design Awards",
+    "year": 2012,
+    "category": "Design Award",
+    "building_id": "marina-bay-sands",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a019",
+    "award": "SIA Architectural Design Awards",
+    "year": 2012,
+    "category": "Building of the Year",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a020",
+    "award": "President's Design Award",
+    "year": 2012,
+    "category": "Honourable Mention",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a021",
+    "award": "SIA Architectural Design Awards",
+    "year": 2013,
+    "category": "Building of the Year",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a022",
+    "award": "President's Design Award",
+    "year": 2013,
+    "category": "Honourable Mention",
+    "building_id": "the-interlace",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a023",
+    "award": "President's Design Award",
+    "year": 2013,
+    "category": "Building of the Year",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a024",
+    "award": "SIA Architectural Design Awards",
+    "year": 2014,
+    "category": "Building of the Year",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a025",
+    "award": "President's Design Award",
+    "year": 2014,
+    "category": "Building of the Year",
+    "building_id": "the-interlace",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a026",
+    "award": "President's Design Award",
+    "year": 2014,
+    "category": "Honourable Mention",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a027",
+    "award": "SIA Architectural Design Awards",
+    "year": 2014,
+    "category": "Building of the Year",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a028",
+    "award": "President's Design Award",
+    "year": 2014,
+    "category": "Building of the Year",
+    "building_id": "marina-bay-sands",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a029",
+    "award": "President's Design Award",
+    "year": 2015,
+    "category": "Design Award",
+    "building_id": "skyville-dawson",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a030",
+    "award": "SIA Architectural Design Awards",
+    "year": 2015,
+    "category": "Building of the Year",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a031",
+    "award": "SIA Architectural Design Awards",
+    "year": 2015,
+    "category": "Honourable Mention",
+    "building_id": "bishan-amk-park",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a032",
+    "award": "President's Design Award",
+    "year": 2016,
+    "category": "Building of the Year",
+    "building_id": "punggol-waterway",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a033",
+    "award": "SIA Architectural Design Awards",
+    "year": 2016,
+    "category": "Building of the Year",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a034",
+    "award": "President's Design Award",
+    "year": 2016,
+    "category": "Building of the Year",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a035",
+    "award": "President's Design Award",
+    "year": 2016,
+    "category": "Honourable Mention",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a036",
+    "award": "President's Design Award",
+    "year": 2016,
+    "category": "Building of the Year",
+    "building_id": "marina-bay-sands",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a037",
+    "award": "SIA Architectural Design Awards",
+    "year": 2017,
+    "category": "Design Award",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a038",
+    "award": "President's Design Award",
+    "year": 2017,
+    "category": "Honourable Mention",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a039",
+    "award": "SIA Architectural Design Awards",
+    "year": 2017,
+    "category": "Design Award",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a040",
+    "award": "President's Design Award",
+    "year": 2017,
+    "category": "Building of the Year",
+    "building_id": "bishan-amk-park",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a041",
+    "award": "SIA Architectural Design Awards",
+    "year": 2017,
+    "category": "Design Award",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a042",
+    "award": "President's Design Award",
+    "year": 2018,
+    "category": "Building of the Year",
+    "building_id": "the-interlace",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a043",
+    "award": "President's Design Award",
+    "year": 2018,
+    "category": "Building of the Year",
+    "building_id": "punggol-waterway",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a044",
+    "award": "SIA Architectural Design Awards",
+    "year": 2018,
+    "category": "Building of the Year",
+    "building_id": "oasia-downtown",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a045",
+    "award": "SIA Architectural Design Awards",
+    "year": 2019,
+    "category": "Design Award",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a046",
+    "award": "SIA Architectural Design Awards",
+    "year": 2019,
+    "category": "Building of the Year",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a047",
+    "award": "President's Design Award",
+    "year": 2019,
+    "category": "Honourable Mention",
+    "building_id": "punggol-waterway",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a048",
+    "award": "SIA Architectural Design Awards",
+    "year": 2019,
+    "category": "Building of the Year",
+    "building_id": "skyville-dawson",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a049",
+    "award": "SIA Architectural Design Awards",
+    "year": 2019,
+    "category": "Honourable Mention",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a050",
+    "award": "SIA Architectural Design Awards",
+    "year": 2020,
+    "category": "Building of the Year",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a051",
+    "award": "SIA Architectural Design Awards",
+    "year": 2020,
+    "category": "Building of the Year",
+    "building_id": "the-interlace",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a052",
+    "award": "SIA Architectural Design Awards",
+    "year": 2020,
+    "category": "Honourable Mention",
+    "building_id": "kampung-admiralty",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a053",
+    "award": "SIA Architectural Design Awards",
+    "year": 2020,
+    "category": "Design Award",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a054",
+    "award": "President's Design Award",
+    "year": 2021,
+    "category": "Building of the Year",
+    "building_id": "marina-bay-sands",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a055",
+    "award": "SIA Architectural Design Awards",
+    "year": 2021,
+    "category": "Design Award",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a056",
+    "award": "President's Design Award",
+    "year": 2021,
+    "category": "Honourable Mention",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a057",
+    "award": "President's Design Award",
+    "year": 2022,
+    "category": "Design Award",
+    "building_id": "pinnacle-duxton",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a058",
+    "award": "SIA Architectural Design Awards",
+    "year": 2022,
+    "category": "Honourable Mention",
+    "building_id": "the-interlace",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a059",
+    "award": "President's Design Award",
+    "year": 2022,
+    "category": "Building of the Year",
+    "building_id": "tiong-bahru-market",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a060",
+    "award": "SIA Architectural Design Awards",
+    "year": 2022,
+    "category": "Honourable Mention",
+    "building_id": "lasalle",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a061",
+    "award": "SIA Architectural Design Awards",
+    "year": 2022,
+    "category": "Building of the Year",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a062",
+    "award": "President's Design Award",
+    "year": 2023,
+    "category": "Design Award",
+    "building_id": "our-tampines-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a063",
+    "award": "SIA Architectural Design Awards",
+    "year": 2023,
+    "category": "Building of the Year",
+    "building_id": "toa-payoh-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a064",
+    "award": "President's Design Award",
+    "year": 2023,
+    "category": "Building of the Year",
+    "building_id": "bishan-amk-park",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a065",
+    "award": "President's Design Award",
+    "year": 2023,
+    "category": "Design Award",
+    "building_id": "kampung-admiralty",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a066",
+    "award": "President's Design Award",
+    "year": 2024,
+    "category": "Building of the Year",
+    "building_id": "bishan-amk-park",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a067",
+    "award": "SIA Architectural Design Awards",
+    "year": 2024,
+    "category": "Honourable Mention",
+    "building_id": "jewel-changi",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a068",
+    "award": "President's Design Award",
+    "year": 2024,
+    "category": "Honourable Mention",
+    "building_id": "gardens-by-the-bay",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a069",
+    "award": "President's Design Award",
+    "year": 2024,
+    "category": "Design Award",
+    "building_id": "our-tampines-hub",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a070",
+    "award": "President's Design Award",
+    "year": 2024,
+    "category": "Building of the Year",
+    "building_id": "national-gallery",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a071",
+    "award": "President's Design Award",
+    "year": 2025,
+    "category": "Design Award",
+    "building_id": "esplanade",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a072",
+    "award": "SIA Architectural Design Awards",
+    "year": 2025,
+    "category": "Building of the Year",
+    "building_id": "jewel-changi",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a073",
+    "award": "SIA Architectural Design Awards",
+    "year": 2025,
+    "category": "Design Award",
+    "building_id": "national-gallery",
+    "citation_url": null,
+    "sample": true
+  },
+  {
+    "id": "a074",
+    "award": "President's Design Award",
+    "year": 2025,
+    "category": "Design Award",
+    "building_id": "the-interlace",
+    "citation_url": null,
+    "sample": true
+  }
+]

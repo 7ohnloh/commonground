@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "note": "Single source of truth for the 10 value dimensions. Used by the pipeline prompts and by the website.",
+  "dimensions": [
+    {"key": "aesthetic", "label": "Aesthetic", "definition": "How form, proportion, materials and facade give a building a clear and memorable identity.", "example": "The interior spaces were beautifully designed."},
+    {"key": "functional", "label": "Functional", "definition": "How well layout, circulation and access serve the people using it, and adapt as needs change.", "example": "Easy to find my way around."},
+    {"key": "place_attachment", "label": "Place attachment", "definition": "The emotional bond between people and a place: identity, memory, sense of place.", "example": "My parents had their first date here!"},
+    {"key": "social", "label": "Social", "definition": "Spaces that invite people to meet, gather and feel they belong, across ages and abilities.", "example": "My friends and I meet here to talk."},
+    {"key": "cultural", "label": "Cultural", "definition": "How a building carries heritage, symbolism and local traditions forward.", "example": "Feels like our history still lives here."},
+    {"key": "environmental", "label": "Environmental", "definition": "Greenery, natural ventilation and energy efficiency that respond to the tropical climate.", "example": "So breezy here, no aircon needed."},
+    {"key": "economic", "label": "Economic", "definition": "Long-term value through durability, sensible upkeep and the activity it attracts.", "example": "The shops around here are doing well."},
+    {"key": "wellbeing", "label": "Wellbeing", "definition": "Comfort, safety, daylight and spaces that let people rest and recover.", "example": "Such a peaceful place to unwind."},
+    {"key": "technical", "label": "Technical & architectural quality", "definition": "The quality of structure, construction, craftsmanship and detailing.", "example": "Still standing years later, can tell it's built well."},
+    {"key": "contextual", "label": "Contextual", "definition": "How a building responds to its site, its neighbours and its surroundings.", "example": "It fits right into the neighbourhood."}
+  ],
+  "thresholds": {
+    "value_public_min": 10,
+    "area_public_min": 30,
+    "common_public_min": 3,
+    "common_expert_min": 1
+  }
+}

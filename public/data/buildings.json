@@ -1,0 +1,281 @@
+[
+  {
+    "id": "bishan-amk-park",
+    "name": "Bishan-Ang Mo Kio Park",
+    "aliases": [
+      "Bishan Park"
+    ],
+    "lat": 1.3631,
+    "lng": 103.8435,
+    "planning_area": "Bishan",
+    "type": "Park",
+    "year_completed": 2012,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "kampung-admiralty",
+    "name": "Kampung Admiralty",
+    "aliases": [],
+    "lat": 1.4396,
+    "lng": 103.801,
+    "planning_area": "Woodlands",
+    "type": "Mixed-use / housing",
+    "year_completed": 2017,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "pinnacle-duxton",
+    "name": "The Pinnacle@Duxton",
+    "aliases": [
+      "Pinnacle Duxton"
+    ],
+    "lat": 1.2768,
+    "lng": 103.8414,
+    "planning_area": "Bukit Merah",
+    "type": "Public housing",
+    "year_completed": 2009,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "jewel-changi",
+    "name": "Jewel Changi Airport",
+    "aliases": [
+      "Jewel"
+    ],
+    "lat": 1.3602,
+    "lng": 103.9894,
+    "planning_area": "Changi",
+    "type": "Retail / transport",
+    "year_completed": 2019,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "esplanade",
+    "name": "Esplanade - Theatres on the Bay",
+    "aliases": [
+      "Esplanade",
+      "the durian"
+    ],
+    "lat": 1.2897,
+    "lng": 103.8555,
+    "planning_area": "Downtown Core",
+    "type": "Civic / cultural",
+    "year_completed": 2002,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "national-gallery",
+    "name": "National Gallery Singapore",
+    "aliases": [],
+    "lat": 1.2903,
+    "lng": 103.8515,
+    "planning_area": "Downtown Core",
+    "type": "Civic / cultural",
+    "year_completed": 2015,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "oasia-downtown",
+    "name": "Oasia Hotel Downtown",
+    "aliases": [
+      "Oasia"
+    ],
+    "lat": 1.2762,
+    "lng": 103.8448,
+    "planning_area": "Downtown Core",
+    "type": "Hotel / office",
+    "year_completed": 2016,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "the-interlace",
+    "name": "The Interlace",
+    "aliases": [],
+    "lat": 1.2823,
+    "lng": 103.802,
+    "planning_area": "Bukit Merah",
+    "type": "Private housing",
+    "year_completed": 2013,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "skyville-dawson",
+    "name": "SkyVille@Dawson",
+    "aliases": [
+      "Skyville"
+    ],
+    "lat": 1.2945,
+    "lng": 103.809,
+    "planning_area": "Queenstown",
+    "type": "Public housing",
+    "year_completed": 2015,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "gardens-by-the-bay",
+    "name": "Gardens by the Bay",
+    "aliases": [
+      "GBTB"
+    ],
+    "lat": 1.2816,
+    "lng": 103.8636,
+    "planning_area": "Marina South",
+    "type": "Park",
+    "year_completed": 2012,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "our-tampines-hub",
+    "name": "Our Tampines Hub",
+    "aliases": [
+      "OTH"
+    ],
+    "lat": 1.353,
+    "lng": 103.94,
+    "planning_area": "Tampines",
+    "type": "Community",
+    "year_completed": 2017,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "tiong-bahru-market",
+    "name": "Tiong Bahru Market",
+    "aliases": [],
+    "lat": 1.285,
+    "lng": 103.8325,
+    "planning_area": "Bukit Merah",
+    "type": "Hawker centre",
+    "year_completed": 2006,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "toa-payoh-hub",
+    "name": "HDB Hub Toa Payoh",
+    "aliases": [
+      "Toa Payoh Hub"
+    ],
+    "lat": 1.3326,
+    "lng": 103.8478,
+    "planning_area": "Toa Payoh",
+    "type": "Community / office",
+    "year_completed": 2002,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "lasalle",
+    "name": "LASALLE College of the Arts",
+    "aliases": [
+      "Lasalle"
+    ],
+    "lat": 1.3025,
+    "lng": 103.8513,
+    "planning_area": "Rochor",
+    "type": "Education",
+    "year_completed": 2007,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "marina-bay-sands",
+    "name": "Marina Bay Sands",
+    "aliases": [
+      "MBS"
+    ],
+    "lat": 1.2834,
+    "lng": 103.8607,
+    "planning_area": "Downtown Core",
+    "type": "Hotel / retail",
+    "year_completed": 2010,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  },
+  {
+    "id": "punggol-waterway",
+    "name": "Punggol Waterway Park",
+    "aliases": [],
+    "lat": 1.409,
+    "lng": 103.905,
+    "planning_area": "Punggol",
+    "type": "Park",
+    "year_completed": 2011,
+    "architect": null,
+    "sources": {
+      "google_place_id": null,
+      "tripadvisor_id": null
+    },
+    "sample": true
+  }
+]
