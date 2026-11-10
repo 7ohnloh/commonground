@@ -8,7 +8,6 @@ TODO:
   ~5 reviews per place, and Google's terms limit storing review content.
   Check both before relying on it.
 - Tripadvisor Content API: location reviews (also ~5 per location).
-- YouTube Data API: comments on videos about each building.
 - Store building_id, group="public", source, date, text, url.
 """
 

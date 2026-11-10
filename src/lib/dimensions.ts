@@ -9,7 +9,6 @@ export const DIM_LABEL = Object.fromEntries(DIMENSIONS.map((d) => [d.key, d.labe
 export const SOURCE_LABEL: Record<string, string> = {
   google: 'Google Reviews',
   tripadvisor: 'Tripadvisor',
-  youtube: 'YouTube',
   sia_award: 'SIA award citation',
   pda_award: 'PDA citation',
   paper: 'Research paper',

@@ -55,7 +55,7 @@ PUBLIC_BIAS = {
 PUBLIC_DEFAULT = {"aesthetic": 5, "functional": 3, "wellbeing": 2, "social": 2, "economic": 2, "place_attachment": 1}
 EXPERT_BIAS = {"aesthetic": 3, "technical": 4, "contextual": 4, "environmental": 4, "functional": 2, "cultural": 2, "social": 2}
 
-PUBLIC_SOURCES = [("google", "Google Reviews"), ("tripadvisor", "Tripadvisor"), ("youtube", "YouTube")]
+PUBLIC_SOURCES = [("google", "Google Reviews"), ("tripadvisor", "Tripadvisor")]
 EXPERT_SOURCES = [("sia_award", "SIA Architectural Design Awards"), ("pda_award", "President's Design Award"), ("paper", "Research paper")]
 
 PHRASES = {

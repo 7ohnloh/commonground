@@ -23,7 +23,7 @@ The 10 dimensions and thresholds live in `pipeline/codebook.json`, shared by the
 ```json
 { "id": "m00012", "building_id": "kampung-admiralty",
   "group": "public",                 // "public" | "expert"
-  "source": "google",                // google | tripadvisor | youtube | sia_award | pda_award | paper
+  "source": "google",                // google | tripadvisor | sia_award | pda_award | paper
   "source_name": "Google Reviews",
   "date": "2024-05-02", "text": "Stunning facade, but so hot inside.",
   "url": "https://...", "award_id": null,   // set for award citations

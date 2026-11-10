@@ -38,7 +38,7 @@ export default function AboutPage() {
 
       <Card title="Where the data comes from">
         <ul className="text-sm text-ink-2 space-y-1 list-disc pl-5">
-          <li><strong className="text-ink">Public:</strong> Google Places and Tripadvisor APIs, YouTube comments.</li>
+          <li><strong className="text-ink">Public:</strong> Google Places and Tripadvisor APIs.</li>
           <li><strong className="text-ink">Expert:</strong> SIA and President's Design Award citations, research papers.</li>
           <li><strong className="text-ink">Context:</strong> URA and HDB open data.</li>
           <li>Pipeline: scrape → filter (code, then AI, then a 5% human audit) → classify into the 10 values → count. Repeated monthly for new comments only.</li>
