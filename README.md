@@ -55,8 +55,8 @@ Full step-by-step instructions for each person, with a prompt to paste into Clau
 |---|---|---|---|
 | 1 | Dae | Building list, public scraping (Google, Tripadvisor), basic filters, PDPA name blanking | `buildings.json`, `scrape_public.py`, `filter_basic.py` |
 | 2 | Shan | Expert scraping, awards and citations, Award trends page | `scrape_expert.py`, `awards.json`, `src/pages/AwardsPage.tsx` |
-| 3 | John | AI filter, AI tagging, codebook, pipeline integration | `filter_ai.py`, `classify.py`, `codebook.json`, `run.py` |
-| 4 | Nat | Map, planning areas, Vercel, hand-labelling | `src/pages/MapPage.tsx`, `pipeline/labels/` |
+| 3 | John | AI filter, AI tagging, codebook, pipeline integration, Vercel (Week 12) | `filter_ai.py`, `classify.py`, `codebook.json`, `run.py` |
+| 4 | Nat | Map, planning areas, hand-labelling | `src/pages/MapPage.tsx`, `pipeline/labels/` |
 | 5 | Reb | Building profile, 3D deep dives from OpenStreetMap | `src/pages/BuildingPage.tsx`, `pipeline/parts/`, `fetch_osm.py`, `SitePage.tsx` |
 
 Keep to `docs/DATA_FORMAT.md` and the two halves fit together without extra work.
