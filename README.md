@@ -25,8 +25,9 @@ public/data/      JSON the site reads (pipeline output)
 pipeline/         Python: scrape -> filter -> classify -> count
   codebook.json   the 10 dimensions + thresholds (shared with the site)
   count.py        done: builds summary.json
-  filter_basic.py done: code filters (too short, spam, duplicates)
+  filter_basic.py started: code filters (too short, spam, duplicates)
   scrape_*.py     to do
+  run.py          to do: runs every step in one command
   filter_ai.py    to do (prompt drafted)
   classify.py     to do (prompt drafted)
   sample_data.py  makes sample data until the real pipeline runs
@@ -48,13 +49,15 @@ docs/DATA_FORMAT.md  the contract between pipeline and site
 
 ## Team split
 
-| Owner | Area | Files |
-|---|---|---|
-| 1 | Building list + public scraping + basic filters | `buildings.json`, `scrape_public.py`, `filter_basic.py` |
-| 2 | Expert scraping + awards | `scrape_expert.py`, `awards.json` |
-| 3 | AI filter + classify, codebook, human audit | `filter_ai.py`, `classify.py`, `codebook.json` |
-| 4 | Map views | `src/pages/MapPage.tsx` |
-| 5 | Building profile + award trends | `src/pages/BuildingPage.tsx`, `AwardsPage.tsx` |
+Full step-by-step instructions for each person, with a prompt to paste into Claude Code, are in the team doc: [CommonGround: Team Split and Roles](https://claude.ai/artifact/FPkBZBLixYeE5s2LGajzcR) (Instructions tab).
+
+| # | Who | Area | Files |
+|---|---|---|---|
+| 1 | Dae | Building list, public scraping (Google, Tripadvisor), basic filters, PDPA name blanking | `buildings.json`, `scrape_public.py`, `filter_basic.py` |
+| 2 | Shan | Expert scraping, awards and citations, Award trends page | `scrape_expert.py`, `awards.json`, `src/pages/AwardsPage.tsx` |
+| 3 | John | AI filter, AI tagging, codebook, pipeline integration | `filter_ai.py`, `classify.py`, `codebook.json`, `run.py` |
+| 4 | Nat | Map, planning areas, Vercel, hand-labelling | `src/pages/MapPage.tsx`, `pipeline/labels/` |
+| 5 | Reb | Building profile, 3D deep dives from OpenStreetMap | `src/pages/BuildingPage.tsx`, `pipeline/parts/`, `fetch_osm.py`, `SitePage.tsx` |
 
 Keep to `docs/DATA_FORMAT.md` and the two halves fit together without extra work.
 
