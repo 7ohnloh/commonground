@@ -1,0 +1,950 @@
+// CommonGround app logic, ported from the team's artifact.
+// The markup lives in markup.html, the data in ./data/*.json, photos in /public/photos.
+// initArtifact() runs once after the markup is on the page.
+import cgData from './data/cg.json'
+import ctxData from './data/context.json'
+import awardsData from './data/awards.json'
+import photosData from './data/photos.json'
+
+let started = false
+
+export function initArtifact() {
+  if (started) return
+  started = true
+  
+  const CG = cgData;
+  const DIMS = CG.dims, THIN = 30, NS = 'http://www.w3.org/2000/svg';
+  const DCOL = ['#D6457A','#3D6FD9','#8E5BD8','#F08A24','#D93A2F','#2E9E5B','#C9A227','#5B6B7A','#18A8A0','#B23DB5'];
+  const WHAT = ["Appearance, beauty, facade, form, proportions, materials, visual identity","Accessibility, circulation, spatial layout, convenience, usability, adaptability","Place identity, sense of place, familiarity, belonging, emotional wellbeing, fulfilment","Social interaction, inclusivity, community engagement, sense of belonging, public gathering spaces","Heritage, historical significance, cultural identity, symbolism, collective memory, architectural traditions","Greenery, natural ventilation, energy efficiency, sustainability, climate responsiveness","Property value, commercial activity, tourism, maintenance costs, economic contribution, long-term financial viability","Structural integrity, construction quality, craftsmanship, material durability, design detailing, technical innovation","Physical health, mental wellbeing, psychological restoration, stress reduction, safety, thermal and acoustic comfort, quality of life","Integration with surroundings, urban connectivity, relationship with neighbouring buildings, site responsiveness, neighbourhood character, contribution to the urban landscape"];
+  const C = { blue:'#4A5DDB', neu:'#ECE8E0', ora:'#D9573D', ink:'#191817', paper:'#ECE8E0' };
+  const RES = ['#ECE7DE','#D3D2CE','#A3AAB3','#6B7684','#3A4656'];
+  const CENTRAL = new Set(['DOWNTOWN CORE','MARINA EAST','MARINA SOUTH','MUSEUM','NEWTON','ORCHARD','OUTRAM','RIVER VALLEY','ROCHOR','SINGAPORE RIVER','STRAITS VIEW']);
+  const rgb = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
+  const hex = a => '#'+a.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('');
+  const mix = (a,b,t) => { const A=rgb(a),B=rgb(b); return hex(A.map((v,i)=>v+(B[i]-v)*t)); };
+  const ramp = (s,t) => { t=Math.max(0,Math.min(1,t)); const n=s.length-1, i=Math.min(n-1,Math.floor(t*n)); return mix(s[i],s[i+1],t*n-i); };
+  const title = s => s.toLowerCase().replace(/(^|[\s-])\w/g, m => m.toUpperCase());
+  const fmt = n => n.toLocaleString('en-SG');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const FULL = d => d==='Technical' ? 'Technical & Architectural Quality' : d;
+  CG.areas.forEach(a => a.n = CG.buildings.filter(b => b.area === a.id).length);
+  const rich = CG.areas.filter(a => a.P >= THIN);
+  const mP = rich.reduce((s,a)=>s+a.P,0)/rich.length, mE = rich.reduce((s,a)=>s+a.E,0)/rich.length;
+  const mBP = CG.buildings.reduce((s,b)=>s+b.P,0)/CG.buildings.length, mBE = CG.buildings.reduce((s,b)=>s+b.E,0)/CG.buildings.length;
+  const gap = (P,E,p0,e0) => { const p=P/p0, e=E/e0; return (p+e) ? (p-e)/(p+e) : 0; };
+  const maxEv = Math.max(...CG.areas.map(a => Math.log(1+a.P+a.E*8)));
+  const maxPop = Math.max(...CG.areas.map(a => a.pop));
+  const dimMax = DIMS.map((d,i) => Math.max(...CG.areas.map(a => a.pub[i]+a.exp[i])));
+  const dimMean = DIMS.map((d,i) => { const r = CG.areas.filter(a=>a.P>=THIN); return r.reduce((s,a)=>s+(a.pub[i]+a.exp[i])/(a.P+a.E),0)/r.length; });
+  const pct = (b,i) => ({ p: Math.round(b.pub[i]/b.P*100), e: Math.round(b.exp[i]/b.E*100) });
+  
+  const MODES = [
+    { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Blue = experts write more about a place. Red = the public does. Pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#4A5DDB,#A9B2EA,#ECE8E0,#EDAE9E,#D9573D)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
+    { id:'silence', num:'B', label:'Coverage', q:'Where is evidence thin?', drawn:'Darker = more evidence collected. Pale or hatched = little or none.', does:'Decide where to collect more data. Avoid conclusions from thin evidence.', ramp:'linear-gradient(90deg,#EFE9DD,#17161A)', lo:'No data', mid:'', hi:'Well covered', hatch:true },
+    { id:'value', num:'C', label:'Value signature', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
+    { id:'recog', num:'D', label:'Recognition', q:'Do design awards go where people live?', drawn:'Grey = where people live; darker = more residents. Gold circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:'linear-gradient(90deg,#ECE7DE,#D3D2CE,#A3AAB3,#6B7684,#3A4656)', lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
+  ];
+  const S = { mode:'gap', dims:[8], hover:null, open:null, pinned:false };
+  const $ = id => document.getElementById(id);
+  const el = (tag, attrs, parent) => { const e=document.createElementNS(NS,tag); for (const k in attrs) e.setAttribute(k,attrs[k]); parent && parent.appendChild(e); return e; };
+  
+  function areaFill(a) {
+    const m = S.mode;
+    if (m==='silence') { const t=Math.log(1+a.P+a.E*8)/maxEv; return mix(C.paper,C.ink,.04+.86*t*t); }
+    if (m==='recog') return a.pop ? ramp(RES, .15+.85*Math.sqrt(a.pop/maxPop)) : C.paper;
+    if (m==='value') {
+      if (!S.dims.length || a.P < THIN) return C.paper;
+      let w=0, acc=[0,0,0], vol=0;
+      S.dims.forEach(i => { const idx = ((a.pub[i]+a.exp[i])/(a.P+a.E)) / dimMean[i]; const wt = Math.pow(idx,5); const c=rgb(DCOL[i]); acc=acc.map((v,k)=>v+c[k]*wt); w+=wt; vol+=(a.pub[i]+a.exp[i])/dimMax[i]; });
+      return mix(C.paper, hex(acc.map(v=>v/w)), .3+.65*Math.min(1, Math.sqrt(vol/S.dims.length)));
+    }
+    if (a.P < THIN) return C.paper;
+    return ramp([C.blue,'#A9B2EA',C.neu,'#EDAE9E',C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2);
+  }
+  
+  // Build static layers
+  const areaEls = CG.areas.map(a => {
+    const p = el('path',{d:a.d,class:'area'},$('gAreas'));
+    p.addEventListener('mouseenter',()=>hover('a',a));
+    p.addEventListener('mousemove',e=>moveTip(e));
+    return p;
+  });
+  const hatchEls = CG.areas.map(a => a.P < THIN ? el('path',{d:a.d,fill:'url(#hatch)',stroke:'#FBF9F4','stroke-width':.9,'vector-effect':'non-scaling-stroke',opacity:.85},$('gHatch')) : null);
+  const awardEls = CG.areas.filter(a=>a.awards>0).map(a => {
+    const g = el('g',{},$('gAwards'));
+    const c = el('circle',{cx:a.cx,cy:a.cy,fill:'#D9A51E',stroke:'#fff','stroke-width':1.5,'vector-effect':'non-scaling-stroke'},g);
+    const t = el('text',{x:a.cx,'text-anchor':'middle'},g); t.textContent = a.awards;
+    return {a,c,t};
+  });
+  const dotParts = [];
+  
+  const ringEls = CG.buildings.map(b => {
+    const g = el('g',{class:'dot',tabindex:0,role:'button','aria-label':b.name+', open profile'},$('gDots'));
+    const hit = el('circle',{cx:b.x,cy:b.y,fill:'transparent'},g);
+    const ring = el('circle',{cx:b.x,cy:b.y,fill:'none',stroke:'#17161A','stroke-width':1.2,'vector-effect':'non-scaling-stroke',opacity:0},g);
+    const dot = el('circle',{cx:b.x,cy:b.y,fill:'#17161A',stroke:'#FBF9F4','stroke-width':1.4,'vector-effect':'non-scaling-stroke'},g);
+    dotParts.push([hit,ring,dot]);
+    g.addEventListener('mouseenter',()=>{ hover('b',b); if (!S.pinned) showPop(b); });
+    g.addEventListener('mouseleave',()=>{ if (!S.pinned) schedHide(); });
+    g.addEventListener('focus',()=>{ hover('b',b); showPop(b); });
+    g.addEventListener('click',e=>{ if (dragMoved) return; e.stopPropagation(); openBuilding(b,false); });
+    g.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openBuilding(b,false); } });
+    return ring;
+  });
+  
+  function drawBlobs() {
+    const G = $('gBlobs'); G.innerHTML = ''; G.style.mixBlendMode = S.mode==='value' ? 'normal' : 'multiply';
+    const k = vb[2]/VB0[2];
+    CG.buildings.forEach(b => {
+      if (!showB(b)) return;
+      const base = 10 + Math.sqrt(b.P+b.E*8)*.95;
+      if (S.mode==='value') {
+        const n = S.dims.length;
+        S.dims.forEach((i,j) => {
+          const v = b.pub[i]+b.exp[i], ang = j/n*Math.PI*2 - Math.PI/2, off = n>1 ? 7 : 0;
+          el('circle',{cx:b.x+Math.cos(ang)*off,cy:b.y+Math.sin(ang)*off,r:6+Math.sqrt(v)*2.2,fill:DCOL[i],filter:'url(#glow)',opacity:.5},G);
+        });
+        return;
+      }
+      if (S.mode==='recog') return;
+      const fill = S.mode==='gap' ? ramp([C.blue,C.neu,C.ora],(gap(b.P,b.E,mBP,mBE)*1.4+1)/2) : '#5E5A52';
+      el('circle',{cx:b.x,cy:b.y,r:base*.85,fill,filter:'url(#glow)',opacity:.4},G);
+    });
+  }
+  
+  // ---- Pan & zoom ----
+  const VB0 = [14,0,980,642], R = VB0[3]/VB0[2];
+  const HOME = [-41,-82,1090,1090*R];  // padded so the search bar clears the island
+  const MAXW = 1700; let vb = HOME.slice(), anim = null;
+  const MINW = 90;
+  function clampVB(v) {
+    let [x,y,w,h] = v; w = Math.max(MINW, Math.min(MAXW, w)); h = w*R;
+    const cx = Math.max(VB0[0], Math.min(VB0[0]+VB0[2], x+w/2)), cy = Math.max(VB0[1], Math.min(VB0[1]+VB0[3], y+h/2));
+    return [cx-w/2, cy-h/2, w, h];
+  }
+  function applyVB() {
+    $('map').setAttribute('viewBox', vb.join(' '));
+    const k = vb[2]/VB0[2];
+    dotParts.forEach(([h,r,d])=>{ h.setAttribute('r',12*k); r.setAttribute('r',9*k); d.setAttribute('r',3.6*Math.max(k,.35)); });
+    $('lbl').style.fontSize = (20*k)+'px'; $('lbl').style.strokeWidth = (4*k)+'px';
+    awardEls.forEach(({a,c,t}) => { const s = Math.max(k,.3); c.setAttribute('r',(7+Math.sqrt(a.awards)*3.6)*s); t.setAttribute('y',a.cy+3.8*s); t.style.fontSize=(Math.min(13,9+a.awards*.3)*s)+'px'; });
+    $('hatch').setAttribute('patternTransform','rotate(45) scale('+k+')');
+    $('glow').firstElementChild.setAttribute('stdDeviation', 9*k);
+    $('scale').style.display = k < .98 ? 'none' : '';
+    placePop();
+  }
+  function zoomTo(target, ms=750) {
+    cancelAnimationFrame(anim); target = clampVB(target); const from = vb.slice(), t0 = performance.now();
+    const ease = x => x<.5 ? 4*x*x*x : 1-Math.pow(-2*x+2,3)/2;
+    const step = now => { const t = Math.min(1,(now-t0)/ms), e = ease(t); vb = from.map((v,i)=>v+(target[i]-v)*e); applyVB(); if (t<1) anim = requestAnimationFrame(step); };
+    anim = requestAnimationFrame(step);
+  }
+  function svgPoint(cx, cy) { const pt = $('map').createSVGPoint(); pt.x = cx; pt.y = cy; return pt.matrixTransform($('map').getScreenCTM().inverse()); }
+  function zoomAt(cx, cy, factor) {
+    cancelAnimationFrame(anim);
+    const p = svgPoint(cx, cy); const w = Math.max(MINW, Math.min(MAXW, vb[2]*factor)); const f = w/vb[2];
+    vb = clampVB([p.x-(p.x-vb[0])*f, p.y-(p.y-vb[1])*f, w, w*R]); applyVB();
+  }
+  $('map').addEventListener('wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); zoomAt(e.clientX, e.clientY, Math.exp(e.deltaY*0.01)); }, { passive:false });
+  $('map').addEventListener('dblclick', e => { e.preventDefault(); zoomAt(e.clientX, e.clientY, .5); });
+  let drag = null, dragMoved = false; const pointers = new Map();
+  $('map').addEventListener('pointerdown', e => {
+    pointers.set(e.pointerId, {x:e.clientX, y:e.clientY});
+    if (pointers.size===1) { drag = { x:e.clientX, y:e.clientY, vb:vb.slice() }; dragMoved = false; }
+  });
+  window.addEventListener('pointermove', e => {
+    if (!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId); pointers.set(e.pointerId, {x:e.clientX, y:e.clientY});
+    if (pointers.size===2) {
+      const [a,b] = [...pointers.values()]; const others = [...pointers.entries()].find(([id])=>id!==e.pointerId)[1];
+      const d0 = Math.hypot(prev.x-others.x, prev.y-others.y), d1 = Math.hypot(a.x-b.x, a.y-b.y);
+      if (d0 > 0) zoomAt((a.x+b.x)/2, (a.y+b.y)/2, d0/d1); dragMoved = true; return;
+    }
+    if (!drag) return;
+    const dx = e.clientX-drag.x, dy = e.clientY-drag.y;
+    if (!dragMoved && Math.hypot(dx,dy) < 4) return;
+    if (!dragMoved) { dragMoved = true; $('map').classList.add('drag'); try { $('map').setPointerCapture(e.pointerId); } catch(_){} }
+    const r = $('map').getBoundingClientRect(), s = Math.max(drag.vb[2]/r.width, drag.vb[3]/r.height);
+    cancelAnimationFrame(anim); vb = clampVB([drag.vb[0]-dx*s, drag.vb[1]-dy*s, drag.vb[2], drag.vb[3]]); applyVB();
+  });
+  const endPtr = e => { pointers.delete(e.pointerId); if (!pointers.size) { drag = null; $('map').classList.remove('drag'); setTimeout(()=>dragMoved=false, 0); } };
+  window.addEventListener('pointerup', endPtr); window.addEventListener('pointercancel', endPtr);
+  $('map').addEventListener('mouseleave',()=>{ hover(null); if (!S.pinned) schedHide(); });
+  $('map').addEventListener('click', e => { if (!dragMoved && !e.target.closest('.dot')) closePop(); });
+  
+  // ---- Controls ----
+  MODES.forEach(m => {
+    const b = document.createElement('button'); b.type='button'; b.className='mode'; b.dataset.id=m.id;
+    b.innerHTML = `<span class="t"><b>${m.label}</b><i>${m.num}</i></span><span class="q">${m.q}</span>`;
+    b.onclick = () => { S.mode=m.id; update(); }; $('modes').appendChild(b);
+  });
+  DIMS.forEach((d,i) => {
+    const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=d; b.style.setProperty('--c', DCOL[i]);
+    b.onclick = () => { S.dims = S.dims.includes(i) ? S.dims.filter(x=>x!==i) : [...S.dims, i]; update(); }; $('chips').appendChild(b);
+  });
+  
+  function hover(k, x) { S.hover = k ? {k,x} : null; readout(); }
+  let lastMouse = null;
+  function moveTip(e) { lastMouse = {x:e.clientX, y:e.clientY}; placeTip(); }
+  function placeTip() {
+    const tip = $('tip'); if (tip.hidden || !lastMouse) return;
+    const card = tip.parentElement.getBoundingClientRect();
+    let x = lastMouse.x - card.left + 16, y = lastMouse.y - card.top + 16;
+    if (x + tip.offsetWidth > card.width - 10) x = lastMouse.x - card.left - tip.offsetWidth - 16;
+    if (y + tip.offsetHeight > card.height - 10) y = lastMouse.y - card.top - tip.offsetHeight - 16;
+    tip.style.left = x+'px'; tip.style.top = y+'px';
+  }
+  function readout() {
+    const M = MODES.find(m=>m.id===S.mode), h = S.hover;
+    $('hl').setAttribute('d', h && h.k==='a' ? h.x.d : '');
+    ringEls.forEach((e,i)=>e.setAttribute('opacity', (h && h.k==='b' && h.x===CG.buildings[i]) || S.open===CG.buildings[i] ? 1 : 0));
+    if (!(h && h.k==='a') || dragging()) { $('tip').hidden = true; return; }
+    const a = h.x, thin = a.P < THIN, none = a.P === 0; let l1 = '', l2 = '';
+    if (S.mode==='gap') { const g=gap(a.P,a.E,mP,mE); l1 = none ? 'No buildings tracked here yet' : thin ? 'Not enough evidence yet' : (Math.abs(g)<.15 ? 'Balanced attention' : (g>0?'Public-led':'Expert-led')); l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert across '+a.n+' building'+(a.n===1?'':'s'); }
+    if (S.mode==='silence') { l1 = none ? 'No buildings tracked here yet' : thin ? 'Thin evidence: collect more data here' : 'Enough evidence to read'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert'; }
+    if (S.mode==='value') {
+      if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; }
+      else if (!S.dims.length) l1 = 'Pick values to compare';
+      else { const r = S.dims.map(i=>[i, ((a.pub[i]+a.exp[i])/(a.P+a.E))/dimMean[i]]).sort((x,y)=>y[1]-x[1]); l1 = 'Most vocal about '+DIMS[r[0][0]]; l2 = r.map(([i,v])=>DIMS[i]+' '+(v>=1?'+':'')+Math.round((v-1)*100)+'%').join(' · ')+' vs city average'; }
+    }
+    if (S.mode==='recog') { l1 = (a.pop ? '~'+a.pop+'k residents' : 'Almost no residents'); l2 = a.awards+' design award'+(a.awards===1?'':'s'); }
+    $('tip').innerHTML = `<div class="k">${esc(M.label)}</div><div class="t">${esc(title(a.id))}</div><div class="l">${esc(l1)}</div>${l2?`<div class="l">${esc(l2)}</div>`:''}`;
+    $('tip').hidden = false; placeTip();
+  }
+  const dragging = () => $('map').classList.contains('drag');
+  
+  function update() {
+    const M = MODES.find(m=>m.id===S.mode);
+    document.querySelectorAll('.mode').forEach(b=>b.setAttribute('aria-pressed', b.dataset.id===S.mode));
+    document.querySelectorAll('.chip').forEach((b,i)=>b.setAttribute('aria-pressed', S.dims.includes(i)));
+    $('dimWrap').hidden = S.mode!=='value';
+    $('drawn').textContent=M.drawn;
+    $('rampWrap').hidden = !M.ramp;
+    if (M.ramp) { $('ramp').style.background=M.ramp; $('lo').textContent=M.lo; $('mid').textContent=M.mid; $('hi').textContent=M.hi; }
+    $('hatchKey').style.display = M.hatch ? 'flex' : 'none';
+    $('awardKey').style.display = S.mode==='recog' ? 'flex' : 'none';
+    $('bldKey').style.display = S.mode==='recog' ? 'none' : 'flex';
+    areaEls.forEach((p,i)=>p.style.fill=areaFill(CG.areas[i]));
+    hatchEls.forEach(h=>h && (h.style.display = M.hatch ? '' : 'none'));
+    $('gAwards').style.display = S.mode==='recog' ? '' : 'none';
+    drawBlobs(); readout(); if (typeof renderSoWhat==='function') renderSoWhat();
+  }
+  
+  // ---- Popup ----
+  let hideT = null;
+  function schedHide(){ clearTimeout(hideT); hideT = setTimeout(()=>{ if (!S.pinned) closePop(); }, 220); }
+  $('pop').addEventListener('mouseenter',()=>clearTimeout(hideT));
+  $('pop').addEventListener('mouseleave',()=>{ if (!S.pinned) schedHide(); });
+  function showPop(b) {
+    clearTimeout(hideT);
+    if (S.open === b && !$('pop').hidden) return;
+    S.open = b;
+    const both=[], pubM=[], expM=[];
+    DIMS.forEach((d,i)=>{ const s=pct(b,i), c=classify(b,i);
+      if (c==='shared') both.push([d,s.p+s.e]); else if (c==='pub') pubM.push([d,s.p-s.e]); else if (c==='exp') expM.push([d,s.e-s.p]); });
+    const top = a => a.sort((x,y)=>y[1]-x[1]).slice(0,3).map(x=>x[0]);
+    const row = (label, c, bg, fg, arr) => `<div class="r"><div class="h" style="--c:${c}">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--bg:${bg};--fg:${fg}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
+    const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ') + b.year : '';
+    const meta = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
+    $('pop').innerHTML = `<h3 id="popT">${esc(b.name)}</h3>
+      <div class="meta">${esc(meta)}</div>
+      ${b.award ? `<span class="award">${esc(b.award)}</span>` : ''}
+      <div class="pv">
+        ${row('Both value','#17161A','#EEEAE2','#17161A',both)}
+        ${row('Public values more','var(--ora)','#FBE3D8','#8A3410',pubM)}
+        ${row('Experts value more','var(--blue)','#DFE6F8','#1F3D94',expM)}
+      </div>
+      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence. Treat as inconclusive.</div>' : ''}
+      <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
+    $('pop').hidden = false; placePop(); readout();
+  }
+  function openBuilding(b, zoom) {
+    S.pinned = true; S.open = null; showPop(b);
+    if (zoom) { const w = 330; zoomTo([b.x-w*.42, b.y-w*VB0[3]/VB0[2]*.5, w, w*VB0[3]/VB0[2]]); }
+  }
+  function closePop(){ S.open = null; S.pinned = false; $('pop').hidden = true; readout(); }
+  function placePop() {
+    const b = S.open; if (!b || $('pop').hidden) return;
+    const card = $('pop').parentElement.getBoundingClientRect(), pt = $('map').createSVGPoint();
+    pt.x = b.x; pt.y = b.y; const sp = pt.matrixTransform($('map').getScreenCTM());
+    const x = sp.x - card.left, y = sp.y - card.top, pw = $('pop').offsetWidth, ph = $('pop').offsetHeight;
+    let left = x + 18; if (left + pw > card.width - 12) left = x - pw - 18; left = Math.max(12, left);
+    let top = Math.min(Math.max(76, y - ph/2), card.height - ph - 12);
+    $('pop').style.left = left+'px'; $('pop').style.top = Math.max(12,top)+'px';
+  }
+  window.addEventListener('resize', placePop);
+  document.addEventListener('keydown', e => { if (e.key==='Escape') closePop(); });
+  
+  // ---- Search ----
+  let hits = [], act = -1;
+  function renderList() {
+    const L = $('qlist');
+    L.innerHTML = hits.map((b,i)=>`<li role="option" id="opt${i}" aria-selected="${i===act}" data-i="${i}"><b>${esc(b.name)}</b><span>${esc(title(b.area))} · ${esc(b.type)} · ${esc(b.year)}</span></li>`).join('') || '<li aria-disabled="true"><span>No building found in this sample</span></li>';
+    L.hidden = false; $('q').setAttribute('aria-expanded','true');
+    $('q').setAttribute('aria-activedescendant', act>=0 ? 'opt'+act : '');
+  }
+  function closeList(){ $('qlist').hidden = true; $('q').setAttribute('aria-expanded','false'); }
+  function choose(b){ $('q').value = b.name; closeList(); $('q').blur(); openBuilding(b, true); }
+  $('q').addEventListener('input', () => {
+    const q = $('q').value.trim().toLowerCase();
+    hits = CG.buildings.filter(b => !q || (b.name+' '+b.area+' '+b.type+' '+b.arch).toLowerCase().includes(q)).slice(0,8); act = hits.length ? 0 : -1; renderList();
+  });
+  $('q').addEventListener('focus', () => $('q').dispatchEvent(new Event('input')));
+  $('q').addEventListener('keydown', e => {
+    if (e.key==='ArrowDown'){ e.preventDefault(); act = Math.min(hits.length-1, act+1); renderList(); }
+    else if (e.key==='ArrowUp'){ e.preventDefault(); act = Math.max(0, act-1); renderList(); }
+    else if (e.key==='Enter' && hits[act]){ e.preventDefault(); choose(hits[act]); }
+    else if (e.key==='Escape'){ closeList(); }
+  });
+  $('qlist').addEventListener('mousedown', e => { const li = e.target.closest('li[data-i]'); if (li){ e.preventDefault(); choose(hits[+li.dataset.i]); } });
+  $('q').addEventListener('blur', () => setTimeout(()=>{ closeList(); if (!$('q').value.trim()) collapseSearch(); }, 150));
+  function expandSearch(){ const sb = document.querySelector('.searchbar'); sb.classList.add('open'); $('sbtn').setAttribute('aria-expanded','true'); $('q').tabIndex = 0; setTimeout(()=>$('q').focus(), 180); }
+  function collapseSearch(){ const sb = document.querySelector('.searchbar'); sb.classList.remove('open'); $('sbtn').setAttribute('aria-expanded','false'); $('q').tabIndex = -1; }
+  $('sbtn').onclick = () => document.querySelector('.searchbar').classList.contains('open') ? ($('q').value ? $('q').focus() : collapseSearch()) : expandSearch();
+  $('q').addEventListener('keydown', e => { if (e.key==='Escape' && !$('q').value) { collapseSearch(); $('sbtn').focus(); } });
+  
+  // ---- Building of the day ----
+  (() => {
+    const q = document.querySelector('.bod blockquote');
+    q.innerHTML = q.textContent.split(' ').map((w,i)=>`<span class="w" style="animation-delay:${.35+i*.06}s">${esc(w)}</span>`).join(' ');
+  })();
+  $('bodGo').onclick = () => { const b = CG.buildings.find(x=>x.id==='jung'); $('mapSec').scrollIntoView({behavior:'smooth', block:'start'}); setTimeout(()=>openBuilding(b,true), 350); };
+  
+  // ---- Dimensions grid ----
+  const DVAL = [
+   ['How form, proportion, materials and façade give a building a clear and memorable identity.','Shapes the character of streets and skylines, and how a place is recognised.'],
+   ['How well layout, circulation and access serve the people using it, and adapt as needs change.','Buildings that work and adapt stay useful for decades, keeping neighbourhoods liveable and reducing waste.'],
+   ['The emotional bond between people and a place. It sustains place identity and sense of place, and supports the emotional wellbeing, fulfilment and happiness of urban users.','Places people are attached to stay cared for and meaningful, and help a city feel like home.'],
+   ['Spaces that invite people to meet, gather and feel they belong, across ages and abilities.','Builds community ties and social cohesion across estates and the wider city.'],
+   ['How a building carries heritage, symbolism and local traditions forward.','Keeps collective memory and identity visible as the city changes.'],
+   ['Greenery, natural ventilation and energy efficiency that respond to the tropical climate.','Contributes to cooler neighbourhoods, biodiversity and national climate goals.'],
+   ['Long-term value through durability, sensible upkeep and the activity it attracts.','Supports local businesses, tourism and the value of the surrounding area.'],
+   ['The quality of structure, construction, craftsmanship and detailing.','Raises industry standards and pushes construction innovation forward.'],
+   ['Comfort, safety, daylight and spaces that let people rest and recover.','Adds up to better public health and quality of life across the population.'],
+   ['How a building responds to its site, its neighbours and its surroundings.','Knits individual places into a connected, coherent urban fabric.']
+  ];
+  function splash(seed, color){
+    let s = seed*97+13; const r = () => (s = (s*9301+49297)%233280)/233280;
+    const n = 14, pts = [], rot = r()*6;
+    for (let k=0;k<n;k++){ const a = rot + k/n*Math.PI*2, rad = (k%2 ? 9 + r()*2.5 : 12.5 + r()*5.5); pts.push([20+Math.cos(a)*rad, 20+Math.sin(a)*rad]); }
+    let d = '';
+    pts.forEach((p,k)=>{ const q = pts[(k+1)%n], m = [(p[0]+q[0])/2,(p[1]+q[1])/2]; d += (k? '' : 'M'+((pts[n-1][0]+p[0])/2).toFixed(1)+','+((pts[n-1][1]+p[1])/2).toFixed(1)) + 'Q'+p[0].toFixed(1)+','+p[1].toFixed(1)+' '+m[0].toFixed(1)+','+m[1].toFixed(1); });
+    const drops = [0,1,2,3].map(()=>{ const a = r()*Math.PI*2, dist = 16.5 + r()*2.5; return `<circle cx="${(20+Math.cos(a)*dist).toFixed(1)}" cy="${(20+Math.sin(a)*dist).toFixed(1)}" r="${(1+r()*1.6).toFixed(1)}"/>`; }).join('');
+    return `<svg class="splash" viewBox="0 0 40 40" aria-hidden="true" fill="${color}"><path d="${d}Z"/>${drops}</svg>`;
+  }
+  $('dgrid').innerHTML = DIMS.map((d,i)=>`<li style="--c:${DCOL[i]}">
+    <span class="n">${String(i+1).padStart(2,'0')}</span>
+    <div class="nm"><h3>${splash(i+3, DCOL[i])}${esc(FULL(d))}</h3><p class="kw">Tags: ${WHAT[i].split(/,\s*/).slice(0,4).map(esc).join(', ').toLowerCase()}</p></div>
+    <p class="lv"><span class="lab">At the building</span>${esc(DVAL[i][0])}</p>
+    <p class="lv"><span class="lab">Across the city</span>${esc(DVAL[i][1])}</p></li>`).join('');
+  
+  
+  // ---- Illustrative building details (prototype; approximate, verify before use) ----
+  // id: [mrt, walk, programme, size, client, access, story]
+  const INFO = {
+   bamk:['Bishan','15 min','Riverside park, playgrounds, cafés, river plains','~62 ha','PUB & NParks (public)','Open 24 hours, free','A concrete canal turned back into a meandering river, with the park doubling as its floodplain.'],
+   kadm:['Admiralty','3 min','Senior flats, medical centre, hawker centre, childcare, rooftop park','~0.9 ha site','HDB (public)','Public levels open daily; flats for residents','Stacks housing, care and community into one block so older residents can age in place.'],
+   intl:['Labrador Park','15 min','1,040 apartments in stacked blocks around courtyards','~8 ha','CapitaLand (private)','Residents and guests only','Tips the tower on its side, stacking blocks into a hexagonal village of shared courtyards.'],
+   gbtb:['Bayfront','5 min','Gardens, cooled conservatories, Supertree Grove','~101 ha','NParks (public)','Gardens free 5am–2am; conservatories ticketed','Turns reclaimed land into a garden city showcase, with conservatories cooled by recovered energy.'],
+   jewl:['Changi Airport','Linked','Retail, dining, indoor forest, Rain Vortex, hotel','~135,700 m² GFA','Jewel Changi Airport Trust (private)','Public areas open 24 hours','Gives the airport a public heart, with a forest valley under a glass dome and the world’s tallest indoor waterfall.'],
+   pinn:['Outram Park','5 min','1,848 flats in seven 50-storey towers, skybridges','~2.5 ha','HDB (public)','Residents; 50th-storey skybridge open to ticketed visitors','Rebuilds high-density public housing on the site of Singapore’s first HDB blocks, linked by sky gardens.'],
+   skyv:['Queenstown','10 min','960 flats grouped into sky villages, shared gardens','~2.6 ha','HDB (public)','Residents only','Breaks a large estate into small sky villages so neighbours share gardens every few floors.'],
+   oasi:['Tanjong Pagar','3 min','Hotel, offices, sky gardens wrapped in a planted façade','~19,000 m² GFA','Far East Organization (private)','Hotel guests; lobby public','Wraps a CBD tower in a living red façade to bring greenery up into the skyline.'],
+   ngal:['City Hall','5 min','Art museum in the former Supreme Court and City Hall','~64,000 m²','National Gallery Singapore (public)','Daily 10am–7pm; ticketed galleries','Joins two national monuments under one canopy to hold the world’s largest public collection of Southeast Asian art.'],
+   espl:['Esplanade','3 min','Concert hall, theatre, studios, outdoor stage','~6 ha','Esplanade Co. (public)','Public spaces open daily; ticketed shows','Gives the bay a performing arts centre whose shaded shells became a city landmark.'],
+   otah:['Tampines','8 min','Sports, library, hawker centre, community and civic services','~5.3 ha','People’s Association (public)','Daily 6am–11pm','Puts two dozen community and government services under one roof for the town.'],
+   pwt:['Punggol Point LRT','3 min','Waterfront flats along the Punggol Waterway','~4 ha','HDB (public)','Residents; waterway promenade public','Lets public housing face onto a new waterway, with terraced gardens stepping down to the water.'],
+   sde4:['Kent Ridge','12 min','Design studios, workshops, café','~8,500 m² GFA','NUS (public)','Students and staff; some events public','Shows a tropical net-zero energy building can be open, porous and comfortable.'],
+   enab:['Redhill','5 min','Inclusive community hub, training, retail, gardens','~3 ha','SG Enable (public)','Open daily','Reworks a former school into a place where people with disabilities train, work and mix with the public.'],
+   lasl:['Rochor','5 min','Arts college studios, galleries, theatres','~2 ha','LASALLE (non-profit)','Students; galleries open to the public','Wraps studios around a canyon-like court that works as the campus’s public room.'],
+   ktph:['Yishun','5 min','590-bed hospital, gardens, pond','~3.4 ha','Alexandra Health (public)','Open 24 hours','Designs a hospital as a healing garden, with greenery on every floor and a pond shared with the town.'],
+   hend:['Telok Blangah','15 min','Pedestrian bridge on the Southern Ridges','274 m long, 36 m high','NParks (public)','Open 24 hours','Links two hill parks with a timber wave that doubles as seating with a view.'],
+   nlib:['Bras Basah','5 min','National and public libraries, drama centre','~58,000 m²','National Library Board (public)','Daily 10am–9pm','Shades a tall civic building with sunscreens and sky courts to cut cooling loads.'],
+   blib:['Bishan','3 min','Public library with reading pods','~4,000 m²','National Library Board (public)','Daily 10am–9pm','Gives readers tree-house-like pods that cantilever out over the street.'],
+   shub:['Stadium','2 min','National Stadium, aquatic centre, arena, mall','~35 ha','Sport Singapore (public–private)','Events and public spaces daily','Rebuilds the national stadium with a retractable dome to make sport possible in the tropics.'],
+   mbs:['Bayfront','1 min','Hotel, casino, mall, convention centre, SkyPark','~15.5 ha','Las Vegas Sands (private)','Mall public; SkyPark ticketed','Anchors Marina Bay with three towers capped by a ship-like park in the sky.'],
+   sutd:['Upper Changi','5 min','University teaching, research and housing','~7.7 ha','SUTD (public)','Students; some public spaces','Builds a campus around a long spine that encourages chance meetings across disciplines.'],
+   hive:['Boon Lay + bus','20 min','56 tutorial rooms around a central atrium','~13,000 m²','NTU (public)','Students and staff','Rethinks the lecture theatre as clusters of corner-less rooms for collaborative learning.'],
+   jlg:['Lakeside','10 min','Gardens, play areas, wetlands, Chinese and Japanese gardens','~90 ha','NParks (public)','Open 24 hours','Remakes the lake edge as a naturalistic garden for the growing west.'],
+   gsm:['Paya Lebar','5 min','Wet market, food centre, shops','~1.4 ha','NEA (public)','Daily','Rebuilds the Malay community’s market with a roof drawn from traditional forms.'],
+   mpcb:['Marine Parade','3 min','Community centre, library, offices','~1 ha','People’s Association (public)','Daily','Brings community facilities together under a single sheltering roof for the estate.'],
+   tphub:['Toa Payoh','1 min','HDB offices, mall, bus interchange','~4 ha','HDB (public)','Daily','Makes the town centre a transport and civic hub at the heart of one of Singapore’s first new towns.'],
+   sbg:['Botanic Gardens','1 min','Gardens, orchid garden, research, heritage buildings','~82 ha','NParks (public)','Daily 5am–midnight','Singapore’s first UNESCO World Heritage Site, a 19th-century garden still central to city life.'],
+   wwp:['Woodlands + bus','15 min','Waterfront park with 400 m jetty, play areas','~11 ha','NParks (public)','Open 24 hours','Opens the northern coast to residents with a long jetty looking across to Johor.'],
+   srp:['Farmway LRT','5 min','Park with constructed wetland, fruit trees','~21 ha','NParks (public)','Open 24 hours','Uses a constructed wetland to clean water and bring wildlife back to a new town.'],
+   prp:['Pasir Ris','10 min','Coastal park, mangrove boardwalk, beach','~70 ha','NParks (public)','Open 24 hours','Keeps a stretch of mangrove alive beside a busy beach park.'],
+   lgl:['Bukit Batok','10 min','Granite quarry lake, trails','~42 ha','NParks (public)','Open 24 hours','Turns a disused granite quarry into a lake landscape for the neighbourhood.'],
+   zoo:['Khatib + shuttle','15 min','Open-concept zoo, animal exhibits','~26 ha','Mandai Wildlife Group (private)','Daily, ticketed','Pioneered open, barrier-free animal exhibits set in rainforest.'],
+   sbp:['Sembawang + bus','15 min','Seaside park, beach, heritage trees','~15 ha','NParks (public)','Open 24 hours','Keeps one of the last natural beaches and former naval estates open to the public.'],
+   mbar:['Gardens by the Bay','10 min','Dam, reservoir, green roof, gallery','~1.4 ha','PUB (public)','Green roof open 24 hours','Turns a dam into a public roof garden while creating a freshwater reservoir in the city.'],
+   nmus:['Bras Basah','5 min','Museum, galleries, glass rotunda extension','~18,400 m²','National Heritage Board (public)','Daily 10am–7pm','Extends the colonial museum with a glass rotunda that lets old and new sit side by side.'],
+   prpk:['Chinatown','5 min','Hotel with 15,000 m² of sky gardens','~29,000 m² GFA','UOL (private)','Hotel guests; lobby public','Doubles the site’s greenery as sky gardens facing Hong Lim Park.'],
+   nex:['Serangoon','1 min','Regional mall, library, bus interchange, rooftop park','~93,000 m² NLA','Mercatus (private)','Daily 10am–10pm','Builds a regional mall over an MRT and bus interchange for the northeast.'],
+   utown:['Kent Ridge + bus','10 min','Residential colleges, learning commons, sports','~19 ha','NUS (public)','Students; public areas open','Creates a residential learning town linked to the main campus by a bridge.'],
+   hbb:['Bedok','5 min','Community, sports, library, polyclinic','~2.5 ha','People’s Association (public)','Daily 7am–10pm','Brings sports, health and community services into one hub for Bedok.'],
+  };
+  // Example voices per dimension (illustrative, not real quotes)
+  const VOICE = {
+   pub:[["Honestly one of the nicest-looking places around here.","The design is so photogenic, my friends always ask where this is."],["Easy to get around, everything you need is close by.","Lifts, shelters, ramps: it just works for my parents."],["I've been coming here since I was a kid, it feels like mine.","Whenever I'm back in town this is the first place I visit."],["We bump into neighbours here every weekend.","My kids made friends at the playground here."],["Reminds me of what this area used to be.","My grandparents talk about this place all the time."],["So much greenery, it's cooler than the street outside.","You can hear birds even though it's in the middle of town."],["The food and shops always bring a crowd.","Rent around here went up after it opened, ha."],["Still looks well kept after all these years.","You can tell it was built properly, nothing feels flimsy."],["My go-to place to unwind after work.","Walking here every evening really helps my stress."],["Fits the neighbourhood, doesn't feel out of place.","Connects nicely to the MRT and the park next door."]],
+   exp:[["A composed, legible form with a restrained material palette.","The massing is confident without being showy."],["Circulation is clear and the plan adapts well to changing use.","A plan that anticipates how use will shift over decades."],["The place builds familiarity and belonging through repeated, everyday use.","Residents form a lasting bond with it over time."],["Shared spaces are generous and genuinely public.","It makes room for everyday encounters across generations."],["It reinterprets local typologies without pastiche.","Memory of place is carried into a contemporary language."],["Passive strategies and greenery are integral, not applied.","Climate response drives the architecture rather than decorating it."],["A robust model for long-term value and upkeep.","Demonstrates that public value and commercial viability can align."],["Detailing and construction are carried out with precision.","An inventive structural approach, carefully resolved."],["Comfort, daylight and air are treated as design priorities.","Restorative qualities are designed in, not left to chance."],["The project knits carefully into its surroundings.","It responds to the street, the skyline and the neighbours in equal measure."]]
+  };
+  const pickV = (side, i, b, n=0) => { const pool = VOICE[side][i]; const h = [...(b.id+side)].reduce((s,c)=>s+c.charCodeAt(0),0); return pool[(h+n) % pool.length]; };
+  const citation = b => { const top = DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1]).slice(0,2).map(x=>x[0]);
+    return `“${pickV('exp',top[0],b)} ${pickV('exp',top[1],b,1)}”`; };
+  
+  // ---- Shared classification ----
+  const CAT = {
+    shared:{tag:'Shared value', c:'#191817', tc:'#191817', note:'Raised by both groups. Strongest evidence.', tip:'Public and experts both raise this. Safe to cite.'},
+    pub:{tag:'Public only', c:'#E0482E', tc:'#C23A22', note:'Raised often by the public, rarely by experts.', tip:'The public raise this far more than experts. The profession may not be documenting this value.'},
+    exp:{tag:'Expert only', c:'#2B3FE0', tc:'#2B3FE0', note:'Raised often by experts, rarely by the public.', tip:'Experts raise this, but the public rarely does. It may need explaining to users.'},
+    thin:{tag:'Thin evidence', c:'#8A8375', tc:'#5F5A50', note:'Fewer than 10 public voices. Inconclusive.', tip:'Too few public voices to draw a conclusion.'},
+    quiet:{tag:'Quiet', c:'#7A766C', tc:'#CFC8B8', note:'', tip:'Low mention from both groups. No signal either way.'}
+  };
+  function classify(b,i){ const s=pct(b,i); if (b.pub[i]<10) return 'thin'; if (s.p>=30&&s.e>=30) return 'shared'; if (s.p-s.e>=15) return 'pub'; if (s.e-s.p>=15) return 'exp'; return 'quiet'; }
+  const GROUP = t => /Park|Zoo|Garden/.test(t) ? 'green' : /housing|Residential/i.test(t) ? 'home' : /Education/.test(t) ? 'edu' : /Museum|Library|Arts/.test(t) ? 'culture' : /Community|Civic|Market/.test(t) ? 'community' : 'other';
+  function peersOf(b){
+    const d = x => Math.hypot(x.x-b.x, x.y-b.y);
+    let same = CG.buildings.filter(x=>x!==b && GROUP(x.type)===GROUP(b.type)).sort((p,q)=>d(p)-d(q));
+    if (same.length < 3) same = same.concat(CG.buildings.filter(x=>x!==b && !same.includes(x)).sort((p,q)=>d(p)-d(q))).slice(0,3);
+    return same.slice(0,3);
+  }
+  
+  // ---- Sentiment page ----
+  const RD = { pub:true, exp:true, peer:false, b:null };
+  const STORY = { bamk:'A concrete canal turned back into a meandering river, with the park doubling as its floodplain.' };
+  function renderSentiment(b){
+    RD.b = b;
+    $('svName').textContent = b.name;
+    const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ')+b.year : '';
+    $('svSub').textContent = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
+    const I = INFO[b.id] || ['—','—','—','—','—','—','—'];
+    $('svStory').textContent = I[6]; $('svPhoto').innerHTML = photoHTML(b); $('svAwards').innerHTML = awardsHTML(b);
+    const ph = s => `<span class="ph">[${s}]</span>`;
+    const age = b.year ? (2026 - +b.year)+' years' : '—';
+    const col = (h, rows) => `<div><div class="mono" style="color:var(--ink)">${h}</div><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
+    $('svCtx').innerHTML =
+      col('Where', [['Area', esc(title(b.area))], ['MRT', esc(I[0])+' · '+esc(I[1])+(I[1]==='Linked'?'':' walk')], ['Bus', 'Stop within 3 min walk'], ['Catchment', '~'+(8+(b.P%9))+'k residents in 10 min']]) +
+      col('What', [['Type', esc(b.type)], ['Programme', esc(I[2])], ['Size', esc(I[3])]]) +
+      col('Who it serves', [['Client', esc(I[4])], ['Designers', b.arch ? esc(b.arch) : 'Public agency in-house team'], ['Access', esc(I[5])]]) +
+      col('When', [['Year', b.year ? esc(yr) : '—'], ['Age', age], ['Awards', b.award ? esc(b.award) : (b.aw ? (AWARDS.filter(o=>o.b===b).slice(0,3).map(o=>(o.src==='pda'?'PDA ':'SIA ')+o.y).join(' · ') || 'SIA / PDA award') : 'None recorded')]]);
+    RD.cmp = null; $('rdCmp').hidden = true;
+    $('svPeers').innerHTML = peersOf(b).map(x=>`<button type="button" data-id="${x.id}" aria-pressed="false">${esc(x.name)}</button>`).join('');
+    $('svPeers').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+      const x = CG.buildings.find(y=>y.id===btn.dataset.id);
+      RD.cmp = RD.cmp===x ? null : x;
+      $('svPeers').querySelectorAll('button').forEach(o=>o.setAttribute('aria-pressed', RD.cmp && o.dataset.id===RD.cmp.id));
+      $('rdCmp').hidden = !RD.cmp;
+      if (RD.cmp) $('rdCmp').innerHTML = `<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#3FA37A"></span>Comparing with ${esc(x.name)} · <a href="#sentiment-${x.id}">open its page</a>`;
+      drawRadar();
+      if (RD.cmp) document.querySelector('.radar').scrollIntoView({behavior:'smooth', block:'nearest'});
+    });
+    // summary
+    const groups = {shared:[],pub:[],exp:[],thin:[]}; let best={d:0,i:0};
+    DIMS.forEach((d,i)=>{ const c=classify(b,i); if (groups[c]) groups[c].push(d); const s=pct(b,i); if (c!=='thin' && Math.abs(s.p-s.e)>Math.abs(best.d)) best={d:s.p-s.e,i}; });
+    const list = a => a.length ? a.join(', ')+'.' : 'None yet.';
+    $('svSum').innerHTML = `<div><div class="k">Summary</div></div>` +
+      ['shared','pub','exp','thin'].map(k=>`<div class="grp"><span class="tag" style="--c:${CAT[k].c};--tc:${CAT[k].tc}">${CAT[k].tag}</span><div class="txt"><b>${esc(list(groups[k]))}</b> ${CAT[k].note}</div></div>`).join('') +
+      `<div class="gap"><div class="k">Biggest gap</div><div class="big"><span>${esc(DIMS[best.i])}</span><span>${Math.abs(best.d)} points more from ${best.d>0?'the public':'experts'}</span></div>
+       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>“${esc(pickV('pub',best.i,b))}”<br><span style="color:#8C877D;font-size:12px">Google Maps review</span></span></div>
+       <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Award jury citation (SIA / PDA)' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
+    drawRadar(); renderResources('all');
+  }
+  const CTX = ctxData;
+  const _renderSentiment = renderSentiment;
+  renderSentiment = function(b){
+    _renderSentiment(b);
+    const c = CTX[b.id] || {}, I = INFO[b.id] || [];
+    const dash = v => v ? esc(v) : '<span style="color:var(--muted)">—</span>';
+    if (c.story) $('svStory').textContent = c.story;
+    $('svStory').style.fontSize = $('svStory').textContent.length > 130 ? '18px' : '';
+    const oldAw = ([...$('svCtx').querySelectorAll('dd')].pop()||{}).textContent || '';
+    const yr = c.completed || b.year;
+    const open = /Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ';
+    const age = yr && +yr ? (2026 - +yr)+' years' : null;
+    const prev = (document.querySelector('#svAwards')||{}).textContent || '';
+    const extra = (c.awards||[]).filter(a=>!/SIA|President|PDA/i.test(a));
+    const aw = (oldAw && oldAw!=='None recorded' ? oldAw.split(' · ') : []).concat(extra).filter(Boolean);
+    const col = (h, rows) => `<div><div class="mono" style="color:var(--ink)">${h}</div><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
+    const mrt = c.mrt ? esc(c.mrt.name)+(c.mrt.code?' ('+esc(c.mrt.code)+')':'')+' · '+c.mrt.m+' m, ~'+c.mrt.min+' min walk' : null;
+    const bus = c.bus ? esc(c.bus.name)+' · '+c.bus.m+' m, ~'+c.bus.min+' min walk' : null;
+    const near = c.near ? c.near.mrt+' MRT/LRT stations within 800 m; '+c.near.bus+' bus stops within 400 m' : null;
+    $('svCtx').innerHTML =
+      col('Where', [['Area', esc(title(b.area))+' <span style="color:var(--muted)">(URA)</span>'], ['MRT', mrt||dash()], ['Bus', bus||dash()], ['Catchment', near||dash()]]) +
+      col('What', [['Type', esc(b.type)], ['Programme', dash(c.programme)], ['Size', dash(c.size)]]) +
+      col('Who it serves', [['Client', dash(c.client)], ['Designers', dash(c.designers || b.arch)], ['Access', dash(c.access)]]) +
+      col('When', [['Year', yr ? open+esc(yr) : dash()], ['Age', age ? age : dash()], ['Awards', aw.length ? esc(aw.join(' · ')) : 'None recorded']]);
+    let src = $('svSrc'); if (!src) { src = document.createElement('p'); src.id = 'svSrc'; src.style.cssText = 'font-size:11px;color:var(--muted);margin:12px 0 0;line-height:1.5'; $('svCtx').after(src); }
+    const hosts = (c.sources||[]).map(u=>{ try { return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./,''))}</a>`; } catch(e){ return ''; } }).filter((x,i,a)=>x && a.indexOf(x)===i);
+    src.innerHTML = (c.approx ? 'Location approximate. ' : '') + 'Sources: ' + (hosts.length ? hosts.join(', ') : 'none found for this building') + '. Planning area from URA boundaries. MRT and bus distances are straight-line from OpenStreetMap station and stop positions (walk time = distance × 1.3 ÷ 80 m/min).';
+  };
+  
+  function drawRadar(){
+    const b = RD.b, svg = $('rd'); svg.innerHTML = '';
+    const R = 190, n = DIMS.length, MX = 70;
+    const ang = i => -Math.PI/2 + i*2*Math.PI/n;
+    const P = (i,v) => [Math.cos(ang(i))*R*Math.min(1,v/MX), Math.sin(ang(i))*R*Math.min(1,v/MX)];
+    [.25,.5,.75,1].forEach(f=>el('circle',{r:R*f,fill:'none',stroke:'#BDB3A0','stroke-dasharray':'3 5','stroke-width':1},svg));
+    DIMS.forEach((d,i)=>{ const [x,y]=P(i,MX); el('line',{x1:0,y1:0,x2:x,y2:y,stroke:'#BDB3A0','stroke-dasharray':'3 5'},svg);
+      const lx=Math.cos(ang(i))*(R+26), ly=Math.sin(ang(i))*(R+20);
+      const tx=el('text',{x:lx,y:ly,'text-anchor':Math.abs(lx)<10?'middle':(lx>0?'start':'end'),'dominant-baseline':'middle',fill:'#33302B','font-size':13,'font-family':'Inter Tight, sans-serif'},svg); tx.textContent=d; });
+    const peers = peersOf(b);
+    const series = {
+      peer: DIMS.map((d,i)=>peers.reduce((s,x)=>s+(pct(x,i).p+pct(x,i).e)/2,0)/peers.length),
+      exp: DIMS.map((d,i)=>pct(b,i).e),
+      pub: DIMS.map((d,i)=>pct(b,i).p),
+      cmp: RD.cmp ? DIMS.map((d,i)=>(pct(RD.cmp,i).p+pct(RD.cmp,i).e)/2) : null
+    };
+    RD.series = series;
+    const style = { peer:['#8A8375','rgba(138,131,117,.15)'], exp:['#2B3FE0','rgba(43,63,224,.16)'], pub:['#E0482E','rgba(224,72,46,.2)'], cmp:['#3FA37A','rgba(63,163,122,.12)'] };
+    const on = k => k==='cmp' ? !!RD.cmp : RD[k];
+    ['cmp','peer','exp','pub'].forEach(k=>{ if (!on(k)) return;
+      const pts = series[k].map((v,i)=>P(i,v));
+      el('polygon',{points:pts.map(p=>p.join(',')).join(' '),fill:style[k][1],stroke:style[k][0],'stroke-width':2,'stroke-linejoin':'round','stroke-dasharray':k==='peer'||k==='cmp'?'5 4':'none'},svg);
+    });
+    ['cmp','peer','exp','pub'].forEach(k=>{ if (!on(k)) return;
+      series[k].forEach((v,i)=>{ const [x,y]=P(i,v);
+        const c = el('circle',{cx:x,cy:y,r:6,fill:style[k][0],stroke:'#F8F4EB','stroke-width':2,class:'pt',tabindex:0},svg);
+        const show = () => radarTip(i, c, series);
+        c.addEventListener('mouseenter',show); c.addEventListener('focus',show);
+        c.addEventListener('mouseleave',()=>$('rtip').hidden=true); c.addEventListener('blur',()=>$('rtip').hidden=true);
+      });
+    });
+  }
+  const THEMES = WHAT.map(w => w.split(/,\s*/).map(s=>s.replace(/^and\s+/,'')));
+  function themesFor(b, i, side){
+    const th = THEMES[i]; let s = [...(b.id+side+i)].reduce((a,c)=>a*31+c.charCodeAt(0),7);
+    const pick = []; while (pick.length < 2) { s = (s*9301+49297)%233280; const v = th[s % th.length]; if (!pick.includes(v)) pick.push(v); }
+    return pick;
+  }
+  function radarTip(i, node, series){
+    const b = RD.b, k = classify(b,i), s = pct(b,i), C = CAT[k], d = FULL(DIMS[i]);
+    const tp = themesFor(b,i,'pub'), te = themesFor(b,i,'exp');
+    const side = (c, who, n, tot, th) => `<div style="--c:${c}"><div class="h">${who}: ${n} of ${tot} mention it</div>
+      ${n ? `<div class="th">Mostly about ${esc(th[0])} and ${esc(th[1])}</div><div class="qt">“${esc(pickV(who==='Public'?'pub':'exp', i, b))}”</div>` : `<div class="th">Not mentioned yet</div>`}</div>`;
+    const cmp = RD.cmp ? `<p>${esc(RD.cmp.name)}: ${Math.round(series.cmp[i])}% average mention.</p>` : '';
+    $('rtip').innerHTML = `<div class="d">${esc(d)}</div>
+      <span class="cat" style="--c:${k==='shared'||k==='quiet'||k==='thin'?'#5E5A52':C.c}">${C.tag}</span>
+      <div class="say">${side('#E0482E','Public', b.pub[i], b.P, tp)}${side('#2B3FE0','Expert', b.exp[i], b.E, te)}</div>${cmp}`;
+    const tip = $('rtip'); tip.hidden = false;
+    const card = tip.parentElement.getBoundingClientRect(), r = node.getBoundingClientRect();
+    let x = r.left - card.left + 16, y = r.top - card.top - tip.offsetHeight/2;
+    if (x + tip.offsetWidth > card.width - 10) x = r.left - card.left - tip.offsetWidth - 10;
+    tip.style.left = Math.max(10,x)+'px'; tip.style.top = Math.max(10, Math.min(y, card.height - tip.offsetHeight - 10))+'px';
+  }
+  document.querySelectorAll('#rdToggles button').forEach(btn=>btn.addEventListener('click',()=>{ const k=btn.dataset.k; RD[k]=!RD[k]; btn.setAttribute('aria-pressed',RD[k]); drawRadar(); }));
+  
+  const SRC_PUB = ['Google Maps review','Reddit · r/singapore','Instagram post','HardwareZone forum','Facebook community group','Personal blog'];
+  const SRC_EXP = ['SIA Architectural Design Awards citation','President’s Design Award citation','ArchDaily project page','Architect’s project statement','Singapore Architect journal','Dezeen feature','URA heritage record'];
+  function resourcesFor(b){
+    let seed = [...b.id].reduce((s,c)=>s+c.charCodeAt(0),0);
+    const rnd = () => (seed = (seed*9301+49297)%233280)/233280;
+    const top = side => DIMS.map((d,i)=>[d, side==='pub'?b.pub[i]:b.exp[i]]).sort((x,y)=>y[1]-x[1]).map(x=>x[0]);
+    const out = [];
+    const nP = Math.min(6, 3+Math.round(b.P/120)), nE = Math.min(5, 1+Math.round(b.E/8));
+    for (let k=0;k<nP;k++){ const tp=top('pub'); out.push({side:'pub', src:SRC_PUB[k%SRC_PUB.length], dims:[tp[k%3], tp[(k+3)%5]].filter((v,i,a)=>a.indexOf(v)===i), yr:2019+Math.floor(rnd()*7)}); }
+    for (let k=0;k<nE;k++){ const te=top('exp'); out.push({side:'exp', src:SRC_EXP[k%SRC_EXP.length], dims:[te[k%3], te[(k+2)%5]].filter((v,i,a)=>a.indexOf(v)===i), yr:+(b.year||2015)+Math.floor(rnd()*4)}); }
+    return out.sort((x,y)=>y.yr-x.yr);
+  }
+  function renderResources(f){
+    const b = RD.b, all = resourcesFor(b);
+    const opts = [['all','All '+all.length],['pub','Public '+all.filter(r=>r.side==='pub').length],['exp','Expert '+all.filter(r=>r.side==='exp').length]];
+    $('resF').innerHTML = opts.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join('');
+    $('resF').querySelectorAll('button').forEach(x=>x.onclick=()=>renderResources(x.dataset.f));
+    $('resL').innerHTML = all.map((r,ix)=>({...r,ix})).filter(r=>f==='all'||r.side===f).map(r=>`<li>
+      <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'} · ${r.yr}</div>
+      <div><div class="src">${esc(r.src)}</div><div class="q">“${esc(pickV(r.side, DIMS.indexOf(r.dims[r.ix%r.dims.length]), b, r.ix))}”</div>
+        <div class="tags">${r.dims.map(d=>`<span>${esc(d)}</span>`).join('')}</div></div>
+      <span class="open" aria-disabled="true">Source link <span aria-hidden="true">↗</span></span></li>`).join('');
+  }
+  
+  // ---- Award trends ----
+  const YEARS = Array.from({length:16},(_,i)=>2010+i);
+  const ACATS = ['Innovation','Sustainability','Community','Heritage','Liveability','Design excellence'];
+  const ACOL = ['#3D6FD9','#2E9E5B','#F08A24','#D93A2F','#18A8A0','#D6457A'];
+  // theme of a winner = the theme its jury citation leans on most (from its top expert dimension)
+  const DIM2THEME = [5,4,4,2,3,1,5,0,4,5];
+  const THEMEOF = b => DIM2THEME[DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1])[0][0]];
+  const SRCS = [{id:'all', label:'All awards'},{id:'sia', label:'SIA', full:'SIA Architectural Design Awards'},{id:'pda', label:'PDA', full:'President’s Design Award'}];
+  const CSRC = (() => {   // illustrative winners per category per year, per award: [sia, pda]
+    const spec = [[[2,.14],[1,.22],[1,.12],[2,-.03],[1,.17],[4,-.16]], [[0,.07],[0,.11],[1,.05],[1,-.02],[0,.08],[1,-.04]]];
+    return spec.map((sp,si)=>sp.map(([b,sl],c)=>YEARS.map((y,i)=>Math.max(0, Math.round(b + sl*i + Math.sin(i*1.1+c*2+si*1.9)*(si?0.8:1.1))))));
+  })();
+  const COUNTS = ACATS.map((_,c)=>YEARS.map((_,i)=>CSRC[0][c][i]+CSRC[1][c][i]));
+  const SER = src => src==='all' ? COUNTS : CSRC[src==='sia'?0:1];
+  const TOT = src => YEARS.map((_,i)=>SER(src).reduce((s,r)=>s+r[i],0));
+  const PRAISE = (() => {   // illustrative share of that year's citations mentioning each dimension
+    const spec = [[52,-1.3],[38,-.2],[30,.4],[24,1.6],[34,-.4],[28,2.1],[14,-.1],[44,-.9],[12,1.7],[36,.5]];
+    return spec.map(([b,s],d)=>YEARS.map((y,i)=>Math.max(3, Math.min(90, b + s*i + Math.sin((i+d*1.7)*1.3)*4 + (d===8 && y>=2020 ? 8 : 0)))));
+  })();
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2018, wf: null, src:'all', focus:null, play:null, built:false, cur:null, tw:null };
+  const YMAX = Math.max(8, ...COUNTS.flat());
+  const CH = {L:44, R:976, T:16, B:340};
+  const YMX = src => Math.max(src==='pda' ? 4 : 8, ...SER(src).flat());
+  const cxi = i => CH.L+(CH.R-CH.L)*i/(YEARS.length-1), cyv = v => CH.B-(CH.B-CH.T)*v/(AW.ymax||YMAX), CWD = (CH.R-CH.L)/(YEARS.length-1);
+  const pathOf = arr => arr.map((v,i)=>(i?'L':'M')+cxi(i).toFixed(1)+','+cyv(v).toFixed(1)).join('');
+  const areaOf = arr => pathOf(arr)+`L${cxi(arr.length-1).toFixed(1)},${CH.B}L${cxi(0).toFixed(1)},${CH.B}Z`;
+  
+  function buildChart(){
+    const svg = $('lc'); svg.innerHTML = ''; svg.setAttribute('tabindex','0');
+    const defs = el('defs',{},svg);
+    ACATS.forEach((c,k)=>{ const g = el('linearGradient',{id:'ag'+k,x1:0,y1:0,x2:0,y2:1},defs); el('stop',{offset:0,'stop-color':ACOL[k],'stop-opacity':.30},g); el('stop',{offset:1,'stop-color':ACOL[k],'stop-opacity':0},g); });
+    AW.ymax = YMX(AW.src); AW.grid = el('g',{},svg); drawGrid();
+    AW.band = el('rect',{class:'band',x:-22,y:CH.T-6,width:44,height:CH.B-CH.T+40,rx:12,fill:'#F3EFE6'},svg);
+    AW.ylabs = YEARS.map((y,i)=>{ const t = el('text',{x:cxi(i),y:CH.B+24,'text-anchor':'middle','font-size':12,class:'yl','font-family':'Inter Tight, sans-serif'},svg); t.textContent = y; return t; });
+    AW.cross = el('line',{class:'cross',x1:0,x2:0,y1:CH.T-6,y2:CH.B,stroke:'#17161A','stroke-dasharray':'3 4'},svg);
+    const S0 = SER(AW.src); AW.cur = S0.map(r=>r.slice());
+    AW.th = ACATS.map((c,k)=>{
+      const g = el('g',{class:'th',style:`--c:${ACOL[k]}`},svg);
+      const area = el('path',{class:'ar',d:areaOf(S0[k]),fill:`url(#ag${k})`},g);
+      const ln = el('path',{class:'ln',d:pathOf(S0[k]),stroke:ACOL[k]},g);
+      const dots = S0[k].map((v,i)=>el('circle',{class:'dt',cx:cxi(i),cy:cyv(v),r:5,fill:'#fff',stroke:ACOL[k],'stroke-width':2},g));
+      return {g, area, ln, dots};
+    });
+    AW.pulse = el('circle',{class:'pulse',r:5,fill:'none',stroke:'#17161A','stroke-width':1.5,opacity:0},svg);
+    const ov = el('rect',{x:CH.L-CWD/2,y:CH.T-6,width:CH.R-CH.L+CWD,height:CH.B-CH.T+40,fill:'transparent',style:'cursor:pointer'},svg);
+    ov.addEventListener('pointermove',onChartMove); ov.addEventListener('pointerleave',onChartLeave);
+    ov.addEventListener('click',e=>{ stopPlay(); pickYear(YEARS[chartAt(e).i]); onChartMove(e); });
+    if (!AW.tip) { AW.tip = document.createElement('div'); AW.tip.className = 'ltip'; AW.tip.hidden = true; $('lc').parentElement.appendChild(AW.tip); }
+    AW.built = true; applyVisibility(); updateYear(true);
+  }
+  function drawGrid(){
+    const g = AW.grid; g.innerHTML = ''; const top = Math.round(AW.ymax), step = top <= 4 ? 1 : 2;
+    for (let v=0; v<=top; v+=step) { el('line',{x1:CH.L,x2:CH.R,y1:cyv(v),y2:cyv(v),stroke:'#ECE7DE'},g);
+      const t = el('text',{x:CH.L-12,y:cyv(v)+4,'text-anchor':'end','font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},g); t.textContent = v; }
+  }
+  function chartAt(e){ const svg = $('lc'), pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    return { i: Math.max(0, Math.min(YEARS.length-1, Math.round((p.x-CH.L)/CWD))), y: p.y }; }
+  function onChartMove(e){
+    const {i, y} = chartAt(e);
+    AW.cross.setAttribute('x1', cxi(i)); AW.cross.setAttribute('x2', cxi(i)); AW.cross.classList.add('on');
+    let best = null, bd = 18;
+    AW.on.forEach(k=>{ const d = Math.abs(cyv(AW.cur[k][i]) - y); if (d < bd) { bd = d; best = k; } });
+    focusTheme(best); showTip(i);
+  }
+  function onChartLeave(){ AW.cross.classList.remove('on'); focusTheme(null); if (AW.tip) AW.tip.hidden = true; }
+  function showTip(i){
+    const y = YEARS[i], rows = [...AW.on].map(k=>[k, AW.cur[k][i]]).sort((a,b)=>b[1]-a[1]);
+    const split = k => AW.src==='all' ? `<small style="color:#A9A396;margin-left:6px;font-size:11px;font-weight:400">${CSRC[0][k][i]} SIA · ${CSRC[1][k][i]} PDA</small>` : '';
+    const total = rows.reduce((s,r)=>s+r[1],0);
+    AW.tip.innerHTML = `<div class="y">${y}</div>` + rows.map(([k,v])=>`<div class="r" style="--c:${ACOL[k]};${AW.focus===k?'color:#fff;font-weight:600':AW.focus!==null?'opacity:.55':''}"><span>${esc(ACATS[k])}</span><span>${v}${split(k)}</span></div>`).join('')
+      + `<div class="ft">${total} wins shown · ${y===AW.year ? 'open below' : 'click to open'}</div>`;
+    AW.tip.hidden = false;
+    const svg = $('lc'), sr = svg.getBoundingClientRect(), pr = svg.parentElement.getBoundingClientRect(), sc = sr.width/1000;
+    let x = sr.left - pr.left + cxi(i)*sc + 18; if (x + AW.tip.offsetWidth > pr.width - 8) x = sr.left - pr.left + cxi(i)*sc - AW.tip.offsetWidth - 18;
+    AW.tip.style.left = x + 'px'; AW.tip.style.top = (sr.top - pr.top + 24*sc) + 'px';
+  }
+  function focusTheme(k){
+    AW.focus = k;
+    (AW.th||[]).forEach((t,i)=>{ t.g.classList.toggle('dim', k!==null && k!==i); t.g.classList.toggle('hi', k===i); });
+    document.querySelectorAll('#lchips button[data-k]').forEach(b=>b.classList.toggle('dim', k!==null && +b.dataset.k!==k));
+  }
+  function applyVisibility(){
+    (AW.th||[]).forEach((t,k)=>t.g.classList.toggle('off', !AW.on.has(k)));
+    document.querySelectorAll('#lchips button[data-k]').forEach(b=>b.setAttribute('aria-pressed', AW.on.has(+b.dataset.k)));
+    const all = $('lchips').querySelector('.all'); if (all) all.hidden = AW.on.size===ACATS.length;
+  }
+  function updateYear(instant){
+    const i = YEARS.indexOf(AW.year);
+    if (instant) AW.band.style.transition = 'none';
+    AW.band.style.transform = `translateX(${cxi(i)}px)`;
+    if (instant) { AW.band.getBoundingClientRect(); AW.band.style.transition = ''; }
+    AW.ylabs.forEach((t,j)=>t.classList.toggle('on', j===i));
+    AW.th.forEach(t=>t.dots.forEach((d,j)=>d.classList.toggle('on', j===i)));
+  }
+  function placeDots(){ AW.th.forEach((t,k)=>{ t.ln.setAttribute('d', pathOf(AW.cur[k])); t.area.setAttribute('d', areaOf(AW.cur[k])); t.dots.forEach((d,i)=>d.setAttribute('cy', cyv(AW.cur[k][i]))); }); }
+  function morphTo(src){
+    const from = AW.cur.map(r=>r.slice()), to = SER(src), m0 = AW.ymax, m1 = YMX(src);
+    cancelAnimationFrame(AW.tw);
+    if (RM) { AW.cur = to.map(r=>r.slice()); AW.ymax = m1; drawGrid(); placeDots(); return; }
+    const t0 = performance.now(), D = 700, ease = t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2;
+    const step = now => { const t = Math.min(1,(now-t0)/D), e = ease(t);
+      AW.cur = from.map((r,k)=>r.map((v,i)=>v + (to[k][i]-v)*e)); AW.ymax = m0 + (m1-m0)*e; drawGrid(); placeDots();
+      if (t<1) AW.tw = requestAnimationFrame(step); };
+    AW.tw = requestAnimationFrame(step);
+  }
+  function animateIn(){
+    if (RM) return;
+    AW.th.forEach((t,k)=>{
+      const len = Math.ceil(t.ln.getTotalLength());
+      t.ln.style.strokeDasharray = len;
+      t.ln.animate([{strokeDashoffset:len},{strokeDashoffset:0}],{duration:1300,delay:k*110,easing:'cubic-bezier(.3,.7,.2,1)',fill:'backwards'}).onfinish = () => t.ln.style.strokeDasharray = '';
+      t.area.animate([{opacity:0},{opacity:1}],{duration:700,delay:600+k*110,fill:'backwards'});
+      t.dots.forEach((d,i)=>d.animate([{opacity:0},{opacity:1}],{duration:260,delay:k*110 + i*70,fill:'backwards'}));
+    });
+  }
+  function drawLines(){ if (!AW.built) buildChart(); else updateYear(true); animateIn(); }
+  function setSource(src){
+    if (src===AW.src) return; AW.src = src;
+    $('srcSeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===src));
+    if (AW.built) morphTo(src);
+    pickYear(AW.year);
+  }
+  function pulseYear(){
+    if (RM || !AW.built) return; const i = YEARS.indexOf(AW.year);
+    AW.pulse.setAttribute('cx', cxi(i)); AW.pulse.setAttribute('cy', CH.B+19);
+    AW.pulse.animate([{opacity:.5, transform:'scale(1)'},{opacity:0, transform:'scale(4)'}],{duration:700, easing:'ease-out'});
+  }
+  function stopPlay(){ if (!AW.play) return; clearInterval(AW.play); AW.play = null; $('awPlay').classList.remove('on'); $('awPlay').querySelector('.ic').textContent = '▶'; $('awPlay').querySelector('.tx').textContent = 'Play'; $('awPlay').setAttribute('aria-label','Play through the years'); }
+  function startPlay(){
+    if (AW.year === YEARS[YEARS.length-1]) pickYear(YEARS[0]);
+    $('awPlay').classList.add('on'); $('awPlay').querySelector('.ic').textContent = '❚❚'; $('awPlay').querySelector('.tx').textContent = 'Pause'; $('awPlay').setAttribute('aria-label','Pause');
+    AW.play = setInterval(()=>{ const i = YEARS.indexOf(AW.year); if (i >= YEARS.length-1) { stopPlay(); return; } pickYear(YEARS[i+1]); }, 1100);
+  }
+  $('awPlay').addEventListener('click', ()=> AW.play ? stopPlay() : startPlay());
+  $('srcSeg').innerHTML = SRCS.map(x=>`<button type="button" data-s="${x.id}" aria-pressed="${x.id===AW.src}" ${x.full?`title="${esc(x.full)}"`:''}>${esc(x.label)}</button>`).join('');
+  $('srcSeg').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>setSource(b.dataset.s)));
+  $('lc').addEventListener('keydown', e => {
+    if (e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
+    e.preventDefault(); stopPlay(); const i = YEARS.indexOf(AW.year) + (e.key==='ArrowRight'?1:-1);
+    if (i>=0 && i<YEARS.length) pickYear(YEARS[i]);
+  });
+  function renderChips(){
+    $('lchips').innerHTML = ACATS.map((d,k)=>`<button type="button" data-k="${k}" aria-pressed="true" style="--c:${ACOL[k]}">${esc(d)}</button>`).join('') + `<button type="button" class="all" hidden>Show all</button>`;
+    $('lchips').querySelectorAll('button[data-k]').forEach(b=>{ const k = +b.dataset.k;
+      b.addEventListener('mouseenter',()=>AW.on.has(k) && focusTheme(k)); b.addEventListener('mouseleave',()=>focusTheme(null));
+      b.addEventListener('click',()=>{ if (AW.on.has(k)) { if (AW.on.size>1) AW.on.delete(k); } else AW.on.add(k); applyVisibility(); focusTheme(AW.on.has(k)?k:null); });
+    });
+    $('lchips').querySelector('.all').addEventListener('click',()=>{ ACATS.forEach((_,k)=>AW.on.add(k)); applyVisibility(); });
+  }
+  function pickYear(y){
+    AW.year = y; AW.wf = null; const TT = TOT(AW.src), i = YEARS.indexOf(y), n = TT[i];
+    $('stepTwo').innerHTML = `<b>2 · ${y}</b>`;
+    if (AW.built) { updateYear(); pulseYear(); }
+    const rows = DIMS.map((d,k)=>{ const c = Math.round(PRAISE[k][i]/100*n), pc = i ? Math.round(PRAISE[k][i-1]/100*TT[i-1]) : c; return {k, c, ch:c-pc}; }).sort((a,b)=>b.c-a.c).slice(0,5);
+    $('tH').textContent = `Themes in ${y} (illustrative)`;
+    $('tSub').textContent = `Illustrative until jury citations are tagged. Change since ${y-1}.`;
+    $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(FULL(DIMS[r.k]))}</span><span class="ch" style="color:${r.ch>0?'#1E7A46':r.ch<0?'#B33A22':'#55524C'}">${r.ch>0?'▲ rising':r.ch<0?'▼ falling':'– steady'}</span></li>`).join('');
+    renderWinners();
+  }
+  const AWARDS = (() => {
+    const out = [];
+    CG.buildings.forEach(b => {
+      if (!b.year || b.ext) return;
+      const y0 = +b.year, n = Math.max(1, b.aw), h = [...b.id].reduce((s,c)=>s+c.charCodeAt(0),0);
+      for (let k=0;k<n;k++){
+        const y = y0 >= 2009 ? y0+1+k*3 : 2013 + (h + k*4) % 13;   // older places: heritage / landscape recognition later on
+        if (y>=2010 && y<=2025 && !out.some(o=>o.b===b && o.y===y)) out.push({b, y, src: (h+k)%4===1 ? 'pda' : 'sia'});
+      }
+    });
+    // every year shows at least 4 winners: top up with earlier-completed sample buildings
+    YEARS.forEach(y => {
+      const pool = CG.buildings.filter(b=>!b.ext && b.year && +b.year < y && !out.some(o=>o.b===b && o.y===y))
+        .sort((p,q)=>(q.aw - p.aw) || (Math.abs(y-q.year) - Math.abs(y-p.year)));
+      let i = (y*7) % Math.max(1,pool.length);
+      while (out.filter(o=>o.y===y).length < 4 && pool.length) { out.push({b: pool.splice(i % pool.length,1)[0], y, src: (y+i)%3===0 ? 'pda' : 'sia'}); i += 3; }
+      const yr = out.filter(o=>o.y===y); if (yr.length > 1 && !yr.some(o=>o.src==='pda')) yr[yr.length-1].src = 'pda';
+      if (yr.length > 1 && !yr.some(o=>o.src==='sia')) yr[0].src = 'sia';
+    });
+    return out;
+  })();
+  const REAL = awardsData;
+  function renderWinners(){
+    const y = AW.year;
+    const recs = REAL.filter(o=>o.y===y && (AW.src==='all' || o.src===AW.src));
+    $('wf').innerHTML = '';
+    $('wH').textContent = `${y} winners${AW.src==='all' ? '' : ' \u00b7 '+AW.src.toUpperCase()}`;
+    const none = `<li class="none">No winners loaded for ${y}${AW.src==='all' ? '' : ' in this award'}. SIA project pages are scraped from 2021. PDA is not held every year.</li>`;
+    $('wl').innerHTML = recs.length ? recs.map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
+      return `<li><div><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span>${esc([o.level, o.firm].filter(Boolean).join(' \u00b7 '))}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">\u201c${esc(o.cite)}\u201d</div>` : ''}</div>
+        ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis \u2192</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a>`}</li>`; }).join('') : none;
+  }
+  renderChips(); pickYear(AW.year);
+  
+  // ---- Three ways previews ----
+  (() => {
+    const mk = (tag, a, parent) => el(tag, a, parent);
+    // mini heat map: floods with gap colours on hover, staggered
+    const s1 = mk('svg',{viewBox:'14 0 980 642'}, $('pvMap'));
+    const ps = CG.areas.map((a,i) => { const pth = mk('path',{d:a.d,class:'pv-area'}, s1); pth.style.transitionDelay = (a.cx/980*0.5).toFixed(2)+'s'; return [pth,a]; });
+    const card1 = $('pvMap').closest('.tcard');
+    const paint = on => ps.forEach(([pth,a]) => pth.style.fill = on ? (a.P < THIN ? '#ECE8E0' : ramp([C.blue,'#A9B2EA',C.neu,'#EDAE9E',C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2)) : '');
+    card1.addEventListener('mouseenter',()=>paint(true)); card1.addEventListener('mouseleave',()=>paint(false));
+    if (matchMedia('(hover: none)').matches) paint(true);
+    // mini radar of the building of the day
+    const s2 = mk('svg',{viewBox:'-120 -80 240 160'}, $('pvRadar'));
+    const b = CG.buildings.find(x=>x.id==='bamk'), n = DIMS.length, R = 62;
+    const P = (i,v) => { const a = -Math.PI/2 + i*2*Math.PI/n, r = R*Math.min(1,v/70); return [Math.cos(a)*r, Math.sin(a)*r]; };
+    [.5,1].forEach(f=>mk('circle',{r:R*f,fill:'none',stroke:'#D8D3CA','stroke-dasharray':'2 3'},s2));
+    DIMS.forEach((d,i)=>{ const [x,y]=P(i,70); mk('line',{x1:0,y1:0,x2:x,y2:y,stroke:'#E4E0D8'},s2); });
+    [['e','#2B3FE0','rgba(43,63,224,.15)'],['p','#E0482E','rgba(224,72,46,.18)']].forEach(([k,c,f],j)=>{
+      const pts = DIMS.map((d,i)=>P(i, k==='p'?pct(b,i).p:pct(b,i).e).map(v=>v.toFixed(1)).join(',')).join(' ');
+      const g = mk('polygon',{points:pts,fill:f,stroke:c,'stroke-width':1.6,'stroke-linejoin':'round',class:'pv-poly'},s2); g.style.transitionDelay = (j*.12)+'s';
+    });
+    // mini trend lines
+    const s3 = mk('svg',{viewBox:'0 0 300 160'}, $('pvLines'));
+    const X = i => 16 + 268*i/(YEARS.length-1), Y = v => 140 - 120*v/YMAX;
+    [0,1,2,4].forEach(k=>mk('path',{d:COUNTS[k].map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1)).join(''),stroke:'#DDD8CF',fill:'none','stroke-width':1.6},s3));
+    [0,1,2,4].forEach((k,j)=>{ const pth = mk('path',{d:COUNTS[k].map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1)).join(''),stroke:ACOL[k],class:'pv-line'},s3);
+      const len = pth.getTotalLength ? Math.ceil(pth.getTotalLength()) : 600; pth.style.setProperty('--len', len); pth.style.transitionDelay = (j*.12)+'s'; });
+  })();
+  
+  
+  // ---- Headline reveal ----
+  (() => {
+    const h = $('heroH'); let n = 0;
+    const wrap = node => { [...node.childNodes].forEach(c => {
+      if (c.nodeType === 3) { const frag = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(w => { if (!w) return; if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(' ')); return; }
+          const m = document.createElement('span'); m.className='wm'; const i = document.createElement('span'); i.className='wi'; i.textContent=w; i.style.animationDelay = (.15 + n++*.07)+'s'; m.appendChild(i); frag.appendChild(m); });
+        node.replaceChild(frag, c);
+      } else wrap(c); }); };
+    h.setAttribute('aria-label', h.textContent); wrap(h);
+    h.querySelectorAll('em .wi').forEach((w,k)=>w.style.animationDelay = (.15 + (n-h.querySelectorAll('em .wi').length+k)*.07 + .25)+'s');
+  })();
+  
+  // ---- So what: takeaways per mode ----
+  const CENTRAL_AREAS = new Set(['DOWNTOWN CORE','MARINA EAST','MARINA SOUTH','MUSEUM','NEWTON','ORCHARD','OUTRAM','RIVER VALLEY','ROCHOR','SINGAPORE RIVER','STRAITS VIEW']);
+  const nameList = arr => arr.length===1 ? arr[0] : arr.slice(0,-1).join(', ')+' and '+arr[arr.length-1];
+  function bChips(bs){ return `<div class="bl">${bs.map(b=>`<button type="button" data-b="${b.id}">${esc(b.name)}</button>`).join('')}</div>`; }
+  function card(k, h, p, act, extra=''){ return `<div class="sw"><span class="k">${k}</span><h3>${h}</h3>${p?`<p>${p}</p>`:''}${extra}<p class="act">${act}</p></div>`; }
+  function renderSoWhat(){
+    const rich = CG.areas.filter(a=>a.P>=THIN), m = S.mode; let html = '', sub = '';
+    if (m==='gap') {
+      const g = rich.map(a=>[a, gap(a.P,a.E,mP,mE)]);
+      const ex = g.filter(x=>x[1]<-.15).sort((a,b)=>a[1]-b[1]).slice(0,3).map(x=>title(x[0].id));
+      const pu = g.filter(x=>x[1]>.15).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>title(x[0].id));
+      const bg = CG.buildings.filter(b=>b.P>=THIN).map(b=>[b, gap(b.P,b.E,mBP,mBE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
+      sub = 'Gap view';
+      html = card('Expert-led areas', `Experts write most about <b>${nameList(ex)}</b>.`, 'Expert writing is concentrated in central areas.', 'Check whether the qualities experts cite are noticed by the people who use these places.')
+           + card('Public-led areas', `The public talk most about <b>${nameList(pu)}</b>.`, 'Everyday places get more public attention than expert attention.', 'Possible design value that is not yet documented by the profession.')
+           + card('Largest gaps', 'Buildings where expert and public attention differ most.', '', 'Candidates for a case study or a talk.', bChips(bg));
+    }
+    if (m==='silence') {
+      const none = CG.areas.filter(a=>a.P===0).length;
+      const quiet = CG.areas.filter(a=>a.P<THIN && a.pop>=40).sort((a,b)=>b.pop-a.pop).slice(0,3);
+      const thinB = CG.buildings.filter(b=>b.P<40 || b.E<4).slice(0,3);
+      sub = 'Coverage view';
+      html = card('Coverage', `<b>${none} of 55</b> planning areas have no building on record.`, 'No data does not mean low quality. It means no evidence has been collected.', 'Avoid conclusions about these areas until data is collected.')
+           + card('Populous, little evidence', quiet.length ? `<b>${nameList(quiet.map(a=>title(a.id)))}</b> have many residents and little evidence.` : 'Most populous areas already have some evidence.', quiet.length ? quiet.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · ') : '', 'Prioritise data collection here.')
+           + card('Thin evidence', 'These buildings have few public or expert mentions.', '', 'Treat as early signals, not findings.', bChips(thinB));
+    }
+    if (m==='value') {
+      if (!S.dims.length) { $('swGrid').innerHTML = card('No value selected', 'Select a value to see where it is mentioned.', '', 'Values can be combined.'); $('swSub').textContent=''; return; }
+      const ds = S.dims, many = ds.length > 1;
+      const idx = (a,i) => ((a.pub[i]+a.exp[i])/(a.P+a.E))/dimMean[i];
+      const score = a => ds.reduce((s,i)=>s+idx(a,i),0)/ds.length;
+      const lc = i => DIMS[i].toLowerCase();
+      const names = nameList(ds.map(lc));
+      const top = rich.map(a=>[a, score(a)]).sort((a,b)=>b[1]-a[1]).slice(0,3);
+      const prec = CG.buildings.filter(b=>b.P>=THIN).map(b=>[b, ds.reduce((s,i)=>s+pct(b,i).p+pct(b,i).e,0)]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]);
+      const ratio = i => { const tp = CG.areas.reduce((s,a)=>s+a.pub[i],0)/CG.areas.reduce((s,a)=>s+a.P,0), te = CG.areas.reduce((s,a)=>s+a.exp[i],0)/Math.max(1,CG.areas.reduce((s,a)=>s+a.E,0)); return tp/te; };
+      const R = ds.map(i=>[i, ratio(i)]);
+      sub = 'Value view: ' + ds.map(i=>DIMS[i]).join(' + ');
+      let c1, c2, c3;
+      if (!many) {
+        const d = ds[0], D = DIMS[d], r = R[0][1];
+        const who = r>=1.15 ? `The public raises ${lc(d)} <b>${r.toFixed(1)}×</b> as often as experts.` : r<=0.87 ? `Experts raise ${lc(d)} <b>${(1/r).toFixed(1)}×</b> as often as the public.` : `Public and experts raise ${lc(d)} about <b>equally</b>.`;
+        c1 = card('Where it is mentioned', `${D} comes up most in <b>${nameList(top.map(x=>title(x[0].id)))}</b>.`, 'Relative to the city average.', 'Use these places as references for this value.');
+        c2 = card('Who raises it', who, '', r>=1.15 ? 'The public already raise this value. Include it when describing the work.' : r<=0.87 ? 'Experts raise this value more than the public. It may need explaining.' : 'Both groups raise it. Good basis for discussion.');
+        c3 = card('Precedents', `Strongest examples of ${lc(d)} value.`, '', 'Use as references in a brief.', bChips(prec));
+      } else {
+        const cap = t => t.charAt(0).toUpperCase()+t.slice(1);
+        c1 = card('Where they are mentioned', `Taken together, ${names} come up most in <b>${nameList(top.map(x=>title(x[0].id)))}</b>.`, 'Each value is compared with the city average, then averaged.', 'Use these places as references for this mix of values.');
+        const pubL = R.filter(x=>x[1]>=1.15), expL = R.filter(x=>x[1]<=0.87), even = R.filter(x=>x[1]>0.87 && x[1]<1.15);
+        const parts = [];
+        if (pubL.length) parts.push(`the public leads on <b>${nameList(pubL.map(([i,r])=>`${lc(i)} (${r.toFixed(1)}×)`))}</b>`);
+        if (expL.length) parts.push(`experts lead on <b>${nameList(expL.map(([i,r])=>`${lc(i)} (${(1/r).toFixed(1)}×)`))}</b>`);
+        if (even.length) parts.push(`both raise <b>${nameList(even.map(([i])=>lc(i)))}</b> about equally`);
+        const act2 = pubL.length && expL.length ? 'Lead with the values the public raise. Explain the values only experts raise.' : expL.length ? 'Experts raise these values more than the public. They may need explaining.' : pubL.length ? 'The public already raise these values. Include them when describing the work.' : 'Both groups raise these. Good basis for discussion.';
+        c2 = card('Who raises them', cap(parts.join('; ')) + '.', '', act2);
+        const strong = (a,i) => idx(a,i) > 1.1;
+        const all = rich.filter(a=>ds.every(i=>strong(a,i))).sort((a,b)=>score(b)-score(a)).slice(0,3).map(a=>title(a.id));
+        const span = ds.length===2 ? `both ${names}` : `all of ${names}`;
+        if (all.length) {
+          c3 = card('Values that co-occur', `<b>${nameList(all)}</b> are strong in ${span}.`, 'Buildings with the most mentions:', 'Compare these to see how the values interact.', bChips(prec));
+        } else {
+          let best = null;
+          for (let x=0; x<ds.length; x++) for (let y=x+1; y<ds.length; y++) {
+            const hit = rich.filter(a=>strong(a,ds[x]) && strong(a,ds[y]));
+            if (hit.length && (!best || hit.length > best.hit.length)) best = { p:[ds[x],ds[y]], hit };
+          }
+          c3 = best && ds.length > 2
+            ? card('Values that co-occur', `No area is strong in all ${ds.length} at once. Closest pair: <b>${DIMS[best.p[0]]} + ${lc(best.p[1])}</b>, in <b>${nameList(best.hit.slice(0,3).map(a=>title(a.id)))}</b>.`, '', 'Try fewer values, or start with the pair that co-occurs.')
+            : card('Values that co-occur', `No area stands out for ${span} yet.`, '', 'These values may be addressed separately in practice.');
+        }
+      }
+      html = c1 + c2 + c3;
+    }
+    if (m==='recog') {
+      const totA = CG.buildings.reduce((s,b)=>s+b.aw,0), totP = CG.areas.reduce((s,a)=>s+a.pop,0);
+      const cA = CG.buildings.filter(b=>CENTRAL_AREAS.has(b.area)).reduce((s,b)=>s+b.aw,0), cP = CG.areas.filter(a=>CENTRAL_AREAS.has(a.id)).reduce((s,a)=>s+a.pop,0);
+      const ca = Math.round(cA/totA*100), cp = Math.max(1,Math.round(cP/totP*100));
+      const missing = CG.areas.filter(a=>a.awards===0 && a.pop>=100).sort((a,b)=>b.pop-a.pop).slice(0,3);
+      const most = [...CG.buildings].sort((a,b)=>b.aw-a.aw).slice(0,3);
+      const bars = `<div class="bars"><div class="br"><span>Awards</span><i style="width:${ca}%;background:#D9A51E"></i><b>${ca}%</b></div><div class="br"><span>Residents</span><i style="width:${cp}%;background:#6B7684"></i><b>${cp}%</b></div></div>`;
+      sub = 'Recognition view';
+      html = card('Where awards go', `The city centre holds <b>${ca}%</b> of awards but <b>${cp}%</b> of residents.`, '', 'Awards are concentrated away from where most people live.', bars)
+           + card('Populous, no awards', missing.length ? `<b>${nameList(missing.map(a=>title(a.id)))}</b> have no awarded projects.` : 'Every populous area has at least one award.', missing.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · '), 'Heartland projects could be entered and studied.')
+           + card('Most awarded', 'Buildings with the most awards.', '', 'Check public sentiment before citing them as proof of value.', bChips(most));
+    }
+    $('swSub').textContent = sub + ' · prototype data';
+    $('swGrid').innerHTML = html;
+    $('swGrid').querySelectorAll('[data-b]').forEach(btn=>btn.onclick=()=>{ const b = CG.buildings.find(x=>x.id===btn.dataset.b); $('mapSec').scrollIntoView({behavior:'smooth', block:'start'}); setTimeout(()=>openBuilding(b,true),300); });
+  }
+  
+  // ---- Views ----
+  function route() {
+    const h = location.hash.slice(1), m = h.match(/^sentiment-([\w-]+)$/), b = m && CG.buildings.find(x=>x.id===m[1]), aw = h==='awards';
+    $('homeView').hidden = !!b || aw; $('sentimentView').hidden = !b; $('awardsView').hidden = !aw;
+    $('navMap').toggleAttribute('aria-current', !aw); $('navAw').toggleAttribute('aria-current', aw);
+    if (aw) $('navAw').setAttribute('aria-current','page'); else $('navMap').setAttribute('aria-current','page');
+    if (b) { renderSentiment(b); window.scrollTo(0,0); }
+    else if (aw) { window.scrollTo(0,0); drawLines(); }
+    else requestAnimationFrame(applyVB);
+  }
+  window.addEventListener('hashchange', route);
+  
+  // ---- additions: register, tiers, photos, case studies, coverage ----
+  Object.assign(INFO, {"raff": ["City Hall", "4 min", "Hotel, restaurants, shops", "—", "—", "—", "Colonial-era luxury hotel opened in 1887 and gazetted a national monument."], "flyr": ["Promenade", "8 min", "Observation wheel, terminal building", "—", "—", "—", "Observation wheel on Marina Bay, opened in 2008."], "merl": ["Raffles Place", "8 min", "Waterfront park, Merlion statue", "—", "—", "—", "Waterfront park centred on the Merlion statue, a tourist symbol of the city."], "full": ["Raffles Place", "8 min", "Hotel, restaurants", "—", "—", "—", "Former Fullerton Building, converted to a hotel in 2001."], "capi": ["City Hall", "3 min", "Theatre, hotel, residences, retail", "—", "—", "—", "Restored Capitol Theatre and Building, reopened as a mixed-use development in 2015."], "rcty": ["City Hall", "1 min", "Retail, hotels, offices, convention", "—", "—", "—", "Mixed-use complex designed by I. M. Pei, opened in 1986."], "sunt": ["Promenade", "4 min", "Convention centre, retail, offices", "—", "—", "—", "Convention, retail and office complex opened in 1997."], "ion": ["Orchard", "1 min", "Retail, residences", "—", "—", "—", "Retail mall with a residential tower on Orchard Road, opened in 2009."], "ngac": ["Orchard", "3 min", "Retail, offices", "—", "—", "—", "Large retail and office complex on Orchard Road."], "tpc": ["Tanjong Pagar", "1 min", "Offices, residences, retail, park", "—", "—", "—", "Tall mixed-use tower with offices, residences and a public park."], "cspr": ["Raffles Place", "2 min", "Offices, hawker centre, serviced residence, urban farm", "—", "—", "—", "Vertical mixed-use tower combining offices, a hawker centre and planted terraces."], "mar1": ["Marina Bay", "4 min", "Offices, residences, retail, garden court", "—", "—", "—", "Mixed-use development around a planted central court."], "refl": ["Telok Blangah", "12 min", "Waterfront residential towers", "—", "—", "—", "Waterfront residential towers by Daniel Libeskind."], "t3": ["Changi Airport", "Linked", "Airport terminal, retail, dining", "—", "—", "—", "Airport terminal with a daylit, planted concourse, opened in 2008."], "ecp": ["—", "—", "Beach park, cycling, dining, camping", "—", "—", "—", "Long seaside park on reclaimed land, opened in the 1970s."], "fcp": ["Fort Canning", "2 min", "Hill park, heritage sites, arts venues", "—", "—", "—", "Hill park with historic sites, gardens and arts venues in the civic district."], "smos": ["Bugis", "7 min", "Mosque, prayer halls", "—", "—", "—", "Mosque in Kampong Glam, completed in 1932 and a national monument."], "btrt": ["Chinatown", "2 min", "Temple, museum", "—", "—", "—", "Buddhist temple and museum in Chinatown, completed in 2007."], "thk": ["Telok Ayer", "2 min", "Temple", "—", "—", "—", "One of the oldest Hokkien temples in Singapore, built in the 1840s."], "lps": ["Telok Ayer", "2 min", "Hawker centre", "—", "—", "—", "Victorian cast-iron market building used as a hawker centre."], "acm": ["Raffles Place", "8 min", "Museum of Asian cultures", "—", "—", "—", "Museum in the Empress Place Building, a 19th-century colonial building."], "vtc": ["Raffles Place", "8 min", "Theatre, concert hall", "—", "—", "—", "Performing arts venue, reopened in 2014 after restoration."], "arth": ["Raffles Place", "8 min", "Arts venue, galleries, dining", "—", "—", "—", "Arts venue in the Old Parliament House, one of the oldest surviving buildings in Singapore."], "chij": ["City Hall", "4 min", "Dining, events, chapel", "—", "—", "—", "Former convent complex with a chapel, reused for dining and events."], "cath": ["Dhoby Ghaut", "2 min", "Cinema, retail", "—", "—", "—", "Art Deco cinema building from 1939, conserved and joined to a mall."], "pmus": ["Bras Basah", "—", "Museum of Peranakan culture", "—", "—", "—", "Museum of Peranakan culture in a former school building on Armenian Street."], "gmc": ["Nicoll Highway", "5 min", "Retail, offices, residences", "—", "—", "—", "Terraced mixed-use building from 1973, a landmark of 1970s Singapore architecture."], "ppc": ["Chinatown", "2 min", "Retail, offices, residences", "—", "—", "—", "Early mixed-use complex in Chinatown, completed in 1973."], "tbe": ["Tiong Bahru", "3 min", "Housing, market, shops", "—", "—", "—", "Pre-war public housing estate with Art Deco blocks."], "sota": ["Dhoby Ghaut", "5 min", "Arts secondary school", "—", "—", "—", "Arts secondary school designed by WOHA, completed in 2010."], "scs": ["Jurong East", "—", "Science museum, exhibition halls", "—", "—", "—", "Science museum in Jurong, opened in 1977."], "cgdn": ["Chinese Garden", "5 min", "Garden, pagoda, pavilions", "—", "—", "—", "Chinese-style garden in Jurong, opened in 1975."], "jth": ["—", "—", "Offices", "—", "—", "—", "Headquarters of JTC, completed in the 1970s."], "fusi": ["one-north", "3 min", "Offices, labs, retail", "—", "—", "—", "Research and business campus in one-north."], "dxp": ["Outram Park", "6 min", "Linear park, playgrounds", "—", "—", "—", "Linear park beside the Duxton public housing estates."], "krp": ["Kent Ridge", "—", "Hill park, trails, canopy walk", "—", "—", "—", "Hill park with trails and war-history sites near NUS."], "demp": ["—", "—", "Dining, retail, galleries", "—", "—", "—", "Former military barracks reused for dining and retail."], "tek": ["Little India", "3 min", "Hawker centre, wet market", "—", "—", "—", "Hawker centre and wet market in Little India."], "ccx": ["Chinatown", "2 min", "Hawker centre, wet market", "—", "—", "—", "Large hawker centre and market in Chinatown."], "npc": ["Yishun", "1 min", "Retail, bus interchange, community farm", "—", "—", "—", "Shopping centre in Yishun with a bus interchange and a community farm."], "shab": ["Bishan", "8 min", "Residential towers linked by sky bridges", "—", "—", "—", "Residential towers in Bishan linked by sky bridges."], "drag": ["Toa Payoh", "8 min", "Sand playground", "—", "—", "—", "Dragon-shaped sand playground in Toa Payoh, built in the 1970s."], "amkh": ["Ang Mo Kio", "2 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre and bus interchange in Ang Mo Kio."], "bedr": ["Bedok Reservoir", "5 min", "Reservoir, running track, water sports", "—", "—", "—", "Reservoir park with a running track and water sports."], "admp": ["Admiralty", "10 min", "Park, playgrounds, trails", "—", "—", "—", "Large park in the north with playgrounds and trails."], "wcc": ["Woodlands", "3 min", "Civic services", "—", "—", "—", "Civic complex in Woodlands Town Centre."], "wrl": ["Woodlands", "4 min", "Public library", "—", "—", "—", "Regional public library in Woodlands."], "wayp": ["Punggol", "3 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre beside the Punggol Waterway."], "pwp": ["Punggol", "8 min", "Waterfront park, promenades", "—", "—", "—", "Park along the Punggol Waterway."], "newt": ["Newton", "2 min", "Hawker centre", "—", "—", "—", "Hawker centre popular with visitors."], "maxw": ["Tanjong Pagar", "4 min", "Hawker centre", "—", "—", "—", "Hawker centre at the edge of the central business district."], "btnr": ["—", "—", "Rainforest trails", "—", "—", "—", "Primary rainforest reserve around Singapore’s highest hill."], "sbwr": ["—", "—", "Wetland, bird watching", "—", "—", "—", "Wetland reserve and bird habitat in the northwest."], "hpv": ["Haw Par Villa", "1 min", "Folklore dioramas, garden", "—", "—", "—", "Chinese folklore dioramas in a garden park, opened in 1937."], "lia": ["Little India", "3 min", "Craft and food shops", "—", "—", "—", "Heritage shophouses reused as craft and food shops."], "bbc": ["Bras Basah", "2 min", "Bookshops, offices, housing", "—", "—", "—", "Mixed-use complex known for its bookshops."], "labp": ["Labrador Park", "3 min", "Coastal park, war relics", "—", "—", "—", "Coastal park with war relics and a boardwalk."], "mfp": ["—", "—", "Hill park, cable car", "—", "—", "—", "Hill park with views and a cable car station."], "hort": ["—", "—", "Gardening hub, gardens", "—", "—", "—", "Gardening hub on the Southern Ridges."], "jun8": ["Bishan", "1 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre beside Bishan MRT."], "tmal": ["Tampines", "2 min", "Retail", "—", "—", "—", "Shopping centre in Tampines Regional Centre."], "clem": ["Clementi", "1 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre linked to Clementi MRT and bus interchange."], "jung": ["Telok Ayer", "4 min", "Bar and grill in a shophouse", "—", "—", "—", "Shophouse bar and grill on Ann Siang Hill, Chinatown."]});
+  // Photos: add { id: { src, credit } } here. Use a licensed image URL or a data URI.
+  const PHOTOS = photosData;
+  
+  const awardsHTML = b => {
+    const rows = (b.real||[]).map(o=>`<li><b>${o.y} \u00b7 ${esc(o.level)}</b> ${esc(o.name)}${o.firm ? ' \u2014 '+esc(o.firm) : ''}${o.cite ? `<q>\u201c${esc(o.cite)}\u201d</q>` : ''} <a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a></li>`).join('');
+    const waf = b.award ? `<li><b>${esc(b.award)}</b> (international)</li>` : '';
+    return `<div class="awrec"><div class="mono">Award record \u00b7 from the SIA and PDA sites</div>${rows || waf ? `<ul>${rows}${waf}</ul>` : '<p>No SIA (2021\u20132025) or PDA (2010\u20132025) award found in the pages scraped so far.</p>'}</div>`;
+  };
+  const photoHTML = b => { const p = PHOTOS[b.id]; return p && p.src
+    ? `<div class="ph-img"><img src="${esc(p.src)}" alt="${esc(b.name)}" loading="lazy"><span class="cr">${esc(p.credit||'')}</span></div>`
+    : `<div class="ph-img empty" role="img" aria-label="Photo of ${esc(b.name)} to be added"><span class="cap">Photo to add \u00b7 ${esc(b.name)}</span></div>`; };
+  document.getElementById('hero3').style.backgroundImage = `url(${PHOTOS.jung.src})`;
+  const TIERS = [['all','All'],['icon','Landmarks'],['known','Well known'],['everyday','Everyday']];
+  S.tier = 'all';
+  function showB(b){ return S.tier==='all' || b.tier===S.tier; }
+  function applyTier(){
+    dotParts.forEach(([h],i)=>{ h.parentNode.style.display = showB(CG.buildings[i]) ? '' : 'none'; });
+    document.querySelectorAll('#tierBtns button').forEach(x=>x.setAttribute('aria-pressed', x.dataset.t===S.tier));
+    drawBlobs();
+  }
+  $('tierBtns').innerHTML = TIERS.map(([k,l])=>`<button type="button" data-t="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+  $('tierBtns').querySelectorAll('button').forEach(x=>x.onclick=()=>{ S.tier = x.dataset.t; applyTier(); });
+  
+  const bById = id => CG.buildings.find(x=>x.id===id);
+  const sumP = CG.buildings.reduce((s,b)=>s+b.P,0), sumE = CG.buildings.reduce((s,b)=>s+b.E,0);
+  const nWith = CG.areas.filter(a=>a.P>0).length, nSolid = CG.areas.filter(a=>a.P>=THIN).length;
+  const nTier = k => CG.buildings.filter(b=>b.tier===k).length;
+  
+  function caseCard(id){
+    const b = bById(id); if (!b) return '';
+    const g = {shared:[], pub:[], exp:[]};
+    DIMS.forEach((d,i)=>{ const c = classify(b,i), s = pct(b,i); if (g[c]) g[c].push([d, c==='shared' ? s.p+s.e : c==='pub' ? s.p-s.e : s.e-s.p]); });
+    const top = k => g[k].sort((x,y)=>y[1]-x[1]).slice(0,2).map(x=>x[0]).join(', ');
+    const n = k => g[k].length;
+    const tag = {icon:'Landmark',known:'Well known',everyday:'Everyday place'}[b.tier], cls = 'sh';
+    const lines = [['shared','Both raise'],['pub','Public more'],['exp','Experts more']].filter(([k])=>n(k)).map(([k,l])=>`<li><b>${l}:</b> ${esc(top(k))}</li>`).join('') || '<li>No value stands out yet.</li>';
+    return `<a class="cs" href="#sentiment-${b.id}">${photoHTML(b)}<div class="body"><span class="tagp ${cls}">${tag}</span><h3>${esc(b.name)}</h3><div class="meta">${esc([title(b.area), b.type, b.year].filter(Boolean).join(' \u00b7 '))} \u00b7 ${b.P} public \u00b7 ${b.E} expert</div><ul>${lines}</ul><span class="go">Open profile \u2192</span></div></a>`;
+  }
+  
+  const TYPEG = t => /Park|Nature|Zoo|Playground/.test(t) ? 'Parks and nature' : /Hawker|Market/.test(t) ? 'Food and markets' : /Museum|Mosque|Temple|Arts|Performing|Monument|Heritage/.test(t) ? 'Culture and heritage' : /housing|Civic|Community|Library/i.test(t) ? 'Housing, civic, community' : /Education|Research|Hospital/.test(t) ? 'Education, research, health' : /Hotel|Residential/.test(t) ? 'Hotels and residential' : /Retail|Mixed|Airport|Observation|Integrated|Sports|Bridge|Infrastructure/.test(t) ? 'Retail, mixed-use, transport' : 'Other';
+  const cvRow = (label, n, max) => `<div class="cvr"><span>${esc(label)}</span><i style="width:${Math.max(4,n/max*100)}%"></i><b>${n}</b></div>`;
+  $('cvStats').innerHTML = [[CG.buildings.length,'buildings listed'],[fmt(sumP),'public voices (modelled)'],[fmt(sumE),'expert write-ups (modelled)'],[nWith+' of 55','planning areas with a building'],[nSolid+' of 55','areas with 30+ public voices']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  const tl = {icon:'Landmarks',known:'Well known',everyday:'Everyday places'};
+  $('cvTier').innerHTML = ['icon','known','everyday'].map(k=>cvRow(tl[k], nTier(k), CG.buildings.length)).join('');
+  const tc = {}; CG.buildings.forEach(b=>{ const g = TYPEG(b.type); tc[g] = (tc[g]||0)+1; });
+  const tcs = Object.entries(tc).sort((a,b)=>b[1]-a[1]);
+  $('cvType').innerHTML = tcs.map(([k,n])=>cvRow(k,n,tcs[0][1])).join('');
+  $('cvNote').textContent = 'Landmarks are the best-known buildings in the city. Everyday places are neighbourhood buildings with little public profile. The target is 100+ buildings with at least a third in the everyday group. Positions are approximate. Award records are scraped from the SIA and PDA sites. Voice counts are modelled placeholders, not scraped data.';
+  
+  applyVB(); update(); route();
+}

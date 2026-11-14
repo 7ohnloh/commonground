@@ -1,0 +1,54 @@
+{
+ "bamk": {
+  "src": "photos/bamk.jpg",
+  "credit": "Team-supplied photo (source to confirm)"
+ },
+ "kadm": {
+  "src": "photos/kadm.jpg",
+  "credit": "Team-supplied photo (source to confirm)"
+ },
+ "gmc": {
+  "src": "photos/gmc.jpg",
+  "credit": "Team-supplied photo (source to confirm)"
+ },
+ "sota": {
+  "src": "photos/sota.jpg",
+  "credit": "Team-supplied photo (source to confirm)"
+ },
+ "tbe": {
+  "src": "photos/tbe.jpg",
+  "credit": "Photo: Stacked"
+ },
+ "gsm": {
+  "src": "photos/gsm.jpg",
+  "credit": "Team-supplied photo (source to confirm)"
+ },
+ "jung": {
+  "src": "photos/jung.jpg",
+  "credit": "Photo: Jungle (official website)"
+ },
+ "oasi": {
+  "src": "photos/oasi.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "fusi": {
+  "src": "photos/fusi.jpg",
+  "credit": "Photo: Play Facto School"
+ },
+ "sbg": {
+  "src": "photos/sbg.jpg",
+  "credit": "Photo: Singapore Botanic Gardens (Facebook)"
+ },
+ "pinn": {
+  "src": "photos/pinn.jpg",
+  "credit": "Photo: Heritage Collection"
+ },
+ "zoo": {
+  "src": "photos/zoo.jpg",
+  "credit": "Photo: Singapore Zoo"
+ },
+ "hive": {
+  "src": "photos/hive.jpg",
+  "credit": "Photo: NTU"
+ }
+}

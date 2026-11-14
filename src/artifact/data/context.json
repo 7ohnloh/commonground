@@ -1,0 +1,3225 @@
+{
+ "bamk": {
+  "lat": 1.3667,
+  "lon": 103.8333,
+  "size": "62 ha (park area)",
+  "client": "PUB and NParks (public)",
+  "designers": "Atelier Dreiseitl Asia (Herbert Dreiseitl); engineer CH2M Hill; bioengineering Geitz & Associates",
+  "programme": "Riverside park, naturalised river, flood control, water playground",
+  "access": null,
+  "completed": "2012",
+  "awards": [
+   "President's Design Award Singapore 2012 - Design of the Year",
+   "World Architecture Festival 2012",
+   "Excellence on the Waterfront Honor Award 2012"
+  ],
+  "story": "An ageing concrete drainage canal ran through the old park. Rather than just rebuilding it, the team turned it into a meandering, planted river that still carries floodwater but gives residents soft banks to reach and more habitat for wildlife.",
+  "sources": [
+   "https://pda.designsingapore.org/presidents-design-award/award-recipients/2012/bishan-ang-mo-kio-park.html",
+   "https://wikiwand.com/en/articles/Bishan_Park"
+  ],
+  "mrt": {
+   "name": "Bright Hill",
+   "code": "TE7",
+   "m": 370.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Opp Blk 244",
+   "no": "54069",
+   "m": 90.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 6
+  }
+ },
+ "skyv": {
+  "lat": 1.2957,
+  "lon": 103.8093,
+  "size": "GFA ~113,960 m²; 960 units; 3 towers of 44 storeys (4 x 11-storey sky villages); ~147.8 m high",
+  "client": "Housing & Development Board (public)",
+  "designers": "WOHA (Wong Mun Summ, Richard Hassell); LBW Consultants; ICN Design International (landscape)",
+  "programme": "Public housing, sky gardens, retail and parking podium",
+  "access": null,
+  "completed": "2015",
+  "awards": [
+   "HDB Design Award 2016 (Completed Project, Housing)",
+   "President's Design Award 2016"
+  ],
+  "story": "A very large public housing estate on a central site risked feeling like an anonymous mass. WOHA split it into stacked sky villages with shared gardens and covered balconies to build neighbourly community, and used passive tropical design to cut air-conditioning.",
+  "sources": [
+   "https://www.architecturalrecord.com/articles/7925-skyvilledawson",
+   "https://www.hdb.gov.sg/about-us/achievements-and-accolades/awards-for-business-partners/Past-HDB-Award-Winners/hdb-design-award-winners",
+   "https://www.stackedhomes.com/editorial/skyville-dawson-review/"
+  ],
+  "mrt": {
+   "name": "Queenstown",
+   "code": "EW19",
+   "m": 380.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Queenstown Pr Sch",
+   "no": "11499",
+   "m": 210.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 7
+  }
+ },
+ "sde4": {
+  "lat": null,
+  "lon": null,
+  "size": null,
+  "client": "National University of Singapore (public)",
+  "designers": "Serie + Multiply Architects (design architect); Surbana Jurong (architect/engineering); Transsolar (climate engineering)",
+  "programme": "Design studios, workshops, research centres, library, open plaza",
+  "access": null,
+  "completed": "2019",
+  "awards": [
+   "Green Mark Platinum (Zero Energy)",
+   "WELL Gold certification",
+   "World Architecture Festival 2019 shortlist (Higher Education and Research)"
+  ],
+  "story": "The school wanted to show that a very energy-efficient building need not be closed and sealed. It is open and naturally ventilated, with a replaceable double-skin facade so it also works as a living lab for green building technology.",
+  "sources": [
+   "https://www.designboom.com/architecture/serie-multiply-architects-nus-singapore-02-23-19/",
+   "https://www.sgbc.sg/wp-content/uploads/2024/05/Awards2022_NUSSDE4.pdf"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "blib": {
+  "lat": null,
+  "lon": null,
+  "size": "Floor area 4,000 m² over five floors",
+  "client": "National Library Board (public)",
+  "designers": "LOOK Architects (Look Boon Gee)",
+  "programme": "Public library, children's library, reading pods",
+  "access": "Daily 10am-9pm, closed public holidays; bookdrop and lockers 24 hours",
+  "completed": null,
+  "awards": [
+   "President's Design Award Singapore 2007 - Design of the Year"
+  ],
+  "story": "Conceived as a tree-house for learning through discovery and play. The children's library is placed in the basement to separate noise, and a tall atrium and ramp draw people in from the street despite a modest budget.",
+  "sources": [
+   "https://pda.designsingapore.org/presidents-design-award/award-recipients/2007/bishan-community-library.html",
+   "https://nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/bishan-public-library"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "gsm": {
+  "lat": null,
+  "lon": null,
+  "size": "Double-storey; cost S$18.2 million",
+  "client": null,
+  "designers": null,
+  "programme": "Wet market, hawker/food centre, textile and sundry goods",
+  "access": null,
+  "completed": "2009",
+  "awards": [],
+  "story": "The market grew from a makeshift hawker shelter at Kampong Geylang Serai into a long-running Malay trading hub. It was torn down in 2006 and rebuilt in a kampong-house form, partly to make it more attractive and accessible to tourists.",
+  "sources": [
+   "https://www.roots.gov.sg/stories-landing/stories/Hawker-Centres/Geylang-Serai-Market-Food-Centre"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "prp": {
+  "lat": 1.3815,
+  "lon": 103.9509,
+  "size": "70 ha, ~3.2 km long",
+  "client": "National Parks Board (public)",
+  "designers": "Two Japanese landscape specialists (unnamed)",
+  "programme": "Beach park, BBQ pits, cycling, camping, mangrove boardwalk, bird tower",
+  "access": "Open 24 hours",
+  "completed": "1986 (first stage opened; phases done by 1991)",
+  "awards": [],
+  "story": "Planned from the late 1970s to give nearby new-town residents a seaside recreation area. About 44 ha was reclaimed from the sea for it, with construction starting in 1984.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pasir_Ris_Park",
+   "https://www.nparks.gov.sg/visit/parks/pasir-ris-park"
+  ],
+  "mrt": {
+   "name": "Pasir Ris",
+   "code": "EW1",
+   "m": 960.0,
+   "min": 16
+  },
+  "bus": {
+   "name": "Aft Pasir Ris Rd",
+   "no": "77109",
+   "m": 310.0,
+   "min": 5
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 2
+  }
+ },
+ "prpk": {
+  "lat": null,
+  "lon": null,
+  "size": "Floor area 29,812 m²; 367 rooms; ~15,000 m² sky gardens; 16 floors, 89 m",
+  "client": "UOL Group (private); managed by Pan Pacific Hotels Group",
+  "designers": "WOHA; TEP Consultants (structural); Beca (services)",
+  "programme": "Hotel, offices, tiered sky gardens",
+  "access": null,
+  "completed": "2013",
+  "awards": [
+   "President's Design Award 2013 - Design of the Year",
+   "WAN Hotel of the Year 2013",
+   "INSIDE World Festival of Interiors 2013 - Best Interior Design (hotels)",
+   "Australian Institute of Architects International Architecture Award 2014",
+   "CTBUH Skyscraper Award 2015 - Urban Habitat",
+   "SIA Architectural Design Award 2016 (commercial)"
+  ],
+  "story": "The page does not state a purpose; the concept is a hotel-as-garden, with green walls, water features and sky gardens woven into the building.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parkroyal_on_Pickering (via wikiwand.com/en/articles/Parkroyal_Collection_Pickering)"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "merl": {
+  "lat": 1.286833,
+  "lon": 103.854528,
+  "size": "Park 2,500 m²; Merlion 8.6 m tall, 70 tons",
+  "client": null,
+  "designers": "Sculptor Lim Nang Seng and his children; constructed by Stanley Mok",
+  "programme": "Tourist landmark, waterfront statue park",
+  "access": null,
+  "completed": "1972",
+  "awards": [],
+  "story": "The Singapore Tourism Board designed the Merlion as an emblem of Singapore. The statue was unveiled on 15 September 1972 and moved to its present site in 2002.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion_Park"
+  ],
+  "mrt": {
+   "name": "Raffles Place",
+   "code": "NS26-EW14",
+   "m": 430.0,
+   "min": 7
+  },
+  "bus": {
+   "name": "Fullerton Sq",
+   "no": "03011",
+   "m": 180.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 3
+  }
+ },
+ "ngac": {
+  "lat": 1.302778,
+  "lon": 103.834444,
+  "size": "Floor area 110,450 m²; 29 floors",
+  "client": "Ngee Ann Development (private)",
+  "designers": "Raymond Woo and Associates",
+  "programme": "Retail (Takashimaya, Kinokuniya), offices, civic plaza",
+  "access": null,
+  "completed": "1993",
+  "awards": [],
+  "story": "Redevelopment of the site of the former Ngee Ann Building, demolished in 1985, planned in the late 1980s. The design aimed to express the strength and dignity of the Ngee Ann Kongsi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ngee_Ann_City"
+  ],
+  "mrt": {
+   "name": "Orchard",
+   "code": "NS22-TE14",
+   "m": 280.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "Opp Ngee Ann City",
+   "no": "09011",
+   "m": 70.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 7
+  }
+ },
+ "ecp": {
+  "lat": 1.303956,
+  "lon": 103.926373,
+  "size": "185 ha; perimeter track over 15 km",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Beach, BBQ pits, chalets, food centres, cycling and skating, fishing",
+  "access": null,
+  "completed": "1970s",
+  "awards": [],
+  "story": "Built entirely on land reclaimed from the sea between Kallang and Changi, with a man-made beach behind breakwaters, giving the east coast a large public recreation strip.",
+  "sources": [
+   "https://www.wikiwand.com/en/East_Coast_Park",
+   "https://www.sg101.gov.sg/resources/archives/heritage-east-coast-park/"
+  ],
+  "mrt": {
+   "name": "Siglap",
+   "code": "TE28",
+   "m": 790.0,
+   "min": 13
+  },
+  "bus": {
+   "name": "Bef CP D5",
+   "no": "93169",
+   "m": 240.0,
+   "min": 4
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 4
+  }
+ },
+ "acm": {
+  "lat": 1.2875,
+  "lon": 103.85139,
+  "size": null,
+  "client": "National Heritage Board (public); National Monument",
+  "designers": "Major John F. A. McNair (Colonial Engineer)",
+  "programme": "Museum of Asian material cultures (Empress Place Building)",
+  "access": null,
+  "completed": "1867 (building); opened as ACM wing 2003",
+  "awards": [],
+  "story": "The building was put up as the colonial government's offices, reflecting Singapore's rise from trading port to British colonial city, and was later converted into a museum, becoming part of the ACM in 2003.",
+  "sources": [
+   "https://www.roots.gov.sg/en/places/places-landing/Places/national-monuments/former-empress-place-building-now-asian-civilisations-museum",
+   "https://en.wikipedia.org/wiki/Empress_Place_Building",
+   "https://en.wikipedia.org/wiki/Asian_Civilisations_Museum"
+  ],
+  "mrt": {
+   "name": "Raffles Place",
+   "code": "NS26-EW14",
+   "m": 340.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Supreme Ct",
+   "no": "02181",
+   "m": 230.0,
+   "min": 4
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 5
+  }
+ },
+ "gmc": {
+  "lat": 1.302722,
+  "lon": 103.864972,
+  "size": "16 storeys, 89 m high, 1.3 ha site",
+  "client": "Singapura Developments (private); site from HDB Sales of Sites programme",
+  "designers": "Design Partnership (now DP Architects): Gan Eng Oon, William Lim, Tay Kheng Soon",
+  "programme": "Shops, offices, apartments, entertainment",
+  "access": null,
+  "completed": "1973",
+  "awards": [],
+  "story": "Part of state urban renewal of the Central Area, replacing squatters and marine industries. Conceived as a prototype high-rise 'vertical city' to spur development along Beach Road.",
+  "sources": [
+   "https://wikiwand.com/en/Golden_Mile_Complex"
+  ],
+  "mrt": {
+   "name": "Nicoll Highway",
+   "code": "CC5",
+   "m": 380.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Golden Mile Cplx",
+   "no": "01429",
+   "m": 60.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 9
+  }
+ },
+ "jth": {
+  "lat": 1.328425,
+  "lon": 103.742867,
+  "size": "5 floors; 119,000 m²; clock tower 153.24 m",
+  "client": "Jurong Town Corporation (public)",
+  "designers": "Lim Chong Keat (Architects Team 3)",
+  "programme": "Former JTC headquarters; now trade association offices",
+  "access": null,
+  "completed": "1974",
+  "awards": [
+   "National Monument gazetted 2015"
+  ],
+  "story": "Built to house the Jurong Town Corporation and act as a showpiece for Jurong's industrialisation, which it still symbolises.",
+  "sources": [
+   "https://wikiwand.com/en/articles/Jurong_Town_Hall"
+  ],
+  "mrt": {
+   "name": "Jurong East",
+   "code": "NS1-EW24",
+   "m": 530.0,
+   "min": 9
+  },
+  "bus": {
+   "name": "Jurong Town Hall",
+   "no": "28231",
+   "m": 170.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 4
+  }
+ },
+ "ccx": {
+  "lat": 1.2829,
+  "lon": 103.8431,
+  "size": "Over 700 stalls after 2008 reopening",
+  "client": null,
+  "designers": null,
+  "programme": "Food centre, wet market, sundry shops, rooftop garden",
+  "access": null,
+  "completed": "1983",
+  "awards": [],
+  "story": "Built as part of Chinatown urban renewal to end illegal street hawking, giving thousands of hawkers a permanent home. Hawkers moved in around October 1983.",
+  "sources": [
+   "https://www.roots.gov.sg/stories-landing/stories/Hawker-Centres/Chinatown-Complex-Market-Food-Centre"
+  ],
+  "mrt": {
+   "name": "Chinatown",
+   "code": "NE4-DT19",
+   "m": 260.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "New Bridge Ctr",
+   "no": "05039",
+   "m": 60.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 13
+  },
+  "approx": 1
+ },
+ "admp": {
+  "lat": 1.446392,
+  "lon": 103.780653,
+  "size": "27 ha (20 ha nature area)",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Playground, fitness, mangrove boardwalks, nature walks",
+  "access": "Open 24 hours; nature area 7am-7pm",
+  "completed": null,
+  "awards": [],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Admiralty_Park",
+   "https://www.nparks.gov.sg/visit/parks/admiralty-park"
+  ],
+  "mrt": {
+   "name": "Woodlands North",
+   "code": "TE1",
+   "m": 600.0,
+   "min": 10
+  },
+  "bus": {
+   "name": "Aft Riverside Rd",
+   "no": "46139",
+   "m": 380.0,
+   "min": 6
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 2
+  }
+ },
+ "maxw": {
+  "lat": 1.280278,
+  "lon": 103.844722,
+  "size": "103 stalls; floor area 3,365 m²",
+  "client": "National Environment Agency (landlord, public)",
+  "designers": "ID Architects (2001 renovation)",
+  "programme": "Hawker centre",
+  "access": null,
+  "completed": "1928",
+  "awards": [
+   "Michelin Bib Gourmand 2016 (Tian Tian stall)"
+  ],
+  "story": "Built as a municipal market on a former Chinese burial ground. Early take-up was poor because licences could not be transferred and unlicensed hawkers traded nearby, so rent-free periods were offered.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maxwell_Food_Centre"
+  ],
+  "mrt": {
+   "name": "Maxwell",
+   "code": "TE18",
+   "m": 90.0,
+   "min": 1
+  },
+  "bus": {
+   "name": "Maxwell Stn Exit 2",
+   "no": "05269",
+   "m": 70.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 9
+  }
+ },
+ "labp": {
+  "lat": 1.267222,
+  "lon": 103.801667,
+  "size": "22 ha park (10 ha reserve)",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Nature reserve and park, WWII fort relics, coastal trail",
+  "access": "Open 24 hours; reserve section 7am-7pm",
+  "completed": null,
+  "awards": [],
+  "story": "Site of the British Fort Pasir Panjang from the 1890s. It was protected after public appeals because it holds the last rocky shore and coral reef on mainland Singapore.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labrador_Nature_Reserve",
+   "https://www.nparks.gov.sg/visit/parks/labrador-nature-reserve"
+  ],
+  "mrt": {
+   "name": "Labrador Park",
+   "code": "CC27",
+   "m": 580.0,
+   "min": 9
+  },
+  "bus": {
+   "name": "Labrador Pk Stn",
+   "no": "15141",
+   "m": 630.0,
+   "min": 10
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 0
+  }
+ },
+ "jung": {
+  "lat": 1.2807,
+  "lon": 103.8467,
+  "size": null,
+  "client": null,
+  "designers": null,
+  "programme": "Thai grill and bar",
+  "access": "Tuesday to Saturday, from 6pm",
+  "completed": "2024 (restaurant opened)",
+  "awards": [],
+  "story": "A conserved shophouse at 10 Ann Siang Hill in the Telok Ayer Conservation Area, now housing a Thai grill and bar that opened in June 2024.",
+  "sources": [
+   "https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/tkay-00220/",
+   "https://littlebigreddot.com/a-new-thai-grill-and-bar-that-serves-pretty-awesome-food-jungle-thai-at-ann-siang-hill"
+  ],
+  "mrt": {
+   "name": "Telok Ayer",
+   "code": "DT18",
+   "m": 280.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "Opp Sri Mariamman Tp",
+   "no": "05189",
+   "m": 220.0,
+   "min": 4
+  },
+  "near": {
+   "mrt": 8,
+   "bus": 7
+  },
+  "approx": 1
+ },
+ "kadm": {
+  "lat": null,
+  "lon": null,
+  "size": "11 storeys; ~100 studio apartments in two residential blocks",
+  "client": "Housing and Development Board (public)",
+  "designers": "WOHA",
+  "programme": "Senior housing, hawker centre, medical centre, retail, community garden",
+  "access": null,
+  "completed": "2017",
+  "awards": [
+   "World Architecture Festival 2016 – Best Commercial Mixed-Use Future Project",
+   "International Chapter Architecture Awards 2018 – Commendation (commercial architecture)",
+   "World Architecture Festival 2018 – World Building of the Year"
+  ],
+  "story": "Singapore's population is ageing and land is scarce, so HDB wanted housing for seniors that sits beside care, food, retail and social space rather than apart from them. The result stacks flats, a clinic, a hawker centre and garden in one compact block, modelled on the idea of a modern kampong. HDB treats it as a prototype for later developments.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kampung_Admiralty",
+   "https://www.wallpaper.com/architecture/designing-communities-woha"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "oasi": {
+  "lat": 1.275854,
+  "lon": 103.84436,
+  "size": "27 storeys; ~193 m tall (Wikipedia) / 207 m roof (SkyscraperPage); 314 rooms",
+  "client": "Far East Hospitality Management (private)",
+  "designers": "WOHA",
+  "programme": "Hotel, office, retail, restaurant, fitness, sky gardens",
+  "access": null,
+  "completed": "2016",
+  "awards": [
+   "Emporis Skyscraper Award 2016 – 3rd place",
+   "Frankfurt International Skyscraper Award 2018 – finalist"
+  ],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oasia_Hotel",
+   "https://skyscraperpage.com/b4418"
+  ],
+  "mrt": {
+   "name": "Tanjong Pagar",
+   "code": "EW15",
+   "m": 190.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Tg Pagar Plaza",
+   "no": "05411",
+   "m": 160.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 12
+  }
+ },
+ "enab": {
+  "lat": null,
+  "lon": null,
+  "size": "~30,000 m² site area",
+  "client": "SG Enable and Ministry of Social and Family Development (public)",
+  "designers": "WOHA",
+  "programme": "Training, jobs and career centre, retail, F&B, gym, preschool, assistive-tech centre",
+  "access": "Barrier-free public space; ramps, lifts, Braille signage, sheltered link to MRT, free shuttle",
+  "completed": "2015",
+  "awards": [],
+  "story": "People with disabilities struggled to get around and to find suitable work. The government wanted one hub offering information, training and jobs, built as an open, inclusive space rather than a closed enclave. The former school grounds were redesigned with ramps and barrier-free routes to do this.",
+  "sources": [
+   "https://development.asia/case-study/shared-space-bring-together-people-and-without-disabilities"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "shub": {
+  "lat": 1.3043,
+  "lon": 103.8746,
+  "size": "35 ha site; National Stadium 55,000 capacity",
+  "client": "Government of Singapore via Singapore Sports Hub Consortium (PPP, 25-year contract; Sport Singapore took ownership Dec 2022)",
+  "designers": "Arup Architecture (stadium and sports venues); DP Architects (non-sport venues); AECOM (landscape)",
+  "programme": "Stadium, indoor arena, aquatics centre, museum, library, mall, water sports",
+  "access": null,
+  "completed": "2014 (soft opening 30 Jun 2014; official opening 26 Jul 2015)",
+  "awards": [],
+  "story": "The old National Stadium was ageing, and a 2001 parliamentary proposal sought a new sports venue to build a stronger sports culture. The Sports Hub was delivered as a public-private partnership combining several venues and community and retail space.",
+  "sources": [
+   "https://wikiwand.com/en/Singapore%20Sports%20Hub",
+   "https://en.wikipedia.org/wiki/The_Kallang (Singapore Sports Hub)"
+  ],
+  "mrt": {
+   "name": "Stadium",
+   "code": "CC6",
+   "m": 170.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Natl Stadium",
+   "no": "80219",
+   "m": 290.0,
+   "min": 5
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 4
+  }
+ },
+ "mpcb": {
+  "lat": 1.305,
+  "lon": 103.90972,
+  "size": "Library 3,500 m² over four floors; cost S$30 million",
+  "client": "People's Association (public); Marine Parade Community Club funded 30%",
+  "designers": "William Lim Associates (mural by Surachai Yeamsiri)",
+  "programme": "Community club, public library, black-box theatre, sports hall, cafés",
+  "access": "Public building at 278 Marine Parade Road (hours not stated)",
+  "completed": "2000",
+  "awards": [],
+  "story": "The old Marine Parade Community Club was ageing and the People's Association was upgrading community centres from 1995. Combining the club with a public library on one site responded to land scarcity and aimed to make a one-stop destination for families.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marine_Parade_Community_Building"
+  ],
+  "mrt": {
+   "name": "Marine Parade",
+   "code": "TE26",
+   "m": 590.0,
+   "min": 10
+  },
+  "bus": {
+   "name": "Opp D'Ecosia",
+   "no": "92271",
+   "m": 130.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 8
+  }
+ },
+ "lgl": {
+  "lat": 1.355912,
+  "lon": 103.75488,
+  "size": "~42 ha (shared with Bukit Batok Nature Park)",
+  "client": "HDB converted the quarry (public); NParks involved",
+  "designers": null,
+  "programme": "Walking, jogging, angling, picnics, stage performances",
+  "access": "Public park on Bukit Batok East Avenue 5 (hours not stated)",
+  "completed": "1984 (established)",
+  "awards": [],
+  "story": "A disused granite quarry had filled with rainwater and HDB first planned to fill it and build a road. Its scenic granite outcrops led HDB to make it a park instead in 1984. The rock faces resemble Guilin's hills, hence the nickname.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Batok_Town_Park"
+  ],
+  "mrt": {
+   "name": "Bukit Gombak",
+   "code": "NS3",
+   "m": 480.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Bt Gombak Stadium",
+   "no": "43569",
+   "m": 260.0,
+   "min": 4
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 6
+  }
+ },
+ "nex": {
+  "lat": 1.369639,
+  "lon": 103.8485,
+  "size": "~56,000 m² floor area (type not specified); 7 floors",
+  "client": "Gold Ridge Pte Ltd (private)",
+  "designers": null,
+  "programme": "Shopping mall, cinema, library, bus interchange, food courts",
+  "access": "Integrated with Serangoon MRT and bus interchange (hours not stated)",
+  "completed": "2010 (soft opening Nov 2010; official opening Apr 2011)",
+  "awards": [
+   "BCA Green Mark 2018"
+  ],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nex,_Singapore"
+  ],
+  "mrt": {
+   "name": "Ang Mo Kio",
+   "code": "NS16",
+   "m": 120.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Ang Mo Kio Int",
+   "no": "54009",
+   "m": 10.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 12
+  }
+ },
+ "full": {
+  "lat": 1.28611,
+  "lon": 103.85306,
+  "size": "400 rooms; 41,100 m² site",
+  "client": "Sino Land (Hong Kong), sister of Far East Organization (private); bought from URA 1997",
+  "designers": "Major P.H. Keys of Keys & Dowdeswell (original); Architects 61 with DP Consultants (restoration)",
+  "programme": "Hotel, spa, restaurants, meeting rooms",
+  "access": null,
+  "completed": "1928 (hotel opened 2001)",
+  "awards": [
+   "URA Architectural Heritage Award 2001",
+   "Condé Nast Traveler Gold List"
+  ],
+  "story": "Built as a government office and General Post Office, it lost its post office use in 1996 and was gazetted for conservation in 1997. Conservation rules kept the exterior, so the interior was adapted into a five-star hotel.",
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Fullerton_Building",
+   "https://en.wikipedia.org/wiki/The_Fullerton_Hotel_Singapore"
+  ],
+  "mrt": {
+   "name": "Raffles Place",
+   "code": "NS26-EW14",
+   "m": 260.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "Fullerton Sq",
+   "no": "03011",
+   "m": 60.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 2
+  }
+ },
+ "tpc": {
+  "lat": 1.2771,
+  "lon": 103.8461,
+  "size": "65 storeys; 290 m; GFA 158,000 m²",
+  "client": "GuocoLand (private)",
+  "designers": "Architects 61 and Skidmore, Owings & Merrill",
+  "programme": "Offices, residences, hotel, mall, rooftop park",
+  "access": null,
+  "completed": "2016",
+  "awards": [
+   "World Architecture News Mixed-Use Award 2014 (Future Projects)",
+   "World Architecture Festival 2015 – shortlisted, Commercial Mixed-Use (Future Projects)"
+  ],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guoco_Tower"
+  ],
+  "mrt": {
+   "name": "Tanjong Pagar",
+   "code": "EW15",
+   "m": 60.0,
+   "min": 1
+  },
+  "bus": {
+   "name": "Tanjong Pagar Stn Exit C",
+   "no": "03223",
+   "m": 150.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 12
+  }
+ },
+ "fcp": {
+  "lat": 1.2938,
+  "lon": 103.846,
+  "size": "Hill ~48 m high",
+  "client": null,
+  "designers": null,
+  "programme": "Historic park, Battle Box, spice garden, concerts and events",
+  "access": null,
+  "completed": "Fort 1861; renamed Fort Canning Park 1981",
+  "awards": [],
+  "story": "The hill was once the Malay 'Forbidden Hill', then a colonial government site and fort, later cleared for a reservoir and military use. By the 1950s it was a recreation area and it became a historical park in 1981.",
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Fort_Canning",
+   "https://www.roots.gov.sg/places/places-landing/Places/landmarks/Civic-District-Heritage-Trail/Fort-Canning-Park"
+  ],
+  "mrt": {
+   "name": "Fort Canning",
+   "code": "DT20",
+   "m": 260.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "Fort Canning Stn Exit B",
+   "no": "04339",
+   "m": 210.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 9
+  },
+  "approx": 1
+ },
+ "vtc": {
+  "lat": 1.28825,
+  "lon": 103.851639,
+  "size": "Clock tower 54 m high",
+  "client": "Managed by Arts House Limited; National Monument",
+  "designers": "John Bennett (Town Hall); A.J. Bidwell of Swan & Maclaren (Memorial Hall, theatre remodel)",
+  "programme": "Theatre, concert hall, home of Singapore Symphony Orchestra",
+  "access": "Public venue at 9 Empress Place (ticketed performances; hours not stated)",
+  "completed": "Town Hall 1862; Memorial Hall 1905; Theatre 1909; restored 2014",
+  "awards": [],
+  "story": "The Town Hall was a civic building paid for with government and public funds. The Memorial Hall was added to honour Queen Victoria after 1901, and the Town Hall was later remodelled into a proper theatre.",
+  "sources": [
+   "https://www.wikiwand.com/en/Victoria_Theatre_and_Concert_Hall",
+   "https://www.roots.gov.sg/places/places-landing/places/national-monuments/victoria-theatre-and-concert-hall"
+  ],
+  "mrt": {
+   "name": "Raffles Place",
+   "code": "NS26-EW14",
+   "m": 430.0,
+   "min": 7
+  },
+  "bus": {
+   "name": "Supreme Ct",
+   "no": "02181",
+   "m": 160.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 5
+  }
+ },
+ "ppc": {
+  "lat": 1.284056,
+  "lon": 103.842167,
+  "size": "31 storeys; ~103 m; 78,500 m² floor area",
+  "client": "People's Park Development; HDB Urban Renewal Dept Sale of Sites programme (public land sale to private)",
+  "designers": "Design Partnership (now DP Architects): William Lim, Tay Kheng Soon, Koh Seow Chuan",
+  "programme": "Shopping podium, offices, apartments, food centre",
+  "access": "Public mall; residential block accessed separately",
+  "completed": "1973 (shopping centre 1970)",
+  "awards": [],
+  "story": "The site was a public park and market area whose People's Market burned in 1966. HDB sold it to redevelop a dense Chinatown-edge enclave as a 'people's shopping centre' and a new nucleus in the city core.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/People%27s_Park_Complex"
+  ],
+  "mrt": {
+   "name": "Chinatown",
+   "code": "NE4-DT19",
+   "m": 230.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "Chinatown Stn Exit C",
+   "no": "05013",
+   "m": 90.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 9
+  }
+ },
+ "fusi": {
+  "lat": 1.298828,
+  "lon": 103.787719,
+  "size": "27 floors above ground, 6 below; Phase 1 GFA ~120,000 m²",
+  "client": "JTC (public)",
+  "designers": "Kisho Kurokawa (concept); Jurong Consultants; Arup (structure)",
+  "programme": "R&D offices, retail, serviced apartments, theatre",
+  "access": "Connected to one-north MRT (hours not stated)",
+  "completed": "2008",
+  "awards": [],
+  "story": "Phase 1 was planned as the first integrated work-live-play-learn development at one-north, bringing research bodies, firms, retail and housing together.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fusionopolis",
+   "https://structurae.net/en/structures/fusionopolis"
+  ],
+  "mrt": {
+   "name": "one-north",
+   "code": "CC23",
+   "m": 100.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "One-North Stn",
+   "no": "18051",
+   "m": 50.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 11
+  }
+ },
+ "npc": {
+  "lat": 1.428167,
+  "lon": 103.836111,
+  "size": "~120,000 m² net lettable area; 7 floors",
+  "client": "Frasers Centrepoint Trust (owner), Frasers Centrepoint (developer) (private)",
+  "designers": null,
+  "programme": "Mall, community club, library, bus interchange, condominium",
+  "access": "Connected to Yishun MRT and bus interchange (hours not stated)",
+  "completed": "2018 (South Wing Dec 2017; original 1992)",
+  "awards": [],
+  "story": "The original 1992 mall was the first suburban mall in the north. The 2017 redevelopment folded public facilities and the transport hub into one integrated complex.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northpoint_City"
+  ],
+  "mrt": {
+   "name": "Yishun",
+   "code": "NS13",
+   "m": 180.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Yishun Int",
+   "no": "59009",
+   "m": 30.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 13
+  }
+ },
+ "wcc": {
+  "lat": 1.435,
+  "lon": 103.786667,
+  "size": "GFA 38,011 m²; land 12,398 m²",
+  "client": null,
+  "designers": null,
+  "programme": "Civic centre, regional library, HDB branch office, auditorium",
+  "access": null,
+  "completed": "2001 (opened 28 Apr 2001)",
+  "awards": [],
+  "story": null,
+  "sources": [
+   "https://www.edgeprop.sg/commercial/woodlands-civic-centre",
+   "https://en.wikipedia.org/wiki/Woodlands_Regional_Library",
+   "https://www.nas.gov.sg/archivesonline/photographs/record-details/1e55cf5b-01a9-11e4-a330-0050568939ad"
+  ],
+  "mrt": {
+   "name": "Woodlands",
+   "code": "NS9-TE2",
+   "m": 290.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "W'lands Civic Ctr",
+   "no": "46321",
+   "m": 40.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 12
+  }
+ },
+ "btnr": {
+  "lat": 1.35278,
+  "lon": 103.77833,
+  "size": "~2 km² (~200 ha)",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Hiking, trail running, mountain biking, climbing, conservation",
+  "access": null,
+  "completed": "1883 (forest reserve)",
+  "awards": [
+   "ASEAN Heritage Park 2011"
+  ],
+  "story": "The forest reserve was set up in 1883 and spared from timber working, protecting one of Singapore's few remaining patches of primary rainforest. It has served as a botanical collecting ground for over a century.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve",
+   "https://nparks.gov.sg/visit/parks/bukit-timah-nature-reserve/special-features/history"
+  ],
+  "mrt": {
+   "name": "Hume",
+   "code": "DT4",
+   "m": 1030.0,
+   "min": 17
+  },
+  "bus": {
+   "name": "Opp The Hillside",
+   "no": "43029",
+   "m": 930.0,
+   "min": 15
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 0
+  }
+ },
+ "mfp": {
+  "lat": 1.273806,
+  "lon": 103.8175,
+  "size": "Hill ~94-106 m high (sources conflict); ~56 ha",
+  "client": null,
+  "designers": null,
+  "programme": "Scenic viewpoint, cable car station, trails",
+  "access": null,
+  "completed": null,
+  "awards": [],
+  "story": "Formerly Telok Blangah Hill, it was landscaped into a scenic spot from a 1972 government project that renovated old bunkers, and is now a viewpoint over the downtown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Faber"
+  ],
+  "mrt": {
+   "name": "Telok Blangah",
+   "code": "CC28",
+   "m": 920.0,
+   "min": 15
+  },
+  "bus": {
+   "name": "Al-Amin Mque",
+   "no": "14271",
+   "m": 280.0,
+   "min": 5
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 6
+  }
+ },
+ "intl": {
+  "lat": 1.28259,
+  "lon": 103.80324,
+  "size": "GFA 170,000 m²; site 8 ha; 1,040 units; 31 blocks, up to 24 storeys; 88.7 m high",
+  "client": "CapitaLand (private developer)",
+  "designers": "OMA / Ole Scheeren (design); RSP Architects Planners & Engineers (project architect)",
+  "programme": "Residential, pools, gym, tennis courts, courtyards",
+  "access": "Private residential estate, residents only (access not stated on page)",
+  "completed": "2013",
+  "awards": [
+   "World Architecture Festival 2015 – World Building of the Year",
+   "Urban Habitat Award 2014"
+  ],
+  "story": "Instead of the usual isolated residential tower, the design stacks six-storey blocks in a staggered hexagonal pattern around courtyards. The aim is to give every home daylight, views and shared outdoor space, in a dense city setting.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Interlace",
+   "https://www.oma.com/projects/the-interlace"
+  ],
+  "mrt": {
+   "name": "Labrador Park",
+   "code": "CC27",
+   "m": 1140.0,
+   "min": 19
+  },
+  "bus": {
+   "name": "The Interlace",
+   "no": "14369",
+   "m": 120.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 6
+  }
+ },
+ "ngal": {
+  "lat": 1.29049,
+  "lon": 103.85186,
+  "size": "Combined floor area 64,000 m²",
+  "client": "Singapore national museum (public institution)",
+  "designers": "studioMilou Singapore with CPG Consultants",
+  "programme": "Art galleries in two national monuments; restaurants; roof garden; art education centre",
+  "access": "Daily 10am-7pm; free for Singaporeans/PRs (general admission), S$20 others; some areas free to all",
+  "completed": "2015",
+  "awards": [],
+  "story": "The gallery joins the former Supreme Court and City Hall into one national art museum. It exists to present Singapore and Southeast Asian art and its links to wider Asia and the world.",
+  "sources": [
+   "https://www.wikiwand.com/en/National_Gallery_Singapore",
+   "https://nationalgallery.sg/visit"
+  ],
+  "mrt": {
+   "name": "City Hall",
+   "code": "NS25-EW13",
+   "m": 300.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "Supreme Ct",
+   "no": "02181",
+   "m": 150.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 12
+  }
+ },
+ "lasl": {
+  "lat": null,
+  "lon": null,
+  "size": "McNally Campus: 1,500 m² exhibition/gallery space (Winstedt campus adds 5,000 m² studios); six seven-storey buildings",
+  "client": "LASALLE College of the Arts (publicly funded)",
+  "designers": "RSP Architects",
+  "programme": "Arts and design teaching, studios, galleries, atrium",
+  "access": "Gateless campus; visitors invited to explore the grounds",
+  "completed": "2007 (college moved to McNally campus)",
+  "awards": [
+   "Building of the Year Award 2008, 9th Singapore Institute of Architects Design Awards",
+   "President's Design Award 2008",
+   "PUSH Award 2009",
+   "Singapore representation, architecture section, Venice Biennale 2004"
+  ],
+  "story": "The college moved in 2007 from earlier premises to a purpose-built city campus in the arts district. Six organically shaped buildings inspired by geological formations are linked by an atrium, sky bridges and one roof so that disciplines mix.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lasalle_College_of_the_Arts",
+   "https://www.lasalle.edu.sg/study/mcnally-campus/"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "mbs": {
+  "lat": 1.2825,
+  "lon": 103.86,
+  "size": "Three 55-storey towers; SkyPark ~200 m high; 1,850 rooms",
+  "client": "Las Vegas Sands (private)",
+  "designers": "Moshe Safdie (design); Aedas (design coordination)",
+  "programme": "Hotel, casino, convention centre, mall, museum, theatre, SkyPark",
+  "access": "Mixed: public mall, museum, casino; SkyPark infinity pool for hotel guests only",
+  "completed": "2010 (official opening; grand opening 2011)",
+  "awards": [],
+  "story": "Singapore sought its first integrated resorts to boost tourism and the economy over the next decade. Las Vegas Sands won the 2006 tender, judged on tourism appeal, architecture and investment.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+  ],
+  "mrt": {
+   "name": "Bayfront",
+   "code": "DT16-CE1",
+   "m": 30.0,
+   "min": 1
+  },
+  "bus": {
+   "name": "Bayfront Stn Exit B/MBS",
+   "no": "03509",
+   "m": 80.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 4
+  }
+ },
+ "tphub": {
+  "lat": 1.3323,
+  "lon": 103.8457,
+  "size": "33-storey office tower plus 4 retail levels",
+  "client": "Housing and Development Board (public)",
+  "designers": null,
+  "programme": "HDB headquarters, retail, offices, showroom",
+  "access": "Public retail and services; linked to Toa Payoh MRT and bus interchange",
+  "completed": "2002",
+  "awards": [],
+  "story": "The building became HDB's headquarters in 2002, replacing the former Bukit Merah headquarters whose public counters closed. It combines HDB's offices with retail and transport links.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HDB_Hub"
+  ],
+  "mrt": {
+   "name": "Toa Payoh",
+   "code": "NS19",
+   "m": 180.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Opp Toa Payoh Stn",
+   "no": "52181",
+   "m": 130.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 8
+  }
+ },
+ "zoo": {
+  "lat": 1.403782,
+  "lon": 103.79414,
+  "size": "28 ha (Wikipedia)",
+  "client": "Public Utilities Board land, now Mandai Wildlife Group (Temasek-linked)",
+  "designers": null,
+  "programme": "Naturalistic animal exhibits, shows, animal encounters, events",
+  "access": "Daily 8:30am-6pm, last entry 5pm; ticketed",
+  "completed": "1973",
+  "awards": [
+   "Travellers' Choice Top 3 Zoos in the World 2018",
+   "Most Popular Wildlife Park, Asian Attractions Awards 2011",
+   "TripAdvisor Travelers' Choice 2023"
+  ],
+  "story": "The Public Utilities Board chose to use reservoir-side land for parks and open recreation. Its chairman set aside land for a zoological garden, with a Sri Lankan zoo director advising on tropical zoo issues.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Zoo",
+   "https://www.mandai.com/en/singapore-zoo/"
+  ],
+  "mrt": {
+   "name": "Woodlands South",
+   "code": "TE3",
+   "m": 2600.0,
+   "min": 42
+  },
+  "bus": {
+   "name": "S'pore Zoo",
+   "no": "48131",
+   "m": 540.0,
+   "min": 9
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 0
+  }
+ },
+ "utown": {
+  "lat": null,
+  "lon": null,
+  "size": "Residence towers house up to 1,700 residents (UTown Residence)",
+  "client": "National University of Singapore (public)",
+  "designers": "DP Architects; master plan with Skidmore, Owings and Merrill",
+  "programme": "Residential colleges, academic buildings, research, retail, dining",
+  "access": "Within Kent Ridge campus, served by NUS shuttle bus",
+  "completed": "2011",
+  "awards": [],
+  "story": "A former golf course on the Kent Ridge campus was turned into a pedestrian-focused residential and learning town. The aim was a modern campus with an intimate setting, aligned to diversity and sustainability.",
+  "sources": [
+   "https://www.dpa.com.sg/projects/nus-university-town/",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Facilities_of_the_National_University_of_Singapore",
+   "https://utr.nus.edu.sg/about-us/overview/"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "capi": {
+  "lat": 1.293361,
+  "lon": 103.851111,
+  "size": "2 floors, 4 basements (retail); GFA not stated",
+  "client": "Capitol Investment Holdings (private)",
+  "designers": "Richard Meier & Partners Architects; Jaya Ibrahim (hotel interiors)",
+  "programme": "Theatre, retail mall, hotel, residences, dining arcade",
+  "access": "Public retail and dining areas; hotel and residences private",
+  "completed": "2015 (partial opening; renamed Capitol Singapore 2020)",
+  "awards": [],
+  "story": "The project restores and joins three conserved buildings, Stamford House, Capitol Theatre and Capitol Building, on the former Capitol Centre site. It reuses them as a mixed retail, hotel and residential complex.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Capitol_Singapore"
+  ],
+  "mrt": {
+   "name": "City Hall",
+   "code": "NS25-EW13",
+   "m": 80.0,
+   "min": 1
+  },
+  "bus": {
+   "name": "Capitol Bldg",
+   "no": "04111",
+   "m": 80.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 13
+  }
+ },
+ "cspr": {
+  "lat": 1.2842,
+  "lon": 103.8502,
+  "size": "51 floors, 280 m tall; area 93,000 m² (ArchDaily)",
+  "client": "CapitaLand and Mitsubishi Estate (private)",
+  "designers": "Bjarke Ingels Group with Carlo Ratti Associati",
+  "programme": "Offices, hawker centre, serviced residences, sky gardens, restaurant",
+  "access": "Offices by access control; gardens by booked time slot",
+  "completed": "2021",
+  "awards": [
+   "Green Mark Platinum 2018 (BCA)",
+   "Universal Design GoldPLUS 2018 (BCA)"
+  ],
+  "story": "The tower replaced the Golden Shoe Car Park site. The architects pitch it as a vertical oasis mixing offices, homes, food and gardens in one tower, in line with Singapore's greening approach.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CapitaSpring",
+   "https://www.archdaily.com/989946/capitaspring-big-plus-carlo-ratti-associati/{{url}}"
+  ],
+  "mrt": {
+   "name": "Raffles Place",
+   "code": "NS26-EW14",
+   "m": 140.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "OCBC Ctr",
+   "no": "05319",
+   "m": 120.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 7,
+   "bus": 9
+  }
+ },
+ "smos": {
+  "lat": 1.3022,
+  "lon": 103.859,
+  "size": "Main prayer hall holds up to 5,000 worshippers",
+  "client": "Mosque trustees, funded by community donations; now under MUIS",
+  "designers": "Denis Santry of Swan & Maclaren",
+  "programme": "Mosque, prayer hall",
+  "access": null,
+  "completed": "1932",
+  "awards": [
+   "Gazetted National Monument 1975"
+  ],
+  "story": "By 1924 the century-old original mosque needed major repairs. The trustees chose to replace it with a larger building on the same site, funded by donations from Singapore's Muslim communities.",
+  "sources": [
+   "https://www.roots.gov.sg/places/places-landing/places/national-monuments/sultan-mosque",
+   "https://www.wikiwand.com/en/articles/Sultan_Mosque",
+   "https://en.wikipedia.org/wiki/Sultan_Mosque"
+  ],
+  "mrt": {
+   "name": "Bugis",
+   "code": "EW12-DT14",
+   "m": 370.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Bef Sultan Mque",
+   "no": "01229",
+   "m": 150.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 16
+  }
+ },
+ "arth": {
+  "lat": 1.28861,
+  "lon": 103.85111,
+  "size": "2 floors",
+  "client": "John Argyle Maxwell (original, private); now Government of Singapore",
+  "designers": "George Drumgoole Coleman; later J.F.A. McNair, T.H.H. Hancock",
+  "programme": "Arts venue, exhibitions, concerts, 150-seat chamber",
+  "access": null,
+  "completed": "1827",
+  "awards": [
+   "National Monument 1992"
+  ],
+  "story": "Built as a private house, it later served as a courthouse and government offices, and held Parliament from 1965 to 1999. It reopened in 2004 as an arts and heritage centre so the old building could serve the public.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Arts_House"
+  ],
+  "mrt": {
+   "name": "Raffles Place",
+   "code": "NS26-EW14",
+   "m": 470.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Supreme Ct",
+   "no": "02181",
+   "m": 100.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 7
+  }
+ },
+ "tbe": {
+  "lat": 1.28495,
+  "lon": 103.82359,
+  "size": "~70 acres acquired 1927; 54 pre-war blocks, 900+ units",
+  "client": "Singapore Improvement Trust (public, colonial)",
+  "designers": "Alfred G. Church (pre-war flats)",
+  "programme": "Public housing flats, shops",
+  "access": "Residential estate; public streets, nearby MRT",
+  "completed": "1936 (first block); post-war flats 1948-1954",
+  "awards": [
+   "20 pre-war blocks gazetted for conservation by URA 2003"
+  ],
+  "story": "The SIT could not build fast enough, about 100 units a year pre-war, to ease the housing shortage. Tiong Bahru was started as a test case for public housing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiong_Bahru"
+  ],
+  "mrt": {
+   "name": "Tiong Bahru",
+   "code": "EW17",
+   "m": 470.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Blk 129",
+   "no": "10371",
+   "m": 170.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 11
+  }
+ },
+ "dxp": {
+  "lat": 1.2785,
+  "lon": 103.84137,
+  "size": "1.8 ha",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Linear park, heritage trees, sundial, memorial tree",
+  "access": "Open 24 hours; wheelchair accessible",
+  "completed": "1961 (opened May 1961)",
+  "awards": [],
+  "story": "The park sits on a former railway reserve whose line was removed after noise complaints. A linear park was announced in 1955 and opened in 1961, keeping the route as green space.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Duxton_Plain_Park",
+   "https://www.nparks.gov.sg/visit/parks/park-detail/duxton-plain-park",
+   "https://stateofbuildings.sg/places/duxton-plain-park"
+  ],
+  "mrt": {
+   "name": "Outram Park",
+   "code": "EW16-NE3-TE17",
+   "m": 270.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "Bef The Pinnacle@Duxton",
+   "no": "05239",
+   "m": 20.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 14
+  }
+ },
+ "shab": {
+  "lat": 1.3524,
+  "lon": 103.8493,
+  "size": "~30 storeys; two towers linked by 3 sky bridges",
+  "client": "CapitaLand (private)",
+  "designers": "Moshe Safdie (Safdie Architects)",
+  "programme": "Condominium residences, sky bridges, roof terraces",
+  "access": "Private residents' condominium",
+  "completed": "2015",
+  "awards": [],
+  "story": "Two staggered towers with terraces and sky bridges bring gardens and neighbour interaction into a high-rise. The design draws on Safdie's Habitat 67 and gives homes cross-ventilation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sky_Habitat",
+   "https://www.homeanddecor.com.sg/property/condominium/sky-habitat-review"
+  ],
+  "mrt": {
+   "name": "Bishan",
+   "code": "NS17-CC15",
+   "m": 160.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Bishan Stn",
+   "no": "53231",
+   "m": 220.0,
+   "min": 4
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 8
+  }
+ },
+ "wrl": {
+  "lat": 1.435,
+  "lon": 103.78667,
+  "size": "11,100 m² floor area, 4 storeys plus basement",
+  "client": "National Library Board (public)",
+  "designers": null,
+  "programme": "Regional library, 250-seat auditorium, makerspace, children's area",
+  "access": "Daily 10am-9pm, free; closed public holidays",
+  "completed": "2001",
+  "awards": [],
+  "story": "It was Singapore's first full-fledged regional library, after a prototype in Tampines. It serves as a one-stop information centre for the north of Singapore.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woodlands_Regional_Library",
+   "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/Woodlands-Regional-Library"
+  ],
+  "mrt": {
+   "name": "Woodlands",
+   "code": "NS9-TE2",
+   "m": 290.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "W'lands Civic Ctr",
+   "no": "46321",
+   "m": 50.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 12
+  }
+ },
+ "sbwr": {
+  "lat": 1.44611,
+  "lon": 103.72889,
+  "size": "202 ha (NParks); 130 ha when gazetted 2002",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Wetland conservation, nature education, bird watching",
+  "access": null,
+  "completed": "1993 (opened as Nature Park); gazetted reserve 2002",
+  "awards": [
+   "ASEAN Heritage Park 2003",
+   "East Asian-Australasian Flyway Site Network",
+   "Kranji-Mandai Important Bird Area"
+  ],
+  "story": "In 1986 the Malayan Nature Society called for the area's protection because of its rich bird life, including migrants. The government gave it nature park status in 1989 and opened it in 1993.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features"
+  ],
+  "mrt": {
+   "name": "Kranji",
+   "code": "NS7",
+   "m": 4360.0,
+   "min": 71
+  },
+  "bus": {
+   "name": "Sg Buloh Wetland Reserve",
+   "no": "49209",
+   "m": 150.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 1
+  }
+ },
+ "hort": {
+  "lat": 1.2813,
+  "lon": 103.8005,
+  "size": "9 ha",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Gardening hub, research, workshops, retail, Southern Ridges link",
+  "access": null,
+  "completed": "2007 (opened Dec 2007; launched May 2008)",
+  "awards": [
+   "International Architecture Award 2008 – Best New Global Design (HortCentre)",
+   "ULI Awards for Excellence 2009 finalist (HortCentre)"
+  ],
+  "story": "HortPark is a gardening hub that combines learning, research and public recreation. It connects by elevated walkways to neighbouring ridge parks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HortPark"
+  ],
+  "mrt": {
+   "name": "Labrador Park",
+   "code": "CC27",
+   "m": 1030.0,
+   "min": 17
+  },
+  "bus": {
+   "name": "Aft Hortpark",
+   "no": "18011",
+   "m": 180.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 3
+  },
+  "approx": 1
+ },
+ "gbtb": {
+  "lat": 1.28472,
+  "lon": 103.865,
+  "size": "105 ha",
+  "client": "Gardens by the Bay (statutory board, public); operator formerly NParks",
+  "designers": "Grant Associates (master plan, Supertrees); WilkinsonEyre (conservatories); Gustafson Porter (Bay East)",
+  "programme": "Gardens, conservatories, Supertrees, skyway, children's garden, events",
+  "access": "Open daily; outdoor areas mostly free, conservatories ticketed",
+  "completed": "2012",
+  "awards": [
+   "World Building of the Year 2012 (World Architecture Festival)",
+   "President's Design Award 2013",
+   "Themed Entertainment Association Outstanding Achievement Award 2014",
+   "Guinness World Records 2015 - largest glass greenhouse (Flower Dome)",
+   "TripAdvisor Travellers' Choice Best of the Best 2024"
+  ],
+  "story": "Part of Singapore's shift from a 'Garden City' to a 'City in a Garden', it was meant to raise quality of life with greenery and give the country a premier urban outdoor space and national icon.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay",
+   "https://www.gardensbythebay.com.sg/en/the-gardens/our-story/introduction.html"
+  ],
+  "mrt": {
+   "name": "Bayfront",
+   "code": "DT16-CE1",
+   "m": 630.0,
+   "min": 10
+  },
+  "bus": {
+   "name": "Gdns by the Bay",
+   "no": "03371",
+   "m": 470.0,
+   "min": 8
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 0
+  }
+ },
+ "espl": {
+  "lat": 1.2896888,
+  "lon": 103.8552426,
+  "size": "60,000 m² (stated area), 4 floors",
+  "client": "Ministry of Culture, Community and Youth (public); managed by Esplanade Company Ltd",
+  "designers": null,
+  "programme": "Concert hall, theatre, performing arts venues",
+  "access": null,
+  "completed": "2002",
+  "awards": [],
+  "story": "A performing arts centre first proposed in the 1970s to build a creative, culturally vibrant society, it was delivered as a cornerstone venue for Singapore's performing arts.",
+  "sources": [
+   "https://wikiwand.com/en/Esplanade_%E2%80%93_Theatres_on_the_Bay",
+   "https://www.roots.gov.sg/places/places-landing/Places/landmarks/jubilee-walk/esplanade-theatres-on-the-bay"
+  ],
+  "mrt": {
+   "name": "Esplanade",
+   "code": "CC3",
+   "m": 410.0,
+   "min": 7
+  },
+  "bus": {
+   "name": "Aft Esplanade Stn Exit D",
+   "no": "02029",
+   "m": 80.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 4
+  }
+ },
+ "ktph": {
+  "lat": 1.424635,
+  "lon": 103.838208,
+  "size": "795 beds; ~3.5 ha site",
+  "client": "Yishun Health / National Healthcare Group (public); S$125m donation from Khoo family",
+  "designers": "CPG Consultants with RMJM",
+  "programme": "Acute hospital, A&E, specialist clinics, day surgery",
+  "access": null,
+  "completed": "2010",
+  "awards": [
+   "President's Design Award 2011 (title reference only)"
+  ],
+  "story": "Designed to be patient-friendly and energy-efficient: fins channel breezes, courtyards cool the wards, and a single drop-off point sits near key services, cutting energy use about 30%.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khoo_Teck_Puat_Hospital"
+  ],
+  "mrt": {
+   "name": "Yishun",
+   "code": "NS13",
+   "m": 640.0,
+   "min": 10
+  },
+  "bus": {
+   "name": "Khoo Teck Puat Hosp",
+   "no": "59341",
+   "m": 110.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 13
+  }
+ },
+ "sutd": {
+  "lat": 1.341313,
+  "lon": 103.96376,
+  "size": null,
+  "client": "Singapore University of Technology and Design (public autonomous university)",
+  "designers": "UNStudio with DP Architects",
+  "programme": "University teaching, library, laboratories, research centres",
+  "access": null,
+  "completed": "2015",
+  "awards": [],
+  "story": null,
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Singapore_University_of_Technology_and_Design",
+   "https://dbpedia.org/page/Singapore_University_of_Technology_and_Design"
+  ],
+  "mrt": {
+   "name": "Upper Changi",
+   "code": "DT34",
+   "m": 280.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "SUTD",
+   "no": "96449",
+   "m": 170.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 2,
+   "bus": 9
+  }
+ },
+ "sbg": {
+  "lat": 1.3151,
+  "lon": 103.8162,
+  "size": "82 ha (UNESCO core 49 ha)",
+  "client": "National Parks Board (public)",
+  "designers": "Lawrence Niven (superintendent and landscape designer, 1859)",
+  "programme": "Gardens, research, recreation, education, orchid garden",
+  "access": "Open 5am-midnight daily; free except National Orchid Garden",
+  "completed": "1859",
+  "awards": [
+   "UNESCO World Heritage Site 2015"
+  ],
+  "story": "The 1859 site was set up by the Agri-horticultural Society as a leisure pleasure garden, after Raffles' earlier 1822 garden to test economic crops.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  ],
+  "mrt": {
+   "name": "Botanic Gardens",
+   "code": "CC19-DT9",
+   "m": 830.0,
+   "min": 14
+  },
+  "bus": {
+   "name": "Opp Lutheran Twrs",
+   "no": "41119",
+   "m": 760.0,
+   "min": 12
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 0
+  }
+ },
+ "sbp": {
+  "lat": 1.4615,
+  "lon": 103.8368,
+  "size": "15 ha",
+  "client": "NParks (public)",
+  "designers": null,
+  "programme": "Beach, jetty fishing, barbecue, birdwatching, playground, restaurant",
+  "access": "Open 24 hours, free parking, wheelchair accessible",
+  "completed": null,
+  "awards": [],
+  "story": "The park sits on the former British naval base site at Sembawang, keeping a jetty, old pathways and Beaulieu House from the naval era as a seaside public space.",
+  "sources": [
+   "https://www.nparks.gov.sg/visit/parks/sembawang-park",
+   "https://en.wikipedia.org/wiki/Sembawang_Park"
+  ],
+  "mrt": {
+   "name": "Canberra",
+   "code": "NS12",
+   "m": 2180.0,
+   "min": 35
+  },
+  "bus": {
+   "name": "Sembawang Pk",
+   "no": "58091",
+   "m": 140.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 4
+  }
+ },
+ "hbb": {
+  "lat": null,
+  "lon": null,
+  "size": "GFA 45,000 m²; 7 storeys",
+  "client": null,
+  "designers": "ONG&ONG",
+  "programme": "Sports centre, library, clinic, senior centre, community club",
+  "access": null,
+  "completed": "2017",
+  "awards": [],
+  "story": "Built as a civic and community hub for Bedok residents, especially seniors, putting several services under one roof to bring people together and strengthen community ties.",
+  "sources": [
+   "https://www.archdaily.com/897347/heartbeat-at-bedok-ong-and-ong-pte-ltd/{{img}}"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "rcty": {
+  "lat": 1.29361,
+  "lon": 103.85306,
+  "size": "42 office storeys, 158 m roof; ~39,179 m² retail, ~35,390 m² office",
+  "client": "CapitaCommercial Trust 60% / CapitaMall Trust 40% (private); developer Tincel Properties",
+  "designers": "I. M. Pei & Partners / Architects 61",
+  "programme": "Two hotels, office tower, mall, convention centre",
+  "access": null,
+  "completed": "1986",
+  "awards": [],
+  "story": "Announced in 1969 as a larger Raffles International Centre, it was delayed by rising costs and skill shortages, then scaled to the former Raffles Institution site and opened in 1986.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_City_Singapore"
+  ],
+  "mrt": {
+   "name": "City Hall",
+   "code": "NS25-EW13",
+   "m": 140.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Raffles Hotel",
+   "no": "02049",
+   "m": 150.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 17
+  }
+ },
+ "mar1": {
+  "lat": 1.2775,
+  "lon": 103.8525,
+  "size": "~3.67m sq ft GFA; two 34-storey residential and two 30-storey office towers",
+  "client": "M+S Pte Ltd, Khazanah/Temasek JV (public-linked investors)",
+  "designers": "Ingenhoven Architects with Architects 61; landscape Gustafson Porter, ICN Design",
+  "programme": "Offices, residences, retail, green civic space",
+  "access": null,
+  "completed": "2018",
+  "awards": [
+   "CTBUH 2018 Award of Excellence, Best Tall Building Asia & Australasia",
+   "MIPIM 2018 Best Innovative Green Building",
+   "FIABCI World Prix d'Excellence 2020 World Gold, Sustainable Development",
+   "LEED Platinum (offices)",
+   "BCA Green Mark Platinum",
+   "Singapore Landscape Architecture Awards 2019 Gold"
+  ],
+  "story": "Meant to anchor URA's plan for Marina South as a global business hub and bring the 'City in a Garden' idea into the central business district.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_One"
+  ],
+  "mrt": {
+   "name": "Downtown",
+   "code": "DT17",
+   "m": 210.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Opp Downtown Stn",
+   "no": "03579",
+   "m": 160.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 5
+  }
+ },
+ "btrt": {
+  "lat": 1.2814,
+  "lon": 103.8441,
+  "size": null,
+  "client": null,
+  "designers": null,
+  "programme": "Buddhist temple and museum",
+  "access": null,
+  "completed": "2007",
+  "awards": [],
+  "story": null,
+  "sources": [
+   "https://wikiwand.com/en/Buddha_Tooth_Relic_Temple_and_Museum"
+  ],
+  "mrt": {
+   "name": "Maxwell",
+   "code": "TE18",
+   "m": 80.0,
+   "min": 1
+  },
+  "bus": {
+   "name": "Maxwell Stn Exit 2",
+   "no": "05269",
+   "m": 70.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 10
+  },
+  "approx": 1
+ },
+ "chij": {
+  "lat": 1.295139,
+  "lon": 103.851806,
+  "size": null,
+  "client": "National Heritage Board / Singapore Government (public)",
+  "designers": "G. D. Coleman (Caldwell House); Fr Charles Benedict Nain (chapel)",
+  "programme": "Dining, shops, function hall, performance venue",
+  "access": null,
+  "completed": "1996",
+  "awards": [
+   "UNESCO Asia-Pacific Heritage Awards Merit 2002"
+  ],
+  "story": "A former convent and girls' school, closed in 1983 when the religious service ended, was restored and converted in 1996 into a dining and entertainment complex.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CHIJMES"
+  ],
+  "mrt": {
+   "name": "City Hall",
+   "code": "NS25-EW13",
+   "m": 210.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Cath of The Good Shepherd",
+   "no": "04151",
+   "m": 80.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 17
+  }
+ },
+ "sota": {
+  "lat": 1.2992,
+  "lon": 103.8486,
+  "size": "Campus 5.3 ha (13 acres)",
+  "client": "Ministry of Culture, Community and Youth (public)",
+  "designers": "WOHA",
+  "programme": "Arts school, theatres, retail, public podium",
+  "access": "Students admitted via Direct School Admission",
+  "completed": "2009",
+  "awards": [
+   "Jorn Utzon Award for International Architecture 2011 (Australian Institute of Architects)"
+  ],
+  "story": "Created following a proposal for specialised schools, including an arts school. WOHA fitted many uses on a dense site with a covered, breezy public podium below teaching blocks.",
+  "sources": [
+   "https://wikiwand.com/en/articles/School_of_the_Arts,_Singapore",
+   "https://architectureau.com/articles/school-of-the-arts-singapore/"
+  ],
+  "mrt": {
+   "name": "Bencoolen",
+   "code": "DT21",
+   "m": 200.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Sch of The Arts",
+   "no": "08079",
+   "m": 60.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 11
+  }
+ },
+ "krp": {
+  "lat": 1.2831,
+  "lon": 103.7871,
+  "size": "~47 ha",
+  "client": "NParks (public)",
+  "designers": null,
+  "programme": "Trails, canopy walk, lookouts, biking, war museum",
+  "access": "Open daily, free (museum excepted)",
+  "completed": null,
+  "awards": [],
+  "story": "A wartime ridge, site of the 1942 Battle of Bukit Chandu, renamed Kent Ridge in 1952 after a royal visit and kept as a public park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kent_Ridge_Park",
+   "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1587_2009-10-26.html"
+  ],
+  "mrt": {
+   "name": "Haw Par Villa",
+   "code": "CC25",
+   "m": 600.0,
+   "min": 10
+  },
+  "bus": {
+   "name": "Opp Natl Leadership Inst",
+   "no": "15091",
+   "m": 80.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 8
+  },
+  "approx": 1
+ },
+ "drag": {
+  "lat": 1.3343,
+  "lon": 103.8505,
+  "size": null,
+  "client": "HDB (public)",
+  "designers": "Khor Ean Ghee (HDB)",
+  "programme": "Children's playground",
+  "access": "Public outdoor playground",
+  "completed": "1979",
+  "awards": [],
+  "story": "Part of HDB's 1970s playgrounds using local symbols to encourage imaginative play, redesigned from an earlier hard-to-build dragon at Toa Payoh Town Garden.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toa_Payoh_Dragon_Playground",
+   "https://www.roots.gov.sg/places/places-landing/Places/landmarks/Toa-Payoh-Heritage-Trail/Toa-Payoh-Dragon-Playground"
+  ],
+  "mrt": {
+   "name": "Toa Payoh",
+   "code": "NS19",
+   "m": 420.0,
+   "min": 7
+  },
+  "bus": {
+   "name": "Opp Blk 73",
+   "no": "52261",
+   "m": 90.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 15
+  },
+  "approx": 1
+ },
+ "wayp": {
+  "lat": 1.40667,
+  "lon": 103.90194,
+  "size": "GFA 50,399 m²; retail 34,451 m²",
+  "client": "Frasers Centrepoint Malls (private); developed by Far East Organization and Sekisui House",
+  "designers": null,
+  "programme": "Shops, F&B, cinema, supermarket, playground",
+  "access": "24-hour Boardwalk link; mall hours not stated",
+  "completed": "2016",
+  "awards": [],
+  "story": "Retail part of Punggol Watertown, an integrated waterfront development, serving as the main mall for Punggol New Town.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Waterway_Point"
+  ],
+  "mrt": {
+   "name": "Punggol",
+   "code": "NE17-PTC",
+   "m": 160.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Punggol Stn/Int",
+   "no": "65259",
+   "m": 140.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 9
+  }
+ },
+ "hpv": {
+  "lat": 1.28417,
+  "lon": 103.78222,
+  "size": "8.5 ha",
+  "client": "Singapore Tourism Board (public)",
+  "designers": "Ho Kwong Yew (villa); Aw Boon Haw commissioned statues",
+  "programme": "Theme park of statues and dioramas, Hell's Museum, events",
+  "access": null,
+  "completed": "1937",
+  "awards": [
+   "Tripadvisor Travellers' Choice 2023"
+  ],
+  "story": "The Aw brothers of Tiger Balm built it on a feng shui hillside site, with statues and dioramas meant to teach traditional Chinese values.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haw_Par_Villa"
+  ],
+  "mrt": {
+   "name": "Haw Par Villa",
+   "code": "CC25",
+   "m": 180.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Haw Par Villa Stn",
+   "no": "16229",
+   "m": 140.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 11
+  }
+ },
+ "jun8": {
+  "lat": 1.3506444,
+  "lon": 103.848775,
+  "size": "35,000 m²; 12 floors incl. basements",
+  "client": "CapitaMall Trust (private); developers ST Industrial and Liang Court Holdings",
+  "designers": null,
+  "programme": "Shopping mall, offices, roof garden, playground",
+  "access": null,
+  "completed": "1993",
+  "awards": [],
+  "story": "Developed by joint venture to provide a shopping mall in the centre of Bishan; the source gives no further rationale.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Junction_8"
+  ],
+  "mrt": {
+   "name": "Bishan",
+   "code": "NS17-CC15",
+   "m": 110.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Bishan Stn",
+   "no": "53231",
+   "m": 90.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 6
+  }
+ },
+ "jewl": {
+  "lat": null,
+  "lon": null,
+  "size": "GFA 135,700 m², 10 storeys (5 above, 5 below ground)",
+  "client": "Jewel Changi Airport Trustee (Changi Airport Group / CapitaLand JV) (public-private)",
+  "designers": "Safdie Architects (Moshe Safdie) with RSP (executive architect), PWP Landscape, Benoy, BuroHappold, WET Design",
+  "programme": "Indoor gardens, Rain Vortex, retail, dining, Yotel hotel, airport check-in",
+  "access": null,
+  "completed": "2019",
+  "awards": [
+   "2016 International Architecture Award, Chicago Athenaeum",
+   "Special Jury Award, Mapic Awards 2019",
+   "SRA Retail Awards 2024 – My Favourite Shopping Mall",
+   "Tripadvisor Travellers' Choice 2025"
+  ],
+  "story": "Changi Airport needed more capacity and attractions to stay a major Asia-Pacific hub, as plans called for doubling capacity by the mid-2020s. Jewel was added beside Terminal 1 to expand the arrival hall and baggage reclaim while giving transit passengers gardens and shops. It was privately financed, with no government funds.",
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Jewel_Changi_Airport"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "otah": {
+  "lat": 1.3531,
+  "lon": 103.9404,
+  "size": "7 floors; 5.3 ha site",
+  "client": "People's Association (public)",
+  "designers": "DP Architects",
+  "programme": "Library, pools, stadium, sports hall, public services, community spaces",
+  "access": "E-service lobby open 24/7; other hours not stated",
+  "completed": "2017",
+  "awards": [],
+  "story": "Built from feedback of about 15,000 residents to bring scattered town facilities into one place. It replaced the old Tampines Stadium, sports hall, swimming complex, HDB branch office and library, and anchors the Tampines Regional Centre.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Our_Tampines_Hub"
+  ],
+  "mrt": {
+   "name": "Tampines",
+   "code": "EW2-DT32",
+   "m": 520.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Our Tampines Hub",
+   "no": "76051",
+   "m": 100.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 8
+  }
+ },
+ "hend": {
+  "lat": 1.27605,
+  "lon": 103.8155,
+  "size": "274 m long, 8 m wide, 36 m above Henderson Road",
+  "client": "URA design competition (public)",
+  "designers": "RSP Architects Planners & Engineers and IJP",
+  "programme": "Pedestrian and cycle bridge linking Mount Faber and Telok Blangah Hill parks",
+  "access": "Open to the public; hours not stated",
+  "completed": "2008",
+  "awards": [
+   "Shortlisted, World Architecture Festival 2008 (transport category)"
+  ],
+  "story": "Part of a 2002 URA plan to enhance selected areas, which called for new pedestrian bridges in the Southern Ridges. This one crosses Henderson Road to connect the hill parks into a continuous walking trail.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henderson_Waves"
+  ],
+  "mrt": {
+   "name": "Telok Blangah",
+   "code": "CC28",
+   "m": 870.0,
+   "min": 14
+  },
+  "bus": {
+   "name": "Bef Telok Blangah Hts",
+   "no": "14059",
+   "m": 10.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 6
+  }
+ },
+ "hive": {
+  "lat": null,
+  "lon": null,
+  "size": "12 towers of 8 storeys; 56 classrooms; S$45 million",
+  "client": "NTU (public)",
+  "designers": "Heatherwick Studio (Thomas Heatherwick)",
+  "programme": "Corner-less classrooms around a public atrium",
+  "access": null,
+  "completed": "2015",
+  "awards": [
+   "Finalist, World Architecture Festival 2015 Commercial Mixed-Use (Future Projects)"
+  ],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Hive,_Singapore"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "wwp": {
+  "lat": 1.4527,
+  "lon": 103.7786,
+  "size": "~11 ha",
+  "client": "National Parks Board (public)",
+  "designers": null,
+  "programme": "Playground, waterfront promenade, lawn, lookouts",
+  "access": "Open; hours and fees not stated",
+  "completed": "2010",
+  "awards": [],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woodlands_Waterfront_Park"
+  ],
+  "mrt": {
+   "name": "Woodlands North",
+   "code": "TE1",
+   "m": 890.0,
+   "min": 15
+  },
+  "bus": {
+   "name": "Bef W'lands Waterfront Pk",
+   "no": "47011",
+   "m": 210.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 2
+  }
+ },
+ "mbar": {
+  "lat": 1.27947889,
+  "lon": 103.8711833,
+  "size": "Dam 350 m long; reservoir 240 ha; catchment 10,000 ha",
+  "client": "PUB (public)",
+  "designers": null,
+  "programme": "Water storage, flood control, recreation",
+  "access": "Open for viewing 24/7; information counter 9am-9pm",
+  "completed": "2008",
+  "awards": [
+   "Superior Achievement Award, American Academy of Environmental Engineers and Scientists 2009"
+  ],
+  "story": "Conceived in 1987 to make Singapore more self-sufficient in water by turning Marina Bay into a freshwater reservoir. The dam also keeps seawater out, easing flooding in low-lying areas such as Chinatown, Jalan Besar and Geylang.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Barrage"
+  ],
+  "mrt": {
+   "name": "Gardens by the Bay",
+   "code": "TE22",
+   "m": 340.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Gardens by the Bay Stn Exit 1",
+   "no": "03369",
+   "m": 150.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 2
+  }
+ },
+ "raff": {
+  "lat": 1.29489,
+  "lon": 103.85448,
+  "size": "115 suites, 3 floors",
+  "client": "Katara Hospitality (private, state-owned Qatari); operated by Accor",
+  "designers": "Regent Alfred John Bidwell (Swan and Maclaren); developers Sarkies Brothers",
+  "programme": "Luxury hotel, restaurants, ballroom, shopping arcade",
+  "access": null,
+  "completed": "1887",
+  "awards": [
+   "National Monument 1987 (designation)"
+  ],
+  "story": "The Sarkies Brothers leased a former beach house in 1887 to open a high-end hotel for wealthy travellers. A new main building followed in 1899.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Hotel"
+  ],
+  "mrt": {
+   "name": "Esplanade",
+   "code": "CC3",
+   "m": 250.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "Raffles Hotel",
+   "no": "02049",
+   "m": 60.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 18
+  }
+ },
+ "sunt": {
+  "lat": 1.29472,
+  "lon": 103.85889,
+  "size": "Offices ~210,000 m²; convention centre 100,000 m²; mall 82,500 m² at opening",
+  "client": "Suntec City Development (private); now Suntec REIT",
+  "designers": "Tsao & McKown (Tsao & McKuan Architects)",
+  "programme": "Offices, retail mall, convention centre",
+  "access": null,
+  "completed": "1997",
+  "awards": [
+   "FIABCI Prix d'Excellence 1999 (overall and commercial/retail)",
+   "Singapore Tourism Board Tourism Award 1998"
+  ],
+  "story": "Grew from the government's 1987 announcement of an exhibition and convention centre for Marina Centre, won by a developer in a 1988 tender. Layout was shaped by feng shui, resembling a left hand with the Fountain of Wealth as its palm.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suntec_City"
+  ],
+  "mrt": {
+   "name": "Promenade",
+   "code": "CC4-DT15",
+   "m": 170.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Suntec Twr Three",
+   "no": "02149",
+   "m": 130.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 11
+  }
+ },
+ "refl": {
+  "lat": 1.2666,
+  "lon": 103.8119,
+  "size": "41, 24 and 11 storeys; 1,129 units; ~84,000 m² floor area",
+  "client": "Keppel Land / Keppel Corp (private)",
+  "designers": "Daniel Libeskind; DCA Architects (local architect)",
+  "programme": "Residential, six curved towers",
+  "access": "Residents (private condominium)",
+  "completed": "2011",
+  "awards": [
+   "FIABCI Prix d'Excellence, Residential High-Rise 2013",
+   "Chicago Athenaeum International Architecture Award 2012",
+   "BCA Universal Design Mark Platinum 2013"
+  ],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reflections_at_Keppel_Bay"
+  ],
+  "mrt": {
+   "name": "Telok Blangah",
+   "code": "CC28",
+   "m": 500.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Opp Hotel Faber Pk",
+   "no": "14151",
+   "m": 360.0,
+   "min": 6
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 1
+  }
+ },
+ "thk": {
+  "lat": 1.281056,
+  "lon": 103.847528,
+  "size": null,
+  "client": "Hokkien community temple trust (private)",
+  "designers": null,
+  "programme": "Temple for Mazu worship, Guanyin shrine",
+  "access": null,
+  "completed": "1842",
+  "awards": [
+   "UNESCO Asia-Pacific Awards honourable mention 2001 (Cultural Heritage Conservation)"
+  ],
+  "story": "Seafarers and immigrants arriving in Singapore built it to give thanks to Mazu for a safe sea passage. Rebuilt in 1842 with community donations after an earlier joss house.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thian_Hock_Keng_Temple"
+  ],
+  "mrt": {
+   "name": "Telok Ayer",
+   "code": "DT18",
+   "m": 180.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Telok Ayer Stn Exit A",
+   "no": "03041",
+   "m": 180.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 7,
+   "bus": 9
+  }
+ },
+ "cath": {
+  "lat": 1.299306,
+  "lon": 103.847639,
+  "size": "17 floors; floor area 15,600 m²",
+  "client": "Cathay Organisation (private)",
+  "designers": "Paul Tange (Tange Associates) and RDC Architects",
+  "programme": "Retail podium and residential tower (76 units)",
+  "access": null,
+  "completed": "2006",
+  "awards": [],
+  "story": "The original 1939 Cathay Building closed in 2000 and was partly demolished for redevelopment. Its Art Deco cinema facade was conserved and built into the new mixed-use scheme.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Cathay"
+  ],
+  "mrt": {
+   "name": "Dhoby Ghaut",
+   "code": "NS24-NE6-CC1",
+   "m": 300.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "Aft Dhoby Ghaut Stn",
+   "no": "08058",
+   "m": 130.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 4,
+   "bus": 9
+  }
+ },
+ "scs": {
+  "lat": 1.333201,
+  "lon": 103.735601,
+  "size": "60,000 m² site; 8 galleries, 850+ exhibits",
+  "client": "Government of Singapore / Science Centre Board (public)",
+  "designers": "Raymond Woo Architects (original building)",
+  "programme": "Exhibition galleries, Omni-Theatre, Snow City, observatory",
+  "access": "Ticketed; observatory Fridays 7:50-10pm",
+  "completed": "1977",
+  "awards": [],
+  "story": "Split from the National Museum so the museum could concentrate on art and history collections. The Science Council proposed it in 1969 to promote science and technology education.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Science_Centre_Singapore"
+  ],
+  "mrt": {
+   "name": "Jurong East",
+   "code": "NS1-EW24",
+   "m": 750.0,
+   "min": 12
+  },
+  "bus": {
+   "name": "S'pore Science Ctr",
+   "no": "28251",
+   "m": 170.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 7
+  }
+ },
+ "demp": {
+  "lat": 1.305,
+  "lon": 103.81,
+  "size": null,
+  "client": "Land leased via Singapore Land Authority (public land, private tenants)",
+  "designers": null,
+  "programme": "Restaurants, cafes, galleries, antique shops, grocers",
+  "access": null,
+  "completed": "2007",
+  "awards": [],
+  "story": "Former Tanglin Barracks, later Ministry of Defence offices, vacated in 1989. It was redeveloped into a retail and lifestyle enclave, launched July 2007.",
+  "sources": [
+   "https://dempseyhill.com/history.html"
+  ],
+  "mrt": {
+   "name": "Napier",
+   "code": "TE12",
+   "m": 1030.0,
+   "min": 17
+  },
+  "bus": {
+   "name": "CSC Dempsey Clubhse",
+   "no": "11201",
+   "m": 300.0,
+   "min": 5
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 3
+  },
+  "approx": 1
+ },
+ "amkh": {
+  "lat": 1.369639,
+  "lon": 103.8485,
+  "size": "GFA 48,250 m²; 7 storeys; 201 stores",
+  "client": "Mercatus Co-operative (private/co-operative); managed by Link REIT",
+  "designers": null,
+  "programme": "Shopping mall, bus interchange, community services",
+  "access": null,
+  "completed": "2007",
+  "awards": [],
+  "story": "Replaced the old bus interchange and Oriental Emporium site. The original mixed-use plan stalled when the contractor went bankrupt, so the Singapore Labour Foundation changed it to a retail mall with the interchange.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AMK_Hub"
+  ],
+  "mrt": {
+   "name": "Ang Mo Kio",
+   "code": "NS16",
+   "m": 120.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Ang Mo Kio Int",
+   "no": "54009",
+   "m": 10.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 12
+  }
+ },
+ "pwp": {
+  "lat": 1.41444,
+  "lon": 103.90306,
+  "size": "12.25 ha",
+  "client": "HDB and National Parks Board (public)",
+  "designers": null,
+  "programme": "Themed play areas, fitness corners, promenades, event lawns",
+  "access": null,
+  "completed": "2011",
+  "awards": [],
+  "story": "Part of HDB's Remaking Our Heartland plans to turn Punggol into a waterfront town. It gives residents park space and water frontage.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_Waterway_Park"
+  ],
+  "mrt": {
+   "name": "Samudera",
+   "code": "PW4",
+   "m": 200.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Samudera Stn Exit B",
+   "no": "65621",
+   "m": 210.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 4
+  }
+ },
+ "lia": {
+  "lat": 1.305694,
+  "lon": 103.851756,
+  "size": null,
+  "client": "Hindu Endowments Board (public)",
+  "designers": null,
+  "programme": "Eateries and boutique shops in conserved shophouses",
+  "access": null,
+  "completed": "1995",
+  "awards": [],
+  "story": "A cluster of conserved neoclassical shophouses built in 1913, opened as an arcade in 1995 after conservation. It marks the commercial spirit of early Indian settlers.",
+  "sources": [
+   "https://www.roots.gov.sg/places/places-landing/Places/landmarks/little-india-heritage-trail-shop-till-you-drop/little-india-arcade"
+  ],
+  "mrt": {
+   "name": "Rochor",
+   "code": "DT13",
+   "m": 220.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "Tekka Ctr",
+   "no": "07031",
+   "m": 60.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 8
+  }
+ },
+ "tmal": {
+  "lat": 1.3525,
+  "lon": 103.94472,
+  "size": "Floor area 29,234 m²; 6 floors",
+  "client": "CapitaMall Trust (private); developed by Tampines Mall Pte Ltd JV",
+  "designers": null,
+  "programme": "Retail, cinema, supermarket, food court, education hub",
+  "access": null,
+  "completed": "1995",
+  "awards": [],
+  "story": "A joint venture of DBS Land, PERNAS and NTUC FairPrice formed to build a shopping mall beside Tampines MRT station. Officially opened February 1996.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tampines_Mall"
+  ],
+  "mrt": {
+   "name": "Tampines",
+   "code": "EW2-DT32",
+   "m": 110.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Opp Century Sq",
+   "no": "76139",
+   "m": 130.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 11
+  }
+ },
+ "pinn": {
+  "lat": 1.27667,
+  "lon": 103.84139,
+  "size": "50 storeys, 156 m roof height; seven towers",
+  "client": "Housing and Development Board (public)",
+  "designers": "ARC Studio Architecture + Urbanism with RSP Architects Planners & Engineers",
+  "programme": "Public housing, community club, sky gardens, food centre, childcare",
+  "access": "50th-floor sky garden public 9am-9pm, S$6, 150 visitors/day quota; 26th floor residents only",
+  "completed": "2009",
+  "awards": [
+   "CTBUH Best Tall Building Asia & Australasia 2010",
+   "Urban Land Institute Global Award for Excellence 2011"
+  ],
+  "story": "The Duxton Plain site was redeveloped to mark the first ten-storey HDB blocks in Tanjong Pagar. The design had to fit in the adjacent community club, extend the park and stay affordable as subsidised housing. The answer was seven linked towers with sky gardens.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Pinnacle@Duxton"
+  ],
+  "mrt": {
+   "name": "Outram Park",
+   "code": "EW16-NE3-TE17",
+   "m": 460.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Maritime Hse",
+   "no": "05521",
+   "m": 90.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 3,
+   "bus": 13
+  }
+ },
+ "pwt": {
+  "lat": null,
+  "lon": null,
+  "size": "Site 80,000 m²; 258,000 m² area",
+  "client": "Housing and Development Board (public; ran the design competition)",
+  "designers": "G8A Architecture & Urban Planning (group8asia) with Aedas",
+  "programme": "Public housing",
+  "access": null,
+  "completed": "2015",
+  "awards": [
+   "Won HDB's second international public housing design competition (50th anniversary)"
+  ],
+  "story": "HDB held a competition for waterfront housing in Punggol meant to model sustainable mass housing. The winning scheme stacks terraces recalling rice terraces and early public housing. It aims for shade, ventilation and community contact with the waterway.",
+  "sources": [
+   "https://www.archdaily.com/787479",
+   "https://www.designboom.com/architecture/group8asia-punggol-waterway-terraces-singapore-01-18-2015/"
+  ],
+  "mrt": null,
+  "bus": null,
+  "near": null
+ },
+ "nlib": {
+  "lat": 1.29778,
+  "lon": 103.85422,
+  "size": "16 storeys, ~103 m; GFA ~58,800 m²; 3 basements",
+  "client": "National Library Board (public)",
+  "designers": "T. R. Hamzah & Yeang (Ken Yeang)",
+  "programme": "Reference and public library, NLB offices, Drama Centre theatre, gardens",
+  "access": "Only Courtyard (L5) and Retreat (L10) gardens open to public daily; hours not stated",
+  "completed": "2005",
+  "awards": [
+   "Green Mark Platinum (BCA) 2005",
+   "ASEAN Energy Efficiency Award top prize 2007"
+  ],
+  "story": "The old Stamford Road library was demolished for a road tunnel and a university campus, so Singapore needed a new national library. The new building was commissioned on Victoria Street with a bioclimatic, garden-filled design. A large donation from the Lee Foundation helped fund it.",
+  "sources": [
+   "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1834_2011-08-31.html",
+   "https://en.wikipedia.org/wiki/National_Library,_Singapore"
+  ],
+  "mrt": {
+   "name": "Bugis",
+   "code": "EW12-DT14",
+   "m": 370.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "St. Joseph's Ch",
+   "no": "01013",
+   "m": 110.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 7,
+   "bus": 19
+  }
+ },
+ "jlg": {
+  "lat": 1.33806,
+  "lon": 103.72833,
+  "size": "~90 ha total; Lakeside Garden 60 ha",
+  "client": "NParks / National Parks Board (public)",
+  "designers": null,
+  "programme": "Nature, play and community spaces; Chinese and Japanese gardens",
+  "access": "Lakeside Garden open 24 hours; Chinese Garden 5:30am-12am; Japanese Garden 5:30am-7pm",
+  "completed": "2019 (Lakeside Garden; Chinese and Japanese gardens reopened 2024)",
+  "awards": [],
+  "story": "Singapore's first national gardens in a residential neighbourhood, meant as a people's garden for families. It joins the lakeside, Chinese and Japanese gardens into one park. It also serves as a testbed for sustainable and green-tech design in the Jurong Lake District.",
+  "sources": [
+   "https://nparks.gov.sg/juronglakegardens/who-we-are/jurong-lake-gardens",
+   "https://en.wikipedia.org/wiki/Jurong_Lake_Gardens",
+   "https://en.wikipedia.org/wiki/Jurong_Lake_Gardens (Chinese Garden coords stated on page)"
+  ],
+  "mrt": {
+   "name": "Chinese Garden",
+   "code": "EW25",
+   "m": 680.0,
+   "min": 11
+  },
+  "bus": {
+   "name": "Opp Blk 322",
+   "no": "21649",
+   "m": 380.0,
+   "min": 6
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 1
+  }
+ },
+ "srp": {
+  "lat": 1.398194,
+  "lon": 103.883889,
+  "size": "21 ha",
+  "client": "National Parks Board (manager/operator, public)",
+  "designers": null,
+  "programme": "Cycling, exercise, event lawn, fruit tree trail, constructed wetland",
+  "access": null,
+  "completed": "2008",
+  "awards": [
+   "ABC Waters Certification"
+  ],
+  "story": "A riverside park along the Sungei Punggol that links urban planning with protection of water resources. Its constructed wetlands filter rainwater and provide wildlife habitat while giving residents a place to exercise.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_Riverside_Park"
+  ],
+  "mrt": {
+   "name": "Kupang",
+   "code": "SW3",
+   "m": 290.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "Opp Blk 471A",
+   "no": "67559",
+   "m": 440.0,
+   "min": 7
+  },
+  "near": {
+   "mrt": 3,
+   "bus": 0
+  }
+ },
+ "nmus": {
+  "lat": 1.296722,
+  "lon": 103.848639,
+  "size": "Singapore History Gallery 2,800 m²",
+  "client": "National Heritage Board (public)",
+  "designers": null,
+  "programme": "Singapore history, art and culture exhibitions and programmes",
+  "access": "Free for citizens and PRs; other fees and hours not stated",
+  "completed": "1887 (moved to Stamford Road; restoration reopened 2006)",
+  "awards": [],
+  "story": "Singapore's oldest museum, begun as the Raffles Library and Museum in 1849 and moved to Stamford Road in 1887. It keeps and interprets the nation's social history. It was gazetted a National Monument in 1992 and restored in 2006.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Museum",
+   "https://en.wikipedia.org/wiki/National_Museum_of_Singapore"
+  ],
+  "mrt": {
+   "name": "Bras Basah",
+   "code": "CC2",
+   "m": 210.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "SMU",
+   "no": "04121",
+   "m": 120.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 5,
+   "bus": 10
+  }
+ },
+ "flyr": {
+  "lat": 1.2894,
+  "lon": 103.86323,
+  "size": "165 m tall, 150 m wheel diameter; 28 capsules, 784 capacity",
+  "client": "Straco Corporation (90%), WTS Leisure (10%) (private)",
+  "designers": "Kisho Kurokawa Architects & Associates with DP Architects; engineer Arup",
+  "programme": "Observation wheel, terminal, rainforest garden",
+  "access": "Not stated",
+  "completed": "2008",
+  "awards": [],
+  "story": "Conceived in the early 2000s by a project manager at Melchers and endorsed by the Singapore Tourism Board in 2003 as a major attraction. It was the world's tallest Ferris wheel from 2008 until 2014.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Flyer"
+  ],
+  "mrt": {
+   "name": "Promenade",
+   "code": "CC4-DT15",
+   "m": 600.0,
+   "min": 10
+  },
+  "bus": {
+   "name": "Aft S'pore Flyer",
+   "no": "02101",
+   "m": 160.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 2
+  }
+ },
+ "ion": {
+  "lat": 1.30444,
+  "lon": 103.83167,
+  "size": "12 floors; GFA 87,490 m²; retail 61,600 m²",
+  "client": "Orchard Turn Developments (CapitaLand and Sun Hung Kai JV) (private)",
+  "designers": "RSP Architects Planners & Engineers with Benoy",
+  "programme": "Retail mall, dining, art gallery, observation deck, residences above",
+  "access": "Not stated; linked to Orchard MRT",
+  "completed": "2009",
+  "awards": [
+   "MAPIC 2006 EG Retail Award, Best Architectural Entry",
+   "MAPIC 2006 EG Retail Award, Best Retail Development over 20,000 m²"
+  ],
+  "story": "A mixed retail and residential development on a former park site above Orchard MRT station. The page gives no stated rationale.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ION_Orchard"
+  ],
+  "mrt": {
+   "name": "Orchard",
+   "code": "NS22-TE14",
+   "m": 140.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Orchard Stn/Tang Plaza",
+   "no": "09047",
+   "m": 140.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 11
+  }
+ },
+ "t3": {
+  "lat": 1.3568,
+  "lon": 103.988,
+  "size": null,
+  "client": "Changi Airport Group (public)",
+  "designers": null,
+  "programme": "Passenger terminal",
+  "access": null,
+  "completed": "2008",
+  "awards": [
+   "ASLA Honour Award 2009 (Terminal 3 interior)"
+  ],
+  "story": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Changi_Airport_T3"
+  ],
+  "mrt": {
+   "name": "Changi Airport",
+   "code": "CG2",
+   "m": 90.0,
+   "min": 1
+  },
+  "bus": {
+   "name": "Changi Airport Ter 3",
+   "no": "95109",
+   "m": 190.0,
+   "min": 3
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 2
+  },
+  "approx": 1
+ },
+ "lps": {
+  "lat": 1.28056,
+  "lon": 103.85028,
+  "size": null,
+  "client": "National Heritage Board (governing body, public)",
+  "designers": null,
+  "programme": "Food court with local cuisine stalls",
+  "access": null,
+  "completed": "1894",
+  "awards": [],
+  "story": "Began in 1824 as a waterfront fish market and was rebuilt in 1838, then moved and rebuilt on its present site in 1894. Its prefabricated cast-iron structure is among the oldest Victorian structures in Southeast Asia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lau_Pa_Sat"
+  ],
+  "mrt": {
+   "name": "Telok Ayer",
+   "code": "DT18",
+   "m": 240.0,
+   "min": 4
+  },
+  "bus": {
+   "name": "80 Robinson Rd",
+   "no": "03071",
+   "m": 120.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 7,
+   "bus": 12
+  }
+ },
+ "pmus": {
+  "lat": 1.29422,
+  "lon": 103.84914,
+  "size": null,
+  "client": "National Heritage Board (curator, public)",
+  "designers": null,
+  "programme": "Peranakan heritage museum, 10 permanent galleries, exhibitions",
+  "access": null,
+  "completed": "2008 (reopened 2023)",
+  "awards": [],
+  "story": "Planned in 2006 to showcase Peranakan culture in Singapore and Southeast Asia. It occupies the old Tao Nan School building on Armenian Street, where the Asian Civilisations Museum wing was revamped.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peranakan_Museum"
+  ],
+  "mrt": {
+   "name": "City Hall",
+   "code": "NS25-EW13",
+   "m": 320.0,
+   "min": 5
+  },
+  "bus": {
+   "name": "Stamford Ct",
+   "no": "04143",
+   "m": 120.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 7,
+   "bus": 11
+  }
+ },
+ "cgdn": {
+  "lat": 1.33861,
+  "lon": 103.73,
+  "size": "13.5 ha",
+  "client": "JTC Corporation (public)",
+  "designers": null,
+  "programme": "Pagodas, bonsai garden, stone boat, tea pavilion, bridges",
+  "access": "Open daily 5:30am-12am; admission not stated",
+  "completed": "1975 (reopened 2024)",
+  "awards": [],
+  "story": "Based on Chinese garden art blending architecture with nature. Plans were first raised in 1968 by the then JTC chairman.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinese_Garden,_Singapore"
+  ],
+  "mrt": {
+   "name": "Chinese Garden",
+   "code": "EW25",
+   "m": 520.0,
+   "min": 8
+  },
+  "bus": {
+   "name": "Opp Blk 114",
+   "no": "28271",
+   "m": 440.0,
+   "min": 7
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 0
+  }
+ },
+ "tek": {
+  "lat": 1.3062,
+  "lon": 103.8508,
+  "size": "2 floors",
+  "client": null,
+  "designers": null,
+  "programme": "Wet market, hawker centre, shops",
+  "access": "Not stated",
+  "completed": "1982 (renovated 2009)",
+  "awards": [],
+  "story": "The original 1915 market across the street was replaced by this complex in 1982, named Zhujiao Centre then Tekka Centre in 2000. It keeps the area's market and food role in Little India.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tekka_Centre"
+  ],
+  "mrt": {
+   "name": "Little India",
+   "code": "NE7-DT12",
+   "m": 170.0,
+   "min": 3
+  },
+  "bus": {
+   "name": "Tekka Ctr",
+   "no": "07031",
+   "m": 70.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 3,
+   "bus": 7
+  }
+ },
+ "bedr": {
+  "lat": 1.34222,
+  "lon": 103.925,
+  "size": "88 ha reservoir",
+  "client": null,
+  "designers": null,
+  "programme": "Water sports, jogging track, playground, treetop adventure park",
+  "access": "Not stated",
+  "completed": "1985",
+  "awards": [],
+  "story": "Built under a 1980 water supply scheme on a former sand quarry. Today it also serves as a park for sport and recreation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bedok_Reservoir"
+  ],
+  "mrt": {
+   "name": "Bedok Reservoir",
+   "code": "DT30",
+   "m": 1010.0,
+   "min": 16
+  },
+  "bus": {
+   "name": "Opp Blk 716",
+   "no": "84621",
+   "m": 430.0,
+   "min": 7
+  },
+  "near": {
+   "mrt": 0,
+   "bus": 0
+  }
+ },
+ "newt": {
+  "lat": 1.31192,
+  "lon": 103.83957,
+  "size": "83 stalls; floor area 3,130.53 m²",
+  "client": "National Environment Agency (landlord, public)",
+  "designers": "CPG Consultants (2006 renovation)",
+  "programme": "Hawker centre",
+  "access": "Not stated",
+  "completed": "1971 (renovated 2006)",
+  "awards": [],
+  "story": "Built to give street hawkers from Bukit Timah Road a place with proper hygiene facilities. It opened with 56 hawkers, was extended in 1976 and renovated in 2006.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newton_Food_Centre"
+  ],
+  "mrt": {
+   "name": "Newton",
+   "code": "NS21-DT11",
+   "m": 140.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Opp Newton FC",
+   "no": "40039",
+   "m": 140.0,
+   "min": 2
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 11
+  }
+ },
+ "bbc": {
+  "lat": 1.29671,
+  "lon": 103.85373,
+  "size": "Planned 4-storey podium under two 21-storey blocks; 132 units (1980)",
+  "client": "Housing and Development Board (public)",
+  "designers": null,
+  "programme": "Residential and commercial: bookshops, art galleries, music schools, printing",
+  "access": "Not stated",
+  "completed": "1980",
+  "awards": [],
+  "story": "Part of a 1977 plan to revitalise the central area, billed as Singapore's first book complex. Business later faded and it is now pitched as a centre for books and arts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bras_Basah_Complex"
+  ],
+  "mrt": {
+   "name": "Bras Basah",
+   "code": "CC2",
+   "m": 350.0,
+   "min": 6
+  },
+  "bus": {
+   "name": "Opp Natl Lib",
+   "no": "01029",
+   "m": 80.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 6,
+   "bus": 19
+  }
+ },
+ "clem": {
+  "lat": 1.31468,
+  "lon": 103.7643,
+  "size": "6 storeys; ~17,700 m² retail space",
+  "client": "Elegant Group (agreed 2025 purchase; ownership unclear on page) (private)",
+  "designers": null,
+  "programme": "135 stores, library, town council office, bus interchange",
+  "access": "Not stated; linked to Clementi MRT",
+  "completed": "2011",
+  "awards": [],
+  "story": "Built on the old Clementi bus interchange site as an integrated hub combining transport, retail and community facilities.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clementi_Mall"
+  ],
+  "mrt": {
+   "name": "Clementi",
+   "code": "EW23",
+   "m": 110.0,
+   "min": 2
+  },
+  "bus": {
+   "name": "Clementi Int",
+   "no": "17009",
+   "m": 40.0,
+   "min": 1
+  },
+  "near": {
+   "mrt": 1,
+   "bus": 13
+  }
+ }
+}
