@@ -558,7 +558,7 @@ export function initArtifact() {
   }
   
   // ---- Award trends ----
-  const YEARS = Array.from({length:16},(_,i)=>2010+i);
+  const YEARS = Array.from({length:21},(_,i)=>2006+i);
   const ACATS = ['Innovation','Sustainability','Community','Heritage','Liveability','Design excellence'];
   const ACOL = ['#3D6FD9','#2E9E5B','#F08A24','#D93A2F','#18A8A0','#D6457A'];
   // theme of a winner = the theme its jury citation leans on most (from its top expert dimension)
@@ -744,7 +744,7 @@ export function initArtifact() {
     const recs = REAL.filter(o=>o.y===y && (AW.src==='all' || o.src===AW.src));
     $('wf').innerHTML = '';
     $('wH').textContent = `${y} winners${AW.src==='all' ? '' : ' \u00b7 '+AW.src.toUpperCase()}`;
-    const none = `<li class="none">No winners loaded for ${y}${AW.src==='all' ? '' : ' in this award'}. SIA project pages are scraped from 2021. PDA is not held every year.</li>`;
+    const none = `<li class="none">No winners loaded for ${y}${AW.src==='all' ? '' : ' in this award'}. SIA project pages start in 2021. PDA is not held every year.</li>`;
     $('wl').innerHTML = recs.length ? recs.map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
       return `<li><div><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span>${esc([o.level, o.firm].filter(Boolean).join(' \u00b7 '))}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">\u201c${esc(o.cite)}\u201d</div>` : ''}</div>
         ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis \u2192</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a>`}</li>`; }).join('') : none;
@@ -903,7 +903,7 @@ export function initArtifact() {
   const awardsHTML = b => {
     const rows = (b.real||[]).map(o=>`<li><b>${o.y} \u00b7 ${esc(o.level)}</b> ${esc(o.name)}${o.firm ? ' \u2014 '+esc(o.firm) : ''}${o.cite ? `<q>\u201c${esc(o.cite)}\u201d</q>` : ''} <a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a></li>`).join('');
     const waf = b.award ? `<li><b>${esc(b.award)}</b> (international)</li>` : '';
-    return `<div class="awrec"><div class="mono">Award record \u00b7 from the SIA and PDA sites</div>${rows || waf ? `<ul>${rows}${waf}</ul>` : '<p>No SIA (2021\u20132025) or PDA (2010\u20132025) award found in the pages scraped so far.</p>'}</div>`;
+    return `<div class="awrec"><div class="mono">Award record \u00b7 from the SIA and PDA sites</div>${rows || waf ? `<ul>${rows}${waf}</ul>` : '<p>No SIA (2021\u20132026) or PDA (2006\u20132025) award found in the pages scraped so far.</p>'}</div>`;
   };
   const photoHTML = b => { const p = PHOTOS[b.id]; return p && p.src
     ? `<div class="ph-img"><img src="${esc(p.src)}" alt="${esc(b.name)}" loading="lazy"><span class="cr">${esc(p.credit||'')}</span></div>`
