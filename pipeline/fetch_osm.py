@@ -106,9 +106,10 @@ SITES = {
         "name": "Fortune Centre",
         "lat": 1.3003, "lon": 103.8522, "radius_m": 120,
         "view_from_deg": 200,
-        # OSM maps Fortune Centre as one outline with building:levels only (checked by
-        # dry run), so it is a single part. To split it later, add building:part rules
-        # here (or map the parts in OSM first) and list the extra parts below.
+        # OSM only has the podium outline and one tower building:part, so this fetch gives
+        # a single box. It is used for the neighbours only: run
+        # pipeline/model_fortune_centre.py afterwards to replace the box with the
+        # hand-made, multi-part model.
         "parts": [
             {"key": "block", "label": "Fortune Centre",
              "description": "The whole block: vegetarian eateries, Buddhist supply shops and small traders on the lower floors, offices above."},

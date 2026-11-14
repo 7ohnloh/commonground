@@ -6393,6 +6393,102 @@
    "lat": 1.2807,
    "lon": 103.8467,
    "real": []
+  },
+  {
+   "id": "fortune-centre",
+   "name": "Fortune Centre",
+   "x": 514.6,
+   "y": 352.1,
+   "area": "ROCHOR",
+   "type": "Mixed-use",
+   "year": "",
+   "arch": "",
+   "award": "",
+   "aw": 0,
+   "P": 58,
+   "E": 0,
+   "pub": [
+    6,
+    12,
+    19,
+    24,
+    14,
+    1,
+    21,
+    2,
+    9,
+    3
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 0,
+   "lat": 1.3003,
+   "lon": 103.8522,
+   "real": [],
+   "placeholder": true
+  },
+  {
+   "id": "touching-eden-house",
+   "name": "Touching Eden House",
+   "x": 454.5,
+   "y": 339.0,
+   "area": "TANGLIN",
+   "type": "Private house",
+   "year": "",
+   "arch": "Wallflower Architecture + Design",
+   "award": "",
+   "aw": 1,
+   "P": 3,
+   "E": 9,
+   "pub": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "exp": [
+    7,
+    3,
+    1,
+    0,
+    2,
+    6,
+    0,
+    5,
+    4,
+    6
+   ],
+   "tier": "everyday",
+   "ext": 0,
+   "real": [
+    {
+     "y": 2024,
+     "name": "Touching Eden House",
+     "firm": "",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/touching-eden-house",
+     "cite": ""
+    }
+   ],
+   "placeholder": true,
+   "private": true
   }
  ]
 }

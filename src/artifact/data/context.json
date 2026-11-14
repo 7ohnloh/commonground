@@ -3221,5 +3221,31 @@
    "mrt": 1,
    "bus": 13
   }
+ },
+ "fortune-centre": {
+  "lat": 1.3003,
+  "lon": 103.8522,
+  "size": "—",
+  "client": "—",
+  "designers": "—",
+  "programme": "Vegetarian eateries, Buddhist supply shops and small traders on the lower floors; offices above",
+  "access": "Public: shops and eateries open to all",
+  "completed": "—",
+  "awards": [],
+  "story": "An everyday mixed-use block on Middle Road, known locally for its vegetarian food and Buddhist supply shops.",
+  "sources": []
+ },
+ "touching-eden-house": {
+  "size": "—",
+  "client": "Private owner",
+  "designers": "Wallflower Architecture + Design",
+  "programme": "Private residence",
+  "access": "Private: not open to the public",
+  "completed": "—",
+  "awards": [],
+  "story": "A timber-latticed pavilion raised on stilts at the edge of the Botanic Gardens, designed around borrowed scenery: the Gardens' landscape becomes part of the house's own garden. Shown at planning-area level only, as it is a private home.",
+  "sources": [
+   "https://singaporearchitect.sg/awards/projects/touching-eden-house"
+  ]
  }
 }

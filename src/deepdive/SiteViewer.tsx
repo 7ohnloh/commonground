@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useRef, useState, type RefObject } from 'react'
-import { Canvas, type ThreeEvent } from '@react-three/fiber'
+import { Canvas, useFrame, type ThreeEvent } from '@react-three/fiber'
 import { Edges, Html, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
-import type { SiteData, SitePart, SiteShape } from './types'
+import type { SiteData, SitePart, SiteShape, SiteTone } from './types'
 
 // Neutral, paper-toned materials so the model sits inside the page's palette.
 const C = {
   ground: '#EFECE6',
-  context: '#E9E6DF',
-  contextEdge: '#D8D3CA',
+  context: '#ECE9E3',
+  contextEdge: '#DAD6CD',
   part: '#CFCAC0',
   partEdge: '#55524C',
   hover: '#A19B8F',
@@ -16,10 +16,31 @@ const C = {
   selectedEdge: '#F4F2EE',
 }
 
+// Muted tones a hand-made model can ask for per shape (SiteShape.tone).
+const TONES: Record<SiteTone, string> = {
+  light: '#E6E2D9',
+  dark: '#8F8A80',
+  glass: '#A9B0B1',
+  timber: '#BFA588',
+  'timber-dark': '#7A6553',
+  green: '#B1BAA4',
+  'green-dark': '#99A48E',
+  lawn: '#D5D8C6',
+  blue: '#5F79A8',
+  red: '#B96F60',
+}
+
+const FOV = 32
+const ELEVATION = 24 // default degrees above the horizon the camera starts at
+
 interface Solid {
   part: string
   geometry: THREE.ExtrudeGeometry
   base: number
+  top: number
+  tone?: SiteTone
+  at: [number, number] // footprint centre on the ground plane (x, z)
+  reach: number // footprint radius
 }
 
 interface Model {
@@ -27,6 +48,8 @@ interface Model {
   anchors: Record<string, [number, number, number]> // label position per part
   centre: [number, number, number]
   radius: number
+  distance: number // starting camera distance
+  top: number // height of the site's tallest own part
 }
 
 function ringArea(r: number[][]) {
@@ -54,7 +77,11 @@ function extrude(s: SiteShape) {
 }
 
 function buildModel(site: SiteData): Model {
-  const solids = site.shapes.map((s) => ({ part: s.part, geometry: extrude(s), base: s.min_height_m }))
+  const solids = site.shapes.map((s): Solid => {
+    const [cx, cy] = ringCentre(s.ring)
+    const reach = Math.max(...s.ring.map(([x, y]) => Math.hypot(x - cx, y - cy)))
+    return { part: s.part, geometry: extrude(s), base: s.min_height_m, top: s.height_m, tone: s.tone, at: [cx, -cy], reach }
+  })
 
   // Frame the camera on the site's own parts, not the neighbours.
   const own = site.shapes.filter((s) => s.part !== 'context')
@@ -74,6 +101,10 @@ function buildModel(site: SiteData): Model {
   for (const p of site.parts) {
     const shapes = site.shapes.filter((s) => s.part === p.key)
     if (!shapes.length) continue
+    if (p.label_at) {
+      anchors[p.key] = [p.label_at[0], p.label_at[2], -p.label_at[1]]
+      continue
+    }
     const best = shapes.reduce((a, b) => (b.height_m > a.height_m || (b.height_m === a.height_m && ringArea(b.ring) > ringArea(a.ring)) ? b : a))
     const [cx, cy] = ringCentre(best.ring)
     // Tower-like parts carry their label on the shaft, so it does not collide with
@@ -83,7 +114,55 @@ function buildModel(site: SiteData): Model {
     anchors[p.key] = [cx, slender ? best.min_height_m + rise * 0.6 : best.height_m + radius * 0.035, -cy]
   }
 
-  return { solids, anchors, centre: [(minX + maxX) / 2, top * 0.4, -(minY + maxY) / 2], radius }
+  // Far enough back that a tall, narrow site still fits the stage's height.
+  const el = THREE.MathUtils.degToRad(site.view_elev_deg ?? ELEVATION)
+  const seen = top * Math.cos(el) + Math.hypot(maxX - minX, maxY - minY) * Math.sin(el)
+  const fit = (seen / 2 / Math.tan(THREE.MathUtils.degToRad(FOV / 2))) * 1.03
+  const distance = Math.max(radius * 2.3, fit)
+
+  return { solids, anchors, centre: [(minX + maxX) / 2, top * 0.4, -(minY + maxY) / 2], radius, distance, top }
+}
+
+// A neighbouring building. It is kept pale, and ghosts out while it stands between
+// the camera and the site so the subject is never hidden behind a taller neighbour.
+function ContextSolid({ solid, centre, radius, top }: { solid: Solid; centre: [number, number, number]; radius: number; top: number }) {
+  const mesh = useRef<THREE.Mesh>(null)
+  const opacity = useRef(1)
+  useFrame(({ camera }, dt) => {
+    const m = mesh.current
+    if (!m) return
+    const vx = camera.position.x - centre[0]
+    const vz = camera.position.z - centre[2]
+    const dist = Math.hypot(vx, vz) || 1
+    const ux = vx / dist, uz = vz / dist
+    const rx = solid.at[0] - centre[0], rz = solid.at[1] - centre[2]
+    const along = rx * ux + rz * uz // how far towards the camera the neighbour stands
+    const aside = Math.abs(rx * uz - rz * ux)
+    const sightline = (camera.position.y * Math.max(along - solid.reach, 0)) / dist
+    // low neighbours never hide much, so only ones of some height relative to the site ghost out
+    const blocks = along > 0 && aside < radius * 2.5 + solid.reach && solid.top > sightline * 0.85 && solid.top > top * 0.25
+    const goal = blocks ? 0.07 : 1
+    if (Math.abs(goal - opacity.current) < 0.002 && opacity.current === goal) return
+    const next = THREE.MathUtils.damp(opacity.current, goal, 10, dt)
+    opacity.current = Math.abs(goal - next) < 0.005 ? goal : next
+    m.traverse((o) => {
+      const mat = (o as THREE.Mesh).material as THREE.Material | undefined
+      if (!mat) return
+      mat.transparent = opacity.current < 1
+      mat.opacity = opacity.current
+      mat.depthWrite = opacity.current > 0.5
+    })
+  })
+  return (
+    <mesh ref={mesh} geometry={solid.geometry} position-y={solid.base}>
+      <meshStandardMaterial color={C.context} roughness={1} />
+      <Edges threshold={20} color={C.contextEdge} />
+    </mesh>
+  )
+}
+
+function hoverTone(tone?: SiteTone) {
+  return tone ? '#' + new THREE.Color(TONES[tone]).multiplyScalar(0.78).getHexString() : C.hover
 }
 
 function Scene({ site, model, labelLayer, hovered, selected, onHover, onSelect }: {
@@ -95,17 +174,17 @@ function Scene({ site, model, labelLayer, hovered, selected, onHover, onSelect }
   onHover: (k: string | null) => void
   onSelect: (k: string | null) => void
 }) {
-  const { centre, radius } = model
+  const { centre, radius, distance } = model
   const camera = useMemo(() => {
     const az = THREE.MathUtils.degToRad(site.view_from_deg ?? 200) // compass bearing the viewer stands at
-    const el = THREE.MathUtils.degToRad(24)
-    const d = radius * 2.3
+    const el = THREE.MathUtils.degToRad(site.view_elev_deg ?? ELEVATION)
+    const d = distance
     return [
       centre[0] + d * Math.cos(el) * Math.sin(az),
       centre[1] + d * Math.sin(el),
       centre[2] - d * Math.cos(el) * Math.cos(az),
     ] as [number, number, number]
-  }, [site, centre, radius])
+  }, [site, centre, distance])
 
   const over = (k: string) => (e: ThreeEvent<PointerEvent>) => {
     e.stopPropagation()
@@ -120,7 +199,7 @@ function Scene({ site, model, labelLayer, hovered, selected, onHover, onSelect }
     <Canvas
       flat
       dpr={[1, 2]}
-      camera={{ position: camera, fov: 32, near: 1, far: radius * 40 }}
+      camera={{ position: camera, fov: FOV, near: 1, far: radius * 40 }}
       onPointerMissed={() => onSelect(null)}
     >
       <ambientLight intensity={1.5} />
@@ -133,19 +212,13 @@ function Scene({ site, model, labelLayer, hovered, selected, onHover, onSelect }
       </mesh>
 
       {model.solids.map((s, i) => {
-        if (s.part === 'context')
-          return (
-            <mesh key={i} geometry={s.geometry} position-y={s.base}>
-              <meshStandardMaterial color={C.context} roughness={1} />
-              <Edges threshold={20} color={C.contextEdge} />
-            </mesh>
-          )
+        if (s.part === 'context') return <ContextSolid key={i} solid={s} centre={centre} radius={radius} top={model.top} />
         const sel = selected === s.part
         const hov = hovered === s.part
         return (
           <mesh key={i} geometry={s.geometry} position-y={s.base}
             onPointerOver={over(s.part)} onPointerOut={() => onHover(null)} onClick={click(s.part)}>
-            <meshStandardMaterial color={sel ? C.selected : hov ? C.hover : C.part} roughness={0.9} />
+            <meshStandardMaterial color={sel ? C.selected : hov ? hoverTone(s.tone) : s.tone ? TONES[s.tone] : C.part} roughness={0.9} />
             <Edges threshold={20} color={sel ? C.selectedEdge : C.partEdge} />
           </mesh>
         )
@@ -163,7 +236,7 @@ function Scene({ site, model, labelLayer, hovered, selected, onHover, onSelect }
       ))}
 
       <OrbitControls makeDefault target={centre} enablePan={false}
-        minDistance={radius * 0.8} maxDistance={radius * 6} maxPolarAngle={Math.PI / 2 - 0.04} />
+        minDistance={radius * 0.8} maxDistance={Math.max(radius * 6, distance * 2)} maxPolarAngle={Math.PI / 2 - 0.04} />
     </Canvas>
   )
 }
@@ -219,8 +292,15 @@ export default function SiteViewer({ site }: { site: SiteData }) {
         <Scene site={site} model={model} labelLayer={labelLayer} hovered={hovered} selected={selected} onHover={setHovered} onSelect={setSelected} />
         <div className="dd-labels" ref={labelLayer} />
         <div className="dd-credit">
-          {site.private && <span>Location approximate · </span>}
-          Building shapes <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+          {site.illustrative ? (
+            <span>{site.attribution}</span>
+          ) : (
+            <>
+              {site.private && <span>Location approximate · </span>}
+              Building shapes <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+              {/hand/i.test(site.attribution) && <span> · massing detail modelled by hand from photos</span>}
+            </>
+          )}
         </div>
       </div>
       <Panel site={site} part={part} onSelect={setSelected} />

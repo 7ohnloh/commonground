@@ -36,7 +36,7 @@ export function initArtifact() {
   const maxPop = Math.max(...CG.areas.map(a => a.pop));
   const dimMax = DIMS.map((d,i) => Math.max(...CG.areas.map(a => a.pub[i]+a.exp[i])));
   const dimMean = DIMS.map((d,i) => { const r = CG.areas.filter(a=>a.P>=THIN); return r.reduce((s,a)=>s+(a.pub[i]+a.exp[i])/(a.P+a.E),0)/r.length; });
-  const pct = (b,i) => ({ p: Math.round(b.pub[i]/b.P*100), e: Math.round(b.exp[i]/b.E*100) });
+  const pct = (b,i) => ({ p: b.P ? Math.round(b.pub[i]/b.P*100) : 0, e: b.E ? Math.round(b.exp[i]/b.E*100) : 0 });
   
   const MODES = [
     { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Blue = experts write more about a place. Red = the public does. Pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#4A5DDB,#A9B2EA,#ECE8E0,#EDAE9E,#D9573D)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
@@ -540,7 +540,7 @@ export function initArtifact() {
     const rnd = () => (seed = (seed*9301+49297)%233280)/233280;
     const top = side => DIMS.map((d,i)=>[d, side==='pub'?b.pub[i]:b.exp[i]]).sort((x,y)=>y[1]-x[1]).map(x=>x[0]);
     const out = [];
-    const nP = Math.min(6, 3+Math.round(b.P/120)), nE = Math.min(5, 1+Math.round(b.E/8));
+    const nP = b.P ? Math.min(6, 3+Math.round(b.P/120)) : 0, nE = b.E ? Math.min(5, 1+Math.round(b.E/8)) : 0;
     for (let k=0;k<nP;k++){ const tp=top('pub'); out.push({side:'pub', src:SRC_PUB[k%SRC_PUB.length], dims:[tp[k%3], tp[(k+3)%5]].filter((v,i,a)=>a.indexOf(v)===i), yr:2019+Math.floor(rnd()*7)}); }
     for (let k=0;k<nE;k++){ const te=top('exp'); out.push({side:'exp', src:SRC_EXP[k%SRC_EXP.length], dims:[te[k%3], te[(k+2)%5]].filter((v,i,a)=>a.indexOf(v)===i), yr:+(b.year||2015)+Math.floor(rnd()*4)}); }
     return out.sort((x,y)=>y.yr-x.yr);
