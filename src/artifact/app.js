@@ -4,6 +4,7 @@
 import cgData from './data/cg.json'
 import ctxData from './data/context.json'
 import awardsData from './data/awards.json'
+import erasData from './data/eras.json'
 import photosData from './data/photos.json'
 
 let started = false
@@ -576,7 +577,9 @@ export function initArtifact() {
   const COUNTS = ACATS.map((_,c)=>YEARS.map((_,i)=>CSRC[0][c][i]+CSRC[1][c][i]));
   const SER = src => src==='all' ? COUNTS : CSRC[src==='sia'?0:1];
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2018, wf: null, src:'all', focus:null, play:null, built:false, cur:null, tw:null };
+  // Eras: names and one-line readings live in data/eras.json (written from the citation text, edit freely).
+  const ERAS = erasData, eraIx = y => ERAS.findIndex(e => y>=e.a && y<=e.b);
+  const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2025, era: ERAS.length-1, wf: null, src:'all', focus:null, play:null, built:false, cur:null, tw:null };
   const YMAX = Math.max(8, ...COUNTS.flat());
   const CH = {L:44, R:976, T:16, B:340};
   const YMX = src => Math.max(4, ...SER(src).flat());
@@ -588,6 +591,7 @@ export function initArtifact() {
     const svg = $('lc'); svg.innerHTML = ''; svg.setAttribute('tabindex','0');
     const defs = el('defs',{},svg);
     ACATS.forEach((c,k)=>{ const g = el('linearGradient',{id:'ag'+k,x1:0,y1:0,x2:0,y2:1},defs); el('stop',{offset:0,'stop-color':ACOL[k],'stop-opacity':.30},g); el('stop',{offset:1,'stop-color':ACOL[k],'stop-opacity':0},g); });
+    AW.eband = el('rect',{class:'eband',y:CH.T-6,height:CH.B-CH.T+6,rx:10,fill:'#F7F4EC'},svg);
     AW.ymax = YMX(AW.src); AW.grid = el('g',{},svg); drawGrid();
     AW.band = el('rect',{class:'band',x:-22,y:CH.T-6,width:44,height:CH.B-CH.T+40,rx:12,fill:'#F3EFE6'},svg);
     AW.ylabs = YEARS.map((y,i)=>{ const t = el('text',{x:cxi(i),y:CH.B+24,'text-anchor':'middle','font-size':12,class:'yl','font-family':'Inter Tight, sans-serif'},svg); t.textContent = y; return t; });
@@ -605,7 +609,28 @@ export function initArtifact() {
     ov.addEventListener('pointermove',onChartMove); ov.addEventListener('pointerleave',onChartLeave);
     ov.addEventListener('click',e=>{ stopPlay(); pickYear(YEARS[chartAt(e).i]); onChartMove(e); });
     if (!AW.tip) { AW.tip = document.createElement('div'); AW.tip.className = 'ltip'; AW.tip.hidden = true; $('lc').parentElement.appendChild(AW.tip); }
-    AW.built = true; applyVisibility(); updateYear(true);
+    AW.built = true; applyVisibility(); updateYear(true); placeEraBand();
+  }
+  function placeEraBand(){
+    if (!AW.eband) return; const e = ERAS[AW.era], i0 = YEARS.indexOf(e.a), i1 = YEARS.indexOf(e.b);
+    const x0 = Math.max(CH.L-14, cxi(i0)-CWD/2), x1 = Math.min(CH.R+14, cxi(i1)+CWD/2);
+    AW.eband.setAttribute('x', x0); AW.eband.setAttribute('width', x1-x0);
+  }
+  function renderEras(){
+    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===AW.era}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">● Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
+    $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ stopPlay(); setEra(+b.dataset.e, true); }));
+    const e = ERAS[AW.era], ws = WIN.filter(o=>o.y>=e.a && o.y<=e.b), ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
+    const ex = e.ex.map(u=>WIN.find(o=>o.url===u)).filter(Boolean);
+    $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.years)} · ${ws.length} winners (${[ns && ns+' SIA', np && np+' PDA'].filter(Boolean).join(', ')})</div>
+      <p class="ln">${esc(e.line)}</p><p class="ev"><b>In the citations:</b> ${esc(e.evidence)}</p></div>
+      <div class="ex"><div class="k">Defining winners</div>${ex.map(o=>`<button type="button" data-y="${o.y}"><b>${esc(o.name)}</b><small>${o.src.toUpperCase()} ${o.y}</small></button>`).join('')}</div>`;
+    $('eraSum').querySelectorAll('button[data-y]').forEach(b=>b.addEventListener('click',()=>{ stopPlay(); pickYear(+b.dataset.y); $('micro').scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'nearest'}); }));
+    placeEraBand();
+  }
+  // Choosing an era tab also opens a year inside it (its latest year with winners).
+  function setEra(i, jump){
+    AW.era = i; renderEras();
+    if (jump && eraIx(AW.year)!==i) { const e = ERAS[i]; let y = e.b; while (y>e.a && !WINS(y, AW.src).length) y--; pickYear(y); }
   }
   function drawGrid(){
     const g = AW.grid; g.innerHTML = ''; const top = Math.round(AW.ymax), step = top <= 4 ? 1 : top <= 10 ? 2 : 5;
@@ -708,6 +733,7 @@ export function initArtifact() {
   }
   function pickYear(y){
     AW.year = y; AW.wf = null; const i = YEARS.indexOf(y), ws = WINS(y, AW.src), n = ws.length;
+    if (eraIx(y)!==AW.era && eraIx(y)>=0) setEra(eraIx(y));
     $('stepTwo').innerHTML = `<b>2 · ${y}</b>`;
     if (AW.built) { updateYear(); pulseYear(); }
     // compare with the last year that had winners (PDA skips years; SIA pages start in 2021)
@@ -752,7 +778,7 @@ export function initArtifact() {
       return `<li><div><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span>${esc([o.level, o.firm].filter(Boolean).join(' \u00b7 '))}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">\u201c${esc(o.cite)}\u201d</div>` : ''}</div>
         ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis \u2192</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a>`}</li>`; }).join('') : none;
   }
-  renderChips(); pickYear(AW.year);
+  renderChips(); renderEras(); pickYear(AW.year);
   
   // ---- Three ways previews ----
   (() => {

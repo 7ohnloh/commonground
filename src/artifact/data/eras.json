@@ -1,0 +1,46 @@
+[
+  {
+    "a": 2006, "b": 2010, "years": "2006–10",
+    "name": "Bold icons & skyline",
+    "line": "Juries reward confident new landmarks as Singapore builds its global-city image.",
+    "evidence": "15 of 22 citations use words like bold, icon, landmark or skyline. No later era reaches 3 in 10.",
+    "ex": [
+      "https://pda.designsingapore.org/award-recipients/2006/esplanade-theatres-on-the-bay/",
+      "https://pda.designsingapore.org/award-recipients/2009/henderson-waves/",
+      "https://pda.designsingapore.org/award-recipients/2010/pinnacle-at-duxton/"
+    ]
+  },
+  {
+    "a": 2011, "b": 2015, "years": "2011–15",
+    "name": "City in a garden",
+    "line": "Gardens, parks and water move to the centre of winning projects, and juries begin to praise craft and restraint.",
+    "evidence": "10 of 23 citations mention gardens, up from 1 of 22. Words about craft appear for the first time, in 5 citations.",
+    "ex": [
+      "https://pda.designsingapore.org/award-recipients/2012/bishan-ang-mo-kio-park/",
+      "https://pda.designsingapore.org/award-recipients/2013/gardens-by-the-bay/",
+      "https://pda.designsingapore.org/award-recipients/2013/parkroyal-on-pickering/"
+    ]
+  },
+  {
+    "a": 2016, "b": 2020, "years": "2016–20",
+    "name": "Green & communal",
+    "line": "High-density living is rewarded for bringing people together: shared decks, inclusive design and homes for every age.",
+    "evidence": "16 of 19 citations touch on social life, against 9 of 23 before. Seniors and multiple generations come up in 5, against 1 in the ten years before.",
+    "ex": [
+      "https://pda.designsingapore.org/award-recipients/2016/enabling-village/",
+      "https://pda.designsingapore.org/award-recipients/2016/skyville-at-dawson/",
+      "https://pda.designsingapore.org/award-recipients/2020/kampung-admiralty/"
+    ]
+  },
+  {
+    "a": 2021, "b": 2026, "years": "2021–26",
+    "name": "Homes & reuse",
+    "line": "SIA's awards join the record and bring many private houses, while the top prizes go to projects that rework existing buildings.",
+    "evidence": "About 3 in 10 winners are private homes, and \"family\" appears in 10 write-ups but never before 2021. 21 Carpenter and Delta Sport Centre, both reuse projects, took top honours from SIA and PDA.",
+    "ex": [
+      "https://singaporearchitect.sg/awards/projects/21-carpenter",
+      "https://singaporearchitect.sg/awards/projects/delta-sport-centre2",
+      "https://singaporearchitect.sg/awards/projects/gallop-extension-at-singapore-botanic-gardens"
+    ]
+  }
+]
