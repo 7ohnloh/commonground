@@ -849,7 +849,7 @@ aside{gap:24px}
       <div class="prev" id="pvLines" aria-hidden="true"></div>
       <span class="mono">03</span>
       <h3>Award trend analysis</h3>
-      <p>See which themes juries reward over time, then open a single year for its winners and citations.</p>
+      <p>See which dimensions juries reward over time, then open a single year for its winners and citations.</p>
       <span class="arrow">Open award trends <b>→</b></span>
     </a>
   </div>
@@ -867,17 +867,18 @@ aside{gap:24px}
 <section class="wrap" id="awardsView" hidden>
   <div class="aw-head">
     <div class="eyebrow">Award trends · SIA Architectural Design Awards + President’s Design Award</div>
-    <h1>Award themes, 2006–2026</h1>
-    <p>Each line shows how often a theme appears in winning projects across the SIA Architectural Design Awards and the President’s Design Award (PDA). Start with the full period, then select a year to see its winners.</p>
+    <h1>Award dimensions, 2006–2026</h1>
+    <p>Each line shows how often a dimension appears in winning projects across the SIA Architectural Design Awards and the President’s Design Award (PDA). Start with the full period, then select a year to see its winners.</p>
   </div>
   <div class="eras" id="eraTabs" role="tablist" aria-label="Era"></div>
   <div class="stepper"><b>1 · Across the years</b><i></i><span id="stepTwo">2 · One year</span></div>
   <div class="awrow">
   <section class="macro" aria-labelledby="mH">
-    <div class="hd"><div><h2 id="mH">Winning themes by year</h2><div class="sub">Number of winners whose write-up mentions each theme. Hover to compare years. Click a year to open it. Select a theme to show or hide it.</div></div><div class="awctl"><div class="seg" id="srcSeg" role="group" aria-label="Award source"></div></div></div>
+    <div class="hd"><div><h2 id="mH">Winning dimensions by year</h2><div class="sub">Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years. Click a year to open it. Select a dimension to highlight its line.</div></div><div class="awctl"><div class="seg" id="srcSeg" role="group" aria-label="Award source"></div></div></div>
     <div class="lchips" id="lchips"></div>
-    <svg id="lc" viewBox="0 0 1000 380" role="img" aria-label="Line chart of award winners by theme and year. Use left and right arrows to change year."></svg>
+    <svg id="lc" viewBox="0 0 1000 380" role="img" aria-label="Line chart of award winners by dimension and year. Use left and right arrows to change year."></svg>
     <div class="dwrow" id="eraWins"></div>
+    <div class="erastats" id="eraStats"></div>
   </section>
   <aside class="erasum" id="eraSum" aria-live="polite"></aside>
   </div>
