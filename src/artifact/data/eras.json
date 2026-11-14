@@ -2,8 +2,17 @@
   {
     "a": 2006, "b": 2010, "years": "2006–10",
     "name": "Bold icons & skyline",
-    "line": "Juries reward confident new landmarks as Singapore builds its global-city image.",
-    "evidence": "15 of 22 citations use words like bold, icon, landmark or skyline. No later era reaches 3 in 10.",
+    "line": "Confident new landmarks for a global city.",
+    "stats": [
+      { "pct": 68, "other": 13, "n": 15, "of": 22, "on": 19, "oof": 149,
+        "label": "of citations use words like icon, landmark or skyline",
+        "note": "Praise centres on how a building stands out in the city.",
+        "eg": ["Esplanade – Theatres on the Bay", "Henderson Waves", "Pinnacle at Duxton"] },
+      { "pct": 36, "other": 3, "n": 8, "of": 22, "on": 5, "oof": 149,
+        "label": "call the design “bold”",
+        "note": "“Bold” is high praise here, then almost vanishes from citations.",
+        "eg": ["The Met", "National Museum of Singapore", "Republic Polytechnic"] }
+    ],
     "ex": [
       "https://pda.designsingapore.org/award-recipients/2006/esplanade-theatres-on-the-bay/",
       "https://pda.designsingapore.org/award-recipients/2009/henderson-waves/",
@@ -13,8 +22,17 @@
   {
     "a": 2011, "b": 2015, "years": "2011–15",
     "name": "City in a garden",
-    "line": "Gardens, parks and water move to the centre of winning projects, and juries begin to praise craft and restraint.",
-    "evidence": "10 of 23 citations mention gardens, up from 1 of 22. Words about craft appear for the first time, in 5 citations.",
+    "line": "Gardens, parks and water take centre stage.",
+    "stats": [
+      { "pct": 43, "other": 14, "n": 10, "of": 23, "on": 20, "oof": 148,
+        "label": "of citations mention gardens",
+        "note": "Planting becomes part of the architecture, not a backdrop.",
+        "eg": ["Gardens by the Bay", "PARKROYAL on Pickering", "Khoo Teck Puat Hospital"] },
+      { "pct": 22, "other": 5, "n": 5, "of": 23, "on": 7, "oof": 148,
+        "label": "praise craft",
+        "note": "Juries start to notice how carefully things are made.",
+        "eg": ["Martin No. 38", "The Oliv", "26 Cable Road"] }
+    ],
     "ex": [
       "https://pda.designsingapore.org/award-recipients/2012/bishan-ang-mo-kio-park/",
       "https://pda.designsingapore.org/award-recipients/2013/gardens-by-the-bay/",
@@ -24,8 +42,17 @@
   {
     "a": 2016, "b": 2020, "years": "2016–20",
     "name": "Green & communal",
-    "line": "High-density living is rewarded for bringing people together: shared decks, inclusive design and homes for every age.",
-    "evidence": "16 of 19 citations touch on social life, against 9 of 23 before. Seniors and multiple generations come up in 5, against 1 in the ten years before.",
+    "line": "Dense living that brings people together.",
+    "stats": [
+      { "pct": 84, "other": 41, "n": 16, "of": 19, "on": 63, "oof": 153,
+        "label": "of citations touch on social life",
+        "note": "Nearly every winner is praised for how people meet and share space.",
+        "eg": ["Kampung Admiralty", "Enabling Village", "SkyVille @ Dawson"] },
+      { "pct": 26, "other": 5, "n": 5, "of": 19, "on": 7, "oof": 152,
+        "label": "mention seniors or multiple generations",
+        "note": "Designing for every age enters the jury's vocabulary.",
+        "eg": ["Kampung Admiralty", "GoodLife! Makan", "SkyTerrace @ Dawson"] }
+    ],
     "ex": [
       "https://pda.designsingapore.org/award-recipients/2016/enabling-village/",
       "https://pda.designsingapore.org/award-recipients/2016/skyville-at-dawson/",
@@ -35,8 +62,17 @@
   {
     "a": 2021, "b": 2026, "years": "2021–26",
     "name": "Homes & reuse",
-    "line": "SIA's awards join the record and bring many private houses, while the top prizes go to projects that rework existing buildings.",
-    "evidence": "About 3 in 10 winners are private homes, and \"family\" appears in 10 write-ups but never before 2021. 21 Carpenter and Delta Sport Centre, both reuse projects, took top honours from SIA and PDA.",
+    "line": "Private houses arrive, and top prizes go to reuse.",
+    "stats": [
+      { "pct": 26, "other": 3, "n": 28, "of": 108, "on": 2, "oof": 64,
+        "label": "of winners are private houses",
+        "note": "SIA's merit awards bring single-family homes into the record.",
+        "eg": ["Cloister House", "House of Trees", "Touching Eden House"] },
+      { "pct": 29, "other": 16, "n": 31, "of": 107, "on": 10, "oof": 64,
+        "label": "of write-ups mention heritage, conservation or reuse",
+        "note": "Working with existing buildings wins the highest awards.",
+        "eg": ["21 Carpenter", "Delta Sport Centre", "Temasek Shophouse"] }
+    ],
     "ex": [
       "https://singaporearchitect.sg/awards/projects/21-carpenter",
       "https://singaporearchitect.sg/awards/projects/delta-sport-centre2",

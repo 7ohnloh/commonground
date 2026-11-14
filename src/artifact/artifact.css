@@ -740,3 +740,63 @@ aside{gap:24px}
 .erasum .ex small{flex:none;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted)}
 #lc .eband{transition:x .45s cubic-bezier(.3,.7,.2,1),width .45s cubic-bezier(.3,.7,.2,1)}
 @media (prefers-reduced-motion: reduce){#lc .eband,.eras button{transition:none}}
+
+/* ---- Award trends: chart and era panel side by side ---- */
+.awrow{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}
+.awrow .macro{flex:999 1 640px;min-width:0}
+.awrow .erasum{flex:1 1 320px;min-width:0;margin-top:0;flex-direction:column;flex-wrap:nowrap;gap:22px;padding:22px}
+.awrow .erasum .tx,.awrow .erasum .ex{flex:none}
+.awrow .erasum .ln{font-size:20px;line-height:1.3;margin-top:10px}
+.awrow .erasum .ev{margin-top:12px}
+
+/* ---- Award trends: selected year = thin line + dark year pill ----
+   (#awardsView prefix: markup.html carries an older copy of the chart styles that loads later) */
+#awardsView #lc .yl.on{fill:#fff;font-weight:600}
+#awardsView #lc .dt.on{transform:scale(.95);fill:var(--c)}
+#awardsView #lc .band{pointer-events:none}
+
+/* ---- Award trends: era panel, visual version (name, two headline numbers, winners) ---- */
+.awrow .erasum{gap:0;padding:24px}
+.awrow .erasum h3{margin:8px 0 0;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:30px;line-height:1.05;letter-spacing:-.02em;color:var(--ink)}
+.awrow .erasum .ln{margin:8px 0 0;font-size:15px;line-height:1.4;color:var(--body)}
+.erasum .srcs{display:flex;gap:6px;margin-top:12px}
+.erasum .srcs .awsrc{margin:0;font-size:11px;padding:3px 9px}
+.erasum .sts{display:flex;flex-direction:column;gap:18px;margin-top:22px;padding-top:20px;border-top:1px solid var(--rule)}
+.erasum .st{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center}
+.erasum .st b{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:38px;line-height:1;letter-spacing:-.03em;color:var(--ora)}
+.erasum .st span{font-size:13.5px;line-height:1.3;color:var(--body)}
+.erasum .st .ebar{grid-column:1/3;display:flex;flex-direction:column;align-items:flex-start;gap:3px;margin-top:6px;width:100%}
+.erasum .st .ebar i{display:block;height:8px;min-width:3px;border-radius:4px;background:var(--ora)}
+.erasum .st .ebar i.o{height:5px;background:#CFC9BD}
+.erasum .st small{grid-column:1/3;font-size:12px;color:var(--muted)}
+.erasum .dw{display:flex;flex-direction:column;margin-top:22px;padding-top:18px;border-top:1px solid var(--rule)}
+.erasum .dw .k{margin-bottom:4px}
+.erasum .dw button{display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:40px;padding:8px 0;border:0;border-bottom:1px solid #ECE7DE;background:none;text-align:left;color:var(--ink);font-size:14.5px}
+.erasum .dw button:last-child{border-bottom:0}
+.erasum .dw b{font-weight:500}
+.erasum .dw button:hover b{color:var(--ora)}
+.erasum .dw small{flex:none;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted)}
+
+/* ---- Award trends: era panel numbers, with labelled bars, a reading and examples ---- */
+.erasum .st .ebar{gap:5px;margin-top:10px}
+.erasum .ebar .r{display:grid;grid-template-columns:68px 1fr auto;gap:8px;align-items:center;width:100%;font-size:11.5px;color:var(--body)}
+.erasum .ebar em,.erasum .eg em{font-style:normal}
+.erasum .ebar .tr{display:block;height:8px;border-radius:4px;background:#EFEBE3;overflow:hidden}
+.erasum .ebar .tr i{display:block;height:100%;min-width:3px;border-radius:4px;background:var(--ora)}
+.erasum .ebar u{text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);white-space:nowrap}
+.erasum .ebar .r.o{color:var(--muted)}
+.erasum .ebar .r.o .tr i{background:#B9B2A4}
+.erasum .st .nt{grid-column:1/3;margin:8px 0 0;font-size:13.5px;line-height:1.4;color:var(--ink)}
+.erasum .st .eg{grid-column:1/3;display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:6px}
+.erasum .eg em{font-size:11.5px;color:var(--muted);margin-right:2px}
+.erasum .eg span{font-size:11.5px;line-height:1.2;padding:4px 9px;border-radius:999px;background:#F1EDE5;color:var(--body)}
+.erasum .sts{gap:24px}
+
+/* ---- Award trends: defining winners sit under the chart ---- */
+.dwrow{margin-top:14px;padding-top:14px;border-top:1px solid var(--rule)}
+.dwrow .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dwrow .bs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:10px}
+.dwrow button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:44px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:#fff;text-align:left;color:var(--ink);transition:border-color .2s}
+.dwrow button:hover{border-color:var(--ora)}
+.dwrow b{font-size:14.5px;font-weight:500;line-height:1.25}
+.dwrow small{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted)}

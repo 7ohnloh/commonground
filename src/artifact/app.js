@@ -579,7 +579,7 @@ export function initArtifact() {
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Eras: names and one-line readings live in data/eras.json (written from the citation text, edit freely).
   const ERAS = erasData, eraIx = y => ERAS.findIndex(e => y>=e.a && y<=e.b);
-  const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2025, era: ERAS.length-1, wf: null, src:'all', focus:null, play:null, built:false, cur:null, tw:null };
+  const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2025, era: ERAS.length-1, wf: null, src:'all', focus:null, built:false, cur:null, tw:null };
   const YMAX = Math.max(8, ...COUNTS.flat());
   const CH = {L:44, R:976, T:16, B:340};
   const YMX = src => Math.max(4, ...SER(src).flat());
@@ -593,7 +593,10 @@ export function initArtifact() {
     ACATS.forEach((c,k)=>{ const g = el('linearGradient',{id:'ag'+k,x1:0,y1:0,x2:0,y2:1},defs); el('stop',{offset:0,'stop-color':ACOL[k],'stop-opacity':.30},g); el('stop',{offset:1,'stop-color':ACOL[k],'stop-opacity':0},g); });
     AW.eband = el('rect',{class:'eband',y:CH.T-6,height:CH.B-CH.T+6,rx:10,fill:'#F7F4EC'},svg);
     AW.ymax = YMX(AW.src); AW.grid = el('g',{},svg); drawGrid();
-    AW.band = el('rect',{class:'band',x:-22,y:CH.T-6,width:44,height:CH.B-CH.T+40,rx:12,fill:'#F3EFE6'},svg);
+    // selected year: a thin marker line ending in a dark pill behind the year label
+    AW.band = el('g',{class:'band'},svg);
+    el('line',{x1:0,x2:0,y1:CH.T-6,y2:CH.B+10,stroke:'#17161A','stroke-width':1.25},AW.band);
+    el('rect',{x:-23,y:CH.B+9,width:46,height:22,rx:11,fill:'#17161A'},AW.band);
     AW.ylabs = YEARS.map((y,i)=>{ const t = el('text',{x:cxi(i),y:CH.B+24,'text-anchor':'middle','font-size':12,class:'yl','font-family':'Inter Tight, sans-serif'},svg); t.textContent = y; return t; });
     AW.cross = el('line',{class:'cross',x1:0,x2:0,y1:CH.T-6,y2:CH.B,stroke:'#17161A','stroke-dasharray':'3 4'},svg);
     const S0 = SER(AW.src); AW.cur = S0.map(r=>r.slice());
@@ -607,9 +610,10 @@ export function initArtifact() {
     AW.pulse = el('circle',{class:'pulse',r:5,fill:'none',stroke:'#17161A','stroke-width':1.5,opacity:0},svg);
     const ov = el('rect',{x:CH.L-CWD/2,y:CH.T-6,width:CH.R-CH.L+CWD,height:CH.B-CH.T+40,fill:'transparent',style:'cursor:pointer'},svg);
     ov.addEventListener('pointermove',onChartMove); ov.addEventListener('pointerleave',onChartLeave);
-    ov.addEventListener('click',e=>{ stopPlay(); pickYear(YEARS[chartAt(e).i]); onChartMove(e); });
+    ov.addEventListener('click',e=>{ pickYear(YEARS[chartAt(e).i]); onChartMove(e); });
     if (!AW.tip) { AW.tip = document.createElement('div'); AW.tip.className = 'ltip'; AW.tip.hidden = true; $('lc').parentElement.appendChild(AW.tip); }
-    AW.built = true; applyVisibility(); updateYear(true); placeEraBand();
+    AW.built = true; applyVisibility(); updateYear(true);
+    AW.eband.style.transition = 'none'; placeEraBand(); AW.eband.getBoundingClientRect(); AW.eband.style.transition = '';
   }
   function placeEraBand(){
     if (!AW.eband) return; const e = ERAS[AW.era], i0 = YEARS.indexOf(e.a), i1 = YEARS.indexOf(e.b);
@@ -618,13 +622,20 @@ export function initArtifact() {
   }
   function renderEras(){
     $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===AW.era}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">● Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
-    $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ stopPlay(); setEra(+b.dataset.e, true); }));
+    $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ setEra(+b.dataset.e, true); }));
     const e = ERAS[AW.era], ws = WIN.filter(o=>o.y>=e.a && o.y<=e.b), ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
     const ex = e.ex.map(u=>WIN.find(o=>o.url===u)).filter(Boolean);
-    $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.years)} · ${ws.length} winners (${[ns && ns+' SIA', np && np+' PDA'].filter(Boolean).join(', ')})</div>
-      <p class="ln">${esc(e.line)}</p><p class="ev"><b>In the citations:</b> ${esc(e.evidence)}</p></div>
-      <div class="ex"><div class="k">Defining winners</div>${ex.map(o=>`<button type="button" data-y="${o.y}"><b>${esc(o.name)}</b><small>${o.src.toUpperCase()} ${o.y}</small></button>`).join('')}</div>`;
-    $('eraSum').querySelectorAll('button[data-y]').forEach(b=>b.addEventListener('click',()=>{ stopPlay(); pickYear(+b.dataset.y); $('micro').scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'nearest'}); }));
+    $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.years)} · ${ws.length} winners</div>
+      <h3>${esc(e.name)}</h3><p class="ln">${esc(e.line)}</p>
+      <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>
+      <div class="sts">${e.stats.map(s=>`<div class="st"><b>${s.pct}%</b><span>${esc(s.label)}</span>
+        <div class="ebar" role="img" aria-label="${s.pct}% in ${esc(e.years)} (${s.n} of ${s.of}), ${s.other}% in other eras (${s.on} of ${s.oof})">
+          <div class="r"><em>${esc(e.years)}</em><span class="tr"><i style="width:${s.pct}%"></i></span><u>${s.n} of ${s.of}</u></div>
+          <div class="r o"><em>Other eras</em><span class="tr"><i style="width:${Math.max(s.other,1)}%"></i></span><u>${s.on} of ${s.oof}</u></div></div>
+        <p class="nt">${esc(s.note)}</p>
+        <div class="eg"><em>Seen in</em>${s.eg.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>`;
+    $('eraWins').innerHTML = `<div class="k">Defining winners of ${esc(e.years)}</div><div class="bs">${ex.map(o=>`<button type="button" data-y="${o.y}"><b>${esc(o.name)}</b><small>${o.src.toUpperCase()} ${o.y}</small></button>`).join('')}</div>`;
+    $('eraWins').querySelectorAll('button[data-y]').forEach(b=>b.addEventListener('click',()=>{ pickYear(+b.dataset.y); $('micro').scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'nearest'}); }));
     placeEraBand();
   }
   // Choosing an era tab also opens a year inside it (its latest year with winners).
@@ -709,18 +720,11 @@ export function initArtifact() {
     AW.pulse.setAttribute('cx', cxi(i)); AW.pulse.setAttribute('cy', CH.B+19);
     AW.pulse.animate([{opacity:.5, transform:'scale(1)'},{opacity:0, transform:'scale(4)'}],{duration:700, easing:'ease-out'});
   }
-  function stopPlay(){ if (!AW.play) return; clearInterval(AW.play); AW.play = null; $('awPlay').classList.remove('on'); $('awPlay').querySelector('.ic').textContent = '▶'; $('awPlay').querySelector('.tx').textContent = 'Play'; $('awPlay').setAttribute('aria-label','Play through the years'); }
-  function startPlay(){
-    if (AW.year === YEARS[YEARS.length-1]) pickYear(YEARS[0]);
-    $('awPlay').classList.add('on'); $('awPlay').querySelector('.ic').textContent = '❚❚'; $('awPlay').querySelector('.tx').textContent = 'Pause'; $('awPlay').setAttribute('aria-label','Pause');
-    AW.play = setInterval(()=>{ const i = YEARS.indexOf(AW.year); if (i >= YEARS.length-1) { stopPlay(); return; } pickYear(YEARS[i+1]); }, 1100);
-  }
-  $('awPlay').addEventListener('click', ()=> AW.play ? stopPlay() : startPlay());
   $('srcSeg').innerHTML = SRCS.map(x=>`<button type="button" data-s="${x.id}" aria-pressed="${x.id===AW.src}" ${x.full?`title="${esc(x.full)}"`:''}>${esc(x.label)}</button>`).join('');
   $('srcSeg').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>setSource(b.dataset.s)));
   $('lc').addEventListener('keydown', e => {
     if (e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
-    e.preventDefault(); stopPlay(); const i = YEARS.indexOf(AW.year) + (e.key==='ArrowRight'?1:-1);
+    e.preventDefault(); const i = YEARS.indexOf(AW.year) + (e.key==='ArrowRight'?1:-1);
     if (i>=0 && i<YEARS.length) pickYear(YEARS[i]);
   });
   function renderChips(){

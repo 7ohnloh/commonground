@@ -871,13 +871,16 @@ aside{gap:24px}
     <p>Each line shows how often a theme appears in winning projects across the SIA Architectural Design Awards and the President’s Design Award (PDA). Start with the full period, then select a year to see its winners.</p>
   </div>
   <div class="eras" id="eraTabs" role="tablist" aria-label="Era"></div>
-  <div class="erasum" id="eraSum" aria-live="polite"></div>
   <div class="stepper"><b>1 · Across the years</b><i></i><span id="stepTwo">2 · One year</span></div>
+  <div class="awrow">
   <section class="macro" aria-labelledby="mH">
-    <div class="hd"><div><h2 id="mH">Winning themes by year</h2><div class="sub">Number of winners whose write-up mentions each theme. Hover to compare years. Click a year to open it. Select a theme to show or hide it.</div></div><div class="awctl"><div class="seg" id="srcSeg" role="group" aria-label="Award source"></div><button type="button" class="play" id="awPlay" aria-label="Play through the years"><span class="ic" aria-hidden="true">▶</span><span class="tx">Play</span></button></div></div>
+    <div class="hd"><div><h2 id="mH">Winning themes by year</h2><div class="sub">Number of winners whose write-up mentions each theme. Hover to compare years. Click a year to open it. Select a theme to show or hide it.</div></div><div class="awctl"><div class="seg" id="srcSeg" role="group" aria-label="Award source"></div></div></div>
     <div class="lchips" id="lchips"></div>
     <svg id="lc" viewBox="0 0 1000 380" role="img" aria-label="Line chart of award winners by theme and year. Use left and right arrows to change year."></svg>
+    <div class="dwrow" id="eraWins"></div>
   </section>
+  <aside class="erasum" id="eraSum" aria-live="polite"></aside>
+  </div>
   <div class="micro" id="micro">
     <section class="top" aria-labelledby="tH"><h2 id="tH"></h2><div class="sub" id="tSub"></div><ol class="rk" id="rk"></ol></section>
     <section class="wins" aria-labelledby="wH"><h2 id="wH"></h2><div class="sub">Scraped from the SIA and PDA award pages. Open a source link to read the project page.</div><div class="lchips" id="wf" style="margin-top:10px"></div><ul class="wl" id="wl"></ul></section>
