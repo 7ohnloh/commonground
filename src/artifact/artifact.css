@@ -837,3 +837,97 @@ aside{gap:24px}
 .dwrow .wc small{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted)}
 .dwrow .wc a{margin-top:6px;font-size:12.5px;color:var(--blue);text-decoration:none;border-bottom:1px solid transparent}
 .dwrow .wc a:hover,.dwrow .wc a:focus-visible{border-bottom-color:var(--blue)}
+
+/* ---- Spider chart: era comparison tags + hover details ---- */
+.eradar .pm{fill:var(--c);stroke:var(--c)}
+.eradar .dm{fill:var(--c)}
+.eradar .sp.on{stroke:var(--ink);stroke-dasharray:none;stroke-width:1.5}
+.eradar .al.on{font-weight:600}
+.eradar svg{cursor:crosshair}
+.eradar .rwrap{position:relative}
+.eradar .ectags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
+.eradar .ectags span{font-size:12px;color:var(--muted);margin-right:2px}
+.eradar .ect{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--muted);font-size:12px;cursor:pointer}
+.eradar .ect::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c)}
+.eradar .ect[aria-pressed=true]{border-color:var(--c);color:var(--ink);background:#fff}
+.eradar .ect:disabled{cursor:default}
+.eradar .ect:not(:disabled):hover{border-color:var(--c)}
+.eradar .rtip{position:absolute;z-index:5;width:250px;padding:12px 14px;border-radius:12px;background:var(--ink);color:#F4EFE4;font-size:12.5px;line-height:1.4;pointer-events:none;box-shadow:0 8px 24px rgba(23,22,26,.25)}
+.eradar .rtip b{font-size:14px;font-weight:600;color:#fff}
+.eradar .rtip p{margin:4px 0 8px;color:#CFC6B4;font-size:12px}
+.eradar .rtip .tr{display:grid;grid-template-columns:10px 1fr auto;gap:8px;align-items:center;padding:2px 0}
+.eradar .rtip .tr i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.eradar .rtip .tr u{text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px}
+.eradar .rtip small{display:block;margin-top:6px;color:#A9A396;font-size:11.5px}
+
+/* ---- Spider chart tooltip bars, pinned winners ---- */
+.eradar .rtip .tr{grid-template-columns:10px auto 1fr auto}
+.eradar .rtip .tr em{display:block;height:5px;border-radius:3px;background:#3A3833;overflow:hidden}
+.eradar .rtip .tr s{display:block;height:100%;background:var(--c);border-radius:3px}
+.eradar .rtip blockquote{margin:8px 0 0;padding:8px 0 0;border-top:1px solid #3A3833;color:#E7E0D2;font-size:12px;line-height:1.4}
+.eradar .rtip cite{display:block;margin-top:3px;font-style:normal;color:#A9A396;font-size:11px}
+.eradar .sp.pin{stroke:var(--ink);stroke-dasharray:none;stroke-width:1.5}
+.eradar .al.pin{font-weight:600}
+.eradar .rpin{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+.eradar .rpin .k{margin-bottom:6px}
+.eradar .rpin ul{list-style:none;margin:0;padding:0}
+.eradar .rpin li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:7px 0;border-bottom:1px solid #ECE7DE;font-size:13.5px}
+.eradar .rpin li:last-child{border-bottom:0}
+.eradar .rpin a{color:var(--blue);text-decoration:none}
+.eradar .rpin a:hover{text-decoration:underline}
+.eradar .rpin small{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);white-space:nowrap}
+.eradar .rpin .hint{margin:0;font-size:12.5px;color:var(--muted);text-align:center}
+
+/* ---- By era / By year ---- */
+.awctl{display:flex;flex-wrap:wrap;gap:8px}
+#eraTabs[hidden],.yrpick[hidden]{display:none!important}
+.yrpick{display:flex;align-items:center;gap:12px;padding:14px 20px;margin-bottom:6px;border-radius:16px;background:#ECE7DE}
+.yrpick input{flex:1;accent-color:var(--ink);min-width:0}
+.yrpick button{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:#fff;font-size:18px;line-height:1;cursor:pointer;color:var(--ink)}
+.yrpick b{min-width:56px;text-align:right;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em}
+#bc{display:block;width:100%;height:auto;margin-top:14px}
+#bc .bar rect{transform-box:fill-box;transform-origin:bottom;animation:barUp .45s cubic-bezier(.3,.7,.2,1)}
+#bc .bar text{animation:fadeIn .45s}
+#bc .bar:hover rect{opacity:.8}
+@keyframes barUp{from{transform:scaleY(0)}to{transform:none}}
+.dwrow .more{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+.erastats .mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:18px;padding-top:18px;border-top:1px solid var(--rule)}
+.erastats .mv .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.erastats .mv ul{list-style:none;margin:0;padding:0}
+.erastats .mv li{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #ECE7DE;font-size:14px}
+.erastats .mv li:last-child{border-bottom:0}
+.erastats .mv li i{width:10px;height:10px;border-radius:50%}
+.erastats .mv li b{margin-left:auto;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:12px;color:var(--muted)}
+
+/* ---- v3: compare dropdown, jury notes, on-graph year navigation ---- */
+.eradar .cmp{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
+.eradar .cmp select{min-height:32px;padding:0 28px 0 12px;border-radius:999px;border:1px solid var(--rule);background:#fff;color:var(--ink);font:inherit;font-size:12.5px;cursor:pointer}
+.eradar .rlg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.eradar .rpin .fl{margin:0 0 4px;font-size:14px;line-height:1.45;color:var(--ink)}
+.eradar .rpin blockquote{margin:10px 0 0;padding:2px 0 2px 12px;border-left:3px solid var(--rule);font-size:13.5px;line-height:1.5;color:var(--body)}
+.eradar .rpin cite{display:block;margin-top:4px;font-style:normal;font-size:12px;color:var(--muted)}
+.eradar .rpin cite a{color:var(--blue);text-decoration:none}
+.eradar .rpin cite a:hover{text-decoration:underline}
+.eradar .rpin .hint{margin:10px 0 0;text-align:left;font-size:12px;color:var(--muted)}
+.ynav[hidden]{display:none!important}
+.ynav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px}
+.ynav .yarr{display:flex;align-items:center;gap:6px}
+.ynav .yarr button{width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:#fff;font-size:20px;line-height:1;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+.ynav .yarr button:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
+.ynav .yarr button:disabled{opacity:.3;cursor:default}
+.ynav .yarr b{min-width:74px;text-align:center;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:30px;letter-spacing:-.03em}
+.ynav .ystrip{display:flex;flex:1;min-width:0;gap:2px;overflow-x:auto;padding:2px 0}
+.ynav .ystrip button{flex:1 0 auto;min-width:32px;height:30px;padding:0 4px;border:0;border-radius:8px;background:transparent;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);cursor:pointer}
+.ynav .ystrip button:hover{background:#ECE7DE;color:var(--ink)}
+.ynav .ystrip button[aria-pressed=true]{background:var(--ink);color:#fff}
+.erastats .mv li b{font-size:11.5px}
+.ynav .ystrip{flex:1 1 100%;overflow:visible;gap:2px}
+.ynav .ystrip button{flex:1 1 0;min-width:0;padding:0}
+.ynav .yarr{flex:none}
+
+/* year view: ranking moved under the chart, so it is hidden at the bottom */
+.micro .top{display:none}
+.dwrow:empty{display:none}
+.erastats .rkblock{margin-top:18px;padding-top:18px;border-top:1px solid var(--rule)}
+.erastats .rkblock .sub{font-size:14px;color:var(--muted);margin-top:2px}
+.erastats .rkblock .rk{margin-top:14px}
