@@ -11,7 +11,9 @@ Sources
 
 Writes
 - src/artifact/data/awards.json    what the Award trends page shows. One record
-                                   per winner, with a short excerpt in `cite`.
+                                   per winner, with a short excerpt in `cite`
+                                   and the values its text mentions in `values`
+                                   (keyword matching, see VALUE_WORDS below).
 - pipeline/raw/expert_sia_award.json, pipeline/raw/expert_pda_award.json
                                    the full text of every write-up / jury
                                    citation as expert mentions (see
@@ -64,6 +66,48 @@ PDA_ALSO_KEEP = {
 # The SIA site titles this page "The Unfolding House", but its jury text is
 # about GSK Asia House (the page address says so too). Corrected by hand.
 SIA_NAME_FIXES = {"gsk-asia-house1": "GSK Asia House"}
+
+# First-pass tagging: which of the 10 codebook values a write-up or citation
+# mentions, found by simple word matching (each entry is the start of a word).
+# This is a stand-in so the Award trends chart can run on real text. It is
+# replaced when classify.py tags the same text with AI. Edit the word lists
+# freely, then run the script again.
+VALUE_WORDS = {
+    "aesthetic": ["aesthetic", "beaut", "elegan", "sculpt", "facade", "façade", "proportion", "striking",
+                  "iconic", "poetic", "refined", "visual", "massing", "architectural form", "built form",
+                  "expression", "composition", "delight", "handsome", "minimalis"],
+    "functional": ["functional", "circulation", "layout", "accessib", "flexib", "adaptab", "wayfinding",
+                   "efficien", "usab", "practical", "programm", "connectivity", "planning", "barrier-free"],
+    "place_attachment": ["memor", "identity", "sense of place", "nostalg", "belong", "familiar", "beloved",
+                         "sentiment", "homely", "emotional", "soul", "character", "cherish", "intimate"],
+    "social": ["communit", "communal", "social", "gather", "interact", "inclusiv", "public space",
+               "public realm", "shared", "neighbo", "resident", "multi-generation", "civic", "kampung",
+               "togetherness", "bonding"],
+    "cultural": ["heritage", "histor", "conserv", "cultur", "tradition", "vernacular", "shophouse",
+                 "restor", "legacy", "adaptive reuse", "adaptive re-use", "monument", "colonial", "the past"],
+    "environmental": ["sustainab", "green", "landscap", "garden", "natural ventilation", "passive", "energy",
+                      "climat", "tropical", "biophil", "nature", "ecolog", "carbon", "biodivers", "planting",
+                      "cross-ventilat", "naturally ventilated", "solar", "rainwater", "environmental"],
+    "economic": ["economic", "cost", "budget", "afford", "commercial", "touris", "viab", "maintenance",
+                 "business", "retail", "investment", "market", "revenue", "productivity"],
+    "technical": ["detail", "craft", "construction", "structur", "engineer", "innovat", "technolog",
+                  "prefabricat", "fabricat", "precision", "rigour", "rigor", "modular", "materiality",
+                  "execution", "executed", "technical", "inventive"],
+    "wellbeing": ["comfort", "wellbeing", "well-being", "wellness", "health", "calm", "seren", "tranquil",
+                  "restorative", "daylight", "natural light", "safe", "privacy", "respite", "sanctuary",
+                  "healing", "quality of life", "peaceful", "retreat"],
+    "contextual": ["context", "neighbourhood", "surrounding", "urban fabric", "streetscape", "sensitiv",
+                   "responds to", "response to", "integrat", "setting", "terrain", "topograph", "site",
+                   "respectful", "blends", "skyline", "precinct", "adjacent"],
+}
+
+
+def tag_values(text):
+    """Codebook keys of every value the text mentions."""
+    t = clean(text).lower()
+    return [k for k, words in VALUE_WORDS.items()
+            if any(re.search(r"\b" + re.escape(w), t) for w in words)]
+
 
 HEADERS = {"User-Agent": "CommonGround student research project (SUTD x SIA); polite scraper"}
 DELAY = 0.6      # seconds between downloads
@@ -296,6 +340,7 @@ def write_outputs(records):
         "y": r["y"], "name": r["name"], "firm": r["firm"],
         "level": " · ".join(x for x in (r["level"], r["category"]) if x),
         "url": r["url"], "cite": excerpt(r["text"]), "kind": r["kind"],
+        "values": tag_values(r["text"]),
         "bid": r["bid"], "src": r["src"],
     } for r in records]
     SITE_AWARDS.write_text(json.dumps(site, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -312,6 +357,7 @@ def write_outputs(records):
                 "id": f"{src}-{r['y']}-{slug}", "building_id": r["bid"] or None,
                 "group": "expert", "source": f"{src}_award", "source_name": names[src],
                 "date": f"{r['y']}-01-01", "text": r["text"], "text_kind": r["kind"],
+                "keyword_values": tag_values(r["text"]),
                 "url": r["url"], "award_id": f"{src}-{r['y']}-{slug}",
                 "award_name": r["name"], "award_level": r["level"], "award_category": r["category"],
                 "firm": r["firm"],

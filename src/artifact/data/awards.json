@@ -7,6 +7,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/brac-university",
   "cite": "The Jury commends BRAC University for reconciling an exceptionally dense and complex programme within the constraints of its urban context.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "place_attachment",
+   "social",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -18,6 +25,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/breathing-garden-house",
   "cite": "The project establishes a layered relationship between form, landscape and multi-generational co-habitation.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "social",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -29,6 +43,15 @@
   "url": "https://singaporearchitect.sg/awards/projects/hardware-office",
   "cite": "The project provides a modest workplace programme with a distinctive architectural identity.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -40,6 +63,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-of-tan-yeok-nee",
   "cite": "The Jury recognises the project for the rigour and commitment of its restoration process of Singapore’s last traditional Teochew-style mansion.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "cultural",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -51,6 +80,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-with-layers",
   "cite": "The project succeeds with its carefully executed dialogue between the existing building and its contemporary interventions - retaining the weight, texture and memory of the original fabric while introducing lighter new…",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -62,6 +97,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/in-a-park",
   "cite": "The project is recognised for its thoughtful use of material and atmosphere within a residential interior.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "social",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -73,6 +113,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/in-between-house-2026",
   "cite": "The Jury recognises this project for the architectural discipline and craft of its compact residential composition.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "social",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -84,6 +129,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/my-first-skool-at-3-pasir-ris-drive-6",
   "cite": "A clear and thoughtful organisation of an early-learning environment.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -95,6 +146,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/play-house",
   "cite": "The project was recognised for its sensitive and inventive response to multigenerational living.",
   "kind": "writeup",
+  "values": [
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -106,6 +163,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/punggol-digital-district",
   "cite": "The project is commended for its ambition and complexity of its district-scale planning - coordinating multiple institutional, infrastructural and transport requirements.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -117,6 +181,9 @@
   "url": "https://singaporearchitect.sg/awards/projects/rasa-tabula-singapura",
   "cite": "The Jury recognises this work for the strength of its underlying exhibition concept and its ability to shape a memorable environment for interpretation and encounter.",
   "kind": "writeup",
+  "values": [
+   "place_attachment"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -128,6 +195,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/room-for-max",
   "cite": "This diminutive project demonstrates architecture’s capacity to transform individual and family life.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -139,6 +210,16 @@
   "url": "https://singaporearchitect.sg/awards/projects/surbana-jurong-campus",
   "cite": "The project displays exceptional clarity and architectural character for a large and complex workplace programme.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -150,6 +231,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/temasek-shophouse",
   "cite": "The Jury commends Temasek Shophouse for transforming a historic building into an active and inclusive urban gathering place.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -161,6 +249,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-canopy-1-and-7-science-park-drive-at-geneo",
   "cite": "The Jury recognises the project specifically for the public place-making qualities of its connective canopy and associated public realm.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "place_attachment",
+   "social",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -172,6 +267,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-conlay-by-eo",
   "cite": "The project is exemplary for its assured resolution of a demanding high-density residential programme.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -183,6 +285,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/three-roof-house",
   "cite": "The clarity and economy of the project’s architectural language was appreciated by the Jury.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -194,6 +302,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/wedge-house",
   "cite": "The Jury recognises Wedge House for its singular and direct architectural approach. A continuous sloping roof establishes the identity, section and spatial character of the house through one decisive move.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -205,6 +319,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/inbetween-house",
   "cite": "A heritage shophouse sensitively restored for a family of four, blending conservation with modern living.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "cultural",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -216,6 +335,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/10-pender-road",
   "cite": "The restoration of 10 Pender Road addressed extensive water and termite damage, structural instability, and material degradation.",
   "kind": "writeup",
+  "values": [
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -227,6 +351,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/75-maude-road",
   "cite": "The conservation and rehabilitation of 75 Maude Road celebrate a journey through time, where a humble shophouse quietly reveals its social, heritage, and historical significance.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "cultural"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -238,6 +366,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/heaven-and-earth-house",
   "cite": "Heaven & Earth House blends Feng Shui principles with vernacular design to create a serene, park-facing home for a senior couple. Multi-level courtyards connect earth and sky, while walls and screens provide privacy.",
   "kind": "writeup",
+  "values": [
+   "cultural",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -249,6 +382,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/holland-road-house",
   "cite": "This visually-striking house along Holland Road merges artistry with functionality defined by flowing curves and a harmonious integration of high-quality materials.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -260,6 +399,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/inner-haven",
   "cite": "Inner Haven is designed around a central 6 x 4.3-meter courtyard, sheltered by a glass roof and timber pergola.",
   "kind": "writeup",
+  "values": [
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -271,6 +414,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/jurong-lake-gardens-central--east",
   "cite": "The development of Jurong Lake Gardens revitalises the historic Chinese and Japanese Gardens, thoughtfully preserving key heritage elements while integrating new amenities.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "jlg",
   "src": "sia"
  },
@@ -282,6 +432,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/kampung-house",
   "cite": "Kampung House is a sectionally driven house that sets itself as an example of tropical living without the need for mechanical ventilation, enjoying both light and air through natural cross ventilation.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "environmental",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -293,6 +448,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/keppel-south-central",
   "cite": "Located at the intersection of three diverse Singapore neighbourhoods, the 33-story Keppel South Central serves as a vertical village, with a large public plaza at its heart.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "environmental",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -304,6 +464,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/kinn-habitat",
   "cite": "KINN Habitat blends capsule and private guest room accommodations with social spaces within a preserved six-story structure located on a Conservation District infill site.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "social",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -315,6 +482,9 @@
   "url": "https://singaporearchitect.sg/awards/projects/library-house",
   "cite": "Designed for a family with a love for books, the house draws inspiration from classic library spaces, featuring a central, light-filled atrium encircled by open bookshelves.",
   "kind": "writeup",
+  "values": [
+   "aesthetic"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -326,6 +496,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/mandai-rainforest-hotel",
   "cite": "The resort and its systems adopt a biophilic attitude by blending into nature and becoming part of it, while creating an engaging and comfortable environment for the guests.",
   "kind": "writeup",
+  "values": [
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -337,6 +512,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/new-mandai-crematorium",
   "cite": "The New Mandai Crematorium is the fourth generation of public crematoria built in Singapore over the past 62 years.",
   "kind": "writeup",
+  "values": [
+   "cultural",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -348,6 +529,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/singapore-institute-of-technology-campus-heart",
   "cite": "The Singapore Institute of Technology Campus Heart is organised as a “Campus-in-a-Park” with its buildings encircling the site’s existing vegetation.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -359,6 +547,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/st.-joseph-church",
   "cite": "The present St. Joseph's Church building dates from 1912 and was gazetted as a National Monument of Singapore in 2005. It was in dire need of thorough restoration.",
   "kind": "writeup",
+  "values": [
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -370,6 +563,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-reserve",
   "cite": "Nestled in Changi’s quiet business district, The Reserve transformed an old electronic warehouse into a world-class vault for precious commodities.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "economic",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -381,6 +580,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-shop-downstairs",
   "cite": "The Shop Downstairs is a cleverly designed optical store in Singapore that blends nostalgic materials with modern functionality.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "place_attachment",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -392,6 +598,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2025/21-carpenter/",
   "cite": "21 Carpenter is a well-crafted boutique hotel that interweaves and juxtaposes the contemporary rear block with four conserved shophouses in a cohesive way that honours its history.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -403,6 +615,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2025/bird-paradise/",
   "cite": "Bird Paradise offers a world-class, immersive experience that redefines urban zoos and animal conservation.",
   "kind": "jury",
+  "values": [
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -414,6 +633,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2025/delta-sport-centre/",
   "cite": "Delta Sport Centre is a successful adaptive reuse project that creates impactful outcomes for its surrounding communities by retaining and re-using existing structures with small, deliberate design interventions.",
   "kind": "jury",
+  "values": [
+   "social",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -425,6 +650,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2025/surbana-jurong-campus/",
   "cite": "SJ Campus reconceives the traditional corporate headquarters as a campus that integrates harmoniously with the public realm.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -436,6 +670,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/21-carpenter",
   "cite": "The jury appreciates the contributions of this adaptive reuse project to the skyline, characterized by its moderate scale but highly complex volumetric composition.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "cultural",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -447,6 +687,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/a-house-without-a-face",
   "cite": "Located in a dense residential neighborhood of Bangkok, the site of this house is closely surrounded on all sides by other buildings.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -458,6 +702,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-gear",
   "cite": "The GEAR is Kajima’s regional headquarters, integrating office, R&D, and open innovation functions.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -469,6 +719,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/bukit-timah-railway-station--9-mile-platform",
   "cite": "The Bukit Timah Railway Station and Staff Quarters are two heritage railway structures located along the Rail Corridor.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "social",
+   "cultural",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -480,6 +737,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/church-of-the-blessed-sacrament",
   "cite": "The Church of The Blessed Sacrament at 1 Commonwealth Drive opened in 1965 by Archbishop Michael Olcomendy, Iversen & Van Sitteren Partners as the Architects.",
   "kind": "writeup",
+  "values": [
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -491,6 +753,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/church-of-the-navity-of-the-blessed-virgin-mary",
   "cite": "Church of Nativity of the Blessed Virgin Mary, designed in a Neo-Gothic style, has been a prominent feature in Hougang since 1901, offering education, religious support to the community.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "social",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -502,6 +771,9 @@
   "url": "https://singaporearchitect.sg/awards/projects/cloister-house",
   "cite": "This house uses the typology of a cloister to provide a private outdoor courtyard for the living area. A tower block is ringed by a single storey structure and creates a unique frontage to this detached house.",
   "kind": "writeup",
+  "values": [
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -513,6 +785,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/goodlife-studio--bukit-purmei",
   "cite": "Celebrating innovation and progressive construction technology as envisioned by BCA, the sustainability-focused project further endows the campus environment through design features that allow for dynamic planning and…",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -524,6 +801,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-of-a-thousand-leave",
   "cite": "In creating a multi-generational semi-detached house, the design seeks to create a central common space that fosters a sense of connectedness while still providing distinct private spaces for the individual family…",
   "kind": "writeup",
+  "values": [
+   "social",
+   "environmental"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -535,6 +816,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-of-parts",
   "cite": "House of Parts is a renovation project for a couple and their two young children where function meets art, injecting bursts of delight into everyday functions with nature-filled corners and nostalgic references.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -546,6 +833,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/pan-pacific-orchard",
   "cite": "Pan Pacific Orchard proposes a new prototype for highly liveable, tropical, high-density, high-rises.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "environmental"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -557,6 +848,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/rumah-kechik",
   "cite": "Located in UNESCO World Heritage City of Malacca, Malaysia, Rumah Kechik is a conservation and adaptive reuse intervention within three 200-year-old shophouses, extending from an existing hotel; housing a restaurant…",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "cultural"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -568,6 +863,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/singapore-chinese-chamber-of-commerce-and-industry",
   "cite": "The Singapore Chinese Chamber of Commerce & Industry (SCCCI) stands as an emblem of the Chinese business community in Singapore.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "cultural",
+   "economic",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -579,6 +880,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/touching-eden-house",
   "cite": "The design inspiration was a biophilic pavilion on stilts, wrapped in timber lattice, situated on Botanic Gardens' edge.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "environmental"
+  ],
   "bid": "touching-eden-house",
   "src": "sia"
  },
@@ -590,6 +895,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/37-one-tree-hill",
   "cite": "This house presents a well orchestrated material palette with a strong emphasis on craftsmanship and tactility.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -601,6 +910,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/alila-kothaifaru-maldives",
   "cite": "The ID treatment of Alila Kothaifaru Maldives successfully presents a holistic and well integrated design approach that exudes an understated elegance that is befitting of a luxury island getaway.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -612,6 +927,16 @@
   "url": "https://singaporearchitect.sg/awards/projects/delta-sport-centre2",
   "cite": "Delta Sports Centre is exemplary in the addressing and reutilisation of an existing structure, demonstrating a sensitive and thoughtful approach.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -623,6 +948,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/forgetting-time-house",
   "cite": "The Jury commends the well detailed and high quality of workmanship executed consistently throughout the well-scaled family sanctuary.",
   "kind": "writeup",
+  "values": [
+   "environmental",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -634,6 +964,16 @@
   "url": "https://singaporearchitect.sg/awards/projects/gallop-extension-at-singapore-botanic-gardens",
   "cite": "The architect’s thorough research of the historical narratives, site context and conserved buildings is evident, as every design intervention was introduced with sensitivity and restraint.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "sbg",
   "src": "sia"
  },
@@ -645,6 +985,14 @@
   "url": "https://singaporearchitect.sg/awards/projects/garden-pod-at-gardens-by-the-bay",
   "cite": "The jury commends the architect’s intentional use of this small-scaled project to test bed sustainable principles, off-site fabrication and efficient on-site assembly.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "gbtb",
   "src": "sia"
  },
@@ -656,6 +1004,7 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-with-verandahs",
   "cite": "",
   "kind": "writeup",
+  "values": [],
   "bid": "",
   "src": "sia"
  },
@@ -667,6 +1016,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/jtc-cleantech-three",
   "cite": "At its core, the project reveals a simple plan of linear buildings, yet it manages to surprise and engage visitors with unexpected elements thoughtfully interspersed throughout the space.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -678,6 +1032,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/le-corbusier-a-travelling-exhibition",
   "cite": "What started out as an exercise to introduce interns and fresh graduates to Le Corbusier’s Houses in Rene’s office has evolved into an impactful education medium, that allows the master architect’s residential projects…",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "social",
+   "environmental",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -689,6 +1049,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/make-house",
   "cite": "The architect's use of a controlled palette results in a delightful ensemble that addresses and innovates on various constraints.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -700,6 +1066,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/ntu-academic-building-south",
   "cite": "The jury is impressed with the Design Team’s effort in utilising a relatively locally untested material- Mass Engineered Timber in the tropics on an extensive urban scale.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -711,6 +1082,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/nus-school-of-computing-com3",
   "cite": "This project is successful in achieving its design aspiration as a ‘bridge building’ both physically through linkages between buildings and as an important social connector.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "social",
+   "environmental",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -722,6 +1099,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/nus-sde1--3-",
   "cite": "The jury appreciated the emphasis on the importance of adaptive reuse in contemporary architecture and appreciated that the handsome proportions and language of the existing building had been retained and improved on…",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -733,6 +1116,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/of-bricks-and-breath-design-award",
   "cite": "With the concept of ‘embracing nature’, the factory integrated locally sourced bricks, and passive strategies to give the factory typology a fresh new look.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "environmental",
+   "economic",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -744,6 +1133,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/punggol-soka-centre",
   "cite": "The Punggol Soka Centre presents a sophisticated urban response to a challenging corner site.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -755,6 +1151,14 @@
   "url": "https://singaporearchitect.sg/awards/projects/reconstruction-of-twin-cinema-princess-theatres-to-a-new-4-storey-cinema-in-bedok-town",
   "cite": "This renovated commercial building represents a successful repositioning of an urban landmark, skillfully addressing a significant corner within the town centre.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "economic",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -766,6 +1170,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/seek-hq-cremorne-australia",
   "cite": "The Jury acknowledges the clever move of the architect to address the envelope control requirements of the site through the iconographic ‘warehouse pitched roof’ envelope.",
   "kind": "writeup",
+  "values": [
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -777,6 +1186,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/singtel-waterfront-theatre",
   "cite": "This project showcases a sophisticated elevational treatment that transforms itself from day to night through successful lighting design.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -788,6 +1201,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/wanderlust",
   "cite": "The architect breathed new life into a tired boutique hotel which was originally a conserved Chinese Clan School, built in the 1920s. The project encompasses hotel branding, restoration, interior design and way-finding.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "cultural"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -799,6 +1216,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2023/capitaspring/",
   "cite": "CapitaSpring stands out for its vertical urbanism, filled with lush greenery and a range of publicly accessible spaces.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "cspr",
   "src": "pda"
  },
@@ -810,6 +1235,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2023/singapore-pavilion-expo-2020-dubai/",
   "cite": "With its seamless integration of nature, technology, and the built environment, the Singapore Pavilion, Expo 2020 Dubai not only amplifies Singapore’s position as a sustainable and green city, but it also serves as a…",
   "kind": "jury",
+  "values": [
+   "place_attachment",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -821,6 +1252,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2023/state-courts-towers/",
   "cite": "Demonstrating a thorough understanding of the complexities of the programming and circulation requirements of a court complex, the design of the State Courts Towers not only achieved a clear segregation in the…",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -832,6 +1272,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2023/tebet-eco-park/",
   "cite": "In just 15 months, a once neglected and degraded public park in South Jakarta beset with a host of environmental and social problems was transformed into a large and vibrant park embraced by the local community.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -843,6 +1292,14 @@
   "url": "https://singaporearchitect.sg/awards/projects/a-brick-mortar-shop",
   "cite": "Inspired by the term brick-and-mortar, which means a physical presence of a business or organization, we designed a multi-label kitchen appliances shop using cement bricks.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "environmental",
+   "economic",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -854,6 +1311,9 @@
   "url": "https://singaporearchitect.sg/awards/projects/a-scintillating-tapestry-at-61-robinson-road",
   "cite": "It is quite the challenge to introduce a new, strong, formal language as intervention within an existing Post-Modern Art-Deco building.",
   "kind": "writeup",
+  "values": [
+   "aesthetic"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -865,6 +1325,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/additions-and-alterations-to-st-james-power-station",
   "cite": "The Jury commends the architects for embracing the complexity and scale of this building, where the interior and exterior spaces are executed masterfully and with great attention, down to the level of construction…",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -876,6 +1343,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/alkaff-courtview--alkaff-lakeview",
   "cite": "The Jury recognises the Architect’s successful implementation of a Housing Development Board project that reflects the concept of living in a park.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "social",
+   "environmental",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -887,6 +1361,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/gsk-asia-house1",
   "cite": "The Jury commends the design team for the execution of GSK’s building interior design.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -898,6 +1376,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-of-trees",
   "cite": "The Jury acknowledges the success of the House of Trees lies in the architect’s re-contextualising the urban surroundings of a residence through the use of deep, occupiable, lush landscaped balconies.",
   "kind": "writeup",
+  "values": [
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -909,6 +1392,15 @@
   "url": "https://singaporearchitect.sg/awards/projects/meyer-house",
   "cite": "MeyerHouse sits in Singapore’s prime eastern residential enclave.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -920,6 +1412,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/outside-in",
   "cite": "This house for a family of five sits on high ground with the rear having the view but facing west. The front faces east on a typical residential street.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "social",
+   "environmental"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -931,6 +1428,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/petit-jervois",
   "cite": "The jury commends the project for its innovative planning.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -942,6 +1445,14 @@
   "url": "https://singaporearchitect.sg/awards/projects/raumplan-house",
   "cite": "Raumplan House is an inter-terrace house for a young family of four, who sought a home with generous and airy spaces for intimate familial connections and for lively entertainment, set amongst nature.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -953,6 +1464,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/singapore-pavilion-world-expo-2020-dubai",
   "cite": "The Singapore Pavilion is successful in telling Singapore’s story of overcoming physical limitations as a small island city-state to become a liveable, biophilic city of the future.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -964,6 +1482,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/stop-all-the-clocks",
   "cite": "Standing out uncannily in the landscape of Singapore, clear and strong roofs and a simple formal layout give orientation and clarity to the project.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -975,6 +1500,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/terrace-flat",
   "cite": "In this post-Covid era, where work and leisure co-exist, this HDB home is adaptively reimagined as a living space foistered through distinctive materiality and tactility.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "social",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -986,6 +1516,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-hedberg",
   "cite": "The co-location of the historic Theatre Royal with new The Hedberg - a contemporary performance and creative arts centre is complex on many levels.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -997,6 +1533,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-temasek-shophouse",
   "cite": "The Jury commends the Team’s effort to reinstate the former glory of The Temasek Shophouse, through this conservation project.",
   "kind": "writeup",
+  "values": [
+   "social",
+   "cultural"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1008,6 +1548,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-unfolding-house",
   "cite": "The jury finds that this addition and alterations project, with its new façade, creates an interesting design dialogue between the addition and the existing neo-classical building.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1019,6 +1564,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/al-algarrabosa",
   "cite": "The residence at Al Algarrabossa is an intricately detailed addition to an estate adjacent to two existing houses and an olive plantation.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1030,6 +1580,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/beijing-courtyard-house",
   "cite": "The designers spared no effort at every stage of the project. From the onset, they studied the various elements of the existing renovated Hutong house.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1041,6 +1596,16 @@
   "url": "https://singaporearchitect.sg/awards/projects/citi-wealth-hub",
   "cite": "This project is a manifestation of immersive landscaping and biophilia. The success of the interior spaces is many-fold.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1052,6 +1617,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/delight-singapore-pavilion-at-venice-biennale-2018",
   "cite": "The jury commended the Singapore Pavilion at Venice Biennale 2018 for being an exhibition design that exhibited multiple layers of ideas surrounding the narrative of architectural practice and living in Singapore…",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1063,6 +1633,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/east-coast-park-rejuvenation",
   "cite": "The East Coast Park Rejuvenation is a master plan of East Coast Park with a strong planning strategy consisting of delightful nodes and paths.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "technical"
+  ],
   "bid": "ecp",
   "src": "sia"
  },
@@ -1074,6 +1650,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/garden-curtain-wallgarden-curtain-wall",
   "cite": "The design of the Garden Curtain Wall is an unconventional approach to an office building typology nestled in a shophouse city block: a departure from the usual approach to usable space, GFA and sky terraces.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1085,6 +1668,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/house-of-gables",
   "cite": "The House of Gables is a 3-generation house that directly addresses the memory of the family’s former house and heritage through several specific points, such as the reuse of saved family lampshades, highlighting dormer…",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "place_attachment",
+   "cultural",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1096,6 +1685,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/me-house",
   "cite": "The jury commends the architects’ bold departure: having a house that turns completely inwards to a sanctuary where occupants communicate via an open, private courtyard.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1107,6 +1701,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/national-day-parade-2018-stage",
   "cite": "The design of the stage for National Day Parade 2018 drew its inspiration from urban plazas with the intent to bring the stage closer to its spectators.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1118,6 +1717,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/nus-e7",
   "cite": "NUS E7 is a research facility nested in the centre of the NUS campus. The jury commended the project for its beautiful façade design.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1129,6 +1733,12 @@
   "url": "https://singaporearchitect.sg/awards/projects/one--only-desaru-coast",
   "cite": "Sited on a former golf course, the resort’s low laying blocks are master planned within strict and conceptual grids akin to an abstract artwork.",
   "kind": "writeup",
+  "values": [
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1140,6 +1750,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/prototype-sales-gallery--experience-centre",
   "cite": "The Prototype Sales Gallery and Experience Center projected a vision that is at once futuristic and utopian through the handling of atmospheres, experiences and mood, both in its envelope design and flow of spaces…",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1151,6 +1765,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/skyparc--dawson",
   "cite": "Amidst stringent requirements for public housing, the Jury commends SkyParc@Dawson for its efforts at being able to synergize landscape and views on multiple levels through thoughtful layered composition.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "environmental",
+   "contextual"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1162,6 +1781,10 @@
   "url": "https://singaporearchitect.sg/awards/projects/the-hafary-gallery",
   "cite": "This project challenges the typology of a tile showroom. The various spaces organized around “The Plaza” are whimsically themed to appeal to mass customers.",
   "kind": "writeup",
+  "values": [
+   "place_attachment",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1173,6 +1796,11 @@
   "url": "https://singaporearchitect.sg/awards/projects/wilmar-international",
   "cite": "The architects for Wilmar International have demonstrated an understanding of planning and human scale, evidenced through the use of terracing to reduce the perception of building mass, which is commendable.",
   "kind": "writeup",
+  "values": [
+   "functional",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1184,6 +1812,13 @@
   "url": "https://singaporearchitect.sg/awards/projects/ytl-headquarters",
   "cite": "The Jury is impressed with the designer’s intention to bridge the aspirations of both the founding and newer generations of leaders within the company through design.",
   "kind": "writeup",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "social",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "sia"
  },
@@ -1195,6 +1830,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/airmesh-pavilion/",
   "cite": "AirMesh Pavilion and the technology behind it put Singapore firmly at the forefront of global additive manufacturing of complex structures.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1206,6 +1847,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/cloister-house/",
   "cite": "Cloister House is a fresh and artful reinterpretation of the tropical courtyard house. The one-storey house is composed of a grid of rectangles that is topped by a series of inverted pitched roofs.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1217,6 +1866,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/etania-green-school/",
   "cite": "More than just a school building, Etania Green School is a learning ecosystem designed for the tens of thousands of stateless children whose parents work in the oil palm plantations of Sabah.",
   "kind": "jury",
+  "values": [
+   "place_attachment",
+   "social",
+   "environmental",
+   "economic",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1228,6 +1886,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/goodlife-makan/",
   "cite": "GoodLife! Makan has pioneered a successful prototype to purposefully reintegrate stay-alone elderly back into the community and enliven the idea of ageing-in-place.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1239,6 +1905,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/jewel-changi-airport/",
   "cite": "Jewel Changi Airport redefines the notion of an aviation transit hub by creating a public-centric facility accessible to transit passengers.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "jewl",
   "src": "pda"
  },
@@ -1250,6 +1925,16 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/kampung-admiralty/",
   "cite": "The architects conceived Kampung Admiralty as an urban tropical village for seniors.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "environmental",
+   "economic",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "kadm",
   "src": "pda"
  },
@@ -1261,6 +1946,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2020/sparkletots-large-preschool-at-punggol/",
   "cite": "Sparkletots Large Preschool at Punggol reinvents the notion of a conventional childcare centre in Singapore by providing safety, security and inclusiveness through the inventive use of a circular form.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1272,6 +1963,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/china-fuzhou-jin-niushan-trans-urban-connector-fudao/",
   "cite": "China Fuzhou Jin Niu Shan Trans-Urban Connector, otherwise known simply as Fudao, is an urban-scale project that activates a once inaccessible part of the city.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "social",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1283,6 +1983,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/mediacorp-campus/",
   "cite": "Mediacorp Campus is a simple expression of a complex spatial programme.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "economic",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1294,6 +2001,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/oasia-hotel-downtown/",
   "cite": "Oasia Hotel Downtown is a mixed-use hotel and commercial development that envisions what a tropical skyscraper could be.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "environmental",
+   "economic",
+   "contextual"
+  ],
   "bid": "oasi",
   "src": "pda"
  },
@@ -1305,6 +2019,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/singapore-changi-airport-terminal-4/",
   "cite": "Singapore Changi Airport Terminal 4 (T4) is a study in the design of user experiences. We all travel and fly, and airports are often one of the biggest pain points of the journey.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "economic",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1316,6 +2036,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/the-future-of-us-pavilion/",
   "cite": "The Future of Us Pavilion is a bold move in the Singapore design landscape. The successful form-finding exercise as a means of determining an intrinsically efficient structural and load-resisting form is commendable.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1327,6 +2055,16 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/the-tembusu/",
   "cite": "The Tembusu is a condominium skilfully wrapped with the delicate threads of nature, resulting in a breathing and living façade.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1338,6 +2076,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/",
   "cite": "The Warehouse Hotel has set the benchmark for a Singaporean boutique hotel.",
   "kind": "jury",
+  "values": [
+   "place_attachment",
+   "social",
+   "cultural",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1349,6 +2095,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2016/enabling-village/",
   "cite": "Enabling Village encourages designers to build a better world through design, by not designing.",
   "kind": "jury",
+  "values": [
+   "social",
+   "environmental",
+   "contextual"
+  ],
   "bid": "enab",
   "src": "pda"
  },
@@ -1360,6 +2111,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2016/national-design-centre/",
   "cite": "The National Design Centre is a study of transformation and adaptive reuse. Its design is noteworthy for its restrained intervention that allows light to be the defining element of the spaces.",
   "kind": "jury",
+  "values": [
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1371,6 +2129,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2016/skyterrace-at-dawson/",
   "cite": "SkyTerrace @ Dawson is a fresh and innovative project that provides a solution for public housing in Singapore with a specific focus on the concept of multi-generational living.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1382,6 +2148,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2016/skyville-at-dawson/",
   "cite": "SkyVille @ Dawson envisions a new typology for public housing in high-density urban areas.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental"
+  ],
   "bid": "skyv",
   "src": "pda"
  },
@@ -1393,6 +2167,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2016/wah-son/",
   "cite": "Wah Son @ Seletar Aerospace Park is a simple factory building with a sophisticated expression. It makes a strong statement for the architectural potential of a simple typology.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "economic",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1404,6 +2187,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2015/architects-office-at-kim-yam-road/",
   "cite": "The vaulted ceiling, part of an existing structure in a former school built in the 1960s, is emphasised and punctuated with black steel forms. This makes for a remarkable office for architecture firm, Park + Associates.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1415,6 +2205,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2015/library-at-orchard/",
   "cite": "library@orchard is a testament to the process and approach of the entire design team to define a library experience that is more relevant and accessible to the public.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "social",
+   "economic",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1426,6 +2222,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2015/national-gallery-singapore/",
   "cite": "The transformation of the former Supreme Court and the adjacent City Hall to become the National Gallery Singapore demonstrates great sensitivity and respect for the historical architecture, while meeting the exacting…",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "ngal",
   "src": "pda"
  },
@@ -1437,6 +2240,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2015/sunray-woodcraft-construction-headquarters/",
   "cite": "Sunray Woodcraft Construction Headquarters is a ray of light in the midst of a bleak industrial area.",
   "kind": "jury",
+  "values": [
+   "environmental",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1448,6 +2256,9 @@
   "url": "https://pda.designsingapore.org/award-recipients/2015/the-caterpillars-cove-child-development-and-study-centre/",
   "cite": "This compelling space, in which the environment is the ‘third teacher’* demonstrates a thorough understanding of early childhood development.",
   "kind": "jury",
+  "values": [
+   "environmental"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1459,6 +2270,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2015/the-oliv/",
   "cite": "The Oliv is exemplary of an innovative interpretation of existing building regulations, and how that can transform and create new opportunities for multi-level living in Singapore.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1470,6 +2288,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2014/jurong-eco-garden/",
   "cite": "Led by the idea of the Green Core as a fundamental guiding principle in planning the site, the designers of Jurong Eco-Garden gave a high level of consideration to users and the natural inhabitants that influence the…",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1481,6 +2306,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2014/kent-vale/",
   "cite": "An extension to the existing faculty housing at National University of Singapore’s campus in Clementi, Kent Vale offers an innovative housing solution that caters to a range of users while maintaining the quality of…",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1492,6 +2325,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2014/sandcrawler/",
   "cite": "The Sandcrawler skilfully weaves together an elegant office building and a public garden that relate well to their environment.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1503,6 +2342,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2014/t-house/",
   "cite": "T House is a statement of resistance with a clear and honest position that offers a different experience of living in the tropics. It challenges the norms of today’s design and construction of homes in Singapore.",
   "kind": "jury",
+  "values": [
+   "place_attachment",
+   "environmental",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1514,6 +2358,16 @@
   "url": "https://pda.designsingapore.org/award-recipients/2013/gardens-by-the-bay/",
   "cite": "To the world, the Supertrees of the Gardens by the Bay have been recognizable emblems of Singapore.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "cultural",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "gbtb",
   "src": "pda"
  },
@@ -1525,6 +2379,16 @@
   "url": "https://pda.designsingapore.org/award-recipients/2013/lucky-shophouse/",
   "cite": "Lucky Shophouse offers a unique, delightful experience that contributes to a sense of place and history while meeting the needs of a modern lifestyle.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1536,6 +2400,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2013/parkroyal-on-pickering/",
   "cite": "PARKROYAL on Pickering is a unique hotel that creates a lush resort experience in the heart of the city.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "prpk",
   "src": "pda"
  },
@@ -1547,6 +2418,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2013/satay-by-the-bay/",
   "cite": "Located next to the Marina Bay waterways and nestled between the Gardens by the Bay and the Marina Barrage, Satay by the Bay reinterprets the quintessential Singapore food centre.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1558,6 +2438,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2012/19-sunset-place/",
   "cite": "19 Sunset Place was created in response to the client’s desire to accommodate additional spaces whilst preserving the original brick house built in the 70s.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "cultural",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1569,6 +2456,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2012/bishan-ang-mo-kio-park/",
   "cite": "With political leadership and committed designers, a significant new physical and social environment has taken shape in the Bishan-Ang Mo Kio Park, enhancing the lives of the community living around it.",
   "kind": "jury",
+  "values": [
+   "social",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "bamk",
   "src": "pda"
  },
@@ -1580,6 +2473,16 @@
   "url": "https://pda.designsingapore.org/award-recipients/2012/martin-no-38/",
   "cite": "Martin No. 38 is located in a former warehouse district close to the Singapore River. The building takes inspiration from the history of the site. It exudes a quiet presence in its raw yet refined and elegant form.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1591,6 +2494,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2012/wonder-box/",
   "cite": "Wonder Box exemplifies the “small is beautiful” concept.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "economic",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1602,6 +2510,14 @@
   "url": "https://pda.designsingapore.org/award-recipients/2011/26-cable-road/",
   "cite": "The design of the house at 26 Cable Road is an excellent example of modesty, economy and refined craftsmanship.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1613,6 +2529,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2011/khoo-teck-puat-hospital/",
   "cite": "Designed as both ‘a hospital in a garden’ and ‘a garden in a hospital’, the Khoo Teck Puat Hospital offers a radically different setting which challenges the stereotypical view of healthcare environments.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "place_attachment",
+   "social",
+   "cultural",
+   "environmental",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "ktph",
   "src": "pda"
  },
@@ -1624,6 +2549,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2011/marina-bay-sands-integrated-resort-singapore/",
   "cite": "Marina Bay Sands skilfully weaves together the complex range of uses, from hotel, shops and exhibition convention to entertainment, into a stunning building for the new downtown.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "mbs",
   "src": "pda"
  },
@@ -1635,6 +2566,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2011/school-of-the-arts/",
   "cite": "Located at one of Singapore’s major intersections within the city centre, the School of the Arts has become a distinctive icon and gateway to the Bras Basah.Bugis arts and cultural district.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "cultural",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "sota",
   "src": "pda"
  },
@@ -1646,6 +2584,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2011/state-theatre-centre-of-western-australia/",
   "cite": "The design of the State Theatre Centre of Western Australia has raised the bar for civic design, going beyond simply meeting the demands of a challenging project brief.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "cultural",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1657,6 +2602,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2010/bartle-bogle-hegarty-shanghai/",
   "cite": "A setting not in the new Shanghai but embedded in the old city fabric provided the starting point for this building fit-out.",
   "kind": "jury",
+  "values": [
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1668,6 +2619,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2010/pinnacle-at-duxton/",
   "cite": "This complex represents an experiment in high-rise, high-density public housing that gives a new dynamic to a familiar residential form.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "place_attachment",
+   "social",
+   "economic",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "pinn",
   "src": "pda"
  },
@@ -1679,6 +2639,9 @@
   "url": "https://pda.designsingapore.org/award-recipients/2010/stadium-mrt-station/",
   "cite": "The dramatic volume the architects have delivered makes this a landmark station appropriate to the importance of the new stadium facility that it will serve.",
   "kind": "jury",
+  "values": [
+   "economic"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1690,6 +2653,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2009/genexis-theatre-fusionopolis/",
   "cite": "The design of the Genexis Theatre rises to the challenge of an extremely difficult site, and succeeds through a wonderfully cohesive amalgamation of highly technical solutions and innovative design.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1701,6 +2669,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2009/henderson-waves/",
   "cite": "The Henderson Waves is Singapore’s highest pedestrian bridge. Standing at 36 metres above ground, it spans across Henderson Road in an iconic, sculptural leap.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "hend",
   "src": "pda"
  },
@@ -1712,6 +2687,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2009/republic-polytechnic/",
   "cite": "The Republic Polytechnic, an ambitious and complex campus, brings order and high execution to institutional design.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "social",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1723,6 +2705,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2009/the-met/",
   "cite": "The Met in Bangkok represents an innovative approach towards high-rise tropical living.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "environmental",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1734,6 +2722,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2008/19-jalan-elok/",
   "cite": "19 Jalan Elok is a house designed in a bold and innovative manner.",
   "kind": "jury",
+  "values": [
+   "functional",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1745,6 +2740,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2008/bbh-office-in-a-warehouse/",
   "cite": "The BBH office is a huge office that used to be an old warehouse.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1756,6 +2756,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2008/laselle-college-of-the-arts/",
   "cite": "The LASALLE College of the Arts makes a bold and courageous statement by creating a powerful place within the city.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "cultural",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1767,6 +2773,16 @@
   "url": "https://pda.designsingapore.org/award-recipients/2008/national-museum-of-singapore/",
   "cite": "The National Museum of Singapore is a building of national significance and iconic value.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "wellbeing",
+   "contextual"
+  ],
   "bid": "nmus",
   "src": "pda"
  },
@@ -1778,6 +2794,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2008/naumi-singapore/",
   "cite": "Naumi, Singapore is a boutique hotel that was retrofitted from the old Metropole Hotel.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "technical",
+   "wellbeing"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1789,6 +2811,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2008/new-majestic-hotel-front-lawn/",
   "cite": "The Front Lawn of the New Majestic Hotel is a tiny piece of surprising landscape that sits on an odd corner of the land outside the hotel.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "social",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1800,6 +2831,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2007/1-moulmein-rise/",
   "cite": "1 Moulmein Rise is a highly accomplished building executed with finesse and sophistication.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1811,6 +2851,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2007/bishan-community-library/",
   "cite": "As a recent addition to a public housing estate, Bishan Community Library has rapidly grown to become a symbolic centre of the community, and has impacted positively on local life and the streetscape.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "environmental",
+   "economic",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1822,6 +2871,9 @@
   "url": "https://pda.designsingapore.org/award-recipients/2007/page-one-bookstore-at-vivocity/",
   "cite": "White fluid shapes on the ceiling like those of a Matisse painting, beckons shoppers to step into its cosy and relaxing environment.",
   "kind": "jury",
+  "values": [
+   "aesthetic"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1833,6 +2885,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2007/philips-singapore-learning-centre/",
   "cite": "There is an amazing interior design project created at the Learning Centre in Asia, where people can interact amidst a uniquely designed environment and learn how to use Philips’ extensive range of medical devices.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "social",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1844,6 +2901,15 @@
   "url": "https://pda.designsingapore.org/award-recipients/2006/church-of-stmary-of-the-angels/",
   "cite": "The Church of St Mary of the Angels demonstrates the depth and richness embedded in architecture and urban design, regardless of the physical size.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "functional",
+   "social",
+   "cultural",
+   "environmental",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1855,6 +2921,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2006/esplanade-theatres-on-the-bay/",
   "cite": "The Esplanade Theatres rise up to the urban design challenge of creating a 360o building with no true rear or backyard, fully addressing the waterfront and the surrounding developments in the Marina Bay area and the…",
   "kind": "jury",
+  "values": [
+   "social",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1866,6 +2937,13 @@
   "url": "https://pda.designsingapore.org/award-recipients/2006/fullerton-hote-and-one-fullerton/",
   "cite": "The Fullerton Hotel / One Fullerton combination encompasses boldness and sensitivity both in its adaptive reuse and contemporary approach.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "place_attachment",
+   "cultural",
+   "technical",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1877,6 +2955,11 @@
   "url": "https://pda.designsingapore.org/award-recipients/2006/mini-habitat/",
   "cite": "The project is the first freestanding, experiential hub for the MINI brand that takes showcasing cars to a new level by incorporating lifestyle into the buying experience.",
   "kind": "jury",
+  "values": [
+   "aesthetic",
+   "economic",
+   "technical"
+  ],
   "bid": "",
   "src": "pda"
  },
@@ -1888,6 +2971,12 @@
   "url": "https://pda.designsingapore.org/award-recipients/2006/new-majestic-hotel/",
   "cite": "The New Majestic Hotel is an imaginative change-of use of the traditional Singapore shophouse and provides a welcome alternative to the standard international hotel experience.",
   "kind": "jury",
+  "values": [
+   "place_attachment",
+   "social",
+   "cultural",
+   "contextual"
+  ],
   "bid": "",
   "src": "pda"
  }

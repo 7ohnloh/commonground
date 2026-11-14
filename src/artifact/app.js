@@ -565,22 +565,21 @@ export function initArtifact() {
   const DIM2THEME = [5,4,4,2,3,1,5,0,4,5];
   const THEMEOF = b => DIM2THEME[DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1])[0][0]];
   const SRCS = [{id:'all', label:'All awards'},{id:'sia', label:'SIA', full:'SIA Architectural Design Awards'},{id:'pda', label:'PDA', full:'President’s Design Award'}];
-  const CSRC = (() => {   // illustrative winners per category per year, per award: [sia, pda]
-    const spec = [[[2,.14],[1,.22],[1,.12],[2,-.03],[1,.17],[4,-.16]], [[0,.07],[0,.11],[1,.05],[1,-.02],[0,.08],[1,-.04]]];
-    return spec.map((sp,si)=>sp.map(([b,sl],c)=>YEARS.map((y,i)=>Math.max(0, Math.round(b + sl*i + Math.sin(i*1.1+c*2+si*1.9)*(si?0.8:1.1))))));
-  })();
+  // Real winners from data/awards.json (pipeline/scrape_expert.py). `values` lists the codebook
+  // values each write-up or jury citation mentions (keyword matched), in the same order as DIMS.
+  const DKEYS = ['aesthetic','functional','place_attachment','social','cultural','environmental','economic','technical','wellbeing','contextual'];
+  const WIN = awardsData.map(o => { const dims = (o.values||[]).map(v=>DKEYS.indexOf(v)).filter(k=>k>=0);
+    return {...o, dims, themes:[...new Set(dims.map(k=>DIM2THEME[k]))]}; });
+  const WINS = (y, src) => WIN.filter(o=>o.y===y && (src==='all' || o.src===src));
+  // winners per theme per year, per award: [sia, pda]. A winner counts under every theme its text mentions.
+  const CSRC = ['sia','pda'].map(s => ACATS.map((_,c) => YEARS.map(y => WINS(y,s).filter(o=>o.themes.includes(c)).length)));
   const COUNTS = ACATS.map((_,c)=>YEARS.map((_,i)=>CSRC[0][c][i]+CSRC[1][c][i]));
   const SER = src => src==='all' ? COUNTS : CSRC[src==='sia'?0:1];
-  const TOT = src => YEARS.map((_,i)=>SER(src).reduce((s,r)=>s+r[i],0));
-  const PRAISE = (() => {   // illustrative share of that year's citations mentioning each dimension
-    const spec = [[52,-1.3],[38,-.2],[30,.4],[24,1.6],[34,-.4],[28,2.1],[14,-.1],[44,-.9],[12,1.7],[36,.5]];
-    return spec.map(([b,s],d)=>YEARS.map((y,i)=>Math.max(3, Math.min(90, b + s*i + Math.sin((i+d*1.7)*1.3)*4 + (d===8 && y>=2020 ? 8 : 0)))));
-  })();
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2018, wf: null, src:'all', focus:null, play:null, built:false, cur:null, tw:null };
   const YMAX = Math.max(8, ...COUNTS.flat());
   const CH = {L:44, R:976, T:16, B:340};
-  const YMX = src => Math.max(src==='pda' ? 4 : 8, ...SER(src).flat());
+  const YMX = src => Math.max(4, ...SER(src).flat());
   const cxi = i => CH.L+(CH.R-CH.L)*i/(YEARS.length-1), cyv = v => CH.B-(CH.B-CH.T)*v/(AW.ymax||YMAX), CWD = (CH.R-CH.L)/(YEARS.length-1);
   const pathOf = arr => arr.map((v,i)=>(i?'L':'M')+cxi(i).toFixed(1)+','+cyv(v).toFixed(1)).join('');
   const areaOf = arr => pathOf(arr)+`L${cxi(arr.length-1).toFixed(1)},${CH.B}L${cxi(0).toFixed(1)},${CH.B}Z`;
@@ -609,7 +608,7 @@ export function initArtifact() {
     AW.built = true; applyVisibility(); updateYear(true);
   }
   function drawGrid(){
-    const g = AW.grid; g.innerHTML = ''; const top = Math.round(AW.ymax), step = top <= 4 ? 1 : 2;
+    const g = AW.grid; g.innerHTML = ''; const top = Math.round(AW.ymax), step = top <= 4 ? 1 : top <= 10 ? 2 : 5;
     for (let v=0; v<=top; v+=step) { el('line',{x1:CH.L,x2:CH.R,y1:cyv(v),y2:cyv(v),stroke:'#ECE7DE'},g);
       const t = el('text',{x:CH.L-12,y:cyv(v)+4,'text-anchor':'end','font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},g); t.textContent = v; }
   }
@@ -626,9 +625,9 @@ export function initArtifact() {
   function showTip(i){
     const y = YEARS[i], rows = [...AW.on].map(k=>[k, AW.cur[k][i]]).sort((a,b)=>b[1]-a[1]);
     const split = k => AW.src==='all' ? `<small style="color:#A9A396;margin-left:6px;font-size:11px;font-weight:400">${CSRC[0][k][i]} SIA · ${CSRC[1][k][i]} PDA</small>` : '';
-    const total = rows.reduce((s,r)=>s+r[1],0);
-    AW.tip.innerHTML = `<div class="y">${y}</div>` + rows.map(([k,v])=>`<div class="r" style="--c:${ACOL[k]};${AW.focus===k?'color:#fff;font-weight:600':AW.focus!==null?'opacity:.55':''}"><span>${esc(ACATS[k])}</span><span>${v}${split(k)}</span></div>`).join('')
-      + `<div class="ft">${total} wins shown · ${y===AW.year ? 'open below' : 'click to open'}</div>`;
+    const total = WINS(y, AW.src).length;
+    AW.tip.innerHTML = `<div class="y">${y}</div>` + (total ? rows.map(([k,v])=>`<div class="r" style="--c:${ACOL[k]};${AW.focus===k?'color:#fff;font-weight:600':AW.focus!==null?'opacity:.55':''}"><span>${esc(ACATS[k])}</span><span>${Math.round(v)}${split(k)}</span></div>`).join('') : '')
+      + `<div class="ft">${total ? `${total} winner${total===1?'':'s'} · ${y===AW.year ? 'open below' : 'click to open'}` : (AW.src==='sia' ? 'SIA project pages start in 2021' : 'No award held this year')}</div>`;
     AW.tip.hidden = false;
     const svg = $('lc'), sr = svg.getBoundingClientRect(), pr = svg.parentElement.getBoundingClientRect(), sc = sr.width/1000;
     let x = sr.left - pr.left + cxi(i)*sc + 18; if (x + AW.tip.offsetWidth > pr.width - 8) x = sr.left - pr.left + cxi(i)*sc - AW.tip.offsetWidth - 18;
@@ -708,13 +707,17 @@ export function initArtifact() {
     $('lchips').querySelector('.all').addEventListener('click',()=>{ ACATS.forEach((_,k)=>AW.on.add(k)); applyVisibility(); });
   }
   function pickYear(y){
-    AW.year = y; AW.wf = null; const TT = TOT(AW.src), i = YEARS.indexOf(y), n = TT[i];
+    AW.year = y; AW.wf = null; const i = YEARS.indexOf(y), ws = WINS(y, AW.src), n = ws.length;
     $('stepTwo').innerHTML = `<b>2 · ${y}</b>`;
     if (AW.built) { updateYear(); pulseYear(); }
-    const rows = DIMS.map((d,k)=>{ const c = Math.round(PRAISE[k][i]/100*n), pc = i ? Math.round(PRAISE[k][i-1]/100*TT[i-1]) : c; return {k, c, ch:c-pc}; }).sort((a,b)=>b.c-a.c).slice(0,5);
-    $('tH').textContent = `Themes in ${y} (illustrative)`;
-    $('tSub').textContent = `Illustrative until jury citations are tagged. Change since ${y-1}.`;
-    $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(FULL(DIMS[r.k]))}</span><span class="ch" style="color:${r.ch>0?'#1E7A46':r.ch<0?'#B33A22':'#55524C'}">${r.ch>0?'▲ rising':r.ch<0?'▼ falling':'– steady'}</span></li>`).join('');
+    // compare with the last year that had winners (PDA skips years; SIA pages start in 2021)
+    let pi = i-1; while (pi>=0 && !WINS(YEARS[pi], AW.src).length) pi--;
+    const pw = pi>=0 ? WINS(YEARS[pi], AW.src) : [];
+    const share = (list,k) => list.length ? list.filter(o=>o.dims.includes(k)).length/list.length : 0;
+    const rows = DIMS.map((d,k)=>({k, c: ws.filter(o=>o.dims.includes(k)).length, ch: pw.length ? share(ws,k)-share(pw,k) : 0})).filter(r=>r.c).sort((a,b)=>b.c-a.c).slice(0,5);
+    $('tH').textContent = `Values juries mention in ${y}`;
+    $('tSub').textContent = n ? `Keyword matches in the ${n} winning write-up${n===1?'':'s'}.${pw.length ? ` Share of winners compared with ${YEARS[pi]}.` : ''}` : 'No winners loaded for this year.';
+    $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(FULL(DIMS[r.k]))} <small style="color:var(--muted)">${r.c} of ${n}</small></span><span class="ch" style="color:${r.ch>.1?'#1E7A46':r.ch<-.1?'#B33A22':'#55524C'}">${!pw.length?'':r.ch>.1?'▲ rising':r.ch<-.1?'▼ falling':'– steady'}</span></li>`).join('');
     renderWinners();
   }
   const AWARDS = (() => {
