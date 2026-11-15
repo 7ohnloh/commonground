@@ -1045,3 +1045,33 @@ aside{gap:24px}
 .cdd-menu [role=option][aria-selected=true]{background:rgba(43,63,224,.08);color:#2B3FE0;font-weight:500}
 .cdd-ck{visibility:hidden;flex:none}
 .cdd-menu [role=option][aria-selected=true] .cdd-ck{visibility:visible}
+
+/* winner directory */
+.dir .dirbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:16px}
+.dir .dirbar .fsel{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.dir .dirreset{margin-left:auto;border:0;background:none;padding:6px 4px;font-size:13px;color:#2B3FE0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.dir .dirreset[hidden]{display:none}
+.dir .dircount{margin-top:16px;font-size:14px;color:var(--body)}
+.dir .dircount b{color:var(--ink);font-weight:700}
+.dir .wl{margin-top:8px}
+.dir .wl .tags span.on{background:rgba(43,63,224,.1);color:#2B3FE0;font-weight:600}
+.dir .dirmore{display:block;margin:18px auto 0;min-height:42px;padding:0 20px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-size:13.5px;color:var(--ink);cursor:pointer}
+.dir .dirmore:hover{border-color:var(--ink)}
+.dir .dirmore[hidden]{display:none}
+
+/* directory rows: clearer hierarchy */
+.dir .wl{margin-top:10px}
+.dir .wl li{grid-template-columns:76px minmax(0,1fr) auto;gap:4px 24px;align-items:start;padding:24px 12px;margin:0 -12px;border-top:1px solid var(--rule);border-radius:0;transition:background .15s}
+.dir .wl li:hover{background:#FAF8F3}
+.dir .wl li.none{display:block;padding:24px 12px}
+.dir .wl .yr{font-family:'Inter Tight',system-ui,sans-serif;font-weight:600;font-size:15px;color:var(--muted);padding-top:5px;font-variant-numeric:tabular-nums}
+.dir .wl .nm{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25;color:var(--ink)}
+.dir .wl .mt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:8px;font-size:13.5px;color:var(--muted)}
+.dir .wl .mt .awsrc{margin:0}
+.dir .wl .mt .lv{color:var(--body);font-weight:500}
+.dir .wl .mt .fm::before{content:'';display:inline-block;width:3px;height:3px;border-radius:50%;background:#B9B2A4;margin-right:10px;vertical-align:middle}
+.dir .wl .ct{font-family:'Inter Tight',system-ui,sans-serif!important;font-style:normal!important;font-size:15px!important;line-height:1.6;color:var(--body)!important;margin-top:12px;padding-left:14px;border-left:2px solid #E4DFD3;max-width:78ch}
+.dir .wl .tags{gap:6px;margin-top:14px}
+.dir .wl .tags span{padding:3px 10px;font-size:12px;color:var(--body);background:#F4F1EA}
+.dir .wl a{align-self:center;min-height:42px;padding:0 18px;font-size:14px}
+@media (max-width:760px){.dir .wl li{grid-template-columns:1fr;gap:8px}.dir .wl .yr{padding:0}.dir .wl a{justify-self:start}}

@@ -887,7 +887,19 @@ aside{gap:24px}
   </div>
   <div class="micro" id="micro">
     <section class="top" aria-labelledby="tH"><h2 id="tH"></h2><div class="sub" id="tSub"></div><ol class="rk" id="rk"></ol></section>
-    <section class="wins" aria-labelledby="wH"><h2 id="wH"></h2><div class="sub">Scraped from the SIA and PDA award pages. Open a source link to read the project page.</div><div class="lchips" id="wf" style="margin-top:10px"></div><ul class="wl" id="wl"></ul></section>
+    <section class="wins dir" id="dir" aria-labelledby="wH">
+      <h2 id="wH">Winner directory</h2>
+      <div class="sub" id="dirSub">Every SIA and PDA winner we have scraped. Open a source link to read the project page.</div>
+      <div class="dirbar">
+        <label class="fsel">Dimension <select id="dDim" aria-label="Dimension"></select></label>
+        <label class="fsel">Era <select id="dEra" aria-label="Era"></select></label>
+        <label class="fsel">Year <select id="dYear" aria-label="Year"></select></label>
+        <button type="button" class="dirreset" id="dReset" hidden>Reset to match chart</button>
+      </div>
+      <div class="dircount" id="dCount" aria-live="polite"></div>
+      <ul class="wl" id="wl"></ul>
+      <button type="button" class="dirmore" id="dMore" hidden></button>
+    </section>
   </div>
   <div class="awnote">Winner lists are real: scraped from singaporearchitect.sg (SIA, 2021–2026) and pda.designsingapore.org (2006–2025; architecture, landscape, interior and other built projects). Themes are a first pass: each winner's write-up or jury citation is matched by keyword against the 10 values, and a winner counts under every theme it mentions. PDA citations are longer than SIA write-ups, so they match more themes. AI tagging will replace this.</div>
 </section>

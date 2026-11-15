@@ -760,7 +760,7 @@ export function initArtifact() {
   }
   function bindRadar(){
     const root = document.querySelector('#eraSum .eradar'); if (!root) return;
-    const redo = () => { root.outerHTML = radarHTML(ERAS[AW.era]); bindRadar(); if (AW.onBuilt) AW.onBuilt(); };
+    const redo = () => { root.outerHTML = radarHTML(ERAS[AW.era]); bindRadar(); if (AW.onBuilt) AW.onBuilt(); dirSync(); };
     root.querySelectorAll('.cmp select').forEach(enhanceSelect);
     root.querySelector('select').addEventListener('change', e => { const v = e.target.value === '' ? null : +e.target.value; if (AW.mode==='year') AW.cmpY = v; else AW.cmpE = v; redo(); });
     const svg = root.querySelector('svg'), tip = root.querySelector('.rtip'), wrap = root.querySelector('.rwrap');
@@ -821,7 +821,7 @@ export function initArtifact() {
         <p class="nt">${esc(s.note)}</p>
         <div class="eg"><em>Seen in</em>${s.eg.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>
 `;
-    bindRadar(); placeEraBand(); if (AW.onBuilt) AW.onBuilt();
+    bindRadar(); placeEraBand(); if (AW.onBuilt) AW.onBuilt(); dirSync();
   }
   // Choosing an era tab also opens a year inside it (its latest year with winners).
   function setEra(i, jump){
@@ -939,11 +939,12 @@ export function initArtifact() {
     AW.mode = mode; const yr = mode === 'year';
     $('viewSeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.m===mode));
     $('yearFsel').hidden = !yr;
-    $('lc').style.display = yr ? 'none' : ''; $('bc').style.display = yr ? '' : 'none'; $('micro').style.display = yr ? '' : 'none';
+    $('lc').style.display = yr ? 'none' : ''; $('bc').style.display = yr ? '' : 'none';
     AW.pin = null;
     if (yr) renderYear();
     else { $('mH').textContent = 'Winning dimensions by year'; $('mSub').textContent = 'Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.';
       AW.era = Math.max(0, eraIx(AW.year)); renderEras(); if (AW.built) updateYear(true); }
+    dirSync();
   }
   function pickYear(y){
     AW.year = y; AW.wf = null; const i = YEARS.indexOf(y), ws = WINS(y, AW.src), n = ws.length;
@@ -957,7 +958,7 @@ export function initArtifact() {
     $('tH').textContent = `Dimensions juries mention in ${y}`;
     $('tSub').textContent = n ? `Keyword matches in the ${n} winning write-up${n===1?'':'s'}.${pw.length ? ` Share of winners compared with ${YEARS[pi]}.` : ''}` : 'No winners loaded for this year.';
     $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(DIMS[r.k])} <small style="color:var(--muted)">${r.c} of ${n}</small></span><span class="ch" style="color:${r.ch>.1?'#1E7A46':r.ch<-.1?'#B33A22':'#55524C'}">${!pw.length?'':r.ch>.1?'▲ rising':r.ch<-.1?'▼ falling':'– steady'}</span></li>`).join('');
-    renderWinners();
+    dirSync();
     if (AW.mode==='year') renderYear();
   }
   const AWARDS = (() => {
@@ -982,15 +983,42 @@ export function initArtifact() {
     return out;
   })();
   const REAL = awardsData;
-  function renderWinners(){
-    const y = AW.year;
-    const recs = REAL.filter(o=>o.y===y && (AW.src==='all' || o.src===AW.src));
-    $('wf').innerHTML = '';
-    $('wH').textContent = `${y} winners${AW.src==='all' ? '' : ' \u00b7 '+AW.src.toUpperCase()}`;
-    const none = `<li class="none">No winners loaded for ${y}${AW.src==='all' ? '' : ' in this award'}. SIA project pages start in 2021. PDA is not held every year.</li>`;
-    $('wl').innerHTML = recs.length ? recs.map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
-      return `<li><div><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span>${esc([o.level, o.firm].filter(Boolean).join(' \u00b7 '))}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">\u201c${esc(o.cite)}\u201d</div>` : ''}</div>
-        ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis \u2192</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a>`}</li>`; }).join('') : none;
+  // ---- Winner directory: filter by dimension, era and year. It starts out matching the chart and keeps following it
+  // until the user changes one of its own filters ("Reset to match chart" re-syncs).
+  const D = { dim:null, era:null, year:null, synced:true, shown:20 };
+  const dirChart = () => AW.mode==='year' ? { dim:null, era:null, year:AW.year }
+    : { dim:(AW.pin!=null && AW.cmpE==null) ? AW.pin : null, era:AW.era, year:null };
+  function dirInit(){
+    $('dDim').innerHTML = '<option value="">All dimensions</option>' + DIMS.map((d,k)=>`<option value="${k}">${esc(d)}</option>`).join('');
+    $('dEra').innerHTML = '<option value="">All eras</option>' + ERAS.map((e,i)=>`<option value="${i}">${esc(e.years)}</option>`).join('');
+    $('dYear').innerHTML = '<option value="">All years</option>' + [...YEARS].reverse().map(y=>`<option value="${y}">${y}</option>`).join('');
+    const num = v => v === '' ? null : +v;
+    $('dDim').addEventListener('change', () => { D.dim = num($('dDim').value); dirUser(); });
+    $('dEra').addEventListener('change', () => { D.era = num($('dEra').value); if (D.year != null && eraIx(D.year) !== D.era) D.year = null; dirUser(); });
+    $('dYear').addEventListener('change', () => { D.year = num($('dYear').value); if (D.year != null) D.era = eraIx(D.year); dirUser(); });
+    $('dReset').addEventListener('click', () => { D.synced = true; dirSync(); });
+    $('dMore').addEventListener('click', () => { D.shown += 20; dirRender(); });
+    ['dDim','dEra','dYear'].forEach(id => enhanceSelect($(id)));
+  }
+  function dirUser(){ D.synced = false; D.shown = 20; dirApply(); }
+  function dirSync(){ if (!$('dDim')) return; if (D.synced) { Object.assign(D, dirChart()); if (D.year != null) D.era = eraIx(D.year); D.shown = 20; } dirApply(); }
+  function dirApply(){
+    $('dDim').value = D.dim == null ? '' : String(D.dim); $('dEra').value = D.era == null ? '' : String(D.era); $('dYear').value = D.year == null ? '' : String(D.year);
+    $('dReset').hidden = D.synced; dirRender();
+  }
+  function dirRender(){
+    const e = D.era != null ? ERAS[D.era] : null;
+    const recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && (D.dim == null || o.dims.includes(D.dim))
+        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))))
+      .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name));
+    const part = [D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
+    $('dCount').innerHTML = `<b>${recs.length}</b> winner${recs.length===1?'':'s'}${part.length ? ' · ' + esc(part.join(' · ')) : ''}`;
+    const none = `<li class="none">No winners match these filters.${AW.src==='sia' ? ' SIA project pages start in 2021.' : ''} PDA is not held every year.</li>`;
+    $('wl').innerHTML = recs.length ? recs.slice(0, D.shown).map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
+      return `<li><div class="yr">${o.y}</div><div class="bd"><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span><span class="lv">${esc(o.level || '')}</span>${o.firm ? `<span class="fm">${esc(o.firm)}</span>` : ''}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${esc(trunc(o.cite, 260))}”</div>` : ''}
+        ${o.dims.length ? `<div class="tags">${o.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>
+        ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis →</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source ↗</a>`}</li>`; }).join('') : none;
+    const rest = recs.length - D.shown; $('dMore').hidden = rest <= 0; if (rest > 0) $('dMore').textContent = `Show ${Math.min(20, rest)} more (${rest} left)`;
   }
   // Make the line chart as tall as it needs to be so the chart card matches the radar panel beside it (no empty space).
   let fitBusy = false;
@@ -1010,6 +1038,7 @@ export function initArtifact() {
   let fitT = 0; const fitSoon = () => { clearTimeout(fitT); fitT = setTimeout(fitChart, 60); };
   AW.onBuilt = fitSoon;
   if (window.ResizeObserver) { const ro = new ResizeObserver(fitSoon); ro.observe($('eraSum')); ro.observe(document.querySelector('.awrow')); }
+  dirInit();
   renderEras(); pickYear(AW.year); fitSoon();
   $('viewSeg').innerHTML = [['era','By era'],['year','By year']].map(([id,l])=>`<button type="button" data-m="${id}" aria-pressed="${id===AW.mode}">${l}</button>`).join('');
   $('viewSeg').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
