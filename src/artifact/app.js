@@ -723,7 +723,7 @@ export function initArtifact() {
         + dimInsights(cur, foc)
         + '<p class="hint">Click another axis to read about it.</p>';
     }
-    return `<div class="eradar"><div class="k">Ten dimensions · what the expert write-ups praise</div>
+    return `<div class="eradar"><div class="k">Dimension profile</div>
       <div class="ectags">${sel}${lg}</div>
       <div class="rwrap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Spider chart of ten dimensions for ${esc(cur.e.years)}. ${cur.n ? `Strongest ${DIMS[top[0]]}, weakest ${DIMS[low[0]]}.` : 'No winners.'} Hover an axis for details, click to read more.">
         ${rings}${spokes}${cmp ? layer(cmp,false) : ''}${layer(cur,true)}${labs}</svg>
@@ -927,7 +927,7 @@ export function initArtifact() {
   function renderYear(){
     const y = AW.year, ws = WINS(y, AW.src), ei = eraIx(y), e = ERAS[ei>=0?ei:0], ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
     renderEraTabs(); $('yearSel').value = y;
-    $('mH').textContent = `Winning dimensions in ${y}`;
+    $('mH').textContent = `Dimensions in ${y}`;
     $('mSub').textContent = 'Number of winners that year whose write-up mentions each dimension. The scale fits each year. Use the Year menu to change year. Hover a bar to see its winners.';
     $('eraSum').innerHTML = `<div class="tx"><div class="k">${y} · ${ws.length} winner${ws.length===1?'':'s'}</div><h3>${y}</h3><p class="ln">Part of “${esc(e.name)}”, ${esc(e.years)}.</p>
       <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>${radarHTML(e)}`;
@@ -942,7 +942,7 @@ export function initArtifact() {
     $('lc').style.display = yr ? 'none' : ''; $('bc').style.display = yr ? '' : 'none';
     AW.pin = null;
     if (yr) renderYear();
-    else { $('mH').textContent = 'Winning dimensions by year'; $('mSub').textContent = 'Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.';
+    else { $('mH').textContent = 'Dimensions over time'; $('mSub').textContent = 'Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.';
       AW.era = Math.max(0, eraIx(AW.year)); renderEras(); if (AW.built) updateYear(true); }
     dirSync();
   }
@@ -955,7 +955,7 @@ export function initArtifact() {
     const pw = pi>=0 ? WINS(YEARS[pi], AW.src) : [];
     const share = (list,k) => list.length ? list.filter(o=>o.dims.includes(k)).length/list.length : 0;
     const rows = DIMS.map((d,k)=>({k, c: ws.filter(o=>o.dims.includes(k)).length, ch: pw.length ? share(ws,k)-share(pw,k) : 0})).sort((a,b)=>b.c-a.c);
-    $('tH').textContent = `Dimensions juries mention in ${y}`;
+    $('tH').textContent = `Most mentioned in ${y}`;
     $('tSub').textContent = n ? `Keyword matches in the ${n} winning write-up${n===1?'':'s'}.${pw.length ? ` Share of winners compared with ${YEARS[pi]}.` : ''}` : 'No winners loaded for this year.';
     $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(DIMS[r.k])} <small style="color:var(--muted)">${r.c} of ${n}</small></span><span class="ch" style="color:${r.ch>.1?'#1E7A46':r.ch<-.1?'#B33A22':'#55524C'}">${!pw.length?'':r.ch>.1?'▲ rising':r.ch<-.1?'▼ falling':'– steady'}</span></li>`).join('');
     dirSync();
@@ -985,7 +985,11 @@ export function initArtifact() {
   const REAL = awardsData;
   // ---- Winner directory: filter by dimension, era and year. It starts out matching the chart and keeps following it
   // until the user changes one of its own filters ("Reset to match chart" re-syncs).
-  const D = { dim:null, era:null, year:null, synced:true, shown:20, q:'' };
+  const D = { dim:null, era:null, year:null, synced:true, shown:20, q:'', both:false };
+  // projects that won both a SIA and a PDA award, matched on project name (ignoring case, punctuation and a few filler words)
+  const nameKey = n => n.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w => w && !['the','of','at','and','world'].includes(w)).sort().join(' ');
+  const PAIRS = (() => { const g = {}; WIN.forEach(o => { (g[nameKey(o.name)] = g[nameKey(o.name)] || []).push(o); });
+    const map = new Map(); Object.values(g).forEach(list => { const a = list.find(o=>o.src==='sia'), b = list.find(o=>o.src==='pda'); if (a && b) { map.set(a, b); map.set(b, a); } }); return map; })();
   const dirChart = () => AW.mode==='year' ? { dim:null, era:null, year:AW.year }
     : { dim:(AW.pin!=null && AW.cmpE==null) ? AW.pin : null, era:AW.era, year:null };
   function dirInit(){
@@ -996,7 +1000,8 @@ export function initArtifact() {
     $('dDim').addEventListener('change', () => { D.dim = num($('dDim').value); dirUser(); });
     $('dEra').addEventListener('change', () => { D.era = num($('dEra').value); if (D.year != null && eraIx(D.year) !== D.era) D.year = null; dirUser(); });
     $('dYear').addEventListener('change', () => { D.year = num($('dYear').value); if (D.year != null) D.era = eraIx(D.year); dirUser(); });
-    $('dReset').addEventListener('click', () => { D.synced = true; dirSync(); });
+    $('dReset').addEventListener('click', () => { D.synced = true; D.both = false; dirSync(); });
+    $('dBoth').addEventListener('click', () => { D.both = !D.both; D.shown = 20; dirApply(); });
     $('dSearch').addEventListener('input', () => { D.q = $('dSearch').value; D.shown = 20; dirRender(); });
     $('wl').addEventListener('click', e => { if (e.target.closest('#dAll')) { D.era = D.year = D.dim = null; D.synced = false; dirApply(); } });
     $('dMore').addEventListener('click', () => { D.shown += 20; dirRender(); });
@@ -1006,21 +1011,21 @@ export function initArtifact() {
   function dirSync(){ if (!$('dDim')) return; if (D.synced) { Object.assign(D, dirChart()); if (D.year != null) D.era = eraIx(D.year); D.shown = 20; } dirApply(); }
   function dirApply(){
     $('dDim').value = D.dim == null ? '' : String(D.dim); $('dEra').value = D.era == null ? '' : String(D.era); $('dYear').value = D.year == null ? '' : String(D.year);
-    $('dReset').hidden = D.synced; dirRender();
+    $('dReset').hidden = D.synced && !D.both; $('dBoth').setAttribute('aria-pressed', D.both); dirRender();
   }
   function dirRender(){
     const e = D.era != null ? ERAS[D.era] : null;
     const toks = D.q.toLowerCase().split(/\s+/).filter(Boolean), hay = o => [o.name, o.firm, o.level, o.cite].join(' ').toLowerCase();
     const hl = t => { const h = esc(t); return toks.length ? h.replace(new RegExp('(' + toks.map(k => esc(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi'), '<mark>$1</mark>') : h; };
     const recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && (D.dim == null || o.dims.includes(D.dim))
-        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))) && toks.every(k => hay(o).includes(k)))
+        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))) && toks.every(k => hay(o).includes(k)) && (!D.both || PAIRS.has(o)))
       .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name));
-    const part = [toks.length ? '“' + D.q.trim() + '”' : null, D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
+    const part = [D.both ? 'Won both awards' : null, toks.length ? '“' + D.q.trim() + '”' : null, D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
     $('dCount').innerHTML = `<b>${recs.length}</b> winner${recs.length===1?'':'s'}${part.length ? ' · ' + esc(part.join(' · ')) : ''}`;
     const narrowed = D.dim != null || D.era != null || D.year != null;
     const none = `<li class="none">No winners match${toks.length ? ' “' + esc(D.q.trim()) + '”' : ' these filters'}${narrowed ? ' with the current filters' : ''}.${AW.src==='sia' ? ' SIA project pages start in 2021.' : ''}${narrowed && toks.length ? ' <button type="button" class="dirlink" id="dAll">Search all years and dimensions</button>' : ''}</li>`;
     $('wl').innerHTML = recs.length ? recs.slice(0, D.shown).map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
-      return `<li><div class="yr">${o.y}</div><div class="bd"><div class="nm">${hl(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span><span class="lv">${esc(o.level || '')}</span>${o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${hl(trunc(o.cite, 260))}”</div>` : ''}
+      return `<li><div class="yr">${o.y}</div><div class="bd"><div class="nm">${hl(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span><span class="lv">${esc(o.level || '')}</span>${PAIRS.has(o) ? `<span class="also">Also won ${PAIRS.get(o).src.toUpperCase()} ${PAIRS.get(o).y}</span>` : ''}${o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${hl(trunc(o.cite, 260))}”</div>` : ''}
         ${o.dims.length ? `<div class="tags">${o.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>
         ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis →</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source ↗</a>`}</li>`; }).join('') : none;
     const rest = recs.length - D.shown; $('dMore').hidden = rest <= 0; if (rest > 0) $('dMore').textContent = `Show ${Math.min(20, rest)} more (${rest} left)`;

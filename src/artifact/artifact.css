@@ -1086,3 +1086,15 @@ aside{gap:24px}
 
 #awardsView .aw-head p{color:#6B665C}
 #awardsView .aw-head p b{font-weight:600;color:var(--ink);background:linear-gradient(transparent 62%,rgba(43,63,224,.14) 62%);padding:0 2px;border-radius:2px}
+
+/* keep dropdown icons their own size inside the radar panel (its svg rules must not stretch them) */
+.eradar .cdd svg{display:block;width:auto;height:auto;margin:0;overflow:visible;cursor:inherit}
+.eradar .cdd-chev svg{width:12px;height:8px}
+.eradar .cdd-menu svg.cdd-ck{width:16px;height:12px}
+.cdd-menu{overflow-x:hidden}
+.eradar .cdd-menu [role=option]{min-height:0;height:auto;padding:9px 12px;font-size:13.5px}
+
+.dir .dirtoggle{height:40px;padding:0 16px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-family:'Inter Tight',system-ui,sans-serif;font-size:13.5px;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.dir .dirtoggle:hover{border-color:#B9B2A4}
+.dir .dirtoggle[aria-pressed=true]{background:rgba(43,63,224,.08);border-color:#2B3FE0;color:#2B3FE0;font-weight:600}
+.dir .wl .mt .also{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:rgba(43,63,224,.08);color:#2B3FE0;font-size:12px;font-weight:600}
