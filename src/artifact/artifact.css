@@ -909,15 +909,7 @@ aside{gap:24px}
 .eradar .rpin cite a{color:var(--blue);text-decoration:none}
 .eradar .rpin cite a:hover{text-decoration:underline}
 .eradar .rpin .hint{margin:10px 0 0;text-align:left;font-size:12px;color:var(--muted)}
-.ynav[hidden]{display:none!important}
-.ynav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px}
-.ynav .yarr{display:flex;align-items:center;gap:6px}
-.ynav .yarr button{width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:#fff;font-size:20px;line-height:1;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
-.ynav .yarr button:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
-.ynav .yarr button:disabled{opacity:.3;cursor:default}
-.ynav .yarr b{min-width:74px;text-align:center;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:30px;letter-spacing:-.03em}
 .erastats .mv li b{font-size:11.5px}
-.ynav .yarr{flex:none}
 
 /* year view: ranking moved under the chart, so it is hidden at the bottom */
 .micro .top{display:none}
@@ -993,7 +985,6 @@ aside{gap:24px}
 .dimsel .lchips button.dim{opacity:1}
 .dimsel .lchips .allbtn::before{display:none}
 .dimsel .lchips .allbtn{color:var(--muted);border-bottom:1px solid var(--rule);border-radius:8px 8px 0 0;margin-bottom:4px}
-.eras{margin-bottom:24px}
 .awbar select{appearance:none;-webkit-appearance:none;padding:0 38px 0 16px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23191817' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center}
 
 .eradar .trendsvg{display:block;width:100%;max-width:460px;height:auto;margin-top:6px;overflow:visible}
@@ -1004,3 +995,22 @@ aside{gap:24px}
 .eradar .rtip .tr u{text-align:right;font-size:11.5px}
 .eradar .al.on{fill:var(--ink)}
 .eradar .def{margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
+.eradar .rtip{width:max-content;white-space:nowrap}
+.eradar .rtip .tr u{white-space:nowrap}
+.eradar .rtip .tr{column-gap:10px}
+.eradar .rtip .tr u{margin-left:6px}
+.eradar .tov{cursor:default}
+
+/* era tabs inside the chart card */
+.macro .eras{display:flex;gap:4px;margin:18px 0 0;padding:0;border-radius:0;background:none;border-bottom:1px solid var(--rule)}
+.macro .eras button{flex:1 1 0;min-width:0;min-height:0;padding:10px 12px 12px;border-radius:10px 10px 0 0;background:transparent;box-shadow:none;position:relative;gap:2px}
+.macro .eras button:hover{background:#F6F3EC}
+.macro .eras button[aria-selected=true]{background:transparent;box-shadow:none}
+.macro .eras button[aria-selected=true]::after{content:'';position:absolute;left:12px;right:12px;bottom:-1px;height:2px;border-radius:2px;background:var(--ink)}
+.macro .eras .yr{font-family:'Inter Tight',system-ui,sans-serif;font-size:12.5px;letter-spacing:0;color:var(--muted)}
+.macro .eras .nm{font-size:15px;font-weight:500;color:var(--muted)}
+.macro .eras button[aria-selected=true] .nm{color:var(--ink);font-weight:600}
+.macro .eras button[aria-selected=true] .yr{color:var(--body)}
+.macro .eras .now{color:var(--ora);font-size:11px}
+
+.awbar .fsel[hidden]{display:none}

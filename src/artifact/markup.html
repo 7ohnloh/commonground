@@ -870,15 +870,15 @@ aside{gap:24px}
     <h1>Award dimensions, 2006–2026</h1>
     <p>Each line shows how often a dimension appears in winning projects across the SIA Architectural Design Awards and the President’s Design Award (PDA). Switch to By year to see each year’s winners.</p>
   </div>
-  <div class="eras" id="eraTabs" role="tablist" aria-label="Era"></div>
   <div class="awrow">
   <section class="macro" aria-labelledby="mH">
     <div class="hd"><div><h2 id="mH">Winning dimensions by year</h2><div class="sub" id="mSub">Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.</div></div></div>
     <div class="awbar">
       <div class="seg" id="viewSeg" role="group" aria-label="View"></div>
       <label class="fsel">Awards <select id="srcSel" aria-label="Award source"></select></label>
+      <label class="fsel" id="yearFsel" hidden>Year <select id="yearSel" aria-label="Year"></select></label>
     </div>
-    <div class="ynav" id="ynav" hidden><div class="yarr"><button type="button" id="yPrev" aria-label="Previous year">‹</button><b id="yLab"></b><button type="button" id="yNext" aria-label="Next year">›</button></div></div>
+    <div class="eras" id="eraTabs" role="tablist" aria-label="Era"></div>
     <svg id="lc" viewBox="0 0 1000 380" role="img" aria-label="Line chart of award winners by dimension and year."></svg>
     <svg id="bc" viewBox="0 0 1000 380" role="img" aria-label="Bar chart of winners per dimension for the selected year" style="display:none"></svg>
     <div class="erastats" id="eraStats"></div>

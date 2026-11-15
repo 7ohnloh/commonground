@@ -607,7 +607,7 @@ export function initArtifact() {
     const ov = el('rect',{x:CH.L-CWD/2,y:CH.T-6,width:CH.R-CH.L+CWD,height:CH.B-CH.T+40,fill:'transparent',style:'cursor:default'},svg);
     ov.addEventListener('pointermove',onChartMove); ov.addEventListener('pointerleave',onChartLeave);
     if (!AW.tip) { AW.tip = document.createElement('div'); AW.tip.className = 'ltip'; AW.tip.hidden = true; $('lc').parentElement.appendChild(AW.tip); }
-    AW.built = true; applyVisibility(); updateYear(true);
+    AW.built = true; applyVisibility(); updateYear(true); if (AW.onBuilt) AW.onBuilt();
     AW.eband.style.transition = 'none'; placeEraBand(); AW.eband.getBoundingClientRect(); AW.eband.style.transition = '';
   }
   function placeEraBand(){
@@ -633,22 +633,33 @@ export function initArtifact() {
   function dimInsights(cur, foc){
     const name = DIMS[foc], l = cur.has[foc], out = [];
     // 1. trend across eras
-    const tr = ERAS.map((e,i) => { const st = eraStat(e, i); return { e, i, n: st.n, p: st.n ? Math.round(100*st.has[foc].length/st.n) : null }; }).filter(t => t.p !== null);
+    const yrMode = AW.mode==='year';
+    const share = st => st.n ? Math.round(100*st.has[foc].length/st.n) : null;
+    // one point per era (era view) or per year with winners (year view)
+    const tr = (yrMode ? YEARS.map(y => { const st = yStat(y); return { key:y, label:String(y), on:y===AW.year, p:share(st) }; })
+                       : ERAS.map((e,i) => ({ key:i, label:e.years, on:i===cur.ix, p:share(eraStat(e, i)) }))).filter(t => t.p !== null);
     if (tr.length > 1) { const a = tr[0], b = tr[tr.length-1], d = b.p - a.p;
       const verdict = Math.abs(d) < 6 ? 'holding steady' : d > 0 ? 'rising' : 'fading';
-      const W = 440, X0 = 52, X1 = W-52, YB = 84, YT = 30, ym = Math.max(...tr.map(t=>t.p), 10)*1.15,
-        pts = tr.map((t,j) => ({ ...t, x: X0 + (X1-X0)*j/(tr.length-1), y: YB - (YB-YT)*t.p/ym })),
+      const W = 440, X0 = 40, X1 = W-40, YB = 84, YT = 30, ym = Math.max(...tr.map(t=>t.p), 10)*1.15;
+      const k0 = tr[0].key, k1 = tr[tr.length-1].key, few = tr.length <= 8;   // zoom to the years that have winners (e.g. SIA starts in 2021)
+      const xOf = (t,j) => yrMode ? X0 + (X1-X0)*(t.key-k0)/(k1-k0) : X0 + (X1-X0)*j/(tr.length-1);
+      const pts = tr.map((t,j) => ({ ...t, x: xOf(t,j), y: YB - (YB-YT)*t.p/ym })),
         line = pts.map((q,j)=>(j?'L':'M')+q.x.toFixed(1)+','+q.y.toFixed(1)).join(''),
-        area = line+`L${X1},${YB}L${X0},${YB}Z`;
+        area = line+`L${pts[pts.length-1].x.toFixed(1)},${YB}L${pts[0].x.toFixed(1)},${YB}Z`;
+      // year view has many points: label the ends, every 5th year and the selected one, and keep labels from colliding with it
+      const cx = (pts.find(q=>q.on)||{}).x, far = q => cx === undefined || Math.abs(q.x - cx) > 30;
+      const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode || few || q.on || (far(q) && (j===0 || j===pts.length-1));
       out.push(`<div class="ins"><div class="it">Over time · ${verdict}</div>
-        <svg class="trendsvg" viewBox="0 0 ${W} 118" role="img" aria-label="${esc(name)}: share of winners by era, ${tr.map(t=>t.e.years+' '+t.p+'%').join(', ')}">
+        <svg class="trendsvg" viewBox="0 0 ${W} 118" data-pts="${esc(JSON.stringify(pts.map(q=>[+q.x.toFixed(1),+q.y.toFixed(1),q.label,q.p])))}" role="img" aria-label="${esc(name)}: share of winners by ${yrMode?'year':'era'}, ${tr.map(t=>t.label+' '+t.p+'%').join(', ')}">
           <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B3FE0" stop-opacity=".28"/><stop offset="1" stop-color="#2B3FE0" stop-opacity="0"/></linearGradient></defs>
           <line x1="${X0-14}" x2="${X1+14}" y1="${YB}" y2="${YB}" stroke="#E4DFD3"/>
           <path d="${area}" fill="url(#trG)"/>
           <path d="${line}" fill="none" stroke="#2B3FE0" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
-          ${pts.map(q => { const on = q.i===cur.ix; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:3.5}" fill="${on?'#2B3FE0':'#fff'}" stroke="#2B3FE0" stroke-width="2"/>
-            <text x="${q.x.toFixed(1)}" y="${(q.y-11).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="${on?700:500}" fill="${on?'#191817':'#5F5A50'}" font-family="Inter Tight, sans-serif">${q.p}%</text>
-            <text x="${q.x.toFixed(1)}" y="106" text-anchor="middle" font-size="10.5" fill="${on?'#191817':'#8C877D'}" font-weight="${on?600:400}" font-family="Inter Tight, sans-serif">${esc(q.e.years)}</text>`; }).join('')}
+          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#2B3FE0':'#fff'}" stroke="#2B3FE0" stroke-width="${yrMode&&!on?1.5:2}"/>
+            ${showP(q,j) ? `<text x="${q.x.toFixed(1)}" y="${(q.y-11).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="${on?700:500}" fill="${on?'#191817':'#5F5A50'}" font-family="Inter Tight, sans-serif">${q.p}%</text>` : ''}
+            ${showX(q,j) ? `<text x="${q.x.toFixed(1)}" y="106" text-anchor="middle" font-size="10.5" fill="${on?'#191817':'#8C877D'}" font-weight="${on?600:400}" font-family="Inter Tight, sans-serif">${esc(q.label)}</text>` : ''}`; }).join('')}
+          <g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#2B3FE0" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#2B3FE0" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
+          <rect class="tov" x="0" y="0" width="${W}" height="118" fill="transparent"/>
         </svg></div>`); }
     // 2. travels with
     if (l.length >= 3) { const co = DKEYS.map((k,j) => ({ j, c: j===foc ? 0 : l.filter(o=>(o.values||[]).includes(k)).length })).sort((p,q)=>q.c-p.c).slice(0,2).filter(x=>x.c);
@@ -722,7 +733,7 @@ export function initArtifact() {
   const radarHi = i => document.querySelectorAll('#eraSum .sp,#eraSum .al').forEach(x => x.classList.toggle('on', +x.dataset.i === i));
   function bindRadar(){
     const root = document.querySelector('#eraSum .eradar'); if (!root) return;
-    const redo = () => { root.outerHTML = radarHTML(ERAS[AW.era]); bindRadar(); };
+    const redo = () => { root.outerHTML = radarHTML(ERAS[AW.era]); bindRadar(); if (AW.onBuilt) AW.onBuilt(); };
     root.querySelector('select').addEventListener('change', e => { const v = e.target.value === '' ? null : +e.target.value; if (AW.mode==='year') AW.cmpY = v; else AW.cmpE = v; redo(); });
     const svg = root.querySelector('svg'), tip = root.querySelector('.rtip'), wrap = root.querySelector('.rwrap');
     const axisAt = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse());
@@ -741,14 +752,34 @@ export function initArtifact() {
       x = Math.max(0, Math.min(wr.width - w, x - w/2)); y = top ? y - h - 34 : y + 34;
       tip.style.left = x + 'px'; tip.style.top = Math.max(0, Math.min(wr.height - h, y)) + 'px';
     };
+    // hover readout on the "Over time" line graph: exact share for the nearest era / year
+    root.querySelectorAll('.trendsvg').forEach(tsvg => {
+      let pts = []; try { pts = JSON.parse(tsvg.dataset.pts || '[]'); } catch (e) {}
+      const g = tsvg.querySelector('.thov'), ov = tsvg.querySelector('.tov'); if (!g || !ov || !pts.length) return;
+      const ln = g.querySelector('line'), dot = g.querySelector('circle'), bg = g.querySelector('rect'), tx = g.querySelector('text');
+      ov.addEventListener('pointermove', e => { const p = tsvg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(tsvg.getScreenCTM().inverse());
+        const n = pts.reduce((b,t) => Math.abs(t[0]-q.x) < Math.abs(b[0]-q.x) ? t : b, pts[0]);
+        tx.textContent = `${n[2]} · ${n[3]}%`; const w = tx.getComputedTextLength() + 16, x = Math.max(w/2, Math.min(440 - w/2, n[0])), y = Math.max(2, n[1] - 36);
+        ln.setAttribute('x1', n[0]); ln.setAttribute('x2', n[0]); ln.setAttribute('y1', n[1]);
+        dot.setAttribute('cx', n[0]); dot.setAttribute('cy', n[1]);
+        bg.setAttribute('x', x - w/2); bg.setAttribute('y', y); bg.setAttribute('width', w);
+        tx.setAttribute('x', x); tx.setAttribute('y', y + 15); g.setAttribute('opacity', 1); });
+      ov.addEventListener('pointerleave', () => g.setAttribute('opacity', 0));
+    });
     const hide = () => { tip.hidden = true; radarHi(-1); };
     svg.addEventListener('pointermove', e => { const i = axisAt(e); i < 0 ? hide() : show(i); });
     svg.addEventListener('pointerleave', hide);
     svg.addEventListener('click', e => { const i = axisAt(e); if (i < 0) return; AW.pin = AW.pin===i ? null : i; redo(); });
   }
+  // Era tabs live inside the chart card. In the era view they pick the era; in the year view they jump to that era's latest year.
+  function renderEraTabs(){
+    const sel = AW.mode==='year' ? eraIx(AW.year) : AW.era;
+    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===sel}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">● Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
+    $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ const i = +b.dataset.e;
+      if (AW.mode==='year') { const e = ERAS[i]; let y = e.b; while (y>e.a && !WINS(y, AW.src).length) y--; pickYear(y); } else setEra(i, true); }));
+  }
   function renderEras(){
-    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===AW.era}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">● Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
-    $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ setEra(+b.dataset.e, true); }));
+    renderEraTabs();
     const e = ERAS[AW.era], ws = WIN.filter(o=>o.y>=e.a && o.y<=e.b), ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
     $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.years)} · ${ws.length} winners</div>
       <h3>${esc(e.name)}</h3><p class="ln">${esc(e.line)}</p>
@@ -762,7 +793,7 @@ export function initArtifact() {
         <p class="nt">${esc(s.note)}</p>
         <div class="eg"><em>Seen in</em>${s.eg.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>
 `;
-    bindRadar(); placeEraBand();
+    bindRadar(); placeEraBand(); if (AW.onBuilt) AW.onBuilt();
   }
   // Choosing an era tab also opens a year inside it (its latest year with winners).
   function setEra(i, jump){
@@ -840,9 +871,10 @@ export function initArtifact() {
   // ---- By era / By year ----
   AW.mode = 'era'; AW.pin = null;
   function barTip(){ let t = document.getElementById('barTip'); if (!t) { t = document.createElement('div'); t.id = 'barTip'; t.hidden = true; document.body.appendChild(t); } return t; }
+  let BCB = 340;   // bottom of the bar chart's plot area; grows to fit the card (see fitChart)
   function renderBars(){ barTip().hidden = true;
     const svg = $('bc'), y = AW.year, ws = WINS(y, AW.src), cnt = DIMS.map((_,k)=>ws.filter(o=>o.dims.includes(k)).length);
-    const max = Math.max(4, ...cnt), L = 44, R = 976, T = 36, B = 340, slot = (R-L)/DIMS.length, bw = slot*.6, step = max <= 4 ? 1 : max <= 10 ? 2 : 5;
+    const max = Math.max(4, ...cnt), L = 44, R = 976, T = 36, B = BCB, slot = (R-L)/DIMS.length, bw = slot*.6, step = max <= 4 ? 1 : max <= 10 ? 2 : 5;
     svg.innerHTML = '';
     for (let v=0; v<=max; v+=step) { const yy = B-(B-T)*v/max; el('line',{x1:L,x2:R,y1:yy,y2:yy,stroke:'#ECE7DE'},svg);
       const t = el('text',{x:L-12,y:yy+4,'text-anchor':'end','font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg); t.textContent = v; }
@@ -866,19 +898,19 @@ export function initArtifact() {
   }
   function renderYear(){
     const y = AW.year, ws = WINS(y, AW.src), ei = eraIx(y), e = ERAS[ei>=0?ei:0], ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
-    $('yLab').textContent = y; $('yPrev').disabled = y<=YEARS[0]; $('yNext').disabled = y>=YEARS[YEARS.length-1];
+    renderEraTabs(); $('yearSel').value = y;
     $('mH').textContent = `Winning dimensions in ${y}`;
-    $('mSub').textContent = 'Number of winners that year whose write-up mentions each dimension. The scale fits each year. Use the arrows to change year. Hover a bar to see its winners.';
+    $('mSub').textContent = 'Number of winners that year whose write-up mentions each dimension. The scale fits each year. Use the Year menu to change year. Hover a bar to see its winners.';
     $('eraSum').innerHTML = `<div class="tx"><div class="k">${y} · ${ws.length} winner${ws.length===1?'':'s'}</div><h3>${y}</h3><p class="ln">Part of “${esc(e.name)}”, ${esc(e.years)}.</p>
       <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>${radarHTML(e)}`;
-    bindRadar(); renderBars();
+    bindRadar(); renderBars(); if (AW.onBuilt) AW.onBuilt();
     // year view: the values ranking sits under the bar chart (it no longer repeats at the bottom of the page)
     $('eraStats').innerHTML = `<div class="rkblock"><h2>${esc($('tH').textContent)}</h2><div class="sub">${esc($('tSub').textContent)}</div><ol class="rk">${$('rk').innerHTML}</ol></div>`;
   }
   function setMode(mode){
     AW.mode = mode; const yr = mode === 'year';
     $('viewSeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.m===mode));
-    $('eraTabs').hidden = yr; $('ynav').hidden = !yr;
+    $('yearFsel').hidden = !yr;
     $('lc').style.display = yr ? 'none' : ''; $('bc').style.display = yr ? '' : 'none'; $('micro').style.display = yr ? '' : 'none';
     AW.pin = null;
     if (yr) renderYear();
@@ -893,10 +925,10 @@ export function initArtifact() {
     let pi = i-1; while (pi>=0 && !WINS(YEARS[pi], AW.src).length) pi--;
     const pw = pi>=0 ? WINS(YEARS[pi], AW.src) : [];
     const share = (list,k) => list.length ? list.filter(o=>o.dims.includes(k)).length/list.length : 0;
-    const rows = DIMS.map((d,k)=>({k, c: ws.filter(o=>o.dims.includes(k)).length, ch: pw.length ? share(ws,k)-share(pw,k) : 0})).filter(r=>r.c).sort((a,b)=>b.c-a.c).slice(0,5);
-    $('tH').textContent = `Values juries mention in ${y}`;
+    const rows = DIMS.map((d,k)=>({k, c: ws.filter(o=>o.dims.includes(k)).length, ch: pw.length ? share(ws,k)-share(pw,k) : 0})).sort((a,b)=>b.c-a.c);
+    $('tH').textContent = `Dimensions juries mention in ${y}`;
     $('tSub').textContent = n ? `Keyword matches in the ${n} winning write-up${n===1?'':'s'}.${pw.length ? ` Share of winners compared with ${YEARS[pi]}.` : ''}` : 'No winners loaded for this year.';
-    $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(FULL(DIMS[r.k]))} <small style="color:var(--muted)">${r.c} of ${n}</small></span><span class="ch" style="color:${r.ch>.1?'#1E7A46':r.ch<-.1?'#B33A22':'#55524C'}">${!pw.length?'':r.ch>.1?'▲ rising':r.ch<-.1?'▼ falling':'– steady'}</span></li>`).join('');
+    $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(DIMS[r.k])} <small style="color:var(--muted)">${r.c} of ${n}</small></span><span class="ch" style="color:${r.ch>.1?'#1E7A46':r.ch<-.1?'#B33A22':'#55524C'}">${!pw.length?'':r.ch>.1?'▲ rising':r.ch<-.1?'▼ falling':'– steady'}</span></li>`).join('');
     renderWinners();
     if (AW.mode==='year') renderYear();
   }
@@ -932,11 +964,30 @@ export function initArtifact() {
       return `<li><div><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span>${esc([o.level, o.firm].filter(Boolean).join(' \u00b7 '))}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">\u201c${esc(o.cite)}\u201d</div>` : ''}</div>
         ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis \u2192</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source \u2197</a>`}</li>`; }).join('') : none;
   }
-  renderEras(); pickYear(AW.year);
+  // Make the line chart as tall as it needs to be so the chart card matches the radar panel beside it (no empty space).
+  let fitBusy = false;
+  function fitChart(){
+    const yr = AW.mode==='year'; if (fitBusy || (!yr && (AW.mode!=='era' || !AW.built))) return;
+    const svg = yr ? $('bc') : $('lc'); if (!svg.clientWidth) return;
+    fitBusy = true;
+    const row = document.querySelector('.awrow'), macro = row.querySelector('.macro'), aside = $('eraSum'), prev = row.style.alignItems;
+    row.style.alignItems = 'flex-start';
+    const side = Math.abs(macro.offsetTop - aside.offsetTop) < 4, mN = macro.offsetHeight, aN = aside.offsetHeight;
+    row.style.alignItems = prev;
+    const scale = svg.clientWidth/1000, H0 = (yr ? BCB : CH.B) + 40, MIN = 380;
+    const H = side ? Math.max(MIN, Math.min(560, Math.round(H0 + (aN - mN)/scale))) : MIN;
+    if (Math.abs(H - H0) >= 6) { svg.setAttribute('viewBox', '0 0 1000 ' + H); if (yr) { BCB = H - 40; renderBars(); } else { CH.B = H - 40; buildChart(); } }
+    fitBusy = false;
+  }
+  let fitT = 0; const fitSoon = () => { clearTimeout(fitT); fitT = setTimeout(fitChart, 60); };
+  AW.onBuilt = fitSoon;
+  if (window.ResizeObserver) { const ro = new ResizeObserver(fitSoon); ro.observe($('eraSum')); ro.observe(document.querySelector('.awrow')); }
+  renderEras(); pickYear(AW.year); fitSoon();
   $('viewSeg').innerHTML = [['era','By era'],['year','By year']].map(([id,l])=>`<button type="button" data-m="${id}" aria-pressed="${id===AW.mode}">${l}</button>`).join('');
   $('viewSeg').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
-  $('yPrev').addEventListener('click',()=>pickYear(Math.max(2006, AW.year-1)));
-  $('yNext').addEventListener('click',()=>pickYear(Math.min(2026, AW.year+1)));
+  $('yearSel').innerHTML = [...YEARS].reverse().map(y=>`<option value="${y}">${y}</option>`).join('');
+  $('yearSel').value = AW.year;
+  $('yearSel').addEventListener('change',()=>pickYear(+$('yearSel').value));
   document.addEventListener('keydown', e => { if (AW.mode!=='year' || $('awardsView').hidden || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
     if (e.key==='ArrowLeft') { pickYear(Math.max(2006, AW.year-1)); e.preventDefault(); } else if (e.key==='ArrowRight') { pickYear(Math.min(2026, AW.year+1)); e.preventDefault(); } });
   
