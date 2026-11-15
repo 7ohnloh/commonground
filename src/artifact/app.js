@@ -985,7 +985,7 @@ export function initArtifact() {
   const REAL = awardsData;
   // ---- Winner directory: filter by dimension, era and year. It starts out matching the chart and keeps following it
   // until the user changes one of its own filters ("Reset to match chart" re-syncs).
-  const D = { dim:null, era:null, year:null, synced:true, shown:20 };
+  const D = { dim:null, era:null, year:null, synced:true, shown:20, q:'' };
   const dirChart = () => AW.mode==='year' ? { dim:null, era:null, year:AW.year }
     : { dim:(AW.pin!=null && AW.cmpE==null) ? AW.pin : null, era:AW.era, year:null };
   function dirInit(){
@@ -997,6 +997,8 @@ export function initArtifact() {
     $('dEra').addEventListener('change', () => { D.era = num($('dEra').value); if (D.year != null && eraIx(D.year) !== D.era) D.year = null; dirUser(); });
     $('dYear').addEventListener('change', () => { D.year = num($('dYear').value); if (D.year != null) D.era = eraIx(D.year); dirUser(); });
     $('dReset').addEventListener('click', () => { D.synced = true; dirSync(); });
+    $('dSearch').addEventListener('input', () => { D.q = $('dSearch').value; D.shown = 20; dirRender(); });
+    $('wl').addEventListener('click', e => { if (e.target.closest('#dAll')) { D.era = D.year = D.dim = null; D.synced = false; dirApply(); } });
     $('dMore').addEventListener('click', () => { D.shown += 20; dirRender(); });
     ['dDim','dEra','dYear'].forEach(id => enhanceSelect($(id)));
   }
@@ -1008,14 +1010,17 @@ export function initArtifact() {
   }
   function dirRender(){
     const e = D.era != null ? ERAS[D.era] : null;
+    const toks = D.q.toLowerCase().split(/\s+/).filter(Boolean), hay = o => [o.name, o.firm, o.level, o.cite].join(' ').toLowerCase();
+    const hl = t => { const h = esc(t); return toks.length ? h.replace(new RegExp('(' + toks.map(k => esc(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi'), '<mark>$1</mark>') : h; };
     const recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && (D.dim == null || o.dims.includes(D.dim))
-        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))))
+        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))) && toks.every(k => hay(o).includes(k)))
       .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name));
-    const part = [D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
+    const part = [toks.length ? '“' + D.q.trim() + '”' : null, D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
     $('dCount').innerHTML = `<b>${recs.length}</b> winner${recs.length===1?'':'s'}${part.length ? ' · ' + esc(part.join(' · ')) : ''}`;
-    const none = `<li class="none">No winners match these filters.${AW.src==='sia' ? ' SIA project pages start in 2021.' : ''} PDA is not held every year.</li>`;
+    const narrowed = D.dim != null || D.era != null || D.year != null;
+    const none = `<li class="none">No winners match${toks.length ? ' “' + esc(D.q.trim()) + '”' : ' these filters'}${narrowed ? ' with the current filters' : ''}.${AW.src==='sia' ? ' SIA project pages start in 2021.' : ''}${narrowed && toks.length ? ' <button type="button" class="dirlink" id="dAll">Search all years and dimensions</button>' : ''}</li>`;
     $('wl').innerHTML = recs.length ? recs.slice(0, D.shown).map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
-      return `<li><div class="yr">${o.y}</div><div class="bd"><div class="nm">${esc(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span><span class="lv">${esc(o.level || '')}</span>${o.firm ? `<span class="fm">${esc(o.firm)}</span>` : ''}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${esc(trunc(o.cite, 260))}”</div>` : ''}
+      return `<li><div class="yr">${o.y}</div><div class="bd"><div class="nm">${hl(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span><span class="lv">${esc(o.level || '')}</span>${o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${hl(trunc(o.cite, 260))}”</div>` : ''}
         ${o.dims.length ? `<div class="tags">${o.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>
         ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis →</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source ↗</a>`}</li>`; }).join('') : none;
     const rest = recs.length - D.shown; $('dMore').hidden = rest <= 0; if (rest > 0) $('dMore').textContent = `Show ${Math.min(20, rest)} more (${rest} left)`;

@@ -1075,3 +1075,11 @@ aside{gap:24px}
 .dir .wl .tags span{padding:3px 10px;font-size:12px;color:var(--body);background:#F4F1EA}
 .dir .wl a{align-self:center;min-height:42px;padding:0 18px;font-size:14px}
 @media (max-width:760px){.dir .wl li{grid-template-columns:1fr;gap:8px}.dir .wl .yr{padding:0}.dir .wl a{justify-self:start}}
+
+.dir .dsearch{position:relative;display:flex;align-items:center;flex:1 1 260px;max-width:360px;color:var(--muted)}
+.dir .dsearch svg{position:absolute;left:14px;pointer-events:none}
+.dir .dsearch input{width:100%;height:40px;padding:0 14px 0 38px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-family:'Inter Tight',system-ui,sans-serif;font-size:13.5px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
+.dir .dsearch input::placeholder{color:#8C877D}
+.dir .dsearch input:focus{border-color:#2B3FE0;box-shadow:0 0 0 3px rgba(43,63,224,.15)}
+.dir .wl mark{background:rgba(255,200,40,.35);color:inherit;border-radius:3px;padding:0 1px}
+.dir .dirlink{margin-left:6px;border:0;background:none;padding:0;font-size:inherit;color:#2B3FE0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
