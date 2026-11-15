@@ -885,7 +885,7 @@ aside{gap:24px}
 .yrpick input{flex:1;accent-color:var(--ink);min-width:0}
 .yrpick button{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:#fff;font-size:18px;line-height:1;cursor:pointer;color:var(--ink)}
 .yrpick b{min-width:56px;text-align:right;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em}
-#bc{display:block;width:100%;height:auto;margin-top:14px}
+#bc{overflow:visible;display:block;width:100%;height:auto;margin-top:14px}
 #bc .bar rect{transform-box:fill-box;transform-origin:bottom;animation:barUp .45s cubic-bezier(.3,.7,.2,1)}
 #bc .bar text{animation:fadeIn .45s}
 #bc .bar:hover rect{opacity:.8}
@@ -916,13 +916,7 @@ aside{gap:24px}
 .ynav .yarr button:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
 .ynav .yarr button:disabled{opacity:.3;cursor:default}
 .ynav .yarr b{min-width:74px;text-align:center;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:30px;letter-spacing:-.03em}
-.ynav .ystrip{display:flex;flex:1;min-width:0;gap:2px;overflow-x:auto;padding:2px 0}
-.ynav .ystrip button{flex:1 0 auto;min-width:32px;height:30px;padding:0 4px;border:0;border-radius:8px;background:transparent;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);cursor:pointer}
-.ynav .ystrip button:hover{background:#ECE7DE;color:var(--ink)}
-.ynav .ystrip button[aria-pressed=true]{background:var(--ink);color:#fff}
 .erastats .mv li b{font-size:11.5px}
-.ynav .ystrip{flex:1 1 100%;overflow:visible;gap:2px}
-.ynav .ystrip button{flex:1 1 0;min-width:0;padding:0}
 .ynav .yarr{flex:none}
 
 /* year view: ranking moved under the chart, so it is hidden at the bottom */
@@ -931,3 +925,41 @@ aside{gap:24px}
 .erastats .rkblock{margin-top:18px;padding-top:18px;border-top:1px solid var(--rule)}
 .erastats .rkblock .sub{font-size:14px;color:var(--muted);margin-top:2px}
 .erastats .rkblock .rk{margin-top:14px}
+
+#barTip{position:fixed;z-index:50;pointer-events:none;max-width:280px;padding:10px 12px;border-radius:10px;background:var(--ink);color:#fff;font-size:12px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+#barTip[hidden]{display:none}
+#barTip .tt-h{display:flex;align-items:center;gap:6px;font-weight:600;font-size:13px}
+#barTip .tt-h i{width:8px;height:8px;border-radius:50%}
+#barTip .tt-n{color:#D8D3C8;margin-top:2px}
+#barTip .tt-n b{color:#fff;font-size:14px}
+#barTip ul{list-style:none;margin:8px 0 0;padding:8px 0 0;border-top:1px solid rgba(255,255,255,.18);display:grid;gap:4px}
+#barTip li{display:flex;gap:6px;align-items:baseline}
+#barTip li.more{color:#A9A396}
+#barTip .awsrc{min-width:30px;text-align:center;flex:none;font-size:9px;padding:1px 5px;background:rgba(255,255,255,.15);color:#fff}
+#bc .bar{outline:none}
+#bc .bar:focus-visible rect:first-of-type{opacity:.8}
+
+
+.awrow .macro{display:flex;flex-direction:column}
+.awrow .macro .erastats{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.awrow .macro .erastats .sts{display:flex;flex-direction:column;gap:28px;margin-top:20px}
+.erasum .ebar em,.erastats .ebar em,.erasum .eg em,.erastats .eg em{font-family:'Inter Tight',system-ui,sans-serif;font-style:normal;font-weight:500;font-size:13px;letter-spacing:0}
+.erasum .ebar .r,.erastats .ebar .r{font-size:13px;grid-template-columns:78px 1fr auto}
+.erasum .ebar .r:not(.o) em,.erastats .ebar .r:not(.o) em{color:var(--ink)}
+.erasum .ebar .r.o em,.erastats .ebar .r.o em{color:var(--body)}
+.erasum .ebar u,.erastats .ebar u{font-size:11.5px}
+
+.eradar .ins{margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
+.eradar .ins .it{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.eradar .ins p{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--ink)}
+.eradar .ins small{display:block;margin-top:4px;font-size:12.5px;color:var(--muted)}
+.eradar .ins .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.eradar .trend{display:flex;align-items:flex-end;gap:10px;margin-top:10px}
+.eradar .trend .tb{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--muted)}
+.eradar .trend .tb b{font-size:13px;font-weight:600;color:var(--body)}
+.eradar .trend .tb i{display:block;width:100%;border-radius:4px;background:#D8D2C6}
+.eradar .trend .tb.on b{color:var(--ink)}
+.eradar .trend .tb.on i{background:var(--blue,#2B3FE0)}
+.eradar .ins small{font-family:'Inter Tight',system-ui,sans-serif;font-style:normal}
+.eradar .trend .tb span{font-family:'Inter Tight',system-ui,sans-serif}
+
