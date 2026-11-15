@@ -305,8 +305,8 @@ aside{flex:0 1 300px;min-width:0;max-width:100%;display:flex;flex-direction:colu
 .macro{position:relative}
 .ltip{transition:left .12s ease-out}
 .awsrc{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.06em;padding:1px 7px;border-radius:999px;margin-right:8px;vertical-align:1px}
-.awsrc.sia{background:#E7ECFB;color:#2B3FB0}
-.awsrc.pda{background:#FBE9D6;color:#9A4A0E}
+.awsrc.sia{background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.awsrc.pda{background:transparent;color:var(--ink);border:1px solid #B9B2A4}
 .rk li,.wl li{animation:riseIn .45s cubic-bezier(.2,.7,.2,1) both}
 .rk li:nth-child(2),.wl li:nth-child(2){animation-delay:.05s}.rk li:nth-child(3),.wl li:nth-child(3){animation-delay:.1s}
 .rk li:nth-child(4),.wl li:nth-child(4){animation-delay:.15s}.rk li:nth-child(5),.wl li:nth-child(5){animation-delay:.2s}
@@ -841,9 +841,9 @@ aside{gap:24px}
 /* ---- Spider chart: era comparison tags + hover details ---- */
 .eradar .pm{fill:var(--c);stroke:var(--c)}
 .eradar .dm{fill:var(--c)}
-.eradar .sp.on{stroke:var(--ink);stroke-dasharray:none;stroke-width:1.5}
-.eradar .al.on{font-weight:600}
-.eradar svg{cursor:crosshair}
+.eradar .sp.on{stroke:rgba(43,63,224,.4);stroke-dasharray:none;stroke-width:1.25}
+.eradar .al.on{font-weight:600;fill:#2B3FE0}
+.eradar .rwrap svg{cursor:crosshair}
 .eradar .rwrap{position:relative}
 .eradar .ectags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
 .eradar .ectags span{font-size:12px;color:var(--muted);margin-right:2px}
@@ -866,8 +866,8 @@ aside{gap:24px}
 .eradar .rtip .tr s{display:block;height:100%;background:var(--c);border-radius:3px}
 .eradar .rtip blockquote{margin:8px 0 0;padding:8px 0 0;border-top:1px solid #3A3833;color:#E7E0D2;font-size:12px;line-height:1.4}
 .eradar .rtip cite{display:block;margin-top:3px;font-style:normal;color:#A9A396;font-size:11px}
-.eradar .sp.pin{stroke:var(--ink);stroke-dasharray:none;stroke-width:1.5}
-.eradar .al.pin{font-weight:600}
+.eradar .sp.pin{stroke:rgba(43,63,224,.4);stroke-dasharray:none;stroke-width:1.25}
+.eradar .al.pin{font-weight:700;fill:#2B3FE0}
 .eradar .rpin{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
 .eradar .rpin .k{margin-bottom:6px}
 .eradar .rpin ul{list-style:none;margin:0;padding:0}
@@ -935,7 +935,7 @@ aside{gap:24px}
 #barTip ul{list-style:none;margin:8px 0 0;padding:8px 0 0;border-top:1px solid rgba(255,255,255,.18);display:grid;gap:4px}
 #barTip li{display:flex;gap:6px;align-items:baseline}
 #barTip li.more{color:#A9A396}
-#barTip .awsrc{min-width:30px;text-align:center;flex:none;font-size:9px;padding:1px 5px;background:rgba(255,255,255,.15);color:#fff}
+#barTip .awsrc{border:0;min-width:30px;text-align:center;flex:none;font-size:9px;padding:1px 5px;background:rgba(255,255,255,.15);color:#fff}
 #bc .bar{outline:none}
 #bc .bar:focus-visible rect:first-of-type{opacity:.8}
 
@@ -963,3 +963,44 @@ aside{gap:24px}
 .eradar .ins small{font-family:'Inter Tight',system-ui,sans-serif;font-style:normal}
 .eradar .trend .tb span{font-family:'Inter Tight',system-ui,sans-serif}
 
+
+.eradar .shift{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.eradar .shift li{display:grid;grid-template-columns:10px 1fr auto;column-gap:8px;align-items:baseline;font-size:14px;color:var(--ink)}
+.eradar .shift li .dot{margin:0;align-self:center}
+.eradar .shift li b{font-weight:600}
+.eradar .shift li .dl{font-weight:600;font-variant-numeric:tabular-nums}
+.eradar .shift li small{grid-column:2/4;margin:0}
+
+.eradar .cap{font-family:'Inter Tight',system-ui,sans-serif;font-style:normal;font-size:12.5px;color:var(--muted);margin:6px 0 0;display:block}
+.eradar .shift li{grid-template-columns:10px 1fr auto}
+.eradar small.cap{font-family:'Inter Tight',system-ui,sans-serif!important;letter-spacing:0;text-transform:none}
+
+/* filter bar */
+.awbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:16px}
+.awbar .fsel{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.awbar select,.awbar #awDimBtn{height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-family:'Inter Tight',system-ui,sans-serif;font-size:13.5px;color:var(--ink);cursor:pointer}
+.dimsel{position:relative}
+.awbar #awDimBtn{display:inline-flex;align-items:center;gap:8px}
+.awbar #awDimBtn i{font-style:normal;font-size:11px;color:var(--muted)}
+.dimsel .dsw{display:none;flex:none;width:10px;height:10px;padding:0;border-radius:50%}
+.dimsel .dsw.on{display:inline-block}
+.dimsel .lchips{display:none;position:absolute;z-index:20;top:46px;left:0;width:240px;flex-direction:column;flex-wrap:nowrap;gap:0;margin:0;padding:6px;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.dimsel.open .lchips{display:flex}
+.dimsel .lchips button{justify-content:flex-start;width:100%;min-height:36px;padding:0 10px;border:0;border-radius:8px;font-size:13.5px;color:var(--ink)}
+.dimsel .lchips button::before{width:10px;height:10px;border-radius:50%;opacity:1}
+.dimsel .lchips button[aria-pressed=true]{background:#F1EDE5;font-weight:600}
+.dimsel .lchips button:hover{background:#F6F3EC}
+.dimsel .lchips button.dim{opacity:1}
+.dimsel .lchips .allbtn::before{display:none}
+.dimsel .lchips .allbtn{color:var(--muted);border-bottom:1px solid var(--rule);border-radius:8px 8px 0 0;margin-bottom:4px}
+.eras{margin-bottom:24px}
+.awbar select{appearance:none;-webkit-appearance:none;padding:0 38px 0 16px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23191817' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center}
+
+.eradar .trendsvg{display:block;width:100%;max-width:460px;height:auto;margin-top:6px;overflow:visible}
+.eradar .trendsvg{cursor:default}
+.eradar .rwrap{padding:30px 0}
+.eradar .rtip{width:auto;min-width:130px;max-width:210px;padding:8px 12px;border-radius:10px}
+.eradar .rtip .tr{grid-template-columns:8px auto 1fr;gap:7px;padding:1px 0;font-size:12px}
+.eradar .rtip .tr u{text-align:right;font-size:11.5px}
+.eradar .al.on{fill:var(--ink)}
+.eradar .def{margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
