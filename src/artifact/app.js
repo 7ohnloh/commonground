@@ -763,7 +763,7 @@ export function initArtifact() {
     const redo = () => { root.outerHTML = radarHTML(ERAS[AW.era]); bindRadar(); if (AW.onBuilt) AW.onBuilt(); dirSync(); };
     root.querySelectorAll('.cmp select').forEach(enhanceSelect);
     root.querySelector('select').addEventListener('change', e => { const v = e.target.value === '' ? null : +e.target.value; if (AW.mode==='year') AW.cmpY = v; else AW.cmpE = v; redo(); });
-    const svg = root.querySelector('svg'), tip = root.querySelector('.rtip'), wrap = root.querySelector('.rwrap');
+    const svg = root.querySelector('.rwrap svg'), tip = root.querySelector('.rtip'), wrap = root.querySelector('.rwrap');
     const axisAt = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse());
       const dx = q.x-RG.cx, dy = q.y-RG.cy; if (Math.hypot(dx,dy) < 12) return -1;
       let ang = Math.atan2(dy,dx) + Math.PI/2; if (ang < 0) ang += 2*Math.PI;
