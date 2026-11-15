@@ -1098,3 +1098,26 @@ aside{gap:24px}
 .dir .dirtoggle:hover{border-color:#B9B2A4}
 .dir .dirtoggle[aria-pressed=true]{background:rgba(43,63,224,.08);border-color:#2B3FE0;color:#2B3FE0;font-weight:600}
 .dir .wl .mt .also{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:rgba(43,63,224,.08);color:#2B3FE0;font-size:12px;font-weight:600}
+
+.dir .wl .mt{row-gap:8px}
+.dir .wl .mt .awsrc + .lv + .awsrc{margin-left:6px}
+
+/* year column: a dot and year per award; several awards are joined into a vertical timeline */
+.dir .wl .yr{padding-top:4px}
+.dir .wl .yrs{list-style:none;margin:0;padding:0;position:relative}
+.dir .wl .yrs li{position:relative;padding:0 0 0 18px;font-family:'Inter Tight',system-ui,sans-serif;font-weight:600;font-size:15px;line-height:1.35;color:var(--muted);font-variant-numeric:tabular-nums;margin:0;border:0;display:block;animation:none}
+.dir .wl .yrs li::before{content:'';position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#fff;border:2px solid #B9B2A4;box-sizing:border-box}
+.dir .wl .yrs li:first-child::before{background:#2B3FE0;border-color:#2B3FE0}
+.dir .wl .yrs.multi li+li{margin-top:20px}
+.dir .wl .yrs.multi::before{content:'';position:absolute;left:3px;top:12px;bottom:12px;width:2px;border-radius:2px;background:#E4DFD3}
+.dir .wl .lks{display:flex;flex-direction:column;gap:8px;align-self:center}
+.dir .wl .lks a{justify-content:center}
+.dir .wl .mt{row-gap:8px}
+.dir .wl .mt + .mt{margin-top:6px}
+
+.dir .wl .aw + .aw{margin-top:22px}
+
+/* Source buttons for a multi-award project: same width, each centred on its own award block */
+.dir .wl .lks{position:relative;align-self:stretch;width:170px}
+.dir .wl .lks a{position:absolute;left:0;right:0;justify-content:center}
+@media (max-width:760px){.dir .wl .lks{width:auto;align-self:start;display:flex;flex-wrap:wrap;gap:8px}.dir .wl .lks a{position:static}}

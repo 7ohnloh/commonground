@@ -986,10 +986,12 @@ export function initArtifact() {
   // ---- Winner directory: filter by dimension, era and year. It starts out matching the chart and keeps following it
   // until the user changes one of its own filters ("Reset to match chart" re-syncs).
   const D = { dim:null, era:null, year:null, synced:true, shown:20, q:'', both:false };
-  // projects that won both a SIA and a PDA award, matched on project name (ignoring case, punctuation and a few filler words)
+  // Projects that appear under more than one award (SIA, PDA, or any added later), matched on project name
+  // (ignoring case, punctuation and a few filler words). GROUPS maps each winner entry to all the entries of its project, newest first.
   const nameKey = n => n.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w => w && !['the','of','at','and','world'].includes(w)).sort().join(' ');
-  const PAIRS = (() => { const g = {}; WIN.forEach(o => { (g[nameKey(o.name)] = g[nameKey(o.name)] || []).push(o); });
-    const map = new Map(); Object.values(g).forEach(list => { const a = list.find(o=>o.src==='sia'), b = list.find(o=>o.src==='pda'); if (a && b) { map.set(a, b); map.set(b, a); } }); return map; })();
+  const GROUPS = (() => { const g = {}; WIN.forEach(o => { (g[nameKey(o.name)] = g[nameKey(o.name)] || []).push(o); });
+    const map = new Map(); Object.values(g).forEach(list => { if (new Set(list.map(o=>o.src)).size < 2) return;
+      const sorted = [...list].sort((p,q) => q.y - p.y || p.src.localeCompare(q.src)); list.forEach(o => map.set(o, sorted)); }); return map; })();
   const dirChart = () => AW.mode==='year' ? { dim:null, era:null, year:AW.year }
     : { dim:(AW.pin!=null && AW.cmpE==null) ? AW.pin : null, era:AW.era, year:null };
   function dirInit(){
@@ -1017,17 +1019,40 @@ export function initArtifact() {
     const e = D.era != null ? ERAS[D.era] : null;
     const toks = D.q.toLowerCase().split(/\s+/).filter(Boolean), hay = o => [o.name, o.firm, o.level, o.cite].join(' ').toLowerCase();
     const hl = t => { const h = esc(t); return toks.length ? h.replace(new RegExp('(' + toks.map(k => esc(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi'), '<mark>$1</mark>') : h; };
-    const recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && (D.dim == null || o.dims.includes(D.dim))
-        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))) && toks.every(k => hay(o).includes(k)) && (!D.both || PAIRS.has(o)))
+    let recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && (D.dim == null || o.dims.includes(D.dim))
+        && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))) && toks.every(k => hay(o).includes(k)) && (!D.both || GROUPS.has(o)))
       .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name));
-    const part = [D.both ? 'Won both awards' : null, toks.length ? '“' + D.q.trim() + '”' : null, D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
-    $('dCount').innerHTML = `<b>${recs.length}</b> winner${recs.length===1?'':'s'}${part.length ? ' · ' + esc(part.join(' · ')) : ''}`;
+    // "Multiple awards": show each project once, with a timeline of all its awards (instead of one row per award)
+    if (D.both) { const seen = new Set();
+      recs = recs.reduce((acc, o) => { if (seen.has(o)) return acc; const grp = GROUPS.get(o); grp.forEach(x => seen.add(x));
+        acc.push({ ...grp[0], _group: grp }); return acc; }, [])
+        .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name)); }
+    const part = [D.both ? 'Multiple awards' : null, toks.length ? '“' + D.q.trim() + '”' : null, D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
+    $('dCount').innerHTML = `<b>${recs.length}</b> ${D.both ? 'project' : 'winner'}${recs.length===1?'':'s'}${part.length ? ' · ' + esc(part.join(' · ')) : ''}`;
     const narrowed = D.dim != null || D.era != null || D.year != null;
     const none = `<li class="none">No winners match${toks.length ? ' “' + esc(D.q.trim()) + '”' : ' these filters'}${narrowed ? ' with the current filters' : ''}.${AW.src==='sia' ? ' SIA project pages start in 2021.' : ''}${narrowed && toks.length ? ' <button type="button" class="dirlink" id="dAll">Search all years and dimensions</button>' : ''}</li>`;
-    $('wl').innerHTML = recs.length ? recs.slice(0, D.shown).map(o=>{ const b = o.bid && CG.buildings.find(x=>x.id===o.bid);
-      return `<li><div class="yr">${o.y}</div><div class="bd"><div class="nm">${hl(o.name)}</div><div class="mt"><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span><span class="lv">${esc(o.level || '')}</span>${PAIRS.has(o) ? `<span class="also">Also won ${PAIRS.get(o).src.toUpperCase()} ${PAIRS.get(o).y}</span>` : ''}${o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>${o.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${hl(trunc(o.cite, 260))}”</div>` : ''}
-        ${o.dims.length ? `<div class="tags">${o.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>
-        ${b ? `<a href="#sentiment-${b.id}">Sentiment analysis →</a>` : `<a href="${esc(o.url)}" target="_blank" rel="noopener">Source ↗</a>`}</li>`; }).join('') : none;
+    const link = (x, lab = 'Source') => { const bb = x.bid && CG.buildings.find(z=>z.id===x.bid); return bb ? `<a href="#sentiment-${bb.id}">Sentiment analysis →</a>` : `<a href="${esc(x.url)}" target="_blank" rel="noopener">${lab} ↗</a>`; };
+    $('wl').innerHTML = recs.length ? recs.slice(0, D.shown).map(o=>{
+      const grp = o._group || [o], multi = !!o._group, others = !multi && GROUPS.has(o) ? GROUPS.get(o).filter(x => x !== o) : [];
+      // left column: one dot + year per award; a project with several awards gets a vertical timeline joining them
+      const years = `<ol class="yrs${multi ? ' multi' : ''}" aria-label="${multi ? 'Award years' : 'Award year'}">${grp.map(x => `<li>${x.y}</li>`).join('')}</ol>`;
+      const line = (x, first) => `<div class="mt"><span class="awsrc ${x.src}">${x.src.toUpperCase()}</span><span class="lv">${esc(x.level || '')}</span>${first && !multi && others.length ? `<span class="also">Also won ${others.map(z => z.src.toUpperCase() + ' ' + z.y).join(', ')}</span>` : ''}${first && o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>`;
+      // one block per award: its own line, citation and dimension tags (a single award is just one block)
+      const block = (x, first) => `<div class="aw">${line(x, first)}${x.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${hl(trunc(x.cite, 260))}”</div>` : ''}${x.dims.length ? `<div class="tags">${x.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>`;
+      return `<li><div class="yr">${years}</div><div class="bd"><div class="nm">${hl(o.name)}</div>${grp.map((x,i) => block(x, i === 0)).join('')}</div>
+        <div class="lks">${multi ? grp.map(x => link(x, x.src.toUpperCase() + ' source')).join('') : link(o)}</div></li>`; }).join('') : none;
+    // line each year in a multi-award timeline up with its award's line
+    const alignYears = () => $('wl').querySelectorAll('li').forEach(li => { const ys = [...li.querySelectorAll('.yrs.multi li')]; if (ys.length < 2) return;
+      const mts = [...li.querySelectorAll('.bd .mt')], top = ys[0].getBoundingClientRect().top;
+      ys.slice(1).forEach((y, i) => { const mt = mts[i + 1]; if (!mt) return; const r = mt.getBoundingClientRect(), prev = ys[i].getBoundingClientRect();
+        y.style.marginTop = Math.max(8, Math.round((r.top + r.height/2) - (prev.bottom + y.offsetHeight/2))) + 'px'; }); });
+    // centre each award's Source button on its own block, all the same width
+    const alignLinks = () => $('wl').querySelectorAll('li').forEach(li => { const lk = li.querySelector('.lks'); if (!lk) return;
+      const blocks = [...li.querySelectorAll('.bd .aw')], as = [...lk.querySelectorAll('a')], base = lk.getBoundingClientRect().top;
+      as.forEach((a, i) => { const b = blocks[i]; if (!b) return; const r = b.getBoundingClientRect(); a.style.top = Math.round(r.top + r.height/2 - base - a.offsetHeight/2) + 'px'; }); });
+    const alignAll = () => { alignYears(); alignLinks(); };
+    alignAll(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignAll);
+    if (!window._dirResize) { window._dirResize = true; addEventListener('resize', () => { clearTimeout(window._dirRT); window._dirRT = setTimeout(() => { if ($('wl')) dirRender(); }, 150); }); }
     const rest = recs.length - D.shown; $('dMore').hidden = rest <= 0; if (rest > 0) $('dMore').textContent = `Show ${Math.min(20, rest)} more (${rest} left)`;
   }
   // Make the line chart as tall as it needs to be so the chart card matches the radar panel beside it (no empty space).
