@@ -648,7 +648,7 @@ export function initArtifact() {
         area = line+`L${pts[pts.length-1].x.toFixed(1)},${YB}L${pts[0].x.toFixed(1)},${YB}Z`;
       // year view has many points: label the ends, every 5th year and the selected one, and keep labels from colliding with it
       const cx = (pts.find(q=>q.on)||{}).x, far = q => cx === undefined || Math.abs(q.x - cx) > 30;
-      const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode || few || q.on || (far(q) && (j===0 || j===pts.length-1));
+      const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode ? q.on : (few || q.on || (far(q) && (j===0 || j===pts.length-1)));
       out.push(`<div class="ins"><div class="it">Over time · ${verdict}</div>
         <svg class="trendsvg" viewBox="0 0 ${W} 118" data-pts="${esc(JSON.stringify(pts.map(q=>[+q.x.toFixed(1),+q.y.toFixed(1),q.label,q.p])))}" role="img" aria-label="${esc(name)}: share of winners by ${yrMode?'year':'era'}, ${tr.map(t=>t.label+' '+t.p+'%').join(', ')}">
           <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B3FE0" stop-opacity=".28"/><stop offset="1" stop-color="#2B3FE0" stop-opacity="0"/></linearGradient></defs>
@@ -719,21 +719,49 @@ export function initArtifact() {
       let line = `<b>${l.length} of ${cur.n}</b> winners mention ${esc(DIMS[foc])}${rank===1 ? ', the most of any dimension' : `, ranked ${rank} of 10`}.`;
       if (cmp && cmp.n) { const a = l.length/cur.n, b = cmp.has[foc].length/cmp.n;
         line += ` ${esc(cmp.e.years)}: ${cmp.has[foc].length} of ${cmp.n}, so ${Math.abs(a-b) < .04 ? 'about as often' : a > b ? 'more often now' : 'less often now'}.`; }
-            note = `<div class="k">Insights · ${esc(DIMS[foc])}</div><p class="def">${esc(WHAT[foc])}</p><p class="fl">${line}</p>`
+            note = `<div class="k">Insights · ${esc(DIMS[foc])}</div><p class="fl">${line}</p><p class="def">${esc(WHAT[foc])}</p>`
         + dimInsights(cur, foc)
         + '<p class="hint">Click another axis to read about it.</p>';
     }
     return `<div class="eradar"><div class="k">Ten dimensions · what the expert write-ups praise</div>
-      <div class="ectags">${sel}</div>${lg}
+      <div class="ectags">${sel}${lg}</div>
       <div class="rwrap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Spider chart of ten dimensions for ${esc(cur.e.years)}. ${cur.n ? `Strongest ${DIMS[top[0]]}, weakest ${DIMS[low[0]]}.` : 'No winners.'} Hover an axis for details, click to read more.">
         ${rings}${spokes}${cmp ? layer(cmp,false) : ''}${layer(cur,true)}${labs}</svg>
         <div class="rtip" hidden></div></div>
       ${read ? `<p class="rd">${read}</p>` : ''}<div class="rpin">${note}</div></div>`;
   }
   const radarHi = i => document.querySelectorAll('#eraSum .sp,#eraSum .al').forEach(x => x.classList.toggle('on', +x.dataset.i === i));
+  // Custom dropdown menus (native <select> menus cannot be styled). The real <select> stays in the page, hidden, as the source of truth.
+  function enhanceSelect(sel){
+    if (!sel || sel.dataset.cdd) return; sel.dataset.cdd = '1';
+    const wrap = document.createElement('span'); wrap.className = 'cdd';
+    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'cdd-btn'; btn.setAttribute('aria-haspopup', 'listbox'); btn.setAttribute('aria-expanded', 'false');
+    if (sel.getAttribute('aria-label')) btn.setAttribute('aria-label', sel.getAttribute('aria-label'));
+    const lab = document.createElement('span'); lab.className = 'cdd-lab';
+    btn.append(lab, Object.assign(document.createElement('i'), { className: 'cdd-chev', innerHTML: '<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' }));
+    const menu = document.createElement('div'); menu.className = 'cdd-menu'; menu.setAttribute('role', 'listbox'); menu.hidden = true;
+    wrap.append(btn, menu); sel.before(wrap); sel.style.display = 'none';
+    const close = () => { menu.hidden = true; wrap.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+    const sync = () => { const o = sel.options[sel.selectedIndex]; lab.textContent = o ? o.textContent : '';
+      menu.querySelectorAll('[role=option]').forEach(b => b.setAttribute('aria-selected', b.dataset.v === sel.value)); };
+    const build = () => { menu.innerHTML = [...sel.options].map(o => `<button type="button" role="option" data-v="${esc(o.value)}" aria-selected="false"><span>${esc(o.textContent)}</span><svg class="cdd-ck" width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M1.5 6.5l4 4 9-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`).join('');
+      menu.querySelectorAll('[role=option]').forEach(b => b.addEventListener('click', () => { const v = b.dataset.v; if (sel.value !== v) { sel.value = v; sel.dispatchEvent(new Event('change', { bubbles: true })); } sync(); close(); btn.focus(); })); sync(); };
+    // keep the label in step when code sets sel.value
+    const vd = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value');
+    Object.defineProperty(sel, 'value', { get(){ return vd.get.call(this); }, set(v){ vd.set.call(this, v); sync(); } });
+    btn.addEventListener('click', e => { e.stopPropagation(); const open = menu.hidden;
+      document.querySelectorAll('.cdd.open').forEach(w => { if (w !== wrap) w.querySelector('.cdd-btn').click(); });
+      if (open) { build(); menu.hidden = false; wrap.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); const cur = menu.querySelector('[aria-selected=true]'); if (cur) cur.scrollIntoView({ block: 'nearest' }); } else close(); });
+    btn.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && menu.hidden) { e.preventDefault(); btn.click(); } });
+    menu.addEventListener('keydown', e => { const items = [...menu.querySelectorAll('[role=option]')], i = items.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown') { e.preventDefault(); (items[i+1] || items[0]).focus(); } else if (e.key === 'ArrowUp') { e.preventDefault(); (items[i-1] || items[items.length-1]).focus(); } else if (e.key === 'Escape') { close(); btn.focus(); } });
+    document.addEventListener('click', e => { if (!wrap.contains(e.target)) close(); });
+    build(); sync();
+  }
   function bindRadar(){
     const root = document.querySelector('#eraSum .eradar'); if (!root) return;
     const redo = () => { root.outerHTML = radarHTML(ERAS[AW.era]); bindRadar(); if (AW.onBuilt) AW.onBuilt(); };
+    root.querySelectorAll('.cmp select').forEach(enhanceSelect);
     root.querySelector('select').addEventListener('change', e => { const v = e.target.value === '' ? null : +e.target.value; if (AW.mode==='year') AW.cmpY = v; else AW.cmpE = v; redo(); });
     const svg = root.querySelector('svg'), tip = root.querySelector('.rtip'), wrap = root.querySelector('.rwrap');
     const axisAt = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse());
@@ -817,10 +845,10 @@ export function initArtifact() {
   function onChartLeave(){ AW.cross.classList.remove('on'); focusTheme(null); if (AW.tip) AW.tip.hidden = true; }
   function showTip(i){
     const y = YEARS[i], rows = [...AW.on].map(k=>[k, AW.cur[k][i]]).sort((a,b)=>b[1]-a[1]);
-    const split = k => AW.src==='all' ? `<small style="color:#A9A396;margin-left:6px;font-size:11px;font-weight:400">${CSRC[0][k][i]} SIA · ${CSRC[1][k][i]} PDA</small>` : '';
     const total = WINS(y, AW.src).length;
-    AW.tip.innerHTML = `<div class="y">${y}</div>` + (total ? rows.map(([k,v])=>`<div class="r" style="--c:${ACOL[k]};${AW.focus===k?'color:#fff;font-weight:600':AW.focus!==null?'opacity:.55':''}"><span>${esc(ACATS[k])}</span><span>${Math.round(v)}${split(k)}</span></div>`).join('') : '')
-      + `<div class="ft">${total ? `${total} winner${total===1?'':'s'}` : (AW.src==='sia' ? 'SIA project pages start in 2021' : 'No award held this year')}</div>`;
+    const ns = WINS(y,'sia').length, np = WINS(y,'pda').length;
+    AW.tip.innerHTML = `<div class="y">${y}</div>` + (total ? `<div class="rows">${rows.map(([k,v])=>`<div class="r" style="--c:${ACOL[k]};${AW.focus===k?'color:#fff;font-weight:600':AW.focus!==null?'opacity:.55':''}"><span>${esc(ACATS[k])}</span><b>${Math.round(v)}</b></div>`).join('')}</div>` : '')
+      + `<div class="ft">${total ? `${total} winner${total===1?'':'s'}${AW.src==='all' ? ` · ${ns} SIA · ${np} PDA` : ''}` : (AW.src==='sia' ? 'SIA project pages start in 2021' : 'No award held this year')}</div>`;
     AW.tip.hidden = false;
     const svg = $('lc'), sr = svg.getBoundingClientRect(), pr = svg.parentElement.getBoundingClientRect(), sc = sr.width/1000;
     let x = sr.left - pr.left + cxi(i)*sc + 18; if (x + AW.tip.offsetWidth > pr.width - 8) x = sr.left - pr.left + cxi(i)*sc - AW.tip.offsetWidth - 18;
@@ -988,6 +1016,7 @@ export function initArtifact() {
   $('yearSel').innerHTML = [...YEARS].reverse().map(y=>`<option value="${y}">${y}</option>`).join('');
   $('yearSel').value = AW.year;
   $('yearSel').addEventListener('change',()=>pickYear(+$('yearSel').value));
+  enhanceSelect($('srcSel')); enhanceSelect($('yearSel'));
   document.addEventListener('keydown', e => { if (AW.mode!=='year' || $('awardsView').hidden || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
     if (e.key==='ArrowLeft') { pickYear(Math.max(2006, AW.year-1)); e.preventDefault(); } else if (e.key==='ArrowRight') { pickYear(Math.min(2026, AW.year+1)); e.preventDefault(); } });
   

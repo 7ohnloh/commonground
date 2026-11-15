@@ -1014,3 +1014,34 @@ aside{gap:24px}
 .macro .eras .now{color:var(--ora);font-size:11px}
 
 .awbar .fsel[hidden]{display:none}
+
+.eradar .rpin .fl{margin:10px 0 0;font-size:17px;line-height:1.4;color:var(--ink)}
+.eradar .rpin .fl b{font-weight:700}
+.eradar .def{margin:8px 0 0;font-size:13px;line-height:1.5;color:var(--muted);max-width:52ch}
+
+.ltip{min-width:0}
+.ltip .rows{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:22px}
+.ltip .r b{font-weight:600;color:#fff}
+.ltip .r span:first-child{white-space:nowrap}
+
+/* Compare control and its legend on one row */
+.eradar .ectags{justify-content:space-between;gap:8px 16px;margin-top:10px}
+.eradar .ectags .rlg{margin:0;justify-content:flex-end;gap:14px;font-size:12.5px}
+.eradar .ectags .rlg i{display:inline-block}
+#awardsView .awrow{margin-top:28px}
+
+/* custom dropdown menus */
+.cdd{position:relative;display:inline-block}
+.cdd-btn{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;height:40px;padding:0 16px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-family:'Inter Tight',system-ui,sans-serif;font-size:13.5px;color:var(--ink);cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.cdd-btn:hover{border-color:#B9B2A4}
+.cdd.open .cdd-btn,.cdd-btn:focus-visible{outline:none;border-color:#2B3FE0;box-shadow:0 0 0 3px rgba(43,63,224,.15)}
+.cdd-chev{display:inline-flex;color:var(--ink);transition:transform .15s}
+.cdd.open .cdd-chev{transform:rotate(180deg)}
+.eradar .cmp .cdd-btn{height:32px;font-size:12.5px;padding:0 12px}
+.cdd-menu{position:absolute;z-index:30;top:calc(100% + 8px);left:0;min-width:100%;max-height:280px;overflow-y:auto;padding:6px;background:#fff;border:1px solid var(--rule);border-radius:16px;box-shadow:0 12px 32px rgba(23,22,26,.12)}
+.cdd-menu[hidden]{display:none}
+.cdd-menu [role=option]{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;padding:11px 14px;border:0;border-radius:10px;background:transparent;font-family:'Inter Tight',system-ui,sans-serif;font-size:14px;color:var(--body);text-align:left;white-space:nowrap;cursor:pointer}
+.cdd-menu [role=option]:hover,.cdd-menu [role=option]:focus-visible{outline:none;background:#F5F3EE}
+.cdd-menu [role=option][aria-selected=true]{background:rgba(43,63,224,.08);color:#2B3FE0;font-weight:500}
+.cdd-ck{visibility:hidden;flex:none}
+.cdd-menu [role=option][aria-selected=true] .cdd-ck{visibility:visible}
