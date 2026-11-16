@@ -15,8 +15,10 @@ Run from the repo root, with keys in .env (see .env.example):
    saves the place id in buildings.json -> sources. It also replaces estimated
    coordinates with Google's. Check pipeline/raw/place_matches.csv afterwards:
    a match far from the building, or with a different name, is probably the
-   wrong place. Fix it by hand in buildings.json (or set it to null) and run
-   again; ids already set are never overwritten.
+   wrong place. If the name finds nothing, each alias is tried in turn (these
+   matches are flagged for checking too). Fix a wrong match by hand in
+   buildings.json (or set it to null) and run again; ids already set are never
+   overwritten.
 
 2. Reviews are merged into the existing raw file by review id, so running this
    every month adds new reviews instead of replacing old ones. That matters,
@@ -97,9 +99,9 @@ def get(url, **kw):
 
 # ---------------------------------------------------------------- Google
 
-def google_find(building, key):
+def google_find(building, key, query):
     body = {
-        "textQuery": f"{building['name']}, Singapore",
+        "textQuery": f"{query}, Singapore",
         "maxResultCount": 1,
         "languageCode": "en",
     }
@@ -155,8 +157,8 @@ def google_reviews(building, key):
 
 # ----------------------------------------------------------- Tripadvisor
 
-def tripadvisor_find(building, key):
-    params = {"key": key, "searchQuery": building["name"], "language": "en"}
+def tripadvisor_find(building, key, query):
+    params = {"key": key, "searchQuery": query, "language": "en"}
     if building.get("lat") is not None:
         params["latLong"] = f"{building['lat']},{building['lng']}"
     data = get(f"{TRIPADVISOR}/location/search", params=params, headers={"accept": "application/json"})
@@ -206,6 +208,21 @@ SOURCES = {
 
 # ------------------------------------------------------------------ steps
 
+def search_names(building):
+    """The building's name first, then its aliases, without repeats."""
+    return list(dict.fromkeys([building["name"]] + building.get("aliases", [])))
+
+
+def find_place(find, building, key):
+    """Search by name; if nothing comes back, try each alias in turn.
+    Returns (hit, query that found it) or (None, None)."""
+    for query in search_names(building):
+        hit = find(building, key, query)
+        if hit:
+            return hit, query
+    return None, None
+
+
 def find_ids(buildings, sources):
     rows = []
     for name in sources:
@@ -218,7 +235,7 @@ def find_ids(buildings, sources):
             if b["sources"].get(s["field"]):
                 continue
             try:
-                hit = s["find"](b, key)
+                hit, query = find_place(s["find"], b, key)
             except requests.RequestException as e:
                 print(f"  {b['id']}: {name} search failed ({e})")
                 continue
@@ -234,6 +251,8 @@ def find_ids(buildings, sources):
                 flag = "NOT IN SINGAPORE - not saved"
             elif far is not None and far > (FAR_M if b.get("coords") != "estimated" else 2 * FAR_M):
                 flag = f"CHECK: {far:.0f} m from our location"
+            if query != b["name"]:
+                flag = "; ".join(x for x in (flag, f"CHECK: found via alias '{query}'") if x)
             rows.append([b["id"], b["name"], name, hit["id"], hit["name"], hit["address"],
                          flag or (f"{far:.0f} m" if far is not None else "")])
             if flag.startswith("NOT IN"):

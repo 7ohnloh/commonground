@@ -14,6 +14,8 @@ Open http://localhost:5173. Python 3.9+ is needed for the pipeline.
 
 Regenerate sample data: `npm run data:sample`
 
+Test the pipeline (no API keys needed): `npm run test:pipeline`
+
 ## What's in here
 
 ```
