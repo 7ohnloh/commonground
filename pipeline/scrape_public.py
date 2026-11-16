@@ -1,43 +1,306 @@
-"""Step 1a - Scrape PUBLIC comments (owner: person 1).
+"""Step 1a - Scrape PUBLIC comments (owner: person 1, Dae).
 
-Reads public/data/buildings.json, writes pipeline/raw/public_<source>.json
-as a list of raw mentions (same fields as mentions.json, without filter/tags).
+Reads public/data/buildings.json. Writes pipeline/raw/public_<source>.json:
+a list of raw mentions (the mentions.json fields from docs/DATA_FORMAT.md,
+without filter / usefulness / tags, which later steps add).
 
-TODO:
-- Google Places API (New): place details -> reviews. Note: returns at most
-  ~5 reviews per place, and Google's terms limit storing review content.
-  Check both before relying on it.
-- Tripadvisor Content API: location reviews (also ~5 per location).
-- Store building_id, group="public", source, date, text, url.
+Run from the repo root, with keys in .env (see .env.example):
+
+    python3 pipeline/scrape_public.py --find-ids       # 1. match each building to its Google / Tripadvisor place
+    python3 pipeline/scrape_public.py                  # 2. fetch reviews for every matched building
+    python3 pipeline/scrape_public.py --only bamk      # one building (e.g. the Bishan checkpoint)
+    python3 pipeline/scrape_public.py --source google  # one source
+
+1. --find-ids searches each source by building name near its coordinates and
+   saves the place id in buildings.json -> sources. It also replaces estimated
+   coordinates with Google's. Check pipeline/raw/place_matches.csv afterwards:
+   a match far from the building, or with a different name, is probably the
+   wrong place. Fix it by hand in buildings.json (or set it to null) and run
+   again; ids already set are never overwritten.
+
+2. Reviews are merged into the existing raw file by review id, so running this
+   every month adds new reviews instead of replacing old ones. That matters,
+   because each source only returns about 5 reviews per place per call.
+
+Limits to know about
+- Google Places API (New) returns at most 5 reviews per place ("most relevant"),
+  and Google's terms restrict storing review content. Agree with the team how
+  long raw text is kept, and credit Google on the site.
+- Tripadvisor Content API also returns at most 5 reviews per location, and its
+  key only works from the IP addresses / domains registered with it.
+- Reviewer names are never stored (PDPA). The review link is kept as the source.
 """
 
+import argparse
+import csv
+import hashlib
 import json
+import math
 import os
+import sys
+import time
 from pathlib import Path
+
+import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "pipeline" / "raw"
+BUILDINGS = ROOT / "public" / "data" / "buildings.json"
+
+GOOGLE = "https://places.googleapis.com/v1"
+TRIPADVISOR = "https://api.content.tripadvisor.com/api/v1"
+# Singapore, for checking a search result is in the country at all.
+SG_BOX = (1.15, 1.48, 103.59, 104.10)  # lat min, lat max, lng min, lng max
+SEARCH_RADIUS_M = 1500
+FAR_M = 600  # matches further than this from our coordinates get flagged
+
+SOURCE_NAMES = {"google": "Google Reviews", "tripadvisor": "Tripadvisor"}
 
 
-def google_reviews(building):
-    key = os.environ.get("GOOGLE_PLACES_API_KEY")
+def load_env():
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        return
+    load_dotenv(ROOT / ".env")
+
+
+def distance_m(lat1, lng1, lat2, lng2):
+    r = 6371000
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lng2 - lng1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
+def in_singapore(lat, lng):
+    return SG_BOX[0] <= lat <= SG_BOX[1] and SG_BOX[2] <= lng <= SG_BOX[3]
+
+
+def mention_id(source, review_key):
+    return f"{source}-" + hashlib.sha1(review_key.encode()).hexdigest()[:12]
+
+
+def get(url, **kw):
+    """GET/POST with a few retries on rate limits and server errors."""
+    method = kw.pop("method", "GET")
+    for attempt in range(4):
+        r = requests.request(method, url, timeout=30, **kw)
+        if r.status_code in (429, 500, 502, 503, 504):
+            time.sleep(2 ** attempt)
+            continue
+        r.raise_for_status()
+        return r.json()
+    r.raise_for_status()
+    return r.json()
+
+
+# ---------------------------------------------------------------- Google
+
+def google_find(building, key):
+    body = {
+        "textQuery": f"{building['name']}, Singapore",
+        "maxResultCount": 1,
+        "languageCode": "en",
+    }
+    if building.get("lat") is not None:
+        body["locationBias"] = {"circle": {
+            "center": {"latitude": building["lat"], "longitude": building["lng"]},
+            "radius": SEARCH_RADIUS_M}}
+    data = get(f"{GOOGLE}/places:searchText", method="POST", json=body, headers={
+        "X-Goog-Api-Key": key,
+        "X-Goog-FieldMask": "places.id,places.displayName,places.location,places.formattedAddress",
+    })
+    places = data.get("places") or []
+    if not places:
+        return None
+    p = places[0]
+    return {"id": p["id"], "name": p.get("displayName", {}).get("text", ""),
+            "lat": p["location"]["latitude"], "lng": p["location"]["longitude"],
+            "address": p.get("formattedAddress", "")}
+
+
+def google_reviews(building, key):
     place_id = building["sources"].get("google_place_id")
-    if not key or not place_id:
+    if not place_id:
         return []
-    raise NotImplementedError("Call Places API details for place_id and map reviews to raw mentions")
+    data = get(f"{GOOGLE}/places/{place_id}", params={"languageCode": "en"}, headers={
+        "X-Goog-Api-Key": key,
+        "X-Goog-FieldMask": "id,googleMapsUri,reviews",
+    })
+    out = []
+    for rv in data.get("reviews") or []:
+        text = (rv.get("text") or {}).get("text") or ""
+        original = rv.get("originalText") or {}
+        if not text.strip():
+            continue  # star rating with no words
+        out.append({
+            "id": mention_id("google", rv.get("name") or text),
+            "building_id": building["id"],
+            "group": "public",
+            "source": "google",
+            "source_name": SOURCE_NAMES["google"],
+            "date": (rv.get("publishTime") or "")[:10] or None,
+            # Google translates to English when asked; the original is kept so
+            # the filter step can see the review was not written in English.
+            "text": text,
+            "original_text": original.get("text") if original.get("text") != text else None,
+            "language": original.get("languageCode") or (rv.get("text") or {}).get("languageCode"),
+            "rating": rv.get("rating"),
+            "url": rv.get("googleMapsUri") or data.get("googleMapsUri"),
+            "award_id": None,
+        })
+    return out
 
 
-def tripadvisor_reviews(building):
-    raise NotImplementedError
+# ----------------------------------------------------------- Tripadvisor
+
+def tripadvisor_find(building, key):
+    params = {"key": key, "searchQuery": building["name"], "language": "en"}
+    if building.get("lat") is not None:
+        params["latLong"] = f"{building['lat']},{building['lng']}"
+    data = get(f"{TRIPADVISOR}/location/search", params=params, headers={"accept": "application/json"})
+    hits = data.get("data") or []
+    if not hits:
+        return None
+    h = hits[0]
+    return {"id": str(h["location_id"]), "name": h.get("name", ""), "lat": None, "lng": None,
+            "address": (h.get("address_obj") or {}).get("address_string", "")}
+
+
+def tripadvisor_reviews(building, key):
+    loc = building["sources"].get("tripadvisor_id")
+    if not loc:
+        return []
+    data = get(f"{TRIPADVISOR}/location/{loc}/reviews", params={"key": key, "language": "en"},
+               headers={"accept": "application/json"})
+    out = []
+    for rv in data.get("data") or []:
+        text = " ".join(x for x in (rv.get("title"), rv.get("text")) if x).strip()
+        if not text:
+            continue
+        out.append({
+            "id": mention_id("tripadvisor", str(rv.get("id") or text)),
+            "building_id": building["id"],
+            "group": "public",
+            "source": "tripadvisor",
+            "source_name": SOURCE_NAMES["tripadvisor"],
+            "date": (rv.get("published_date") or "")[:10] or None,
+            "text": text,
+            "original_text": None,
+            "language": rv.get("lang"),
+            "rating": rv.get("rating"),
+            "url": rv.get("url"),
+            "award_id": None,
+        })
+    return out
+
+
+SOURCES = {
+    "google": {"env": "GOOGLE_PLACES_API_KEY", "field": "google_place_id",
+               "find": google_find, "reviews": google_reviews},
+    "tripadvisor": {"env": "TRIPADVISOR_API_KEY", "field": "tripadvisor_id",
+                    "find": tripadvisor_find, "reviews": tripadvisor_reviews},
+}
+
+
+# ------------------------------------------------------------------ steps
+
+def find_ids(buildings, sources):
+    rows = []
+    for name in sources:
+        s = SOURCES[name]
+        key = os.environ.get(s["env"])
+        if not key:
+            print(f"skip {name}: {s['env']} is not set in .env")
+            continue
+        for b in buildings:
+            if b["sources"].get(s["field"]):
+                continue
+            try:
+                hit = s["find"](b, key)
+            except requests.RequestException as e:
+                print(f"  {b['id']}: {name} search failed ({e})")
+                continue
+            if not hit:
+                print(f"  {b['id']}: no {name} match")
+                rows.append([b["id"], b["name"], name, "", "", "", "NO MATCH"])
+                continue
+            far = None
+            if hit["lat"] is not None and b.get("lat") is not None:
+                far = distance_m(b["lat"], b["lng"], hit["lat"], hit["lng"])
+            flag = ""
+            if hit["lat"] is not None and not in_singapore(hit["lat"], hit["lng"]):
+                flag = "NOT IN SINGAPORE - not saved"
+            elif far is not None and far > (FAR_M if b.get("coords") != "estimated" else 2 * FAR_M):
+                flag = f"CHECK: {far:.0f} m from our location"
+            rows.append([b["id"], b["name"], name, hit["id"], hit["name"], hit["address"],
+                         flag or (f"{far:.0f} m" if far is not None else "")])
+            if flag.startswith("NOT IN"):
+                continue
+            b["sources"][s["field"]] = hit["id"]
+            if name == "google" and b.get("coords") != "google" and hit["lat"] is not None:
+                b["lat"], b["lng"], b["coords"] = round(hit["lat"], 5), round(hit["lng"], 5), "google"
+            time.sleep(0.2)
+    report = RAW / "place_matches.csv"
+    with report.open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["building_id", "our_name", "source", "place_id", "matched_name", "address", "note"])
+        w.writerows(rows)
+    flagged = sum(1 for r in rows if r[-1].startswith(("CHECK", "NO MATCH", "NOT IN")))
+    print(f"saving ids in {BUILDINGS.relative_to(ROOT)}; {flagged} to check by hand in {report.relative_to(ROOT)}")
+
+
+def scrape(buildings, sources):
+    for name in sources:
+        s = SOURCES[name]
+        key = os.environ.get(s["env"])
+        if not key:
+            print(f"skip {name}: {s['env']} is not set in .env")
+            continue
+        path = RAW / f"public_{name}.json"
+        existing = {m["id"]: m for m in json.loads(path.read_text())} if path.exists() else {}
+        before, missing_id = len(existing), 0
+        for b in buildings:
+            if not b["sources"].get(s["field"]):
+                missing_id += 1
+                continue
+            try:
+                for m in s["reviews"](b, key):
+                    existing.setdefault(m["id"], m)
+            except requests.RequestException as e:
+                print(f"  {b['id']}: {name} reviews failed ({e})")
+            time.sleep(0.2)
+        path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n")
+        print(f"{name}: {len(existing) - before} new, {len(existing)} total in {path.relative_to(ROOT)}"
+              + (f" ({missing_id} buildings have no {s['field']}; run --find-ids)" if missing_id else ""))
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--find-ids", action="store_true", help="match buildings to places and save the ids")
+    ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to run (default: all)")
+    ap.add_argument("--source", choices=list(SOURCES), action="append", help="default: all sources")
+    args = ap.parse_args()
+
+    load_env()
     RAW.mkdir(parents=True, exist_ok=True)
-    buildings = json.loads((ROOT / "public" / "data" / "buildings.json").read_text())
-    out = []
-    for b in buildings:
-        out += google_reviews(b)
-    (RAW / "public_google.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
+    buildings = json.loads(BUILDINGS.read_text())
+    if any(b.get("sample") for b in buildings):
+        sys.exit("buildings.json is still sample data. Run python3 pipeline/build_buildings.py first.")
+    chosen = buildings
+    if args.only:
+        unknown = set(args.only) - {b["id"] for b in buildings}
+        if unknown:
+            sys.exit(f"unknown building id(s): {', '.join(sorted(unknown))}")
+        chosen = [b for b in buildings if b["id"] in args.only]
+    sources = args.source or list(SOURCES)
+
+    if args.find_ids:
+        find_ids(chosen, sources)  # edits the dicts inside `buildings`, then saves all
+        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n")
+    else:
+        scrape(chosen, sources)
 
 
 if __name__ == "__main__":

@@ -12,12 +12,18 @@ The pipeline writes four files into `public/data/`. The website only reads these
 The 10 dimensions and thresholds live in `pipeline/codebook.json`, shared by the pipeline and the site.
 
 ## buildings.json
+Built by `pipeline/build_buildings.py` from the buildings the site shows (`src/artifact/data/cg.json`), so building ids are the site's short ids (`bamk` = Bishan-Ang Mo Kio Park, `kadm` = Kampung Admiralty). Use these ids everywhere: mentions, awards, labels.
 ```json
-{ "id": "kampung-admiralty", "name": "Kampung Admiralty", "aliases": [],
-  "lat": 1.4396, "lng": 103.801, "planning_area": "Woodlands",
-  "type": "Mixed-use / housing", "year_completed": 2017, "architect": null,
+{ "id": "kadm", "name": "Kampung Admiralty", "aliases": [],
+  "lat": 1.4396, "lng": 103.801,
+  "coords": "site",                  // site | estimated (from map x/y) | google (confirmed by scrape_public.py --find-ids)
+  "planning_area": "Woodlands",
+  "type": "Mixed-use public housing", "year_completed": 2017, "architect": "WOHA",
   "sources": { "google_place_id": null, "tripadvisor_id": null } }
 ```
+Private sites (such as a private house) are left out.
+
+Public mentions from `scrape_public.py` also carry `original_text` (the review before Google translated it, or null), `language` and `rating`. Reviewer names are never stored.
 
 ## mentions.json
 ```json

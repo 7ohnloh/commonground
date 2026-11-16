@@ -24,9 +24,11 @@ src/              React site (Vite + TypeScript + Tailwind)
 public/data/      JSON the site reads (pipeline output)
 pipeline/         Python: scrape -> filter -> classify -> count
   codebook.json   the 10 dimensions + thresholds (shared with the site)
+  build_buildings.py  done: real building list (public/data/buildings.json)
+  scrape_public.py    done: Google + Tripadvisor reviews (needs API keys in .env)
+  filter_basic.py     done: code filters (too short, spam, duplicates) + PDPA name blanking
   count.py        done: builds summary.json
-  filter_basic.py started: code filters (too short, spam, duplicates)
-  scrape_*.py     to do
+  scrape_expert.py    award write-ups (SIA, PDA)
   run.py          to do: runs every step in one command
   filter_ai.py    to do (prompt drafted)
   classify.py     to do (prompt drafted)
