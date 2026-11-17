@@ -1,8 +1,22 @@
 # CommonGround
 
-Data visualisation for architects: what experts write and what the public says about buildings in Singapore, tagged against 10 value dimensions. SUTD x SIA, Team 2.
+What experts write and what the public says about buildings in Singapore, compared across 10 values: Aesthetic, Functional, Place attachment, Social, Cultural, Environmental, Economic, Technical and architectural quality, Wellbeing, Contextual. SUTD x SIA, Team 2.
 
-> **Currently running on sample data.** Quotes, counts and awards are invented so the site works. Building names and locations are real.
+## Scope: a proof of concept
+
+This site shows what the product should do. It is not the finished product. If SIA wants a live, always-updated version, developers can build it from this.
+
+- **Map.** The award-winning buildings from our original prototype, with real names, locations and award details. Only three have real comment data so far; the rest are shown as "not yet analysed".
+- **Three deep dives with real data**, each picked to show a different kind of gap:
+  - **Fortune Centre**: the public talks about it, experts don't.
+  - **Marina Bay Sands**: both talk about it.
+  - **Touching Eden House**: experts talk about it, the public doesn't. It is a private home, so its 3D model is illustrative and the site never shows its address or exact location.
+- **3D models** for the three deep dives, with labelled parts you can click to see what each part is.
+- **Award trends.** Which of the 10 values SIA Design Award and President's Design Award juries focus on over the years, based on the real award write-ups.
+
+Data is collected once and tagged once. We are not building a scraper that runs on a schedule.
+
+> Some numbers are still placeholders. The building list and awards are real; comment counts for the three deep dives will be replaced once tagging is done.
 
 ## Run the site
 
@@ -10,60 +24,54 @@ Data visualisation for architects: what experts write and what the public says a
 npm install
 npm run dev
 ```
-Open http://localhost:5173. Python 3.9+ is needed for the pipeline.
 
-Regenerate sample data: `npm run data:sample`
+Open http://localhost:5173. The pipeline scripts need Python 3.9+.
 
 ## What's in here
 
 ```
-src/              React site (Vite + TypeScript + Tailwind)
-  pages/          Map, Buildings, Building profile, Award trends, About
-  components/     PairedBars (value fingerprint), QuoteList, ui
-  lib/            data loading and types
-public/data/      JSON the site reads (pipeline output)
-pipeline/         Python: scrape -> filter -> classify -> count
-  codebook.json   the 10 dimensions + thresholds (shared with the site)
-  build_buildings.py  done: real building list (public/data/buildings.json)
-  scrape_public.py    done: Google + Tripadvisor reviews (needs API keys in .env)
-  filter_basic.py     done: code filters (too short, spam, duplicates) + PDPA name blanking
-  count.py        done: builds summary.json
-  scrape_expert.py    award write-ups (SIA, PDA)
-  run.py          to do: runs every step in one command
-  filter_ai.py    to do (prompt drafted)
-  classify.py     to do (prompt drafted)
-  sample_data.py  makes sample data until the real pipeline runs
-docs/DATA_FORMAT.md  the contract between pipeline and site
+src/
+  App.tsx, main.tsx     React wrapper: puts the page on screen, adds the 3D viewer
+  artifact/             the site itself, ported from our prototype
+    markup.html         page structure
+    app.js              everything the page does (map, building pages, Award trends)
+    artifact.css        styles
+    data/
+      cg.json           buildings on the map and their value counts (source list, edited by hand)
+      context.json      building details
+      awards.json       real SIA / PDA awards (written by pipeline/scrape_expert.py)
+      eras.json         era names and readings for Award trends
+      photos.json       photo credits (images in public/photos/)
+      sites/            3D models for the three deep dives
+  deepdive/             3D viewer (three.js)
+pipeline/               Python, run once by hand
+  build_buildings.py    cg.json -> public/data/buildings.json
+  scrape_public.py      Google and Tripadvisor reviews (needs API keys in .env)
+  scrape_expert.py      SIA and PDA award write-ups -> awards.json
+  filter_basic.py       removes short, spam and duplicate comments; blanks personal names (PDPA)
+  codebook.json         the 10 values and how to tag them
+  fetch_osm.py          building shapes from OpenStreetMap for the 3D models
+  model_fortune_centre.py, illustrative_house.py   hand-built 3D detail
+public/data/buildings.json   building list the scrapers use
+docs/DATA_FORMAT.md     field-by-field format of the data files
 ```
 
-## Features
+Leftovers from the first version: `public/data/awards.json`, `mentions.json` and `summary.json` are old sample data. The site does not read them.
 
-| Page | Questions it answers |
-|---|---|
-| Map: Value signature | Which places carry which values? |
-| Map: Gap | Where do experts and the public differ? |
-| Map: Coverage | Where is the evidence thin? |
-| Map: Recognition | Do design awards go where people live? |
-| Building profile | Context card, value fingerprint, quotes behind every number, removed comments, buildings like this |
-| Award trends | What juries value over time, juries vs public on awarded buildings, awards vs public voices by building type |
+## Working on the shared files
 
-**Award trends use the expert data.** Every award's jury citation is an expert mention with `award_id` set, classified into the 10 values like any comment. `count.py` turns that into a per-year trend.
+Most features live in the same three files (`markup.html`, `app.js`, `artifact.css`). The full rules are in [CLAUDE.md](CLAUDE.md), which Claude Code reads automatically when you start it in this repo. In short:
 
-## Team split
+- **Work only in your own section.** `app.js` and `markup.html` are split into labelled sections: map, building page, Award trends.
+- **Don't reorganise or reformat these files.** No Prettier, no moving code around, no renaming. A reformat changes every line and causes merge conflicts for everyone.
+- **CSS: add new rules at the bottom**, under a comment with your feature name, and scope them to your section (e.g. `#awardsView .card`). Don't edit or move rules that are already there.
+- **Shared code** (imports, state, helpers, page routing at the top of `app.js`) and **`cg.json`** affect everyone. Change as little as possible and say what you changed in your pull request.
+- **Merge your own pull requests.** First merge the latest `main` into your branch, keep everyone's changes when fixing conflicts, and check that the site still builds and loads.
+- Pull `main` before you start. Keep pull requests small.
+- Never commit `.env` or API keys.
 
-Full step-by-step instructions for each person, with a prompt to paste into Claude Code, are in the team doc: [CommonGround: Team Split and Roles](https://claude.ai/artifact/FPkBZBLixYeE5s2LGajzcR) (Instructions tab).
+## Data notes
 
-| # | Who | Area | Files |
-|---|---|---|---|
-| 1 | Dae | Building list, public scraping (Google, Tripadvisor), basic filters, PDPA name blanking | `buildings.json`, `scrape_public.py`, `filter_basic.py` |
-| 2 | Shan | Expert scraping, awards and citations, Award trends page | `scrape_expert.py`, `awards.json`, `src/pages/AwardsPage.tsx` |
-| 3 | John | AI filter, AI tagging, codebook, pipeline integration, Vercel (Week 12) | `filter_ai.py`, `classify.py`, `codebook.json`, `run.py` |
-| 4 | Nat | Map, planning areas, hand-labelling | `src/pages/MapPage.tsx`, `pipeline/labels/` |
-| 5 | Reb | Building profile, 3D deep dives from OpenStreetMap | `src/pages/BuildingPage.tsx`, `pipeline/parts/`, `fetch_osm.py`, `SitePage.tsx` |
-
-Keep to `docs/DATA_FORMAT.md` and the two halves fit together without extra work.
-
-## Before using real data
-- Google Places and Tripadvisor APIs return about 5 reviews per place, and Google limits storing review text. Check both.
-- Put API keys in `.env` (copy `.env.example`). Never commit it.
-- Map tiles: OneMap, © Singapore Land Authority.
+- Google and Tripadvisor return only a few reviews per place, and Google limits storing review text.
+- Reviewer names are never stored, and names inside comments are blanked (PDPA).
+- 3D building shapes © OpenStreetMap contributors.
