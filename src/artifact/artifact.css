@@ -711,6 +711,11 @@ aside{gap:24px}
 .hero3 .bod .go{color:#fff;border-color:#fff;background-image:linear-gradient(#fff,#fff)}
 .hero3 .bod h2{color:#fff}
 .hero3 .hcr{font-size:11px;color:rgba(255,255,255,.75)}
+/* Architecture of the day: hover cross-dissolve layers (added by app.js), below the dark gradient */
+.hero3 .h3ph{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.hero3 .h3ph>div{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity var(--h3fade,1s) ease-in-out}
+.hero3 .h3ph>div.on{opacity:1}
+@media (prefers-reduced-motion: reduce){.hero3 .h3ph{display:none}}
 :root{--paper:#FBFBF9;--card:#FFFFFF}
 .hero{padding-top:44px;padding-bottom:36px}
 .hero h1{max-width:none;font-size:clamp(56px,12.5vw,200px);line-height:.9;letter-spacing:-.035em;font-weight:700}

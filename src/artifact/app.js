@@ -1241,7 +1241,52 @@ export function initArtifact() {
   const photoHTML = b => { const p = PHOTOS[b.id]; return p && p.src
     ? `<div class="ph-img"><img src="${esc(p.src)}" alt="${esc(b.name)}" loading="lazy"><span class="cr">${esc(p.credit||'')}</span></div>`
     : `<div class="ph-img empty" role="img" aria-label="Photo of ${esc(b.name)} to be added"><span class="cap">Photo to add \u00b7 ${esc(b.name)}</span></div>`; };
-  document.getElementById('hero3').style.backgroundImage = `url(${PHOTOS.jung.src})`;
+  // ---- Architecture of the day: hero photo + hover cross-dissolve ----
+  // HERO_ID is the day's building. HERO_EXTRAS lists extra photos per building, shown in order
+  // while the mouse is over the hero. A building with no extras just shows its main photo.
+  const HERO_ID = 'jung';
+  const HERO_EXTRAS = {
+    jung: ['images/hero/jungle-2.jpg', 'images/hero/jungle-3.jpg']
+  };
+  (() => {
+    const DELAY = 1000, FADE = 1000, HOLD = 1600;   // ms: wait before first fade, fade length, time each photo stays
+    const hero = document.getElementById('hero3'), main = PHOTOS[HERO_ID] && PHOTOS[HERO_ID].src;
+    if (main) hero.style.backgroundImage = `url(${main})`;
+    const extras = HERO_EXTRAS[HERO_ID] || [];
+    if (!main || !extras.length) return;
+    const srcs = [main, ...extras];
+    const box = document.createElement('div'); box.className = 'h3ph'; box.setAttribute('aria-hidden', 'true');
+    box.style.setProperty('--h3fade', FADE + 'ms');
+    const layers = srcs.map(src => { const d = document.createElement('div'); d.style.backgroundImage = `url(${src})`; box.appendChild(d); return d; });
+    hero.prepend(box);
+    const ready = srcs.map(() => null);   // per photo: a promise that resolves once it has loaded
+    const load = i => ready[i] || (ready[i] = new Promise(res => { const im = new Image(); im.onload = im.onerror = () => res(); im.src = srcs[i]; }));
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let cur = -1, z = 0, timer = null, run = 0;   // cur = layer on show (-1 = plain background), run cancels stale steps
+    const show = i => {
+      const prev = cur; cur = i;
+      const L = layers[i]; L.style.zIndex = ++z; L.classList.add('on');
+      if (prev >= 0 && prev !== i) setTimeout(() => { if (cur === i) layers[prev].classList.remove('on'); }, FADE);
+    };
+    const step = (i, r) => load(i).then(() => {
+      if (r !== run) return;
+      show(i);
+      const next = (i + 1) % srcs.length; load(next);
+      timer = setTimeout(() => step(next, r), FADE + HOLD);
+    });
+    hero.addEventListener('pointerenter', e => {
+      if (e.pointerType !== 'mouse' || reduce.matches) return;
+      const r = ++run; clearTimeout(timer);
+      extras.forEach((_, k) => load(k + 1));
+      timer = setTimeout(() => step(cur >= 0 ? (cur + 1) % srcs.length : 1, r), DELAY);
+    });
+    hero.addEventListener('pointerleave', e => {
+      if (e.pointerType !== 'mouse') return;
+      run++; clearTimeout(timer);
+      layers.forEach(L => L.classList.remove('on'));   // whatever is showing fades back to the plain background (the main photo)
+      cur = -1;
+    });
+  })();
   const TIERS = [['all','All'],['icon','Landmarks'],['known','Well known'],['everyday','Everyday']];
   S.tier = 'all';
   function showB(b){ return S.tier==='all' || b.tier===S.tier; }
