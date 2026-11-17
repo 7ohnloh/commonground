@@ -1126,3 +1126,83 @@ aside{gap:24px}
 .dir .wl .lks{position:relative;align-self:stretch;width:170px}
 .dir .wl .lks a{position:absolute;left:0;right:0;justify-content:center}
 @media (max-width:760px){.dir .wl .lks{width:auto;align-self:start;display:flex;flex-wrap:wrap;gap:8px}.dir .wl .lks a{position:static}}
+
+/* ==== Home: About clarity (Nat's redesign) ==== */
+#about{--pub:#D45A7A;--pub-t:#D45A7A;--exp:#F5C64F;--exp-t:#E0A714;--mid:#F05628}
+#about .abl h2{color:var(--mid)}
+#about .abl .lead2{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--body)}
+#about .voices{display:flex;gap:20px;margin-top:10px}
+#about .voice b{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:24px;font-weight:400;letter-spacing:0;line-height:1.1;color:var(--vt)}
+#about .voice.pub{--vt:var(--pub-t)}
+#about .voice.exp{--vt:var(--exp-t)}
+#about .abr{align-content:stretch;align-self:stretch;grid-auto-rows:1fr}
+#about .abr .term .ic{display:block;width:60px;height:36px;margin-bottom:4px}
+#about .abr .term .k{font-family:'Inter Tight',sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--tt)}
+#about .abr .term.cg,#about .abr .term.gp{--tt:var(--mid)}
+#about .abr .term.th{--tt:var(--muted)}
+#about .abr .term b.tp{color:var(--pub-t)}
+#about .abr .term b.te{color:var(--exp-t)}
+
+/* ==== Map: panel redesign (Nat's redesign) ==== */
+/* Panel and header */
+#mapSec{width:calc(100% - 64px);max-width:1536px;margin:20px auto 64px;padding:28px;background:#fff;border:1px solid #B5AEA1;border-radius:0;box-shadow:0 2px 4px rgba(20,20,20,.04),0 20px 56px rgba(20,20,20,.09)}
+#mapSec .maphd{flex:1 1 100%;order:-2;display:flex;flex-direction:column;align-items:flex-start;gap:0}
+#mapSec .maphd .mk{font-size:13px;font-weight:500;color:var(--muted)}
+#mapSec .maphd h2{margin:6px 0 0;font-size:clamp(28px,3vw,42px);font-weight:400;letter-spacing:-.03em;line-height:1.05}
+#mapSec .maphd p{margin:22px 0 0;max-width:620px;font-size:15px;color:var(--body)}
+#mapSec .maphd p b{font-weight:600;color:var(--ink)}
+/* View buttons: square boxes with a "View A" badge; selected = white with a 3px orange outline */
+#mapSec .modebar .modes{gap:10px;border:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+#mapSec .modebar .mode{border:1px solid var(--rule)!important;border-radius:0!important;background:var(--paper)!important;padding:14px 16px 16px!important;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s,border-color .2s}
+#mapSec .modebar .mode::after{display:none}
+#mapSec .modebar .mode:hover{transform:translateY(-2px);background:#fff!important;border-color:var(--ink)!important;box-shadow:0 8px 20px rgba(20,20,20,.08)!important}
+#mapSec .modebar .mode:hover .t b{text-decoration:none}
+#mapSec .modebar .mode .t{align-items:center}
+#mapSec .modebar .mode .t i{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 8px;border-radius:0;border:1px solid currentColor;font-size:12px;font-weight:600;font-style:normal;color:inherit}
+#mapSec .modebar .mode .t i::before{content:'View ';white-space:pre;font-weight:400}
+body #mapSec .modebar .mode[aria-pressed=true]{background:#fff!important;color:var(--ink)!important;border:3px solid #F05628!important;padding:12px 14px 14px!important;box-shadow:0 8px 22px rgba(240,86,40,.14)!important}
+body #mapSec .modebar .mode[aria-pressed=true] .q{color:var(--body)}
+body #mapSec .modebar .mode[aria-pressed=true] .t i{background:#F05628;color:#fff;border-color:#F05628}
+/* Map box: map fills it; "What's on the map?" floats on the left */
+#mapSec .mapbox{flex:1 1 100%;min-width:0;position:relative;border:1px solid #B5AEA1;background:#fff}
+#mapSec .mapcard{border-radius:0}
+#mapSec .mapbox .mapcard{position:relative;top:auto;width:100%;border:0;background:#fff;height:870px;max-height:none}
+#mapSec .mapbox aside{position:absolute;z-index:5;left:20px;top:100px;width:290px;max-width:calc(100% - 40px);max-height:calc(100% - 140px);overflow-y:auto;background:var(--paper);border:1px solid var(--rule);padding:24px 26px 26px;box-shadow:0 2px 4px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.12)}
+#mapSec .mapbox .sowhat{border-top:0;padding-top:0}
+#mapSec .mapbox .swhd{border-bottom:1px solid var(--rule);padding-bottom:10px}
+#mapSec .mapbox .swhd h2{color:#F05628;font-weight:600;font-size:18px}
+#mapSec .mapbox .sw h3,#mapSec .mapbox .sw p,#mapSec .mapbox .sw .act,#mapSec .mapbox .sw .br{font-size:13px;line-height:1.4}
+#mapSec .mapbox .sw .k,#mapSec .mapbox .swsub{font-size:12px}
+#mapSec .mapbox .sw .act{font-size:17px;line-height:1.3}
+#mapSec .mapbox .sw .bl button{font-size:12.5px;min-height:30px}
+#mapSec .mapbox .sowhat .swgrid{background:none;border:0;padding:0;margin-top:4px}
+#mapSec .sowhat .sw:last-child{border-bottom:0}
+#mapSec .sowhat .mapchips{background:none;border:0;box-shadow:none;padding:0;margin-top:14px}
+@media (max-width:980px){#mapSec .mapbox aside{position:static;width:auto;max-width:none;max-height:none;margin:16px;box-shadow:none}}
+/* Search: top-left, "Explore a building up close" */
+#mapSec .searchbar{top:20px;left:20px;right:auto;transform:none}
+#mapSec .searchbar:not(.open) .box{width:auto}
+#mapSec .searchbar:not(.open) .sbtn{width:auto;padding:0 20px 0 15px;gap:8px;border-radius:999px;font-size:15px;font-weight:500}
+#mapSec .searchbar:not(.open) .sbtn::after{content:'Explore a building up close'}
+#mapSec .searchbar:not(.open) input{width:0;padding:0}
+#mapSec .searchbar .box{background:#FDEBE3;border:1px solid #F05628}
+#mapSec .searchbar .box:focus-within{box-shadow:0 0 0 3px rgba(240,86,40,.22)}
+#mapSec .searchbar:not(.open) .sbtn:hover{background:#F05628;color:#fff}
+/* Legend: floats bottom-right, square, same light background */
+#mapSec .mapside{right:20px;top:auto;bottom:130px;max-height:none;overflow:visible}
+#mapSec .legend,#mapSec .mapchips{background:var(--paper);border:1px solid var(--rule);border-radius:0;box-shadow:0 2px 4px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.12)}
+#mapSec .legend .lgh{margin:0;font-size:18px;font-weight:600;letter-spacing:-.02em;line-height:1.2;color:#F05628}
+/* Zoom: black round + and - beside the Legend's bottom-left corner */
+#mapSec .zoomctl{position:absolute;z-index:5;display:flex;flex-direction:column;gap:8px}
+#mapSec .mapside .zoomctl{right:auto;left:-60px;bottom:0;top:auto}
+#mapSec .zoomctl button{width:44px;height:44px;border-radius:50%;border:0;background:#17161A;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(20,20,20,.22);transition:background .2s,transform .2s}
+#mapSec .zoomctl button:hover{background:#F05628;transform:scale(1.06)}
+@media (max-width:760px){#mapSec .modebar .modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){#mapSec{width:calc(100% - 24px);padding:16px}}
+@media (prefers-reduced-motion: reduce){#mapSec .modebar .mode,#mapSec .zoomctl button{transition:none}}
+
+/* ==== Map: Recognition colours (Nat's redesign) — black award circles, orange residents ==== */
+#mapSec #gAwards circle,#mapSec #awardKey circle{fill:#17161A}
+#mapSec #gAwards text,#mapSec #awardKey text{fill:#fff}
+#mapSec .sw .br i[style*="#D9A51E"]{background:#17161A!important}
+#mapSec .sw .br i[style*="#6B7684"]{background:#F05628!important}
