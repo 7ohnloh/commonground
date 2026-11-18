@@ -17,8 +17,8 @@ export function initArtifact() {
   const DIMS = CG.dims, THIN = 30, NS = 'http://www.w3.org/2000/svg';
   const DCOL = ['#D6457A','#3D6FD9','#8E5BD8','#F08A24','#D93A2F','#2E9E5B','#C9A227','#5B6B7A','#18A8A0','#B23DB5'];
   const WHAT = ["Appearance, beauty, facade, form, proportions, materials, visual identity","Accessibility, circulation, spatial layout, convenience, usability, adaptability","Place identity, sense of place, familiarity, belonging, emotional wellbeing, fulfilment","Social interaction, inclusivity, community engagement, sense of belonging, public gathering spaces","Heritage, historical significance, cultural identity, symbolism, collective memory, architectural traditions","Greenery, natural ventilation, energy efficiency, sustainability, climate responsiveness","Property value, commercial activity, tourism, maintenance costs, economic contribution, long-term financial viability","Structural integrity, construction quality, craftsmanship, material durability, design detailing, technical innovation","Physical health, mental wellbeing, psychological restoration, stress reduction, safety, thermal and acoustic comfort, quality of life","Integration with surroundings, urban connectivity, relationship with neighbouring buildings, site responsiveness, neighbourhood character, contribution to the urban landscape"];
-  const C = { blue:'#4A5DDB', neu:'#ECE8E0', ora:'#D9573D', ink:'#191817', paper:'#ECE8E0' };
-  const RES = ['#ECE7DE','#D3D2CE','#A3AAB3','#6B7684','#3A4656'];
+  const C = { blue:'#C99A1E', neu:'#EFE8D6', ora:'#A33C5A', ink:'#191817', paper:'#ECE8E0', blueP:'#F5C64F', oraP:'#D45A7A', cov:'#F05628' };
+  const RES = ['#FBEDE6','#F8CBB6','#F4A27F','#F07548','#C7421A'];
   const CENTRAL = new Set(['DOWNTOWN CORE','MARINA EAST','MARINA SOUTH','MUSEUM','NEWTON','ORCHARD','OUTRAM','RIVER VALLEY','ROCHOR','SINGAPORE RIVER','STRAITS VIEW']);
   const rgb = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
   const hex = a => '#'+a.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('');
@@ -40,18 +40,18 @@ export function initArtifact() {
   const pct = (b,i) => ({ p: b.P ? Math.round(b.pub[i]/b.P*100) : 0, e: b.E ? Math.round(b.exp[i]/b.E*100) : 0 });
   
   const MODES = [
-    { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Blue = experts write more about a place. Red = the public does. Pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#4A5DDB,#A9B2EA,#ECE8E0,#EDAE9E,#D9573D)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
-    { id:'silence', num:'B', label:'Coverage', q:'Where is evidence thin?', drawn:'Darker = more evidence collected. Pale or hatched = little or none.', does:'Decide where to collect more data. Avoid conclusions from thin evidence.', ramp:'linear-gradient(90deg,#EFE9DD,#17161A)', lo:'No data', mid:'', hi:'Well covered', hatch:true },
-    { id:'value', num:'C', label:'Value signature', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
-    { id:'recog', num:'D', label:'Recognition', q:'Do design awards go where people live?', drawn:'Grey = where people live; darker = more residents. Gold circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:'linear-gradient(90deg,#ECE7DE,#D3D2CE,#A3AAB3,#6B7684,#3A4656)', lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
+    { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Yellow = experts write more about a place. Pink = the public does. Darker = bigger gap; pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#C99A1E,#F5C64F 17%,#F5C64F 33%,#EFE8D6 50%,#D45A7A 67%,#D45A7A 83%,#A33C5A)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
+    { id:'value', num:'B', label:'Value attribute', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
+    { id:'silence', num:'C', label:'Coverage', q:'Where is evidence thin?', drawn:'Darker orange = more evidence collected. Pale or hatched = little or none.', does:'Decide where to collect more data. Avoid conclusions from thin evidence.', ramp:'linear-gradient(90deg,#EFE9DD,#F05628)', lo:'No data', mid:'', hi:'Well covered', hatch:true },
+    { id:'recog', num:'D', label:'Recognition', q:'Do design awards go where people live?', drawn:'Orange = where people live; darker = more residents. Black circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:'linear-gradient(90deg,#FBEDE6,#F8CBB6,#F4A27F,#F07548,#C7421A)', lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
   ];
-  const S = { mode:'gap', dims:[8], hover:null, open:null, pinned:false };
+  const S = { mode:'gap', dims:[], hover:null, open:null, pinned:false };
   const $ = id => document.getElementById(id);
   const el = (tag, attrs, parent) => { const e=document.createElementNS(NS,tag); for (const k in attrs) e.setAttribute(k,attrs[k]); parent && parent.appendChild(e); return e; };
   
   function areaFill(a) {
     const m = S.mode;
-    if (m==='silence') { const t=Math.log(1+a.P+a.E*8)/maxEv; return mix(C.paper,C.ink,.04+.86*t*t); }
+    if (m==='silence') { const t=Math.log(1+a.P+a.E*8)/maxEv; return mix(C.paper,C.cov,.04+.86*t*t); }
     if (m==='recog') return a.pop ? ramp(RES, .15+.85*Math.sqrt(a.pop/maxPop)) : C.paper;
     if (m==='value') {
       if (!S.dims.length || a.P < THIN) return C.paper;
@@ -60,7 +60,7 @@ export function initArtifact() {
       return mix(C.paper, hex(acc.map(v=>v/w)), .3+.65*Math.min(1, Math.sqrt(vol/S.dims.length)));
     }
     if (a.P < THIN) return C.paper;
-    return ramp([C.blue,'#A9B2EA',C.neu,'#EDAE9E',C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2);
+    return ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2);
   }
   
   // Build static layers
@@ -107,7 +107,7 @@ export function initArtifact() {
         });
         return;
       }
-      if (S.mode==='recog') return;
+      if (S.mode==='recog' || S.mode==='silence') return;
       const fill = S.mode==='gap' ? ramp([C.blue,C.neu,C.ora],(gap(b.P,b.E,mBP,mBE)*1.4+1)/2) : '#5E5A52';
       el('circle',{cx:b.x,cy:b.y,r:base*.85,fill,filter:'url(#glow)',opacity:.4},G);
     });
@@ -115,7 +115,7 @@ export function initArtifact() {
   
   // ---- Pan & zoom ----
   const VB0 = [14,0,980,642], R = VB0[3]/VB0[2];
-  const HOME = [-41,-82,1090,1090*R];  // padded so the search bar clears the island
+  const HOME = [-216,-131,1320,1320*R];  // padded so the search bar clears the island
   const MAXW = 1700; let vb = HOME.slice(), anim = null;
   const MINW = 90;
   function clampVB(v) {
@@ -172,12 +172,16 @@ export function initArtifact() {
   window.addEventListener('pointerup', endPtr); window.addEventListener('pointercancel', endPtr);
   $('map').addEventListener('mouseleave',()=>{ hover(null); if (!S.pinned) schedHide(); });
   $('map').addEventListener('click', e => { if (!dragMoved && !e.target.closest('.dot')) closePop(); });
+  const zoomBy = f => { const w = Math.max(MINW, Math.min(MAXW, vb[2]*f)), cx = vb[0]+vb[2]/2, cy = vb[1]+vb[3]/2; zoomTo([cx-w/2, cy-w*R/2, w, w*R], 420); };
+  $('zIn').onclick = () => zoomBy(.7);
+  $('zOut').onclick = () => zoomBy(1/.7);
+  requestAnimationFrame(applyVB);  // apply the starting view once the 870px map box has its size
   
   // ---- Controls ----
   MODES.forEach(m => {
     const b = document.createElement('button'); b.type='button'; b.className='mode'; b.dataset.id=m.id;
     b.innerHTML = `<span class="t"><b>${m.label}</b><i>${m.num}</i></span><span class="q">${m.q}</span>`;
-    b.onclick = () => { S.mode=m.id; update(); }; $('modes').appendChild(b);
+    b.onclick = () => { if (m.id==='value' && S.mode!=='value') S.dims=[]; S.mode=m.id; update(); }; $('modes').appendChild(b);
   });
   DIMS.forEach((d,i) => {
     const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=d; b.style.setProperty('--c', DCOL[i]);
@@ -229,6 +233,12 @@ export function initArtifact() {
     hatchEls.forEach(h=>h && (h.style.display = M.hatch ? '' : 'none'));
     $('gAwards').style.display = S.mode==='recog' ? '' : 'none';
     drawBlobs(); readout(); if (typeof renderSoWhat==='function') renderSoWhat();
+    placeDims();
+  }
+  // Value buttons sit inside "What's on the map?" until a value is picked, then move above the Legend
+  function placeDims() {
+    if (S.mode === 'value' && S.dims.length) $('legend').before($('dimWrap'));
+    else $('swGrid').after($('dimWrap'));
   }
   
   // ---- Popup ----
@@ -252,8 +262,8 @@ export function initArtifact() {
       ${b.award ? `<span class="award">${esc(b.award)}</span>` : ''}
       <div class="pv">
         ${row('Both value','#17161A','#EEEAE2','#17161A',both)}
-        ${row('Public values more','var(--ora)','#FBE3D8','#8A3410',pubM)}
-        ${row('Experts value more','var(--blue)','#DFE6F8','#1F3D94',expM)}
+        ${row('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
+        ${row('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
       </div>
       ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence. Treat as inconclusive.</div>' : ''}
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
@@ -303,6 +313,11 @@ export function initArtifact() {
   function collapseSearch(){ const sb = document.querySelector('.searchbar'); sb.classList.remove('open'); $('sbtn').setAttribute('aria-expanded','false'); $('q').tabIndex = -1; }
   $('sbtn').onclick = () => document.querySelector('.searchbar').classList.contains('open') ? ($('q').value ? $('q').focus() : collapseSearch()) : expandSearch();
   $('q').addEventListener('keydown', e => { if (e.key==='Escape' && !$('q').value) { collapseSearch(); $('sbtn').focus(); } });
+  
+  // Nav: "Heat map" scrolls to the map section, also from Award Trends or a building page
+  const goMap = () => requestAnimationFrame(() => $('mapSec').scrollIntoView({behavior:'smooth', block:'start'}));
+  window.addEventListener('hashchange', () => { if (location.hash === '#mapSec') goMap(); });
+  $('navMap').addEventListener('click', e => { e.preventDefault(); if (location.hash !== '#mapSec') location.hash = 'mapSec'; else goMap(); });
   
   // ---- Building of the day ----
   (() => {
@@ -1091,7 +1106,7 @@ export function initArtifact() {
     const s1 = mk('svg',{viewBox:'14 0 980 642'}, $('pvMap'));
     const ps = CG.areas.map((a,i) => { const pth = mk('path',{d:a.d,class:'pv-area'}, s1); pth.style.transitionDelay = (a.cx/980*0.5).toFixed(2)+'s'; return [pth,a]; });
     const card1 = $('pvMap').closest('.tcard');
-    const paint = on => ps.forEach(([pth,a]) => pth.style.fill = on ? (a.P < THIN ? '#ECE8E0' : ramp([C.blue,'#A9B2EA',C.neu,'#EDAE9E',C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2)) : '');
+    const paint = on => ps.forEach(([pth,a]) => pth.style.fill = on ? (a.P < THIN ? '#ECE8E0' : ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2)) : '');
     card1.addEventListener('mouseenter',()=>paint(true)); card1.addEventListener('mouseleave',()=>paint(false));
     if (matchMedia('(hover: none)').matches) paint(true);
     // mini radar of the building of the day
@@ -1241,7 +1256,52 @@ export function initArtifact() {
   const photoHTML = b => { const p = PHOTOS[b.id]; return p && p.src
     ? `<div class="ph-img"><img src="${esc(p.src)}" alt="${esc(b.name)}" loading="lazy"><span class="cr">${esc(p.credit||'')}</span></div>`
     : `<div class="ph-img empty" role="img" aria-label="Photo of ${esc(b.name)} to be added"><span class="cap">Photo to add \u00b7 ${esc(b.name)}</span></div>`; };
-  document.getElementById('hero3').style.backgroundImage = `url(${PHOTOS.jung.src})`;
+  // ---- Architecture of the day: hero photo + hover cross-dissolve ----
+  // HERO_ID is the day's building. HERO_EXTRAS lists extra photos per building, shown in order
+  // while the mouse is over the hero. A building with no extras just shows its main photo.
+  const HERO_ID = 'jung';
+  const HERO_EXTRAS = {
+    jung: ['images/hero/jungle-2.jpg', 'images/hero/jungle-3.jpg']
+  };
+  (() => {
+    const DELAY = 1000, FADE = 1000, HOLD = 1600;   // ms: wait before first fade, fade length, time each photo stays
+    const hero = document.getElementById('hero3'), main = PHOTOS[HERO_ID] && PHOTOS[HERO_ID].src;
+    if (main) hero.style.backgroundImage = `url(${main})`;
+    const extras = HERO_EXTRAS[HERO_ID] || [];
+    if (!main || !extras.length) return;
+    const srcs = [main, ...extras];
+    const box = document.createElement('div'); box.className = 'h3ph'; box.setAttribute('aria-hidden', 'true');
+    box.style.setProperty('--h3fade', FADE + 'ms');
+    const layers = srcs.map(src => { const d = document.createElement('div'); d.style.backgroundImage = `url(${src})`; box.appendChild(d); return d; });
+    hero.prepend(box);
+    const ready = srcs.map(() => null);   // per photo: a promise that resolves once it has loaded
+    const load = i => ready[i] || (ready[i] = new Promise(res => { const im = new Image(); im.onload = im.onerror = () => res(); im.src = srcs[i]; }));
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let cur = -1, z = 0, timer = null, run = 0;   // cur = layer on show (-1 = plain background), run cancels stale steps
+    const show = i => {
+      const prev = cur; cur = i;
+      const L = layers[i]; L.style.zIndex = ++z; L.classList.add('on');
+      if (prev >= 0 && prev !== i) setTimeout(() => { if (cur === i) layers[prev].classList.remove('on'); }, FADE);
+    };
+    const step = (i, r) => load(i).then(() => {
+      if (r !== run) return;
+      show(i);
+      const next = (i + 1) % srcs.length; load(next);
+      timer = setTimeout(() => step(next, r), FADE + HOLD);
+    });
+    hero.addEventListener('pointerenter', e => {
+      if (e.pointerType !== 'mouse' || reduce.matches) return;
+      const r = ++run; clearTimeout(timer);
+      extras.forEach((_, k) => load(k + 1));
+      timer = setTimeout(() => step(cur >= 0 ? (cur + 1) % srcs.length : 1, r), DELAY);
+    });
+    hero.addEventListener('pointerleave', e => {
+      if (e.pointerType !== 'mouse') return;
+      run++; clearTimeout(timer);
+      layers.forEach(L => L.classList.remove('on'));   // whatever is showing fades back to the plain background (the main photo)
+      cur = -1;
+    });
+  })();
   const TIERS = [['all','All'],['icon','Landmarks'],['known','Well known'],['everyday','Everyday']];
   S.tier = 'all';
   function showB(b){ return S.tier==='all' || b.tier===S.tier; }
