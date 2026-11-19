@@ -7,8 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "data:sample": "python3 pipeline/sample_data.py && python3 pipeline/count.py",
-    "test:pipeline": "python3 -m unittest discover pipeline/tests"
+    "data:sample": "node pipeline/run-python.mjs pipeline/sample_data.py && node pipeline/run-python.mjs pipeline/count.py",
+    "test:pipeline": "node pipeline/run-python.mjs -m unittest discover pipeline/tests"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
