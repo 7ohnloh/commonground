@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "data"
-CODEBOOK = json.loads((ROOT / "pipeline" / "codebook.json").read_text())
+CODEBOOK = json.loads((ROOT / "pipeline" / "codebook.json").read_text(encoding="utf-8"))
 DIMS = [d["key"] for d in CODEBOOK["dimensions"]]
 
 rng = random.Random(42)
@@ -208,12 +208,12 @@ def main():
 
     # Never replace the real building list (pipeline/build_buildings.py) with sample buildings.
     bpath = OUT / "buildings.json"
-    if bpath.exists() and not any(b.get("sample") for b in json.loads(bpath.read_text())):
+    if bpath.exists() and not any(b.get("sample") for b in json.loads(bpath.read_text(encoding="utf-8"))):
         print("kept the real buildings.json (not overwritten with sample buildings)")
     else:
-        bpath.write_text(json.dumps(buildings, indent=2))
-    (OUT / "mentions.json").write_text(json.dumps(mentions, indent=2, ensure_ascii=False))
-    (OUT / "awards.json").write_text(json.dumps(awards, indent=2))
+        bpath.write_text(json.dumps(buildings, indent=2), encoding="utf-8")
+    (OUT / "mentions.json").write_text(json.dumps(mentions, indent=2, ensure_ascii=False), encoding="utf-8")
+    (OUT / "awards.json").write_text(json.dumps(awards, indent=2), encoding="utf-8")
     print(f"wrote {len(buildings)} buildings, {len(mentions)} mentions, {len(awards)} awards (SAMPLE)")
 
 

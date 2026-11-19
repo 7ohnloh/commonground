@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data"
-CODEBOOK = json.loads((ROOT / "pipeline" / "codebook.json").read_text())
+CODEBOOK = json.loads((ROOT / "pipeline" / "codebook.json").read_text(encoding="utf-8"))
 DIMS = [d["key"] for d in CODEBOOK["dimensions"]]
 T = CODEBOOK["thresholds"]
 
@@ -26,9 +26,9 @@ def empty_side():
 
 
 def main():
-    buildings = json.loads((DATA / "buildings.json").read_text())
-    mentions = json.loads((DATA / "mentions.json").read_text())
-    awards = json.loads((DATA / "awards.json").read_text())
+    buildings = json.loads((DATA / "buildings.json").read_text(encoding="utf-8"))
+    mentions = json.loads((DATA / "mentions.json").read_text(encoding="utf-8"))
+    awards = json.loads((DATA / "awards.json").read_text(encoding="utf-8"))
 
     per_b = {}
     for b in buildings:
@@ -107,7 +107,7 @@ def main():
         "areas": dict(areas),
         "award_trend": award_trend,
     }
-    (DATA / "summary.json").write_text(json.dumps(summary, indent=2))
+    (DATA / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"summary: {len(per_b)} buildings, {len(areas)} areas, {len(award_trend)} award years")
 
 

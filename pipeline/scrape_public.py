@@ -262,7 +262,7 @@ def find_ids(buildings, sources):
                 b["lat"], b["lng"], b["coords"] = round(hit["lat"], 5), round(hit["lng"], 5), "google"
             time.sleep(0.2)
     report = RAW / "place_matches.csv"
-    with report.open("w", newline="") as f:
+    with report.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["building_id", "our_name", "source", "place_id", "matched_name", "address", "note"])
         w.writerows(rows)
@@ -278,7 +278,7 @@ def scrape(buildings, sources):
             print(f"skip {name}: {s['env']} is not set in .env")
             continue
         path = RAW / f"public_{name}.json"
-        existing = {m["id"]: m for m in json.loads(path.read_text())} if path.exists() else {}
+        existing = {m["id"]: m for m in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
         before, missing_id = len(existing), 0
         for b in buildings:
             if not b["sources"].get(s["field"]):
@@ -290,7 +290,7 @@ def scrape(buildings, sources):
             except requests.RequestException as e:
                 print(f"  {b['id']}: {name} reviews failed ({e})")
             time.sleep(0.2)
-        path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n")
+        path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"{name}: {len(existing) - before} new, {len(existing)} total in {path.relative_to(ROOT)}"
               + (f" ({missing_id} buildings have no {s['field']}; run --find-ids)" if missing_id else ""))
 
@@ -304,7 +304,7 @@ def main():
 
     load_env()
     RAW.mkdir(parents=True, exist_ok=True)
-    buildings = json.loads(BUILDINGS.read_text())
+    buildings = json.loads(BUILDINGS.read_text(encoding="utf-8"))
     if any(b.get("sample") for b in buildings):
         sys.exit("buildings.json is still sample data. Run python3 pipeline/build_buildings.py first.")
     chosen = buildings
@@ -317,7 +317,7 @@ def main():
 
     if args.find_ids:
         find_ids(chosen, sources)  # edits the dicts inside `buildings`, then saves all
-        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n")
+        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     else:
         scrape(chosen, sources)
 

@@ -30,7 +30,7 @@ class Build(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         self.cg, self.out = root / "cg.json", root / "buildings.json"
-        self.cg.write_text(json.dumps(CG))
+        self.cg.write_text(json.dumps(CG), encoding="utf-8")
         self.patches = [mock.patch.object(bb, "CG", self.cg), mock.patch.object(bb, "OUT", self.out),
                         mock.patch.object(bb, "ROOT", root), mock.patch("builtins.print")]
         for p in self.patches:
@@ -43,7 +43,7 @@ class Build(unittest.TestCase):
 
     def build(self):
         bb.main()
-        return {b["id"]: b for b in json.loads(self.out.read_text())}
+        return {b["id"]: b for b in json.loads(self.out.read_text(encoding="utf-8"))}
 
     def test_fields_and_private_sites(self):
         out = self.build()
@@ -69,7 +69,7 @@ class Build(unittest.TestCase):
         out["bamk"].update(lat=1.3626, lng=103.8428, coords="google",
                            sources={"google_place_id": "P1", "tripadvisor_id": "T1"})
         out["bamk"]["aliases"].append("Kallang River park")
-        self.out.write_text(json.dumps(list(out.values())))
+        self.out.write_text(json.dumps(list(out.values())), encoding="utf-8")
 
         again = self.build()["bamk"]
         self.assertEqual((again["lat"], again["lng"], again["coords"]), (1.3626, 103.8428, "google"))
@@ -79,7 +79,7 @@ class Build(unittest.TestCase):
 
     def test_old_sample_file_is_ignored(self):
         self.out.write_text(json.dumps([{"id": "bamk", "sample": True, "aliases": ["junk"],
-                                         "sources": {"google_place_id": "SAMPLE"}}]))
+                                         "sources": {"google_place_id": "SAMPLE"}}]), encoding="utf-8")
         bamk = self.build()["bamk"]
         self.assertNotIn("junk", bamk["aliases"])
         self.assertIsNone(bamk["sources"]["google_place_id"])

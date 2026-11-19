@@ -92,12 +92,12 @@ class Main(unittest.TestCase):
                 m("Nice", id="g3"),
                 m("Thanks to Mr Tan for showing us around the park", id="g4",
                   original_text="Thanks to Mr Tan for showing us around"),
-            ]))
+            ]), encoding="utf-8")
             (raw / "expert_sia_award.json").write_text(json.dumps([
-                m("Short.", group="expert", id="e1")]))
+                m("Short.", group="expert", id="e1")]), encoding="utf-8")
             with mock.patch.object(fb, "RAW", raw), mock.patch("builtins.print"):
                 fb.main()
-            out = {x["id"]: x for x in json.loads((raw / "filtered.json").read_text())}
+            out = {x["id"]: x for x in json.loads((raw / "filtered.json").read_text(encoding="utf-8"))}
 
         self.assertEqual(out["g1"]["text"], "So peaceful to unwind here & relax")
         self.assertEqual(out["g1"]["filter"], {"status": "kept", "reason": None})

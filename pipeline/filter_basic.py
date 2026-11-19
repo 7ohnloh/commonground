@@ -117,7 +117,7 @@ def main():
         print(f"no raw files in {RAW.relative_to(ROOT)}; run the scrapers first")
         return
     for f in files:
-        mentions += json.loads(f.read_text())
+        mentions += json.loads(f.read_text(encoding="utf-8"))
 
     seen, reasons, redacted = set(), Counter(), 0
     for m in mentions:
@@ -137,7 +137,7 @@ def main():
         if reason:
             reasons[reason] += 1
 
-    (RAW / "filtered.json").write_text(json.dumps(mentions, indent=2, ensure_ascii=False) + "\n")
+    (RAW / "filtered.json").write_text(json.dumps(mentions, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     kept = sum(m["filter"]["status"] == "kept" for m in mentions)
     detail = ", ".join(f"{n} {r}" for r, n in reasons.most_common()) or "none"
     print(f"{kept} kept of {len(mentions)} (removed: {detail}; personal details blanked in {redacted})")

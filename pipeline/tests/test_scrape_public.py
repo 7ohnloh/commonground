@@ -81,10 +81,10 @@ class Workspace(unittest.TestCase):
         self.tmp.cleanup()
 
     def write_buildings(self, buildings):
-        self.bfile.write_text(json.dumps(buildings))
+        self.bfile.write_text(json.dumps(buildings), encoding="utf-8")
 
     def read_buildings(self):
-        return {b["id"]: b for b in json.loads(self.bfile.read_text())}
+        return {b["id"]: b for b in json.loads(self.bfile.read_text(encoding="utf-8"))}
 
     def run_cli(self, *args, responder):
         calls = []
@@ -98,7 +98,7 @@ class Workspace(unittest.TestCase):
         return calls
 
     def matches_csv(self):
-        with (self.raw / "place_matches.csv").open() as f:
+        with (self.raw / "place_matches.csv").open(encoding="utf-8") as f:
             return list(csv.DictReader(f))
 
 
@@ -180,13 +180,13 @@ class Scrape(Workspace):
         self.write_buildings([building(place_id="P1")])
         self.run_cli(responder=lambda *a: REVIEWS)
         self.run_cli(responder=lambda *a: REVIEWS)
-        out = json.loads((self.raw / "public_google.json").read_text())
+        out = json.loads((self.raw / "public_google.json").read_text(encoding="utf-8"))
         self.assertEqual(len(out), 2)
 
         newer = {**REVIEWS, "reviews": [{"name": "places/P1/reviews/r9", "publishTime": "2025-06-01T00:00:00Z",
                                          "text": {"text": "New boardwalk is great", "languageCode": "en"}}]}
         self.run_cli(responder=lambda *a: newer)
-        out = json.loads((self.raw / "public_google.json").read_text())
+        out = json.loads((self.raw / "public_google.json").read_text(encoding="utf-8"))
         self.assertEqual(len(out), 3)
 
     def test_refuses_sample_buildings(self):
