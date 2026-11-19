@@ -287,6 +287,20 @@ class ExtraListings(Workspace):
         self.assertEqual(rows[0]["saved"], "yes")
         self.assertIn("[saved]", "\n".join(printed))
 
+    def test_find_listings_searches_extra_queries(self):
+        self.write_buildings([building("mbs", "Marina Bay Sands", (), lat=1.2834, lng=103.8607)])
+        queries = []
+
+        def responder(method, url, kw):
+            if url.endswith("searchText"):
+                queries.append(kw["json"]["textQuery"])
+            return {}
+
+        self.run_cli("--find-listings", "mbs", "--query", "SkyPark Observation Deck",
+                     "--query", "ArtScience Museum", responder=responder)
+        self.assertEqual(queries, ["Marina Bay Sands, Singapore", "SkyPark Observation Deck, Singapore",
+                                   "ArtScience Museum, Singapore"])
+
 
 class Scrape(Workspace):
     def test_runs_merge_instead_of_replace(self):

@@ -16,6 +16,7 @@ Run from the repo root, with keys in .env (see .env.example):
    Shoppes, SkyPark...), each with its own ~5 reviews. To collect them all:
 
     python3 pipeline/scrape_public.py --find-listings mbs             # list candidates nearby
+    python3 pipeline/scrape_public.py --find-listings mbs --query "SkyPark Observation Deck"  # a part by name
     python3 pipeline/scrape_public.py --add-listings mbs PLACE_ID ... # save the ones that are the building
     python3 pipeline/scrape_public.py --only mbs                      # fetch reviews from every saved listing
 
@@ -184,12 +185,12 @@ LISTING_FIELDS = ("places.id,places.displayName,places.formattedAddress,places.l
                   "places.userRatingCount,places.primaryTypeDisplayName")
 
 
-def google_listings_near(building, key, radius_m):
+def google_listings_near(building, key, radius_m, queries=()):
     """Google listings within radius_m of the building: what a name search finds
     plus the most popular places right there. Sorted by number of ratings."""
     centre = {"latitude": building["lat"], "longitude": building["lng"]}
     found = {}
-    for query in search_names(building):
+    for query in list(dict.fromkeys(search_names(building) + list(queries))):
         data = get(f"{GOOGLE}/places:searchText", method="POST", headers={
             "X-Goog-Api-Key": key, "X-Goog-FieldMask": LISTING_FIELDS,
         }, json={"textQuery": f"{query}, Singapore", "maxResultCount": 20, "languageCode": "en",
@@ -392,14 +393,14 @@ def check(buildings):
     print(f"{len(problems)} of {len(buildings)} buildings to check")
 
 
-def find_listings(building, radius_m):
+def find_listings(building, radius_m, queries=()):
     key = os.environ.get("GOOGLE_PLACES_API_KEY")
     if not key:
         sys.exit("GOOGLE_PLACES_API_KEY is not set in .env")
     if building.get("lat") is None:
         sys.exit(f"{building['id']} has no coordinates")
     have = set(google_place_ids(building))
-    rows = google_listings_near(building, key, radius_m)
+    rows = google_listings_near(building, key, radius_m, queries)
     print(f"Google listings within {radius_m} m of {building['name']} (most ratings first).")
     print("Pick the ones that ARE the building or a part of it, not every shop inside.\n")
     for i, r in enumerate(rows, 1):
@@ -465,6 +466,8 @@ def main():
     ap.add_argument("--find-listings", metavar="ID",
                     help="list Google listings inside or next to one building, to pick extra ones")
     ap.add_argument("--radius", type=int, default=250, help="metres, for --find-listings (default 250)")
+    ap.add_argument("--query", action="append", default=[], metavar="TEXT",
+                    help='extra name to search for with --find-listings, e.g. --query "SkyPark Observation Deck"')
     ap.add_argument("--add-listings", nargs="+", metavar=("ID", "PLACE_ID"),
                     help="save extra Google listings for a building: ID PLACE_ID [PLACE_ID ...]")
     ap.add_argument("--remove-listings", nargs="+", metavar=("ID", "PLACE_ID"),
@@ -500,7 +503,7 @@ def main():
         edit_listings(one(edit[0]), edit[1:], add=bool(args.add_listings))
         BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     elif args.find_listings:
-        find_listings(one(args.find_listings), args.radius)
+        find_listings(one(args.find_listings), args.radius, args.query)
     elif args.check:
         check(chosen)
     elif args.find_ids:
