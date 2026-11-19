@@ -27,6 +27,8 @@ npm run dev
 
 Open http://localhost:5173. The pipeline scripts need Python 3.9+.
 
+Test the pipeline (no API keys needed): `npm run test:pipeline`
+
 ## What's in here
 
 ```

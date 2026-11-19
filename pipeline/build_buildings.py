@@ -86,12 +86,12 @@ def year(v):
 
 
 def main():
-    cg = json.loads(CG.read_text())["buildings"]
+    cg = json.loads(CG.read_text(encoding="utf-8"))["buildings"]
     estimate = coordinate_estimator(cg)
 
     old = {}
     if OUT.exists():
-        for b in json.loads(OUT.read_text()):
+        for b in json.loads(OUT.read_text(encoding="utf-8")):
             if not b.get("sample"):
                 old[b["id"]] = b
 
@@ -123,7 +123,7 @@ def main():
             "sources": prev.get("sources") or {"google_place_id": None, "tripadvisor_id": None},
         })
 
-    OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
+    OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {len(out)} buildings to {OUT.relative_to(ROOT)} "
           f"({estimated} with estimated coordinates; run scrape_public.py --find-ids to confirm them)")
 
