@@ -1201,11 +1201,11 @@ body #mapSec .modebar .mode[aria-pressed=true] .t i{background:#F05628;color:#ff
 @media (max-width:640px){#mapSec{width:calc(100% - 24px);padding:16px}}
 @media (prefers-reduced-motion: reduce){#mapSec .modebar .mode,#mapSec .zoomctl button{transition:none}}
 
-/* ==== Map: Recognition colours (Nat's redesign) — black award circles, orange residents ==== */
+/* ==== Map: Recognition colours — black awards, yellow residents ==== */
 #mapSec #gAwards circle,#mapSec #awardKey circle{fill:#17161A}
 #mapSec #gAwards text,#mapSec #awardKey text{fill:#fff}
 #mapSec .sw .br i[style*="#D9A51E"]{background:#17161A!important}
-#mapSec .sw .br i[style*="#6B7684"]{background:#F05628!important}
+#mapSec .sw .br i[style*="#6B7684"]{background:#F5C64F!important}
 
 /* ==== Map: Sentiment analysis link hover ==== */
 #mapSec #pop .explore:hover{background:#F05628}
@@ -1243,7 +1243,7 @@ body #mapSec .modebar .mode[aria-pressed=true] .t i{background:#F05628;color:#ff
 #mapSec #swGrid .bl button:hover{border-color:#000}
 
 /* ==== Framework: dimension comparison cards ==== */
-.dims .in.dwrap{display:block;width:100%;max-width:none;padding:clamp(28px,4vw,80px) clamp(20px,1.55vw,42px)}
+.dims .in.dwrap{display:block;width:100%;max-width:none;padding:clamp(28px,4vw,80px) clamp(24px,3vw,80px)}
 .dims .dside{display:grid;grid-template-columns:max-content minmax(0,35em);align-items:end;gap:12px clamp(32px,4.8vw,130px);max-width:none;margin-bottom:clamp(32px,3.2vw,86px)}
 .dims .dside .pill{grid-column:1/-1;justify-self:start}
 .dims .dside h2{margin:0;font-size:clamp(36px,3.6vw,100px)}
