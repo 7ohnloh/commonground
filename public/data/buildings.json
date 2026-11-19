@@ -6,15 +6,15 @@
       "Bishan Park",
       "Bishan-AMK Park"
     ],
-    "lat": 1.3636,
-    "lng": 103.8451,
-    "coords": "estimated",
+    "lat": 1.36341,
+    "lng": 103.84356,
+    "coords": "google",
     "planning_area": "Bishan",
     "type": "Park",
     "year_completed": 2012,
     "architect": "Atelier Dreiseitl, with PUB & NParks",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJjyjjwCAX2jERxYHvTxAw4X0",
       "tripadvisor_id": null
     }
   },
@@ -22,15 +22,15 @@
     "id": "kadm",
     "name": "Kampung Admiralty",
     "aliases": [],
-    "lat": 1.4399,
-    "lng": 103.8015,
-    "coords": "estimated",
+    "lat": 1.43988,
+    "lng": 103.80073,
+    "coords": "google",
     "planning_area": "Woodlands",
     "type": "Mixed-use public housing",
     "year_completed": 2017,
     "architect": "WOHA",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJvXpwCEkT2jERC75xam14_vs",
       "tripadvisor_id": null
     }
   },
@@ -38,15 +38,15 @@
     "id": "intl",
     "name": "The Interlace",
     "aliases": [],
-    "lat": 1.2842,
-    "lng": 103.8037,
-    "coords": "estimated",
+    "lat": 1.28283,
+    "lng": 103.80324,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Residential",
     "year_completed": 2013,
     "architect": "OMA / Büro Ole Scheeren",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJi-aa3Mgb2jERGN15MeHVxtQ",
       "tripadvisor_id": null
     }
   },
@@ -56,15 +56,15 @@
     "aliases": [
       "GBTB"
     ],
-    "lat": 1.2832,
-    "lng": 103.8641,
-    "coords": "estimated",
+    "lat": 1.28157,
+    "lng": 103.86361,
+    "coords": "google",
     "planning_area": "Marina South",
     "type": "Park & conservatories",
     "year_completed": 2012,
     "architect": "Grant Associates / WilkinsonEyre",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJMxZ-kwQZ2jERdsqftXeWCWI",
       "tripadvisor_id": null
     }
   },
@@ -75,15 +75,15 @@
       "Jewel",
       "Jewel Changi"
     ],
-    "lat": 1.3611,
-    "lng": 103.99,
-    "coords": "estimated",
+    "lat": 1.36021,
+    "lng": 103.98976,
+    "coords": "google",
     "planning_area": "Changi",
     "type": "Mixed-use",
     "year_completed": 2019,
     "architect": "Safdie Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJw3l-FL4X2jERw2pScvHQCbg",
       "tripadvisor_id": null
     }
   },
@@ -94,15 +94,15 @@
       "The Pinnacle@Duxton",
       "Pinnacle Duxton"
     ],
-    "lat": 1.2787,
-    "lng": 103.8418,
-    "coords": "estimated",
+    "lat": 1.27787,
+    "lng": 103.84103,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Public housing",
     "year_completed": 2009,
     "architect": "ARC Studio Architecture + Urbanism",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJVSyoe2wZ2jERcL3VxGbPvHs",
       "tripadvisor_id": null
     }
   },
@@ -112,15 +112,15 @@
     "aliases": [
       "Skyville"
     ],
-    "lat": 1.2961,
-    "lng": 103.8095,
-    "coords": "estimated",
+    "lat": 1.29567,
+    "lng": 103.81035,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Public housing",
     "year_completed": 2015,
     "architect": "WOHA",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ47pWKS4a2jERon3f-IDTeHM",
       "tripadvisor_id": null
     }
   },
@@ -130,15 +130,15 @@
     "aliases": [
       "Oasia"
     ],
-    "lat": 1.2777,
-    "lng": 103.8448,
-    "coords": "estimated",
+    "lat": 1.27584,
+    "lng": 103.84428,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Hotel",
     "year_completed": 2016,
     "architect": "WOHA",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ35FiVWsZ2jERVJ3rokz2Nbw",
       "tripadvisor_id": null
     }
   },
@@ -146,15 +146,15 @@
     "id": "ngal",
     "name": "National Gallery Singapore",
     "aliases": [],
-    "lat": 1.2918,
-    "lng": 103.8521,
-    "coords": "estimated",
+    "lat": 1.29022,
+    "lng": 103.85152,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Museum",
     "year_completed": 2015,
     "architect": "studioMilou",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJFQzeR6cZ2jERgM6--iWeY-U",
       "tripadvisor_id": null
     }
   },
@@ -165,15 +165,15 @@
       "Esplanade - Theatres on the Bay",
       "the durian"
     ],
-    "lat": 1.2913,
-    "lng": 103.8561,
-    "coords": "estimated",
+    "lat": 1.28979,
+    "lng": 103.85582,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Arts centre",
     "year_completed": 2002,
     "architect": "DP Architects & Michael Wilford",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJSeUa7KcZ2jERNVg2CvmlVbk",
       "tripadvisor_id": null
     }
   },
@@ -183,15 +183,15 @@
     "aliases": [
       "OTH"
     ],
-    "lat": 1.3542,
-    "lng": 103.9405,
-    "coords": "estimated",
+    "lat": 1.35353,
+    "lng": 103.94025,
+    "coords": "google",
     "planning_area": "Tampines",
     "type": "Community hub",
     "year_completed": 2017,
     "architect": "DP Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ2Y1DYBI92jERlFUKKSznJrY",
       "tripadvisor_id": null
     }
   },
@@ -199,15 +199,15 @@
     "id": "pwt",
     "name": "Punggol Waterway Terraces",
     "aliases": [],
-    "lat": 1.4092,
-    "lng": 103.9049,
-    "coords": "estimated",
+    "lat": 1.40757,
+    "lng": 103.9006,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Public housing",
     "year_completed": 2015,
     "architect": "Group8asia",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ1ygNWeQV2jERV3cF8jphuuA",
       "tripadvisor_id": null
     }
   },
@@ -215,15 +215,15 @@
     "id": "sde4",
     "name": "NUS SDE4",
     "aliases": [],
-    "lat": 1.2987,
-    "lng": 103.7718,
-    "coords": "estimated",
+    "lat": 1.29678,
+    "lng": 103.77035,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Education",
     "year_completed": 2019,
     "architect": "Serie + Multiply, with Surbana Jurong",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ-5YbV54b2jER7ZqM6mhoVXA",
       "tripadvisor_id": null
     }
   },
@@ -231,15 +231,15 @@
     "id": "enab",
     "name": "Enabling Village",
     "aliases": [],
-    "lat": 1.2893,
-    "lng": 103.8156,
-    "coords": "estimated",
+    "lat": 1.2872,
+    "lng": 103.81474,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Community",
     "year_completed": 2015,
     "architect": "WOHA",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJGVNBcdMb2jERcnoNsRxSVK4",
       "tripadvisor_id": null
     }
   },
@@ -249,15 +249,15 @@
     "aliases": [
       "Lasalle"
     ],
-    "lat": 1.304,
-    "lng": 103.8522,
-    "coords": "estimated",
+    "lat": 1.30288,
+    "lng": 103.85161,
+    "coords": "google",
     "planning_area": "Rochor",
     "type": "Education",
     "year_completed": 2007,
     "architect": "RSP Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJRbtK5bsZ2jERnDd0Le_s0A4",
       "tripadvisor_id": null
     }
   },
@@ -267,15 +267,15 @@
     "aliases": [
       "KTPH"
     ],
-    "lat": 1.425,
-    "lng": 103.8392,
-    "coords": "estimated",
+    "lat": 1.4243,
+    "lng": 103.83859,
+    "coords": "google",
     "planning_area": "Yishun",
     "type": "Hospital",
     "year_completed": 2010,
     "architect": "CPG Consultants with RMJM",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJr2OabmwU2jERuUi-pxC2YWk",
       "tripadvisor_id": null
     }
   },
@@ -283,15 +283,15 @@
     "id": "hend",
     "name": "Henderson Waves",
     "aliases": [],
-    "lat": 1.278,
-    "lng": 103.8161,
-    "coords": "estimated",
+    "lat": 1.27587,
+    "lng": 103.81583,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Bridge",
     "year_completed": 2008,
     "architect": "IJP Corporation with RSP Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJeXrAvBcb2jERhWAujA0K0LE",
       "tripadvisor_id": null
     }
   },
@@ -301,15 +301,15 @@
     "aliases": [
       "National Library"
     ],
-    "lat": 1.2992,
-    "lng": 103.8548,
-    "coords": "estimated",
+    "lat": 1.29759,
+    "lng": 103.85431,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Library",
     "year_completed": 2005,
     "architect": "T. R. Hamzah & Yeang",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJKaGsJKUZ2jERxa8yhKrdPfI",
       "tripadvisor_id": null
     }
   },
@@ -317,15 +317,15 @@
     "id": "blib",
     "name": "Bishan Public Library",
     "aliases": [],
-    "lat": 1.3509,
-    "lng": 103.8496,
-    "coords": "estimated",
+    "lat": 1.34985,
+    "lng": 103.84878,
+    "coords": "google",
     "planning_area": "Bishan",
     "type": "Library",
     "year_completed": 2006,
     "architect": "LOOK Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ_yBIIRQX2jERvEDz9aXhFoU",
       "tripadvisor_id": null
     }
   },
@@ -336,15 +336,15 @@
       "Sports Hub",
       "National Stadium"
     ],
-    "lat": 1.3054,
-    "lng": 103.8752,
-    "coords": "estimated",
+    "lat": 1.30444,
+    "lng": 103.87433,
+    "coords": "google",
     "planning_area": "Kallang",
     "type": "Sports",
     "year_completed": 2014,
     "architect": "Arup with DP Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJS1VVRUkY2jERZrb4Xm1Yqhk",
       "tripadvisor_id": null
     }
   },
@@ -354,15 +354,15 @@
     "aliases": [
       "MBS"
     ],
-    "lat": 1.285,
-    "lng": 103.8612,
-    "coords": "estimated",
+    "lat": 1.28376,
+    "lng": 103.85911,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Integrated resort",
     "year_completed": 2010,
     "architect": "Safdie Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJA5LATO4Z2jER111V-v6abAI",
       "tripadvisor_id": null
     }
   },
@@ -370,15 +370,15 @@
     "id": "sutd",
     "name": "SUTD Campus",
     "aliases": [],
-    "lat": 1.3424,
-    "lng": 103.964,
-    "coords": "estimated",
+    "lat": 1.34023,
+    "lng": 103.96316,
+    "coords": "google",
     "planning_area": "Tampines",
     "type": "Education",
     "year_completed": 2015,
     "architect": "UNStudio with DP Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJy2Dymdg82jERGFUCbbzKvpk",
       "tripadvisor_id": null
     }
   },
@@ -386,15 +386,15 @@
     "id": "hive",
     "name": "The Hive, NTU",
     "aliases": [],
-    "lat": 1.3442,
-    "lng": 103.6837,
-    "coords": "estimated",
+    "lat": 1.34324,
+    "lng": 103.68275,
+    "coords": "google",
     "planning_area": "Western Water Catchment",
     "type": "Education",
     "year_completed": 2015,
     "architect": "Heatherwick Studio",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJVS92c3UP2jERG7cTYGXX3bA",
       "tripadvisor_id": null
     }
   },
@@ -402,15 +402,15 @@
     "id": "jlg",
     "name": "Jurong Lake Gardens",
     "aliases": [],
-    "lat": 1.3421,
-    "lng": 103.7254,
-    "coords": "estimated",
+    "lat": 1.33485,
+    "lng": 103.72646,
+    "coords": "google",
     "planning_area": "Jurong East",
     "type": "Park",
     "year_completed": 2019,
     "architect": "Ramboll Studio Dreiseitl",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJWQLwKP0P2jER-AOMrDbkIW8",
       "tripadvisor_id": null
     }
   },
@@ -418,15 +418,15 @@
     "id": "gsm",
     "name": "Geylang Serai Market",
     "aliases": [],
-    "lat": 1.3183,
-    "lng": 103.8992,
-    "coords": "estimated",
+    "lat": 1.31673,
+    "lng": 103.89828,
+    "coords": "google",
     "planning_area": "Geylang",
     "type": "Market",
     "year_completed": 2009,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ9YySoRAY2jERp62zayDnKuM",
       "tripadvisor_id": null
     }
   },
@@ -434,15 +434,15 @@
     "id": "mpcb",
     "name": "Marine Parade Community Building",
     "aliases": [],
-    "lat": 1.3041,
-    "lng": 103.9071,
-    "coords": "estimated",
+    "lat": 1.3048,
+    "lng": 103.90999,
+    "coords": "google",
     "planning_area": "Marine Parade",
     "type": "Community",
     "year_completed": 2000,
     "architect": "Arkitek Tenggara",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJHzxWYVQZ2jERepGCzTAza78",
       "tripadvisor_id": null
     }
   },
@@ -453,15 +453,15 @@
       "HDB Hub",
       "Toa Payoh Hub"
     ],
-    "lat": 1.3338,
-    "lng": 103.8481,
-    "coords": "estimated",
+    "lat": 1.33239,
+    "lng": 103.84751,
+    "coords": "google",
     "planning_area": "Toa Payoh",
     "type": "Civic",
     "year_completed": 2002,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJb4enpoAX2jER-RuWaxr02kQ",
       "tripadvisor_id": null
     }
   },
@@ -471,15 +471,15 @@
     "aliases": [
       "Botanic Gardens"
     ],
-    "lat": 1.3151,
-    "lng": 103.8166,
-    "coords": "estimated",
+    "lat": 1.31384,
+    "lng": 103.81591,
+    "coords": "google",
     "planning_area": "Tanglin",
     "type": "Park",
     "year_completed": 1859,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJvWDbfRwa2jERgNnTOpAU3-o",
       "tripadvisor_id": null
     }
   },
@@ -487,15 +487,15 @@
     "id": "wwp",
     "name": "Woodlands Waterfront Park",
     "aliases": [],
-    "lat": 1.4517,
-    "lng": 103.7802,
-    "coords": "estimated",
+    "lat": 1.45305,
+    "lng": 103.78048,
+    "coords": "google",
     "planning_area": "Woodlands",
     "type": "Park",
     "year_completed": 2010,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJi090zPwS2jERiJCqFWoP8Z4",
       "tripadvisor_id": null
     }
   },
@@ -503,15 +503,15 @@
     "id": "srp",
     "name": "Sengkang Riverside Park",
     "aliases": [],
-    "lat": 1.3947,
-    "lng": 103.891,
-    "coords": "estimated",
+    "lat": 1.39931,
+    "lng": 103.88487,
+    "coords": "google",
     "planning_area": "Sengkang",
     "type": "Park",
     "year_completed": 2008,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ0ZnzsXUW2jER9IrUeleR7To",
       "tripadvisor_id": null
     }
   },
@@ -519,15 +519,15 @@
     "id": "prp",
     "name": "Pasir Ris Park",
     "aliases": [],
-    "lat": 1.3818,
-    "lng": 103.9533,
-    "coords": "estimated",
+    "lat": 1.37206,
+    "lng": 103.95268,
+    "coords": "google",
     "planning_area": "Pasir Ris",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJNTlhccg92jERBftThrByZK0",
       "tripadvisor_id": null
     }
   },
@@ -535,15 +535,15 @@
     "id": "lgl",
     "name": "Little Guilin",
     "aliases": [],
-    "lat": 1.3495,
-    "lng": 103.7638,
-    "coords": "estimated",
+    "lat": 1.35573,
+    "lng": 103.75411,
+    "coords": "google",
     "planning_area": "Bukit Batok",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJPSZwE0gQ2jER6xm1qR0q1Xs",
       "tripadvisor_id": null
     }
   },
@@ -551,15 +551,15 @@
     "id": "zoo",
     "name": "Singapore Zoo",
     "aliases": [],
-    "lat": 1.4049,
-    "lng": 103.7937,
-    "coords": "estimated",
+    "lat": 1.40435,
+    "lng": 103.79302,
+    "coords": "google",
     "planning_area": "Central Water Catchment",
     "type": "Zoo",
     "year_completed": 1973,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJr9wqENkT2jERkRs7pMj6FLQ",
       "tripadvisor_id": null
     }
   },
@@ -567,15 +567,15 @@
     "id": "sbp",
     "name": "Sembawang Park",
     "aliases": [],
-    "lat": 1.4601,
-    "lng": 103.8371,
-    "coords": "estimated",
+    "lat": 1.46167,
+    "lng": 103.83689,
+    "coords": "google",
     "planning_area": "Sembawang",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJJ9TgVLwU2jERIYaBgBL-vn0",
       "tripadvisor_id": null
     }
   },
@@ -583,15 +583,15 @@
     "id": "mbar",
     "name": "Marina Barrage",
     "aliases": [],
-    "lat": 1.2822,
-    "lng": 103.8717,
-    "coords": "estimated",
+    "lat": 1.28052,
+    "lng": 103.87144,
+    "coords": "google",
     "planning_area": "Marina South",
     "type": "Infrastructure",
     "year_completed": 2008,
     "architect": "Architects 61",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ50uIMa0Z2jER0cTt5fLaZt0",
       "tripadvisor_id": null
     }
   },
@@ -599,15 +599,15 @@
     "id": "nmus",
     "name": "National Museum of Singapore",
     "aliases": [],
-    "lat": 1.2981,
-    "lng": 103.8491,
-    "coords": "estimated",
+    "lat": 1.29661,
+    "lng": 103.84851,
+    "coords": "google",
     "planning_area": "Museum",
     "type": "Museum",
     "year_completed": 1887,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJD1u-EaMZ2jERaLhNfFkR45I",
       "tripadvisor_id": null
     }
   },
@@ -615,15 +615,15 @@
     "id": "prpk",
     "name": "Parkroyal Collection Pickering",
     "aliases": [],
-    "lat": 1.2873,
-    "lng": 103.8472,
-    "coords": "estimated",
+    "lat": 1.28576,
+    "lng": 103.84604,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Hotel",
     "year_completed": 2013,
     "architect": "WOHA",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJo8cvPgsZ2jERzUp0v52SdI0",
       "tripadvisor_id": null
     }
   },
@@ -631,15 +631,15 @@
     "id": "nex",
     "name": "NEX",
     "aliases": [],
-    "lat": 1.3517,
-    "lng": 103.8727,
-    "coords": "estimated",
+    "lat": 1.35072,
+    "lng": 103.87202,
+    "coords": "google",
     "planning_area": "Serangoon",
     "type": "Retail",
     "year_completed": 2010,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJeRqAraYX2jERQpyIAXSU1SU",
       "tripadvisor_id": null
     }
   },
@@ -649,15 +649,15 @@
     "aliases": [
       "UTown"
     ],
-    "lat": 1.3068,
-    "lng": 103.7738,
-    "coords": "estimated",
+    "lat": 1.30575,
+    "lng": 103.77291,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Education",
     "year_completed": 2011,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJF__3dfUa2jERyEFGvbTUVhA",
       "tripadvisor_id": null
     }
   },
@@ -665,15 +665,15 @@
     "id": "hbb",
     "name": "Heartbeat@Bedok",
     "aliases": [],
-    "lat": 1.3282,
-    "lng": 103.9324,
-    "coords": "estimated",
+    "lat": 1.32698,
+    "lng": 103.93215,
+    "coords": "google",
     "planning_area": "Bedok",
     "type": "Community hub",
     "year_completed": 2017,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJT__1D68j2jERQo0PFI0Cr08",
       "tripadvisor_id": null
     }
   },
@@ -681,15 +681,15 @@
     "id": "raff",
     "name": "Raffles Hotel",
     "aliases": [],
-    "lat": 1.2949,
-    "lng": 103.8545,
-    "coords": "site",
+    "lat": 1.29489,
+    "lng": 103.85448,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Hotel",
     "year_completed": 1887,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJwUTKu6UZ2jERwt5ctkU4f2Q",
       "tripadvisor_id": null
     }
   },
@@ -698,14 +698,14 @@
     "name": "Singapore Flyer",
     "aliases": [],
     "lat": 1.2893,
-    "lng": 103.8631,
-    "coords": "site",
+    "lng": 103.86314,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Observation wheel",
     "year_completed": 2008,
     "architect": "Kisho Kurokawa with DP Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJzVHFNqkZ2jERboLN2YrltH8",
       "tripadvisor_id": null
     }
   },
@@ -713,15 +713,15 @@
     "id": "merl",
     "name": "Merlion Park",
     "aliases": [],
-    "lat": 1.2868,
-    "lng": 103.8545,
-    "coords": "site",
+    "lat": 1.28674,
+    "lng": 103.85439,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Monument",
     "year_completed": 1972,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJBTYg1g4Z2jERp_MBbu5erWY",
       "tripadvisor_id": null
     }
   },
@@ -729,15 +729,15 @@
     "id": "full",
     "name": "The Fullerton Hotel",
     "aliases": [],
-    "lat": 1.2863,
-    "lng": 103.853,
-    "coords": "site",
+    "lat": 1.28635,
+    "lng": 103.85307,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Hotel",
     "year_completed": 1928,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJbxecDwkZ2jER0HC_ulAswUE",
       "tripadvisor_id": null
     }
   },
@@ -745,15 +745,15 @@
     "id": "capi",
     "name": "Capitol Singapore",
     "aliases": [],
-    "lat": 1.2937,
-    "lng": 103.8503,
-    "coords": "site",
+    "lat": 1.29304,
+    "lng": 103.85112,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 2015,
     "architect": "Richard Meier & Partners",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ4UnKpqYZ2jERhkj2F-wL-qI",
       "tripadvisor_id": null
     }
   },
@@ -763,15 +763,15 @@
     "aliases": [
       "Raffles City Shopping Centre"
     ],
-    "lat": 1.2937,
-    "lng": 103.853,
-    "coords": "site",
+    "lat": 1.29401,
+    "lng": 103.85315,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 1986,
     "architect": "I. M. Pei",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ5QaXI4kZ2jER6yB_aFocFMw",
       "tripadvisor_id": null
     }
   },
@@ -779,15 +779,15 @@
     "id": "sunt",
     "name": "Suntec City",
     "aliases": [],
-    "lat": 1.2945,
-    "lng": 103.8586,
-    "coords": "site",
+    "lat": 1.29503,
+    "lng": 103.8583,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 1997,
     "architect": "Tsao & McKown",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ20X__K4Z2jERRE8GRs-d8HE",
       "tripadvisor_id": null
     }
   },
@@ -797,15 +797,15 @@
     "aliases": [
       "ION"
     ],
-    "lat": 1.304,
-    "lng": 103.8318,
-    "coords": "site",
+    "lat": 1.30396,
+    "lng": 103.83195,
+    "coords": "google",
     "planning_area": "Orchard",
     "type": "Retail",
     "year_completed": 2009,
     "architect": "Benoy",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJu6qq6Y0Z2jERZQZRLwnba5k",
       "tripadvisor_id": null
     }
   },
@@ -813,15 +813,15 @@
     "id": "ngac",
     "name": "Ngee Ann City",
     "aliases": [],
-    "lat": 1.3037,
-    "lng": 103.8346,
-    "coords": "site",
+    "lat": 1.30256,
+    "lng": 103.83457,
+    "coords": "google",
     "planning_area": "Orchard",
     "type": "Retail",
     "year_completed": 1993,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ_7pt85EZ2jERPfKpmuwrzys",
       "tripadvisor_id": null
     }
   },
@@ -831,15 +831,15 @@
     "aliases": [
       "Guoco Tower"
     ],
-    "lat": 1.2759,
-    "lng": 103.8453,
-    "coords": "site",
+    "lat": 1.27645,
+    "lng": 103.84585,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 2016,
     "architect": "Skidmore, Owings & Merrill",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJo9z3GCQZ2jERjCoXDyMoQE4",
       "tripadvisor_id": null
     }
   },
@@ -847,15 +847,15 @@
     "id": "cspr",
     "name": "CapitaSpring",
     "aliases": [],
-    "lat": 1.2842,
-    "lng": 103.8502,
-    "coords": "site",
+    "lat": 1.28419,
+    "lng": 103.85008,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 2021,
     "architect": "BIG with Carlo Ratti Associati",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJT4srDj8Z2jER6QV8gCdaItE",
       "tripadvisor_id": null
     }
   },
@@ -863,15 +863,15 @@
     "id": "mar1",
     "name": "Marina One",
     "aliases": [],
-    "lat": 1.279,
-    "lng": 103.8537,
-    "coords": "site",
+    "lat": 1.27763,
+    "lng": 103.85315,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 2017,
     "architect": "Ingenhoven Architects with Architects 61",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJAfNHohEZ2jERTNigrUSCDcE",
       "tripadvisor_id": null
     }
   },
@@ -879,15 +879,15 @@
     "id": "refl",
     "name": "Reflections at Keppel Bay",
     "aliases": [],
-    "lat": 1.2646,
-    "lng": 103.8218,
-    "coords": "site",
+    "lat": 1.26681,
+    "lng": 103.81068,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Residential",
     "year_completed": 2011,
     "architect": "Studio Daniel Libeskind",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJg3F9HOYb2jERbJl3X79KzUM",
       "tripadvisor_id": null
     }
   },
@@ -895,15 +895,15 @@
     "id": "t3",
     "name": "Changi Airport Terminal 3",
     "aliases": [],
-    "lat": 1.3568,
-    "lng": 103.988,
-    "coords": "site",
+    "lat": 1.35627,
+    "lng": 103.98651,
+    "coords": "google",
     "planning_area": "Changi",
     "type": "Airport",
     "year_completed": 2008,
     "architect": "Skidmore, Owings & Merrill with CPG",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJtYqd_Yw82jERY_HXBtShKn0",
       "tripadvisor_id": null
     }
   },
@@ -911,15 +911,15 @@
     "id": "ecp",
     "name": "East Coast Park",
     "aliases": [],
-    "lat": 1.301,
-    "lng": 103.912,
-    "coords": "site",
+    "lat": 1.30078,
+    "lng": 103.91219,
+    "coords": "google",
     "planning_area": "Marine Parade",
     "type": "Park",
     "year_completed": 1971,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ0QX_Brki2jER-pZKNdqk_a8",
       "tripadvisor_id": null
     }
   },
@@ -927,15 +927,15 @@
     "id": "fcp",
     "name": "Fort Canning Park",
     "aliases": [],
-    "lat": 1.2938,
-    "lng": 103.846,
-    "coords": "site",
+    "lat": 1.29439,
+    "lng": 103.8458,
+    "coords": "google",
     "planning_area": "Museum",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJVSYjJKIZ2jERpRFinATD52s",
       "tripadvisor_id": null
     }
   },
@@ -943,15 +943,15 @@
     "id": "smos",
     "name": "Sultan Mosque",
     "aliases": [],
-    "lat": 1.3023,
-    "lng": 103.8588,
-    "coords": "site",
+    "lat": 1.30229,
+    "lng": 103.85896,
+    "coords": "google",
     "planning_area": "Rochor",
     "type": "Mosque",
     "year_completed": 1932,
     "architect": "Denis Santry (Swan & Maclaren)",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJb6xq2bAZ2jERE1P6sVKtofw",
       "tripadvisor_id": null
     }
   },
@@ -959,15 +959,15 @@
     "id": "btrt",
     "name": "Buddha Tooth Relic Temple",
     "aliases": [],
-    "lat": 1.2814,
-    "lng": 103.8441,
-    "coords": "site",
+    "lat": 1.28152,
+    "lng": 103.84424,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Temple",
     "year_completed": 2007,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ0bwmznIZ2jEREOCMNggtIBk",
       "tripadvisor_id": null
     }
   },
@@ -975,15 +975,15 @@
     "id": "thk",
     "name": "Thian Hock Keng",
     "aliases": [],
-    "lat": 1.2807,
-    "lng": 103.8476,
-    "coords": "site",
+    "lat": 1.28094,
+    "lng": 103.84764,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Temple",
     "year_completed": 1842,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ9e68CQ0Z2jER4G80iFVcJgo",
       "tripadvisor_id": null
     }
   },
@@ -991,15 +991,15 @@
     "id": "lps",
     "name": "Lau Pa Sat",
     "aliases": [],
-    "lat": 1.2806,
-    "lng": 103.8503,
-    "coords": "site",
+    "lat": 1.28051,
+    "lng": 103.85038,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Hawker centre",
     "year_completed": 1894,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ5Y6l4Q0Z2jERYL0KDIjT6v0",
       "tripadvisor_id": null
     }
   },
@@ -1007,15 +1007,15 @@
     "id": "acm",
     "name": "Asian Civilisations Museum",
     "aliases": [],
-    "lat": 1.2874,
-    "lng": 103.8514,
-    "coords": "site",
+    "lat": 1.2875,
+    "lng": 103.85139,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Museum",
     "year_completed": 1867,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJoZOhmQkZ2jERehLfvKlsoCA",
       "tripadvisor_id": null
     }
   },
@@ -1023,15 +1023,15 @@
     "id": "vtc",
     "name": "Victoria Theatre and Concert Hall",
     "aliases": [],
-    "lat": 1.2884,
-    "lng": 103.8513,
-    "coords": "site",
+    "lat": 1.28862,
+    "lng": 103.85146,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Performing arts",
     "year_completed": 1862,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJzf487wkZ2jERP3nJhCFBdrE",
       "tripadvisor_id": null
     }
   },
@@ -1039,15 +1039,15 @@
     "id": "arth",
     "name": "The Arts House",
     "aliases": [],
-    "lat": 1.2882,
-    "lng": 103.8501,
-    "coords": "site",
+    "lat": 1.28861,
+    "lng": 103.85111,
+    "coords": "google",
     "planning_area": "Singapore River",
     "type": "Arts centre",
     "year_completed": 1827,
     "architect": "George Drumgoole Coleman",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJZdJB9AkZ2jERBPmjHz9bOg4",
       "tripadvisor_id": null
     }
   },
@@ -1055,15 +1055,15 @@
     "id": "chij",
     "name": "CHIJMES",
     "aliases": [],
-    "lat": 1.2951,
-    "lng": 103.8517,
-    "coords": "site",
+    "lat": 1.29515,
+    "lng": 103.85193,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 1996,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJNfw8b6QZ2jEREbGYft7-Q4A",
       "tripadvisor_id": null
     }
   },
@@ -1071,15 +1071,15 @@
     "id": "cath",
     "name": "The Cathay",
     "aliases": [],
-    "lat": 1.3006,
-    "lng": 103.848,
-    "coords": "site",
+    "lat": 1.29951,
+    "lng": 103.84778,
+    "coords": "google",
     "planning_area": "Museum",
     "type": "Mixed-use",
     "year_completed": 1939,
     "architect": "Frank W. Brewer",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJCwc9Ib0Z2jERGKkaxcJzE0c",
       "tripadvisor_id": null
     }
   },
@@ -1087,15 +1087,15 @@
     "id": "pmus",
     "name": "Peranakan Museum",
     "aliases": [],
-    "lat": 1.2949,
-    "lng": 103.8487,
-    "coords": "site",
+    "lat": 1.29437,
+    "lng": 103.84904,
+    "coords": "google",
     "planning_area": "Museum",
     "type": "Museum",
     "year_completed": 1912,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJWZX956MZ2jERIGdnbs_SgMw",
       "tripadvisor_id": null
     }
   },
@@ -1103,15 +1103,15 @@
     "id": "gmc",
     "name": "Golden Mile Complex",
     "aliases": [],
-    "lat": 1.3031,
-    "lng": 103.8644,
-    "coords": "site",
+    "lat": 1.30279,
+    "lng": 103.86538,
+    "coords": "google",
     "planning_area": "Kallang",
     "type": "Mixed-use",
     "year_completed": 1973,
     "architect": "Design Partnership (now DP Architects)",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ1wFOf7MZ2jERUikwfBlLIP4",
       "tripadvisor_id": null
     }
   },
@@ -1119,15 +1119,15 @@
     "id": "ppc",
     "name": "People’s Park Complex",
     "aliases": [],
-    "lat": 1.2853,
-    "lng": 103.8447,
-    "coords": "site",
+    "lat": 1.28426,
+    "lng": 103.84298,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Mixed-use",
     "year_completed": 1973,
     "architect": "Design Partnership (now DP Architects)",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJZaa1fHMZ2jERQq_rs02ZOQ4",
       "tripadvisor_id": null
     }
   },
@@ -1135,15 +1135,15 @@
     "id": "tbe",
     "name": "Tiong Bahru Estate",
     "aliases": [],
-    "lat": 1.285,
-    "lng": 103.832,
-    "coords": "site",
+    "lat": 1.2845,
+    "lng": 103.83363,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Public housing",
     "year_completed": 1936,
     "architect": "Singapore Improvement Trust",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJezQbxzoZ2jERNA96Pllttv8",
       "tripadvisor_id": null
     }
   },
@@ -1151,15 +1151,15 @@
     "id": "sota",
     "name": "School of the Arts",
     "aliases": [],
-    "lat": 1.2999,
-    "lng": 103.8467,
-    "coords": "site",
+    "lat": 1.29937,
+    "lng": 103.84876,
+    "coords": "google",
     "planning_area": "Museum",
     "type": "Education",
     "year_completed": 2010,
     "architect": "WOHA",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJUeXKz7wZ2jERMmZROJYsRrk",
       "tripadvisor_id": null
     }
   },
@@ -1167,15 +1167,15 @@
     "id": "scs",
     "name": "Science Centre Singapore",
     "aliases": [],
-    "lat": 1.3333,
-    "lng": 103.7357,
-    "coords": "site",
+    "lat": 1.33317,
+    "lng": 103.73564,
+    "coords": "google",
     "planning_area": "Jurong East",
     "type": "Museum",
     "year_completed": 1977,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJY618FAQQ2jERzo1f5IAj4Bg",
       "tripadvisor_id": null
     }
   },
@@ -1183,15 +1183,15 @@
     "id": "cgdn",
     "name": "Chinese Garden",
     "aliases": [],
-    "lat": 1.34,
-    "lng": 103.7313,
-    "coords": "site",
+    "lat": 1.33854,
+    "lng": 103.73036,
+    "coords": "google",
     "planning_area": "Jurong East",
     "type": "Park",
     "year_completed": 1975,
     "architect": "Yamasaki Minoru",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJuZ4kdB0Q2jERdp1SrojDF_I",
       "tripadvisor_id": null
     }
   },
@@ -1199,15 +1199,15 @@
     "id": "jth",
     "name": "Jurong Town Hall",
     "aliases": [],
-    "lat": 1.3335,
-    "lng": 103.741,
-    "coords": "site",
+    "lat": 1.33199,
+    "lng": 103.73974,
+    "coords": "google",
     "planning_area": "Jurong East",
     "type": "Civic",
     "year_completed": 1974,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ6zZ68AUQ2jERsEPhij2aGBc",
       "tripadvisor_id": null
     }
   },
@@ -1215,15 +1215,15 @@
     "id": "fusi",
     "name": "Fusionopolis",
     "aliases": [],
-    "lat": 1.2989,
-    "lng": 103.7877,
-    "coords": "site",
+    "lat": 1.29876,
+    "lng": 103.78733,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Research",
     "year_completed": 2008,
     "architect": "Kisho Kurokawa",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJcU10PEUa2jERETOYmt1zpiE",
       "tripadvisor_id": null
     }
   },
@@ -1231,15 +1231,15 @@
     "id": "dxp",
     "name": "Duxton Plain Park",
     "aliases": [],
-    "lat": 1.2766,
-    "lng": 103.8415,
-    "coords": "site",
+    "lat": 1.27919,
+    "lng": 103.84115,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJKYNzcHIZ2jERAyCQV-Iajbo",
       "tripadvisor_id": null
     }
   },
@@ -1247,15 +1247,15 @@
     "id": "krp",
     "name": "Kent Ridge Park",
     "aliases": [],
-    "lat": 1.2831,
-    "lng": 103.7871,
-    "coords": "site",
+    "lat": 1.28389,
+    "lng": 103.79129,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJr_uWXrEb2jERw4hpdv17mZc",
       "tripadvisor_id": null
     }
   },
@@ -1263,15 +1263,15 @@
     "id": "demp",
     "name": "Dempsey Hill",
     "aliases": [],
-    "lat": 1.305,
-    "lng": 103.81,
-    "coords": "site",
+    "lat": 1.30399,
+    "lng": 103.80986,
+    "coords": "google",
     "planning_area": "Tanglin",
     "type": "Mixed-use",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJr84_RCMa2jERW466IPXbCec",
       "tripadvisor_id": null
     }
   },
@@ -1279,15 +1279,15 @@
     "id": "tek",
     "name": "Tekka Centre",
     "aliases": [],
-    "lat": 1.3066,
-    "lng": 103.8504,
-    "coords": "site",
+    "lat": 1.30638,
+    "lng": 103.8507,
+    "coords": "google",
     "planning_area": "Rochor",
     "type": "Hawker centre",
     "year_completed": 1982,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJQ0ge3fEZ2jER3M6bSkGnWec",
       "tripadvisor_id": null
     }
   },
@@ -1297,15 +1297,15 @@
     "aliases": [
       "Chinatown Complex"
     ],
-    "lat": 1.2829,
-    "lng": 103.8431,
-    "coords": "site",
+    "lat": 1.28257,
+    "lng": 103.84311,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Hawker centre",
     "year_completed": 1983,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJAenlH3MZ2jERqjoWXlxEH6w",
       "tripadvisor_id": null
     }
   },
@@ -1313,15 +1313,15 @@
     "id": "npc",
     "name": "Northpoint City",
     "aliases": [],
-    "lat": 1.4296,
-    "lng": 103.8359,
-    "coords": "site",
+    "lat": 1.42935,
+    "lng": 103.83587,
+    "coords": "google",
     "planning_area": "Yishun",
     "type": "Retail",
     "year_completed": 2018,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ9RT-5DYV2jERKbQXNwU4m6A",
       "tripadvisor_id": null
     }
   },
@@ -1329,15 +1329,15 @@
     "id": "shab",
     "name": "Sky Habitat",
     "aliases": [],
-    "lat": 1.3525,
-    "lng": 103.8477,
-    "coords": "site",
+    "lat": 1.35236,
+    "lng": 103.85185,
+    "coords": "google",
     "planning_area": "Bishan",
     "type": "Residential",
     "year_completed": 2015,
     "architect": "Safdie Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJVfiy2BAX2jERso1Pr6FQCzw",
       "tripadvisor_id": null
     }
   },
@@ -1345,15 +1345,15 @@
     "id": "drag",
     "name": "Toa Payoh Dragon Playground",
     "aliases": [],
-    "lat": 1.3343,
-    "lng": 103.8505,
-    "coords": "site",
+    "lat": 1.33199,
+    "lng": 103.85435,
+    "coords": "google",
     "planning_area": "Toa Payoh",
     "type": "Playground",
     "year_completed": 1979,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJu8pNjWQX2jERgioHieRMD1w",
       "tripadvisor_id": null
     }
   },
@@ -1361,15 +1361,15 @@
     "id": "amkh",
     "name": "Ang Mo Kio Hub",
     "aliases": [],
-    "lat": 1.3695,
-    "lng": 103.8483,
-    "coords": "site",
+    "lat": 1.369,
+    "lng": 103.84816,
+    "coords": "google",
     "planning_area": "Ang Mo Kio",
     "type": "Retail",
     "year_completed": 2000,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJT80kwuYW2jERhogn4ZW0fG4",
       "tripadvisor_id": null
     }
   },
@@ -1377,15 +1377,15 @@
     "id": "bedr",
     "name": "Bedok Reservoir Park",
     "aliases": [],
-    "lat": 1.3414,
-    "lng": 103.9291,
-    "coords": "site",
+    "lat": 1.33914,
+    "lng": 103.92271,
+    "coords": "google",
     "planning_area": "Bedok",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJw62n3Vo92jERl8c1cg9hXzE",
       "tripadvisor_id": null
     }
   },
@@ -1393,15 +1393,15 @@
     "id": "admp",
     "name": "Admiralty Park",
     "aliases": [],
-    "lat": 1.4468,
-    "lng": 103.7967,
-    "coords": "site",
+    "lat": 1.44655,
+    "lng": 103.78066,
+    "coords": "google",
     "planning_area": "Woodlands",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJNRelbgMT2jERD6Ak-zoK23U",
       "tripadvisor_id": null
     }
   },
@@ -1409,15 +1409,15 @@
     "id": "wcc",
     "name": "Woodlands Civic Centre",
     "aliases": [],
-    "lat": 1.4366,
-    "lng": 103.7857,
-    "coords": "site",
+    "lat": 1.43491,
+    "lng": 103.78678,
+    "coords": "google",
     "planning_area": "Woodlands",
     "type": "Civic",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJrz7PDY0T2jERFxiHZ4RSpkM",
       "tripadvisor_id": null
     }
   },
@@ -1425,15 +1425,15 @@
     "id": "wrl",
     "name": "Woodlands Regional Library",
     "aliases": [],
-    "lat": 1.4373,
-    "lng": 103.7866,
-    "coords": "site",
+    "lat": 1.43491,
+    "lng": 103.78678,
+    "coords": "google",
     "planning_area": "Woodlands",
     "type": "Library",
     "year_completed": 2005,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJqVqJA6YT2jERen84koMFzGM",
       "tripadvisor_id": null
     }
   },
@@ -1441,15 +1441,15 @@
     "id": "wayp",
     "name": "Waterway Point",
     "aliases": [],
-    "lat": 1.4066,
-    "lng": 103.9023,
-    "coords": "site",
+    "lat": 1.40594,
+    "lng": 103.90167,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Retail",
     "year_completed": 2016,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJLTCPpuQV2jERYMYF_2uprDE",
       "tripadvisor_id": null
     }
   },
@@ -1457,15 +1457,15 @@
     "id": "pwp",
     "name": "Punggol Waterway Park",
     "aliases": [],
-    "lat": 1.4068,
-    "lng": 103.9085,
-    "coords": "site",
+    "lat": 1.41114,
+    "lng": 103.90446,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Park",
     "year_completed": 2011,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJBVVBo_EV2jER-jKR3Hy6qUk",
       "tripadvisor_id": null
     }
   },
@@ -1473,15 +1473,15 @@
     "id": "newt",
     "name": "Newton Food Centre",
     "aliases": [],
-    "lat": 1.3128,
-    "lng": 103.8392,
-    "coords": "site",
+    "lat": 1.31199,
+    "lng": 103.83957,
+    "coords": "google",
     "planning_area": "Newton",
     "type": "Hawker centre",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJe4wL_OsZ2jERySoDk6jlhNQ",
       "tripadvisor_id": null
     }
   },
@@ -1489,15 +1489,15 @@
     "id": "maxw",
     "name": "Maxwell Food Centre",
     "aliases": [],
-    "lat": 1.2802,
-    "lng": 103.8445,
-    "coords": "site",
+    "lat": 1.28034,
+    "lng": 103.84477,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Hawker centre",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJseQsTQ0Z2jERqpBTWF0Zf84",
       "tripadvisor_id": null
     }
   },
@@ -1507,15 +1507,15 @@
     "aliases": [
       "Bukit Timah Hill"
     ],
-    "lat": 1.354,
+    "lat": 1.34839,
     "lng": 103.7767,
-    "coords": "site",
+    "coords": "google",
     "planning_area": "Bukit Timah",
     "type": "Nature reserve",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJO9cemPUQ2jERvlh8KtwhtAc",
       "tripadvisor_id": null
     }
   },
@@ -1525,15 +1525,15 @@
     "aliases": [
       "Sungei Buloh"
     ],
-    "lat": 1.447,
-    "lng": 103.73,
-    "coords": "site",
+    "lat": 1.44643,
+    "lng": 103.7234,
+    "coords": "google",
     "planning_area": "Lim Chu Kang",
     "type": "Nature reserve",
     "year_completed": 1993,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJe0cEPoIS2jERs_rS2qvGOxw",
       "tripadvisor_id": null
     }
   },
@@ -1541,15 +1541,15 @@
     "id": "hpv",
     "name": "Haw Par Villa",
     "aliases": [],
-    "lat": 1.2822,
-    "lng": 103.7816,
-    "coords": "site",
+    "lat": 1.28415,
+    "lng": 103.78189,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Park",
     "year_completed": 1937,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ9ak4I6wb2jERO6x4oAUh_-g",
       "tripadvisor_id": null
     }
   },
@@ -1557,15 +1557,15 @@
     "id": "lia",
     "name": "Little India Arcade",
     "aliases": [],
-    "lat": 1.307,
-    "lng": 103.8518,
-    "coords": "site",
+    "lat": 1.30537,
+    "lng": 103.85205,
+    "coords": "google",
     "planning_area": "Rochor",
     "type": "Retail",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJh1P4ybgZ2jERs1cDC4eUvFg",
       "tripadvisor_id": null
     }
   },
@@ -1573,15 +1573,15 @@
     "id": "bbc",
     "name": "Bras Basah Complex",
     "aliases": [],
-    "lat": 1.2975,
-    "lng": 103.8541,
-    "coords": "site",
+    "lat": 1.29661,
+    "lng": 103.854,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Mixed-use",
     "year_completed": 1980,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJtxaD8KQZ2jERgCmvEt9PdiU",
       "tripadvisor_id": null
     }
   },
@@ -1589,15 +1589,15 @@
     "id": "labp",
     "name": "Labrador Park",
     "aliases": [],
-    "lat": 1.2672,
-    "lng": 103.8023,
-    "coords": "site",
+    "lat": 1.26651,
+    "lng": 103.80206,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJoy3rj-sb2jERA_wMVazFAiI",
       "tripadvisor_id": null
     }
   },
@@ -1605,15 +1605,15 @@
     "id": "mfp",
     "name": "Mount Faber Park",
     "aliases": [],
-    "lat": 1.2724,
-    "lng": 103.819,
-    "coords": "site",
+    "lat": 1.27187,
+    "lng": 103.81921,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Park",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJRTbX4Rgb2jER8Zmg6qH2_Es",
       "tripadvisor_id": null
     }
   },
@@ -1621,15 +1621,15 @@
     "id": "hort",
     "name": "HortPark",
     "aliases": [],
-    "lat": 1.2813,
-    "lng": 103.8005,
-    "coords": "site",
+    "lat": 1.27913,
+    "lng": 103.79982,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Park",
     "year_completed": 2006,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJC_hOgcgb2jERfF9HNB10xfI",
       "tripadvisor_id": null
     }
   },
@@ -1637,15 +1637,15 @@
     "id": "jun8",
     "name": "Junction 8",
     "aliases": [],
-    "lat": 1.3504,
-    "lng": 103.8485,
-    "coords": "site",
+    "lat": 1.35068,
+    "lng": 103.84876,
+    "coords": "google",
     "planning_area": "Bishan",
     "type": "Retail",
     "year_completed": 1993,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJb-ErmBYX2jERBl1gF7cPIj4",
       "tripadvisor_id": null
     }
   },
@@ -1653,15 +1653,15 @@
     "id": "tmal",
     "name": "Tampines Mall",
     "aliases": [],
-    "lat": 1.3525,
-    "lng": 103.9453,
-    "coords": "site",
+    "lat": 1.35245,
+    "lng": 103.94467,
+    "coords": "google",
     "planning_area": "Tampines",
     "type": "Retail",
     "year_completed": 1996,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ89lf6hE92jERQXt7c5QOFnY",
       "tripadvisor_id": null
     }
   },
@@ -1669,15 +1669,15 @@
     "id": "clem",
     "name": "Clementi Mall",
     "aliases": [],
-    "lat": 1.3151,
-    "lng": 103.7643,
-    "coords": "site",
+    "lat": 1.31492,
+    "lng": 103.76431,
+    "coords": "google",
     "planning_area": "Clementi",
     "type": "Retail",
     "year_completed": 2011,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJq8UGJo4a2jER0ypiQDLiXpg",
       "tripadvisor_id": null
     }
   },
@@ -1685,15 +1685,15 @@
     "id": "jung",
     "name": "Jungle, 10 Ann Siang Hill",
     "aliases": [],
-    "lat": 1.2807,
-    "lng": 103.8467,
-    "coords": "site",
+    "lat": 1.28139,
+    "lng": 103.84539,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Heritage shophouse",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJGdOLalsZ2jERi0P0spKHN0A",
       "tripadvisor_id": null
     }
   },
@@ -1701,15 +1701,15 @@
     "id": "fortune-centre",
     "name": "Fortune Centre",
     "aliases": [],
-    "lat": 1.3003,
-    "lng": 103.8522,
-    "coords": "site",
+    "lat": 1.3004,
+    "lng": 103.85236,
+    "coords": "google",
     "planning_area": "Rochor",
     "type": "Mixed-use",
     "year_completed": null,
     "architect": null,
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJjZfJEvQZ2jERk-cl2XeNhlE",
       "tripadvisor_id": null
     }
   }
