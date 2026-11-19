@@ -38,6 +38,19 @@ class Reasons(unittest.TestCase):
         ]:
             self.assertEqual(self.reason(text), "spam", text)
 
+    def test_price_talk_in_real_reviews_is_not_spam(self):
+        # Real Google reviews that an earlier version wrongly removed as spam.
+        for text in [
+            "Start from the Supermarket with cheap price, Yakun Kaya Toast, Saizeriya and more",
+            "Best option for travellers seeking good quality chinese food with cheap prices",
+            "Walk around a few stalls first to compare rates and ensure you get a fair deal",
+            "Don Don Donki often has special promotions, worth visiting regularly",
+            "If CNY at this price is really a good deal. Bro and Sis, no harm trying",
+            "Follow @foodie.sg for more foodie reviews of this mall",
+        ]:
+            # main() blanks handles before filtering, so "@foodie.sg" is gone by then
+            self.assertIsNone(self.reason(fb.redact(text)), text)
+
     def test_numbers_that_are_not_phones(self):
         self.assertIsNone(self.reason("Built in 2017, around 1965 3000 residents use it"))
         self.assertIsNone(self.reason("The 4 km loop takes about 45 minutes"))
@@ -67,8 +80,23 @@ class Redaction(unittest.TestCase):
         for raw, want in cases.items():
             self.assertEqual(fb.redact(raw), want)
 
+    def test_more_titles_lists_and_thanks(self):
+        cases = {
+            "1. PSA Atikah handled registration": "1. PSA [name] handled registration",
+            "RN Cherry was soft-spoken": "RN [name] was soft-spoken",
+            "sitting on Mr Lee Kuan Yew's seat": "sitting on Mr [name]'s seat",
+            "I would like to thank Ravin and the team": "I would like to thank [name] and the team",
+            "Thank you Marvin, Weylin and all of the team": "Thank you [name], [name] and all of the team",
+            "Miss Tan was helpful": "Miss [name] was helpful",
+        }
+        for raw, want in cases.items():
+            self.assertEqual(fb.redact(raw), want)
+
     def test_leaves_place_names_alone(self):
         for text in ["Thank you Gardens team, Bishan Park is lovely.",
+                     "Went to the clinic @Admiralty for acupuncture",
+                     "that's a miss Here is what they should add",
+                     "Thank God for the aircon.",
                      "The guard was rude", "Kampung Admiralty has a rooftop garden"]:
             self.assertEqual(fb.redact(text), text)
 
