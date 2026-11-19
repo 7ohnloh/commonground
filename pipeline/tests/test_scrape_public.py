@@ -175,6 +175,48 @@ class FindIds(Workspace):
         self.assertEqual(self.read_buildings()["bamk"]["sources"]["google_place_id"], "KEEP")
 
 
+class Report(Workspace):
+    def test_second_run_keeps_first_runs_flags(self):
+        # The bug Dae hit: a later --find-ids run wiped the flags from the first.
+        self.write_buildings([building(coords="site"), building("kadm", "Kampung Admiralty", (), lat=1.4396,
+                                                               lng=103.801, coords="site")])
+        far = lambda *a: google_place(lat=1.40, lng=103.90)
+        self.run_cli("--find-ids", "--only", "bamk", responder=far)
+        self.run_cli("--find-ids", responder=lambda *a: google_place("P2", "Kampung Admiralty", 1.4396, 103.801))
+        rows = {r["building_id"]: r for r in self.matches_csv()}
+        self.assertEqual(set(rows), {"bamk", "kadm"})
+        self.assertTrue(rows["bamk"]["note"].startswith("CHECK"))
+
+        self.run_cli("--find-ids", responder=lambda *a: {})  # nothing left to search
+        self.assertEqual(len(self.matches_csv()), 2)
+
+    def test_check_lists_missing_and_far_matches_without_api_calls(self):
+        self.write_buildings([
+            building("near", place_id="P1", coords="google", lat=1.3000, lng=103.8000),
+            building("far", place_id="P2", coords="google", lat=1.4000, lng=103.9000),
+            building("none"),
+        ])
+        positions = {"near": (1.3010, 103.8010, "site"), "far": (1.3000, 103.8000, "site"),
+                     "none": (1.3, 103.8, "estimated")}
+        with mock.patch.object(sp, "map_positions", lambda: positions), \
+                mock.patch.object(sp.requests, "request", side_effect=AssertionError("API called")):
+            printed = []
+            with mock.patch("builtins.print", lambda *a, **k: printed.append(" ".join(map(str, a)))):
+                self.run_cli("--check", responder=lambda *a: {})
+        out = "\n".join(printed)
+        self.assertIn("far", out)
+        self.assertIn("place_id:P2", out)
+        self.assertIn("NO GOOGLE ID", out)
+        self.assertNotIn("near ", out)
+        self.assertIn("2 of 3 buildings to check", out)
+
+    def test_map_positions_cover_every_real_building(self):
+        positions = sp.map_positions()
+        real = json.loads((Path(sp.__file__).resolve().parent.parent / "public" / "data" / "buildings.json")
+                          .read_text(encoding="utf-8"))
+        self.assertTrue(all(b["id"] in positions for b in real))
+
+
 class Scrape(Workspace):
     def test_runs_merge_instead_of_replace(self):
         self.write_buildings([building(place_id="P1")])
