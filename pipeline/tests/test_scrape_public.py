@@ -217,6 +217,91 @@ class Report(Workspace):
         self.assertTrue(all(b["id"] in positions for b in real))
 
 
+def listing_reviews(pid, name, n):
+    return {"id": pid, "displayName": {"text": name}, "googleMapsUri": f"https://maps.google.com/?q={pid}",
+            "reviews": [{"name": f"places/{pid}/reviews/r{i}", "publishTime": "2025-01-01T00:00:00Z",
+                         "text": {"text": f"Review {i} of {name}, lovely place", "languageCode": "en"}}
+                        for i in range(n)]}
+
+
+class ExtraListings(Workspace):
+    def test_reviews_come_from_every_listing_under_one_building(self):
+        b = building("mbs", "Marina Bay Sands", (), place_id="MAIN")
+        b["sources"]["google_extra_place_ids"] = ["SHOPPES", "SKYPARK", "MAIN"]
+        pages = {"MAIN": listing_reviews("MAIN", "Marina Bay Sands", 5),
+                 "SHOPPES": listing_reviews("SHOPPES", "The Shoppes at Marina Bay Sands", 5),
+                 "SKYPARK": listing_reviews("SKYPARK", "SkyPark Observation Deck", 4)}
+        calls = []
+
+        def fake(method, url, **kw):
+            pid = url.rsplit("/", 1)[1]
+            calls.append(pid)
+            return FakeResponse(pages[pid])
+
+        with mock.patch.object(sp.requests, "request", fake):
+            out = sp.google_reviews(b, "test")
+        self.assertEqual(calls, ["MAIN", "SHOPPES", "SKYPARK"], "each listing once, main first")
+        self.assertEqual(len(out), 14)
+        self.assertEqual(len({m["id"] for m in out}), 14)
+        self.assertTrue(all(m["building_id"] == "mbs" for m in out))
+        self.assertEqual({m["listing"] for m in out},
+                         {"Marina Bay Sands", "The Shoppes at Marina Bay Sands", "SkyPark Observation Deck"})
+
+    def test_add_and_remove_listings(self):
+        self.write_buildings([building("mbs", "Marina Bay Sands", (), place_id="MAIN"), building()])
+        self.run_cli("--add-listings", "mbs", "A", "B", "MAIN", "A", responder=lambda *a: {})
+        saved = self.read_buildings()
+        self.assertEqual(saved["mbs"]["sources"]["google_extra_place_ids"], ["A", "B"])
+        self.assertEqual(saved["mbs"]["sources"]["google_place_id"], "MAIN")
+        self.assertNotIn("google_extra_place_ids", saved["bamk"]["sources"])
+
+        self.run_cli("--remove-listings", "mbs", "A", "B", responder=lambda *a: {})
+        self.assertNotIn("google_extra_place_ids", self.read_buildings()["mbs"]["sources"])
+
+    def test_add_listings_rejects_unknown_building(self):
+        self.write_buildings([building()])
+        with self.assertRaises(SystemExit):
+            self.run_cli("--add-listings", "nope", "A", responder=lambda *a: {})
+
+    def test_find_listings_keeps_nearby_sorted_by_ratings(self):
+        self.write_buildings([building("mbs", "Marina Bay Sands", ("MBS",), lat=1.2834, lng=103.8607,
+                                       place_id="MAIN")])
+
+        def place(pid, name, ratings, lat=1.2834, lng=103.8607):
+            return {"id": pid, "displayName": {"text": name}, "userRatingCount": ratings,
+                    "location": {"latitude": lat, "longitude": lng}, "formattedAddress": "10 Bayfront Ave",
+                    "primaryTypeDisplayName": {"text": "Hotel"}}
+
+        def responder(method, url, kw):
+            if url.endswith("searchNearby"):
+                return {"places": [place("SKY", "SkyPark", 9000), place("FAR", "Far away mall", 99999, 1.30, 103.83)]}
+            return {"places": [place("MAIN", "Marina Bay Sands", 80000), place("SHOP", "The Shoppes", 20000)]}
+
+        printed = []
+        with mock.patch("builtins.print", lambda *a, **k: printed.append(" ".join(map(str, a)))):
+            calls = self.run_cli("--find-listings", "mbs", responder=responder)
+        self.assertEqual(sum(1 for c in calls if c[1].endswith("searchText")), 2, "name and alias searched")
+        with (self.raw / "listings_mbs.csv").open(encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual([r["place_id"] for r in rows], ["MAIN", "SHOP", "SKY"], "far one dropped, by ratings")
+        self.assertEqual(rows[0]["saved"], "yes")
+        self.assertIn("[saved]", "\n".join(printed))
+
+    def test_find_listings_searches_extra_queries(self):
+        self.write_buildings([building("mbs", "Marina Bay Sands", (), lat=1.2834, lng=103.8607)])
+        queries = []
+
+        def responder(method, url, kw):
+            if url.endswith("searchText"):
+                queries.append(kw["json"]["textQuery"])
+            return {}
+
+        self.run_cli("--find-listings", "mbs", "--query", "SkyPark Observation Deck",
+                     "--query", "ArtScience Museum", responder=responder)
+        self.assertEqual(queries, ["Marina Bay Sands, Singapore", "SkyPark Observation Deck, Singapore",
+                                   "ArtScience Museum, Singapore"])
+
+
 class Scrape(Workspace):
     def test_runs_merge_instead_of_replace(self):
         self.write_buildings([building(place_id="P1")])
