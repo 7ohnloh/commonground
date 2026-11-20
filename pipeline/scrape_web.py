@@ -107,8 +107,9 @@ def mention_id(source, key):
 
 
 def mentions_building(text, names):
-    t = text.lower()
-    return any(n.lower() in t for n in names)
+    """True if the text names the building as a whole word or phrase, so "MBS"
+    matches "at MBS" but not "climbs"."""
+    return any(re.search(rf"(?<![a-z0-9]){re.escape(n.lower())}(?![a-z0-9])", text.lower()) for n in names)
 
 
 # ------------------------------------------------------------ HardwareZone

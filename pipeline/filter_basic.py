@@ -105,6 +105,17 @@ def long_enough(text):
     return len(LATIN_WORD.findall(text)) >= MIN_WORDS
 
 
+# On a forum, a link usually backs up an opinion ("it's by Safdie <link>"), so
+# links are removed from forum posts and the rest is judged as usual. A post
+# that was only a link is then too short. On review sites a link stays spam.
+FORUM_SOURCES = {"hardwarezone"}
+URL = re.compile(r"(?:https?://|www\.)\S+", re.I)
+
+
+def strip_urls(text):
+    return re.sub(r"\s+", " ", URL.sub(" ", text)).strip()
+
+
 def is_spam(text):
     # Strip what redact() put in so "[email]" doesn't look like a domain.
     t = text.replace("[email]", "")
@@ -143,6 +154,8 @@ def main():
             text = clean(m.get("text"))
             safe = redact(text)
             redacted += safe != text
+            if m.get("source") in FORUM_SOURCES:
+                safe = strip_urls(safe)
             m["text"] = safe
             if m.get("original_text"):
                 m["original_text"] = redact(clean(m["original_text"]))

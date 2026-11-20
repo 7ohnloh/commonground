@@ -1,29 +1,147 @@
 {
   "_about": "Public web pages to collect comments from, per building id. Used by pipeline/scrape_web.py. keep: 'all' = every post (the page is about the building); 'mentions' = only posts that name the building. match = extra names to look for (the building name and aliases are always used). must_mention = text the page must contain, to make sure a listing is really in this building.",
   "fortune-centre": {
-    "match": ["fortune centre", "fortune center", "fortune ctr"],
-    "must_mention": ["Fortune Centre", "190 Middle"],
+    "match": [
+      "fortune centre",
+      "fortune center",
+      "fortune ctr"
+    ],
+    "must_mention": [
+      "Fortune Centre",
+      "190 Middle"
+    ],
     "pages": [
-      {"url": "https://forums.hardwarezone.com.sg/threads/long-time-no-visit-fortune-centre-surprise-to-find-out-japanese-curry-express-closed-down-liao.7088604/", "keep": "all"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/fortune-centre-fish-soup-diners-shack-got-fried-fish-one.7011619/", "keep": "all"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/food-wars-wawa-lala-bee-hoon-in-fortune-centre-claims-rival-eatery-flooded-it-with-60-negative-reviews-in-2-days.6888187/", "keep": "mentions"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/yuan-kee-dumplings-have-u-try-already.7154340/", "keep": "mentions"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/vegetarian-food-to-recommend.5435215/", "keep": "mentions"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/which-are-the-carparks-with-most-narrow.7022633/", "keep": "mentions"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/my-father-asked-me-to-drive-him-to-four-horse-road-temple-on-cny-can-recomand-where-can-got-space-to-park-usually-during-cny.6864208/", "keep": "mentions"},
-      {"url": "https://forums.hardwarezone.com.sg/threads/very-sad-life-of-a-layoff-singaporean.7191663/", "keep": "mentions"},
-      {"url": "https://www.happycow.net/reviews/pine-tree-cafe-central-singapore-21001", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/tian-yuan-central-singapore-21134", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/xin-yuan-vegetarian-food-trading-central-singapore-10341", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/su-shi-piao-xiang-central-singapore-236", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/green-bliss-habitat-central-singapore-143995", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/gokul-vegetarian-restaurant-central-singapore-26929", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/living-wholesome-central-singapore-243398", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/bodhi-deli-central-singapore-103361", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/dim-sum-and-mini-hot-pot-by-cookie-and-coffee-central-singapore-453604", "keep": "all"},
-      {"url": "https://www.happycow.net/reviews/vege-pot-central-singapore-72843", "keep": "all"}
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/long-time-no-visit-fortune-centre-surprise-to-find-out-japanese-curry-express-closed-down-liao.7088604/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/fortune-centre-fish-soup-diners-shack-got-fried-fish-one.7011619/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/food-wars-wawa-lala-bee-hoon-in-fortune-centre-claims-rival-eatery-flooded-it-with-60-negative-reviews-in-2-days.6888187/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/yuan-kee-dumplings-have-u-try-already.7154340/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/vegetarian-food-to-recommend.5435215/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/which-are-the-carparks-with-most-narrow.7022633/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/my-father-asked-me-to-drive-him-to-four-horse-road-temple-on-cny-can-recomand-where-can-got-space-to-park-usually-during-cny.6864208/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/very-sad-life-of-a-layoff-singaporean.7191663/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/pine-tree-cafe-central-singapore-21001",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/tian-yuan-central-singapore-21134",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/xin-yuan-vegetarian-food-trading-central-singapore-10341",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/su-shi-piao-xiang-central-singapore-236",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/green-bliss-habitat-central-singapore-143995",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/gokul-vegetarian-restaurant-central-singapore-26929",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/living-wholesome-central-singapore-243398",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/bodhi-deli-central-singapore-103361",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/dim-sum-and-mini-hot-pot-by-cookie-and-coffee-central-singapore-453604",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/vege-pot-central-singapore-72843",
+        "keep": "all"
+      }
+    ]
+  },
+  "mbs": {
+    "match": [
+      "marina bay sands",
+      "mbs",
+      "skypark",
+      "sands skypark",
+      "sands expo"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gvgt-did-china-copy-our-mbs.6977122/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gvgt-yet-another-mbs-copy-cat.6982863/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/singapore-is-finally-finishing-marina-bay-sands.7164588/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/las-vegas-sands-breaks-ground-on-us-8-billion-expansion-at-marina-bay-sands.7143647/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/las-vegas-sands-reveals-us-8-billion-investment-into-singapore-expansion-dubbed-marina-bay-sands-ir2.7075017/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/bloomberg-marina-bay-sands-eyes-singapores-largest-loan-of-9-billion.7081545/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/which-place-in-sg-sometimes-make-you-cry-or-feel-sad.6945535/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/hongkong-master-tok-about-singapores-fengshui.7154590/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/sporeans-share-their-favourite-public-toilets-to-take-calls-of-nature-at.6959118/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/anyone-here-work-at-marina-bay-sands-before-can-share-your-experience.6446789/",
+        "keep": "mentions"
+      }
     ]
   }
 }
