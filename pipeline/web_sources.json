@@ -143,5 +143,123 @@
         "keep": "mentions"
       }
     ]
+  },
+  "bamk": {
+    "match": [
+      "bishan park",
+      "bishan-amk park",
+      "bishan amk park",
+      "bishan ang mo kio park",
+      "bishan-ang mo kio park",
+      "kallang river"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/nwyt-white-liquid-turns-bishan-ang-mo-kio-park-river-cloudy.7087907/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/you-shouldnt-be-alarmed-by-the-flooding-at-bishan-ang-mo-kio-park-on-jan-1-2021.6440042/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/in-bishan-ang-mo-kio-park-you-can-find.7091037/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/what-so-good-about-the-location-in-ang-mo-kio-so-many-people-willing-to-offer-400k-to-s-1-million-to-live-there.6804150/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/pokemon-go-city-safari-singapore-ang-mo-kio-where.7115411/",
+        "keep": "mentions"
+      }
+    ]
+  },
+  "kadm": {
+    "match": [
+      "kampung admiralty",
+      "kampong admiralty"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/tff-chicken-rice-at-kampong-admiralty-hawker-centre-uplorry.6757634/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/glgt-bto-projects-that-are-freshly-mop-and-are-so-near-to-mrt.6795979/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/ultimate-leakage-until-ponding-at-admiralty.7053034/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/recommend-good-food-in-admiralty.6537645/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/failed-projects-in-singapore-due-to-lack-of-common-sense-how-many-do-you-remembered.7079430/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/not-in-their-contract-but-some-hawkers-at-social-enterprise-centres-give-away-food-anyway.7152641/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/bukit-batok-new-hawker-center-machiam-like-expensive-leh.7114063/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/what-are-the-best-and-worst-hawker-centres.7115744/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/xi-de-li-north-singapore-159599",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/doqoo-north-singapore-109713",
+        "keep": "all"
+      }
+    ],
+    "must_mention": [
+      "Kampung Admiralty",
+      "Kampong Admiralty",
+      "676 Woodlands"
+    ]
+  },
+  "wcc": {
+    "match": [
+      "woodlands civic centre",
+      "woodlands civic center",
+      "woodlands civic"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gpgt-daiso-open-liao.6958425/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gpgt-starbucks-at-woodlands-mrt-closed-shop-liao.7115176/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/thomson-east-coast-line-stage-3-caldecott-to-gardens-by-the-bay.6675918/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/mothership-homegrown-store-tom-stefanie-struggling-after-31-years-owners-daughter-21-wants-to-save-business.7170242/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/using-credit-card-to-pay-sp-services-bill.2604782/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/most-valued-prepaid-card-part-2.6354046/",
+        "keep": "mentions"
+      }
+    ]
   }
 }

@@ -63,6 +63,14 @@ class Parsers(unittest.TestCase):
         self.assertEqual(nxt, "https://forums.hardwarezone.com.sg/threads/x.1/page-2")
         self.assertNotIn("obsceneK2", json.dumps(posts))
 
+    def test_hardwarezone_skips_posts_hidden_behind_login(self):
+        hidden = ('<article class="message is-censored message--post js-post" data-author="x" data-content="post-9">'
+                  '<div class="censor-notice">Please log in and verify your age to view this post.</div></article>')
+        with mock.patch("builtins.print") as said:
+            posts, _ = sw.hardwarezone_posts(hwz_page([hidden, hwz_post(1, "a", "Visible post here")]), "u")
+        self.assertEqual([p["id"] for p in posts], ["1"])
+        self.assertIn("hidden behind the forum's login", said.call_args[0][0])
+
     def test_happycow_reads_review_and_pages(self):
         html = hc_page([hc_review("2155927", "JoSquid", "Great food", "Amazing dumplings.<br/>Cozy corner.")], pages=3)
         reviews, nxt = sw.happycow_reviews(html, "https://www.happycow.net/reviews/x")

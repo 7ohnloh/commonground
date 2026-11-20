@@ -128,6 +128,11 @@ def hardwarezone_posts(html, page_url):
         posts.append({"id": pid, "date": date, "text": clean_text(body),
                       "url": f"https://forums.hardwarezone.com.sg/posts/{pid}/"})
     nxt = soup.select_one('link[rel="next"]')
+    hidden = len(soup.select("article.message--post.is-censored"))
+    if hidden:
+        # The forum hides some threads behind a login and age check. We don't
+        # log in or get around it: those posts are simply not collected.
+        print(f"  {hidden} post(s) on {page_url} are hidden behind the forum's login; skipped")
     return posts, (urljoin(page_url, nxt["href"]) if nxt and nxt.get("href") else None)
 
 
