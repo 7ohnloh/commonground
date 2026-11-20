@@ -1,0 +1,245 @@
+"""Step 1c - Public comments from web pages: forums and review sites (owner: person 1, Dae).
+
+Google gives only ~5 reviews per place, too few for a deep dive such as
+Fortune Centre. This collects public posts from a hand-picked list of pages
+in pipeline/web_sources.json, once. It is not a crawler: it reads only the
+listed pages (and their next pages), slowly, and saves a copy so a re-run
+does not fetch them again.
+
+Run from the repo root:
+
+    python3 pipeline/scrape_web.py                     # every building in web_sources.json
+    python3 pipeline/scrape_web.py --only fortune-centre
+    python3 pipeline/scrape_web.py --refresh           # download pages again instead of using saved copies
+
+Writes pipeline/raw/public_web.json: raw mentions in the same format as
+scrape_public.py, so filter_basic.py and the later steps treat them the same.
+
+Sites it can read
+- HardwareZone forums (source "hardwarezone"). keep "all" for a thread about
+  the building, "mentions" for a general thread: only posts that name it.
+  Quoted replies are removed, so nobody's words are counted twice.
+- HappyCow (source "happycow"): reviews of an eatery inside the building.
+  The page must contain one of the building's `must_mention` texts (e.g. its
+  street address), so a listing elsewhere is never counted.
+
+Privacy (PDPA): usernames, avatars and profile links are never kept. Names
+inside posts are blanked later by filter_basic.py.
+
+Before using a new site, check its terms with the team: most sites do not
+allow automated collection. Keep it small, one-off and cited.
+"""
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / "pipeline" / "raw"
+CACHE = RAW / "cache_web"
+SOURCES_FILE = ROOT / "pipeline" / "web_sources.json"
+BUILDINGS = ROOT / "public" / "data" / "buildings.json"
+
+HEADERS = {"User-Agent": "Mozilla/5.0 (CommonGround student research project, SUTD x SIA; one-off, polite)"}
+DELAY_S = 2.0
+MAX_PAGES = {"hardwarezone": 15, "happycow": 8}
+MIN_PAGE_BYTES = 5000
+SOURCE_NAMES = {"hardwarezone": "HardwareZone Forums", "happycow": "HappyCow"}
+
+
+def site_of(url):
+    host = urlparse(url).netloc
+    if host.endswith("hardwarezone.com.sg"):
+        return "hardwarezone"
+    if host.endswith("happycow.net"):
+        return "happycow"
+    return None
+
+
+def fetch(url, refresh=False):
+    """Page HTML, from the saved copy unless refresh. None if it can't be fetched."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    f = CACHE / (hashlib.sha1(url.encode()).hexdigest()[:16] + ".html")
+    if f.exists() and not refresh:
+        html = f.read_text(encoding="utf-8")
+        if len(html) >= MIN_PAGE_BYTES:
+            return html
+    time.sleep(DELAY_S)
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=30)
+    except requests.RequestException as e:
+        print(f"  could not fetch {url} ({e})")
+        return None
+    if r.status_code != 200:
+        print(f"  could not fetch {url} (HTTP {r.status_code})")
+        return None
+    r.encoding = r.encoding or "utf-8"
+    if len(r.text) < MIN_PAGE_BYTES:
+        # A near-empty page is the site refusing us (rate limit or bot check),
+        # not a real page. Don't save it; a later run tries again.
+        print(f"  could not fetch {url} (the site sent an empty page; try again later)")
+        return None
+    f.write_text(r.text, encoding="utf-8")
+    return r.text
+
+
+def clean_text(el):
+    for q in el.select("blockquote, .bbCodeBlock--quote, script, style, .bbCodeSpoiler-button"):
+        q.decompose()
+    for br in el.find_all("br"):
+        br.replace_with("\n")
+    text = el.get_text(" ")
+    text = re.sub(r"[ \t ]+", " ", text)
+    return re.sub(r"\s*\n\s*", " ", text).strip()
+
+
+def mention_id(source, key):
+    return f"{source}-" + hashlib.sha1(key.encode()).hexdigest()[:12]
+
+
+def mentions_building(text, names):
+    t = text.lower()
+    return any(n.lower() in t for n in names)
+
+
+# ------------------------------------------------------------ HardwareZone
+
+def hardwarezone_posts(html, page_url):
+    """(posts, next page url). Each post: id, date, text."""
+    soup = BeautifulSoup(html, "html.parser")
+    posts = []
+    for art in soup.select("article.message--post"):
+        pid = (art.get("data-content") or "").replace("post-", "")
+        body = art.select_one(".message-body .bbWrapper")
+        if not pid or body is None:
+            continue
+        t = art.select_one(".message-attribution time[datetime]") or art.select_one("time[datetime]")
+        date = t["datetime"][:10] if t else None
+        posts.append({"id": pid, "date": date, "text": clean_text(body),
+                      "url": f"https://forums.hardwarezone.com.sg/posts/{pid}/"})
+    nxt = soup.select_one('link[rel="next"]')
+    return posts, (urljoin(page_url, nxt["href"]) if nxt and nxt.get("href") else None)
+
+
+# ---------------------------------------------------------------- HappyCow
+
+def happycow_reviews(html, page_url):
+    soup = BeautifulSoup(html, "html.parser")
+    reviews = []
+    for div in soup.select('[itemprop="review"]'):
+        rid = div.get("id")
+        body = div.select_one('[itemprop="reviewBody"]')
+        if not rid or body is None:
+            continue
+        title = div.select_one('[itemprop="headline"]')
+        for junk in (title.select(".edit-review") if title else []):
+            junk.decompose()
+        head = clean_text(title) if title else ""
+        text = clean_text(body)
+        if head and not text.lower().startswith(head.lower()):
+            text = f"{head}. {text}"
+        date = None
+        if (div.get("data-date") or "").isdigit():
+            date = datetime.fromtimestamp(int(div["data-date"]), timezone.utc).strftime("%Y-%m-%d")
+        rating = div.get("data-rating")
+        reviews.append({"id": rid, "date": date, "text": text,
+                        "rating": int(rating) if (rating or "").isdigit() else None,
+                        "url": f"{page_url.split('?')[0]}#{rid}"})
+    pages = [int(n) for n in re.findall(r"\?page=(\d+)", html)]
+    current = int((re.search(r"\?page=(\d+)", page_url) or [None, 1])[1])
+    nxt = f"{page_url.split('?')[0]}?page={current + 1}" if pages and max(pages) > current else None
+    return reviews, nxt
+
+
+PARSERS = {"hardwarezone": hardwarezone_posts, "happycow": happycow_reviews}
+
+
+# ------------------------------------------------------------------- steps
+
+def collect_page(building, cfg, page, refresh=False):
+    """Raw mentions from one listed page and its next pages."""
+    url, keep = page["url"], page.get("keep", "mentions")
+    site = site_of(url)
+    if site is None:
+        print(f"  skip {url}: no reader for this site")
+        return []
+    names = [building["name"], *building.get("aliases", []), *cfg.get("match", [])]
+    out, seen_pages = [], 0
+    while url and seen_pages < MAX_PAGES[site]:
+        html = fetch(url, refresh)
+        if html is None:
+            break
+        # A page kept whole must be about this building (e.g. a listing at its address).
+        # General threads are checked post by post instead, so this doesn't apply to them.
+        if (seen_pages == 0 and keep == "all" and cfg.get("must_mention")
+                and not any(m.lower() in html.lower() for m in cfg["must_mention"])):
+            print(f"  skip {url}: page does not mention {' / '.join(cfg['must_mention'])}")
+            return []
+        items, url = PARSERS[site](html, url)
+        seen_pages += 1
+        for it in items:
+            if not it["text"]:
+                continue
+            if keep != "all" and not mentions_building(it["text"], names):
+                continue
+            out.append({
+                "id": mention_id(site, it["id"]),
+                "building_id": building["id"],
+                "group": "public",
+                "source": site,
+                "source_name": SOURCE_NAMES[site],
+                "listing": None,
+                "date": it.get("date"),
+                "text": it["text"],
+                "original_text": None,
+                "language": None,
+                "rating": it.get("rating"),
+                "url": it["url"],
+                "award_id": None,
+            })
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to run (default: all in web_sources.json)")
+    ap.add_argument("--refresh", action="store_true", help="download pages again instead of using saved copies")
+    args = ap.parse_args()
+
+    config = {k: v for k, v in json.loads(SOURCES_FILE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    buildings = {b["id"]: b for b in json.loads(BUILDINGS.read_text(encoding="utf-8"))}
+    ids = args.only or list(config)
+    unknown = [i for i in ids if i not in buildings or i not in config]
+    if unknown:
+        sys.exit(f"not in buildings.json or web_sources.json: {', '.join(unknown)}")
+
+    RAW.mkdir(parents=True, exist_ok=True)
+    path = RAW / "public_web.json"
+    existing = {m["id"]: m for m in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
+    before = len(existing)
+    for bid in ids:
+        counts = {}
+        for page in config[bid].get("pages", []):
+            got = collect_page(buildings[bid], config[bid], page, args.refresh)
+            for m in got:
+                existing.setdefault(m["id"], m)
+            counts[page["url"]] = len(got)
+        total = sum(counts.values())
+        print(f"{bid}: {total} comments from {sum(1 for n in counts.values() if n)} of {len(counts)} pages")
+        for url, n in counts.items():
+            print(f"  {n:4}  {url}")
+    path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(existing) - before} new, {len(existing)} total in {path.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

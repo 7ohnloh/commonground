@@ -29,7 +29,7 @@ Public mentions from `scrape_public.py` also carry `original_text` (the review b
 ```json
 { "id": "m00012", "building_id": "kampung-admiralty",
   "group": "public",                 // "public" | "expert"
-  "source": "google",                // google | tripadvisor | sia_award | pda_award | paper
+  "source": "google",                // google | tripadvisor | hardwarezone | happycow | sia_award | pda_award | paper
   "source_name": "Google Reviews",
   "date": "2024-05-02", "text": "Stunning facade, but so hot inside.",
   "url": "https://...", "award_id": null,   // set for award citations
@@ -52,3 +52,7 @@ Each award's jury citation is saved as an expert mention with `award_id` set. Th
 - **Common ground:** public mentions ≥ 3 and expert mentions ≥ 1 for a value.
 - **Gap:** only one of those is true.
 - **Thin evidence:** fewer than 10 public voices on a value, or fewer than 30 for a building or area.
+
+## Public comments from web pages
+`pipeline/scrape_web.py` adds public mentions from a hand-picked list of pages in `pipeline/web_sources.json` (HardwareZone forum threads, HappyCow reviews of eateries inside a building). They use the same fields as Google reviews, with `source` set to `hardwarezone` or `happycow` and `url` pointing at the single post or review. Usernames are never kept.
+
