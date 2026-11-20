@@ -48,6 +48,7 @@ RAW = ROOT / "pipeline" / "raw"
 CACHE = RAW / "cache_web"
 SOURCES_FILE = ROOT / "pipeline" / "web_sources.json"
 BUILDINGS = ROOT / "public" / "data" / "buildings.json"
+CG = ROOT / "src" / "artifact" / "data" / "cg.json"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (CommonGround student research project, SUTD x SIA; one-off, polite)"}
 DELAY_S = 2.0
@@ -82,7 +83,8 @@ def fetch(url, refresh=False):
     if r.status_code != 200:
         print(f"  could not fetch {url} (HTTP {r.status_code})")
         return None
-    r.encoding = r.encoding or "utf-8"
+    if "charset" not in r.headers.get("content-type", "").lower():
+        r.encoding = "utf-8"  # pages that don't say are almost always UTF-8, not Latin-1
     if len(r.text) < MIN_PAGE_BYTES:
         # A near-empty page is the site refusing us (rate limit or bot check),
         # not a real page. Don't save it; a later run tries again.
@@ -166,6 +168,115 @@ def happycow_reviews(html, page_url):
     return reviews, nxt
 
 
+# ------------------------------------------------------- Expert articles
+
+# Sites whose pages are written by or for architects and planners. A page from
+# one of them becomes ONE expert mention (group "expert"), not one per paragraph.
+ARTICLE_SITES = {
+    "archdaily.com": ("archdaily", "ArchDaily"),
+    "knowledgehub.clc.gov.sg": ("clc", "Centre for Liveable Cities"),
+    "cnaluxury.channelnewsasia.com": ("cna_luxury", "CNA Luxury"),
+    "uni.xyz": ("uni_xyz", "uni.xyz Journal"),
+}
+BOILERPLATE = re.compile(
+    r"^(this audio is generated|photo:|\(photo|image:|source:|read more|related:|subscribe|sign up|"
+    r"share this|advertisement|click here|curated by|you'll now receive updates|personali[sz]e your stream)"
+    r"|\bcookies?\b", re.I)
+CREDIT_LINE = re.compile(r"^[A-Z][\w &/-]{2,40}\s?:\s")  # "Main Contractor : ...", "Photographs: ..."
+
+# For a private home (cg.json "private": true) nothing may reveal where it is or
+# who lives there, so any sentence on these themes is dropped before saving.
+PRIVATE_DROP = re.compile(
+    r"botanic|across the road|road|street|avenue|lane|drive|neighbou?r|next to|located|nestled|"
+    r"edge of|district|estate|facing|faces|overlook|hyde park|central park|good.class|\bGCB\b|plot|owner|homeowner|client|family|wife|husband|"
+    r"children|son\b|daughter|father|mother|lives here|purchased|bought", re.I)
+
+
+def article_site(url):
+    host = urlparse(url).netloc.lower()
+    for domain, names in ARTICLE_SITES.items():
+        if host == domain or host.endswith("." + domain):
+            return names
+    return None
+
+
+def article_paragraphs(html):
+    """The main body of an article as a list of paragraphs: the <p> tags under
+    the parent(s) holding most of the page's prose, minus captions and credits."""
+    soup = BeautifulSoup(html, "html.parser")
+    for junk in soup(["script", "style", "noscript", "nav", "header", "footer", "aside", "form", "figure",
+                      "figcaption", "button"]):
+        junk.decompose()
+    groups = {}
+    for el in soup.find_all("p"):
+        text = re.sub(r"\s+", " ", el.get_text(" ")).strip()
+        if len(text.split()) < 8 or BOILERPLATE.search(text) or CREDIT_LINE.match(text):
+            continue
+        groups.setdefault(id(el.parent), []).append(text)
+    if not groups:
+        return []
+    biggest = max(sum(len(t.split()) for t in g) for g in groups.values())
+    keep = [g for g in groups.values() if sum(len(t.split()) for t in g) >= 0.3 * biggest]
+    seen, out = set(), []
+    for g in keep:
+        for t in g:
+            if t not in seen:
+                seen.add(t)
+                out.append(t)
+    return out
+
+
+def article_date(html):
+    for pat in (r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', r'article:published_time"\s+content="(\d{4}-\d{2}-\d{2})',
+                r'content="(\d{4}-\d{2}-\d{2})[^"]*"\s+property="article:published_time'):
+        m = re.search(pat, html)
+        if m:
+            return m.group(1)
+    return None
+
+
+def drop_private(paragraphs):
+    out = []
+    for para in paragraphs:
+        kept = [s for s in re.split(r"(?<=[.!?])\s+", para) if not PRIVATE_DROP.search(s)]
+        if kept:
+            out.append(" ".join(kept))
+    return out
+
+
+def collect_article(building, cfg, page, refresh=False):
+    url = page["url"]
+    source, source_name = article_site(url)
+    html = fetch(url, refresh)
+    if html is None:
+        return []
+    paras = article_paragraphs(html)
+    if page.get("keep", "all") != "all":
+        names = [building["name"], *building.get("aliases", []), *cfg.get("match", [])]
+        paras = [t for t in paras if mentions_building(t, names)]
+    if building.get("private"):
+        paras = drop_private(paras)
+    text = " ".join(paras).strip()
+    if len(text.split()) < 20:
+        print(f"  {url}: no usable text about {building['name']}")
+        return []
+    return [{
+        "id": mention_id(source, url),
+        "building_id": building["id"],
+        "group": "expert",
+        "source": source,
+        "source_name": source_name,
+        "listing": None,
+        "date": article_date(html),
+        "text": text,
+        "original_text": None,
+        "language": None,
+        "rating": None,
+        "url": url,
+        "award_id": None,
+    }]
+
+
 PARSERS = {"hardwarezone": hardwarezone_posts, "happycow": happycow_reviews}
 
 
@@ -174,6 +285,8 @@ PARSERS = {"hardwarezone": hardwarezone_posts, "happycow": happycow_reviews}
 def collect_page(building, cfg, page, refresh=False):
     """Raw mentions from one listed page and its next pages."""
     url, keep = page["url"], page.get("keep", "mentions")
+    if article_site(url):
+        return collect_article(building, cfg, page, refresh)
     site = site_of(url)
     if site is None:
         print(f"  skip {url}: no reader for this site")
@@ -223,29 +336,37 @@ def main():
 
     config = {k: v for k, v in json.loads(SOURCES_FILE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
     buildings = {b["id"]: b for b in json.loads(BUILDINGS.read_text(encoding="utf-8"))}
+    # Private homes are left out of buildings.json. They may have expert texts
+    # (never public comments), so take them from the site's master list.
+    for b in json.loads(CG.read_text(encoding="utf-8"))["buildings"]:
+        if b.get("private") and b["id"] not in buildings:
+            buildings[b["id"]] = {"id": b["id"], "name": b["name"], "aliases": [], "private": True}
     ids = args.only or list(config)
     unknown = [i for i in ids if i not in buildings or i not in config]
     if unknown:
         sys.exit(f"not in buildings.json or web_sources.json: {', '.join(unknown)}")
 
     RAW.mkdir(parents=True, exist_ok=True)
-    path = RAW / "public_web.json"
-    existing = {m["id"]: m for m in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
-    before = len(existing)
+    files = {"public": RAW / "public_web.json", "expert": RAW / "expert_web.json"}
+    stores = {g: ({m["id"]: m for m in json.loads(f.read_text(encoding="utf-8"))} if f.exists() else {})
+              for g, f in files.items()}
+    before = {g: len(v) for g, v in stores.items()}
     for bid in ids:
         counts = {}
         for page in config[bid].get("pages", []):
             got = collect_page(buildings[bid], config[bid], page, args.refresh)
+            if buildings[bid].get("private"):
+                got = [m for m in got if m["group"] == "expert"]  # never public comments about a private home
             for m in got:
-                existing.setdefault(m["id"], m)
+                stores[m["group"]].setdefault(m["id"], m)
             counts[page["url"]] = len(got)
-        total = sum(counts.values())
-        print(f"{bid}: {total} comments from {sum(1 for n in counts.values() if n)} of {len(counts)} pages")
+        print(f"{bid}: {sum(counts.values())} texts from {sum(1 for n in counts.values() if n)} of {len(counts)} pages")
         for url, n in counts.items():
             print(f"  {n:4}  {url}")
-    path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"{len(existing) - before} new, {len(existing)} total in {path.relative_to(ROOT)}")
-
+    for g, f in files.items():
+        if stores[g] or f.exists():
+            f.write_text(json.dumps(list(stores[g].values()), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(f"{g}: {len(stores[g]) - before[g]} new, {len(stores[g])} total in {f.relative_to(ROOT)}")
 
 if __name__ == "__main__":
     main()

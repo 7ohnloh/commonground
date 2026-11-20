@@ -141,6 +141,22 @@
       {
         "url": "https://forums.hardwarezone.com.sg/threads/anyone-here-work-at-marina-bay-sands-before-can-share-your-experience.6446789/",
         "keep": "mentions"
+      },
+      {
+        "url": "https://www.archdaily.com/70186/marina-bay-sands-safdie-architects",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.archdaily.com/1015344/singapores-marina-bay-sands-announces-expansion-project-by-safdie-architects",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.archdaily.com/914423/safdie-architects-design-a-fourth-tower-for-marina-bay-sands-in-singapore",
+        "keep": "all"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/publications-library/sustainable-districts-for-sustainable-cities/",
+        "keep": "mentions"
       }
     ]
   },
@@ -172,6 +188,22 @@
       },
       {
         "url": "https://forums.hardwarezone.com.sg/threads/pokemon-go-city-safari-singapore-ang-mo-kio-where.7115411/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.archdaily.com/1186715/planned-overflow-how-singapore-balances-floods-canals-and-public-space",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.archdaily.com/964460/6-urban-design-projects-with-nature-based-solutions",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/publications-library/building-resilience-through-blue-green-infrastructure/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/publications-library/building-a-regenerative-future-for-our-cities/op-eds-and-other-resources/from-garden-city-to-city-in-nature--how-singapore-s-green-blue-networks-embody-regenerative-urban-living/",
         "keep": "mentions"
       }
     ]
@@ -221,6 +253,14 @@
       {
         "url": "https://www.happycow.net/reviews/doqoo-north-singapore-109713",
         "keep": "all"
+      },
+      {
+        "url": "https://www.archdaily.com/904646/kampung-admiralty-woha",
+        "keep": "all"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--kampung-admiralty---a-model-for-integration-and-co-location/",
+        "keep": "all"
       }
     ],
     "must_mention": [
@@ -260,6 +300,21 @@
         "url": "https://forums.hardwarezone.com.sg/threads/most-valued-prepaid-card-part-2.6354046/",
         "keep": "mentions"
       }
+    ]
+  },
+  "touching-eden-house": {
+    "pages": [
+      {
+        "url": "https://cnaluxury.channelnewsasia.com/obsessions/luxury-home-tour-touching-eden-house-singapore-257401",
+        "keep": "all"
+      },
+      {
+        "url": "https://uni.xyz/journals/green-architecture-in-singapore-a-closer",
+        "keep": "all"
+      }
+    ],
+    "match": [
+      "touching eden"
     ]
   }
 }
