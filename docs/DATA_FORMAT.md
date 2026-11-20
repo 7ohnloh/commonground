@@ -29,7 +29,8 @@ Public mentions from `scrape_public.py` also carry `original_text` (the review b
 ```json
 { "id": "m00012", "building_id": "kampung-admiralty",
   "group": "public",                 // "public" | "expert"
-  "source": "google",                // google | tripadvisor | hardwarezone | happycow | sia_award | pda_award | paper
+  "source": "google",                // public: google | tripadvisor | hardwarezone | happycow
+                                     // expert: sia_award | pda_award | paper | archdaily | clc | cna_luxury | uni_xyz
   "source_name": "Google Reviews",
   "date": "2024-05-02", "text": "Stunning facade, but so hot inside.",
   "url": "https://...", "award_id": null,   // set for award citations
@@ -55,4 +56,6 @@ Each award's jury citation is saved as an expert mention with `award_id` set. Th
 
 ## Public comments from web pages
 `pipeline/scrape_web.py` adds public mentions from a hand-picked list of pages in `pipeline/web_sources.json` (HardwareZone forum threads, HappyCow reviews of eateries inside a building). They use the same fields as Google reviews, with `source` set to `hardwarezone` or `happycow` and `url` pointing at the single post or review. Usernames are never kept.
+
+Pages from architecture and planning sites (ArchDaily, the Centre for Liveable Cities, CNA Luxury, uni.xyz) become **expert** mentions, one per article, saved in `pipeline/raw/expert_web.json`. Credits, captions and site boilerplate are removed; for a multi-project article only the paragraphs naming the building are kept. For a private home (Touching Eden House) every sentence about its location or the people who live there is dropped before saving, and no public comments are collected.
 
