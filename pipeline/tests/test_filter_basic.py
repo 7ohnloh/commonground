@@ -104,6 +104,28 @@ class Redaction(unittest.TestCase):
         self.assertFalse(fb.is_spam(fb.redact("Wrote to a.b@gmail.com about the lifts")))
 
 
+class ForumLinks(unittest.TestCase):
+    def run_main(self, mentions):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp)
+            (raw / "public_web.json").write_text(json.dumps(mentions), encoding="utf-8")
+            with mock.patch.object(fb, "RAW", raw), mock.patch("builtins.print"):
+                fb.main()
+            return {x["id"]: x for x in json.loads((raw / "filtered.json").read_text(encoding="utf-8"))}
+
+    def test_forum_opinion_with_a_link_is_kept_without_the_link(self):
+        out = self.run_main([
+            m("Old story lah. The building is developed by Capitaland https://en.wikipedia.org/wiki/X",
+              id="f1", source="hardwarezone"),
+            m("https://www.todayonline.com/singapore/landmarks", id="f2", source="hardwarezone"),
+            m("Nice hotel with a view, book at www.cheaprooms.com", id="g1", source="google"),
+        ])
+        self.assertEqual(out["f1"]["filter"]["status"], "kept")
+        self.assertEqual(out["f1"]["text"], "Old story lah. The building is developed by Capitaland")
+        self.assertEqual(out["f2"]["filter"]["reason"], "too_short", "a bare link says nothing")
+        self.assertEqual(out["g1"]["filter"]["reason"], "spam", "links in reviews stay spam")
+
+
 class Language(unittest.TestCase):
     def test_guess(self):
         self.assertEqual(fb.guess_language("A lovely park by the river"), "en")
