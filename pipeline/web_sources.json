@@ -1,0 +1,320 @@
+{
+  "_about": "Public web pages to collect comments from, per building id. Used by pipeline/scrape_web.py. keep: 'all' = every post (the page is about the building); 'mentions' = only posts that name the building. match = extra names to look for (the building name and aliases are always used). must_mention = text the page must contain, to make sure a listing is really in this building.",
+  "fortune-centre": {
+    "match": [
+      "fortune centre",
+      "fortune center",
+      "fortune ctr"
+    ],
+    "must_mention": [
+      "Fortune Centre",
+      "190 Middle"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/long-time-no-visit-fortune-centre-surprise-to-find-out-japanese-curry-express-closed-down-liao.7088604/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/fortune-centre-fish-soup-diners-shack-got-fried-fish-one.7011619/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/food-wars-wawa-lala-bee-hoon-in-fortune-centre-claims-rival-eatery-flooded-it-with-60-negative-reviews-in-2-days.6888187/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/yuan-kee-dumplings-have-u-try-already.7154340/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/vegetarian-food-to-recommend.5435215/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/which-are-the-carparks-with-most-narrow.7022633/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/my-father-asked-me-to-drive-him-to-four-horse-road-temple-on-cny-can-recomand-where-can-got-space-to-park-usually-during-cny.6864208/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/very-sad-life-of-a-layoff-singaporean.7191663/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/pine-tree-cafe-central-singapore-21001",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/tian-yuan-central-singapore-21134",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/xin-yuan-vegetarian-food-trading-central-singapore-10341",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/su-shi-piao-xiang-central-singapore-236",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/green-bliss-habitat-central-singapore-143995",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/gokul-vegetarian-restaurant-central-singapore-26929",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/living-wholesome-central-singapore-243398",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/bodhi-deli-central-singapore-103361",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/dim-sum-and-mini-hot-pot-by-cookie-and-coffee-central-singapore-453604",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/vege-pot-central-singapore-72843",
+        "keep": "all"
+      }
+    ]
+  },
+  "mbs": {
+    "match": [
+      "marina bay sands",
+      "mbs",
+      "skypark",
+      "sands skypark",
+      "sands expo"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gvgt-did-china-copy-our-mbs.6977122/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gvgt-yet-another-mbs-copy-cat.6982863/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/singapore-is-finally-finishing-marina-bay-sands.7164588/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/las-vegas-sands-breaks-ground-on-us-8-billion-expansion-at-marina-bay-sands.7143647/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/las-vegas-sands-reveals-us-8-billion-investment-into-singapore-expansion-dubbed-marina-bay-sands-ir2.7075017/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/bloomberg-marina-bay-sands-eyes-singapores-largest-loan-of-9-billion.7081545/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/which-place-in-sg-sometimes-make-you-cry-or-feel-sad.6945535/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/hongkong-master-tok-about-singapores-fengshui.7154590/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/sporeans-share-their-favourite-public-toilets-to-take-calls-of-nature-at.6959118/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/anyone-here-work-at-marina-bay-sands-before-can-share-your-experience.6446789/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.archdaily.com/70186/marina-bay-sands-safdie-architects",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.archdaily.com/1015344/singapores-marina-bay-sands-announces-expansion-project-by-safdie-architects",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.archdaily.com/914423/safdie-architects-design-a-fourth-tower-for-marina-bay-sands-in-singapore",
+        "keep": "all"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/publications-library/sustainable-districts-for-sustainable-cities/",
+        "keep": "mentions"
+      }
+    ]
+  },
+  "bamk": {
+    "match": [
+      "bishan park",
+      "bishan-amk park",
+      "bishan amk park",
+      "bishan ang mo kio park",
+      "bishan-ang mo kio park",
+      "kallang river"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/nwyt-white-liquid-turns-bishan-ang-mo-kio-park-river-cloudy.7087907/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/you-shouldnt-be-alarmed-by-the-flooding-at-bishan-ang-mo-kio-park-on-jan-1-2021.6440042/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/in-bishan-ang-mo-kio-park-you-can-find.7091037/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/what-so-good-about-the-location-in-ang-mo-kio-so-many-people-willing-to-offer-400k-to-s-1-million-to-live-there.6804150/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/pokemon-go-city-safari-singapore-ang-mo-kio-where.7115411/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.archdaily.com/1186715/planned-overflow-how-singapore-balances-floods-canals-and-public-space",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.archdaily.com/964460/6-urban-design-projects-with-nature-based-solutions",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/publications-library/building-resilience-through-blue-green-infrastructure/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/publications-library/building-a-regenerative-future-for-our-cities/op-eds-and-other-resources/from-garden-city-to-city-in-nature--how-singapore-s-green-blue-networks-embody-regenerative-urban-living/",
+        "keep": "mentions"
+      }
+    ]
+  },
+  "kadm": {
+    "match": [
+      "kampung admiralty",
+      "kampong admiralty"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/tff-chicken-rice-at-kampong-admiralty-hawker-centre-uplorry.6757634/",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/glgt-bto-projects-that-are-freshly-mop-and-are-so-near-to-mrt.6795979/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/ultimate-leakage-until-ponding-at-admiralty.7053034/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/recommend-good-food-in-admiralty.6537645/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/failed-projects-in-singapore-due-to-lack-of-common-sense-how-many-do-you-remembered.7079430/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/not-in-their-contract-but-some-hawkers-at-social-enterprise-centres-give-away-food-anyway.7152641/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/bukit-batok-new-hawker-center-machiam-like-expensive-leh.7114063/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/what-are-the-best-and-worst-hawker-centres.7115744/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/xi-de-li-north-singapore-159599",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/doqoo-north-singapore-109713",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.archdaily.com/904646/kampung-admiralty-woha",
+        "keep": "all"
+      },
+      {
+        "url": "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--kampung-admiralty---a-model-for-integration-and-co-location/",
+        "keep": "all"
+      }
+    ],
+    "must_mention": [
+      "Kampung Admiralty",
+      "Kampong Admiralty",
+      "676 Woodlands"
+    ]
+  },
+  "wcc": {
+    "match": [
+      "woodlands civic centre",
+      "woodlands civic center",
+      "woodlands civic"
+    ],
+    "pages": [
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gpgt-daiso-open-liao.6958425/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/gpgt-starbucks-at-woodlands-mrt-closed-shop-liao.7115176/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/thomson-east-coast-line-stage-3-caldecott-to-gardens-by-the-bay.6675918/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/mothership-homegrown-store-tom-stefanie-struggling-after-31-years-owners-daughter-21-wants-to-save-business.7170242/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/using-credit-card-to-pay-sp-services-bill.2604782/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/most-valued-prepaid-card-part-2.6354046/",
+        "keep": "mentions"
+      }
+    ]
+  },
+  "touching-eden-house": {
+    "pages": [
+      {
+        "url": "https://cnaluxury.channelnewsasia.com/obsessions/luxury-home-tour-touching-eden-house-singapore-257401",
+        "keep": "all"
+      },
+      {
+        "url": "https://uni.xyz/journals/green-architecture-in-singapore-a-closer",
+        "keep": "all"
+      }
+    ],
+    "match": [
+      "touching eden"
+    ]
+  }
+}

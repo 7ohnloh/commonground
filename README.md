@@ -27,6 +27,8 @@ npm run dev
 
 Open http://localhost:5173. The pipeline scripts need Python 3.9+.
 
+Test the pipeline (no API keys needed): `npm run test:pipeline`
+
 ## What's in here
 
 ```
@@ -47,6 +49,8 @@ src/
 pipeline/               Python, run once by hand
   build_buildings.py    cg.json -> public/data/buildings.json
   scrape_public.py      Google and Tripadvisor reviews (needs API keys in .env)
+  scrape_web.py         public posts from listed forum and review pages (web_sources.json), for the deep dives
+  scan_attention.py     where each building sits on the public / expert quadrant (chart + CSV in pipeline/raw/)
   scrape_expert.py      SIA and PDA award write-ups -> awards.json
   filter_basic.py       removes short, spam and duplicate comments; blanks personal names (PDPA)
   codebook.json         the 10 values and how to tag them

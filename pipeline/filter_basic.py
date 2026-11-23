@@ -39,25 +39,39 @@ MIN_CJK_CHARS = 8
 
 LINK = re.compile(r"https?://|www\.|\b[\w-]+\.(com|sg|net|org|io|co)\b(/|\s|$)", re.I)
 PHONE = re.compile(r"(?<!\d)(\+?65[\s-]?)?[3689]\d{3}[\s-]?\d{4}(?!\d)")
+# Advertising, not opinion. Words reviewers use about prices ("cheap", "good
+# deal", "promotion") are NOT here: real reviews of malls and hawker centres
+# use them all the time. Only phrasing that asks the reader to act is.
 PROMO = re.compile(
-    r"\b(promo(tion)? code|promo|discount|deal(s)?|whats ?app|call now|dm (me|us)|"
-    r"follow (me|us)|subscribe|use code|giveaway|click here|limited offer|"
-    r"best price|cheap(est)? (price|rate)s?|book now)\b", re.I)
+    r"\b(promo code|discount code|coupon code|use (my |our )?code|whats ?app (me|us|now)|"
+    r"call (me|us|now)|dm (me|us)|click (here|the link)|limited time offer|"
+    r"visit our (website|page|shop)|order now at)\b", re.I)
 EMAIL = re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.-]+\b")
-HANDLE = re.compile(r"(?<![\w@])@[A-Za-z0-9_.]{2,}")
+# @handles, but not "@Admiralty" or "@ Middle Road", which mean "at" a place:
+# a single capitalised word after @ is left alone.
+HANDLE = re.compile(r"(?<![\w@])@(?![A-Z][a-z]+\b(?![_.\d]))[A-Za-z0-9_.]{2,}")
 TAG = re.compile(r"<[^>]{1,200}>")
 CJK = re.compile(r"[぀-ヿ㐀-䶿一-鿿가-힯]")
 LATIN_WORD = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)?")
 
-# People named in reviews. A name is 1-2 capitalised words after a title or a
-# role word. Kept narrow on purpose: blanking "Bishan Park" would be worse than
-# missing an odd name, and the AI step is told to blank any it sees too.
-NAME = r"[A-Z][a-z]+(?:\s[A-Z][a-z]+)?"
-TITLE_NAME = re.compile(rf"\b((?i:Mr|Mrs|Ms|Mdm|Madam|Miss|Dr|Uncle|Auntie|Aunty))\.?\s+{NAME}")
+# People named in reviews. A name is 1-3 capitalised words after a title, a
+# role word or a thank-you. Titles must be capitalised ("Miss Tan", not "a
+# miss"), except the Singlish "uncle" / "auntie". Kept narrow on purpose:
+# blanking "Bishan Park" would be worse than missing an odd name, and names
+# with no title or thank-you ("Marvin from the dining team") are left for the
+# AI step, which is told to blank any it sees.
+NAME = r"[A-Z][a-z]+(?:\s[A-Z][a-z]+){0,2}"
+TITLES = r"Mr|Mrs|Ms|Mdm|Madam|Miss|Dr|Prof|Nurse|Sister|Chef|RN|SN|EN|PSA|Uncle|Auntie|Aunty|uncle|auntie|aunty"
+TITLE_NAME = re.compile(rf"\b({TITLES})\.?\s+{NAME}")
 ROLE_NAME = re.compile(
     rf"\b((?i:staff|guide|guard|security|officer|manager|cleaner|lady|guy|man|woman|"
     rf"receptionist|ranger|volunteer|driver|cashier|employee)\s+(?i:named|called|by the name of))\s+{NAME}")
-THANKS_NAME = re.compile(rf"\b((?i:thanks|thank you|kudos|shout ?out|special thanks)\s+(?:to\s+)?)(?!The\b|This\b|Gardens?\b|Park\b){NAME}(?=\s+(?:for|and|who|from|at)\b|[!.,])")
+NOT_A_PERSON = r"(?!(?:The|This|That|God|Goodness|Heavens|Gardens?|Park|Team|Staff|Everyone|All)\b)"
+THANKS_NAME = re.compile(
+    rf"\b((?i:special thanks|thanks|thank you|thank|kudos|shout ?out)\s+(?:to\s+)?){NOT_A_PERSON}{NAME}"
+    rf"(?=\s+(?:for|and|who|from|at)\b|[!.,])")
+# "Thank you [name], Weylin and Edel": names listed straight after a blanked one.
+NAME_LIST = re.compile(rf"(\[name\](?:,\s*|\s+and\s+|\s*&\s*)){NOT_A_PERSON}{NAME}\b(?!\s+[A-Z])")
 
 
 def clean(text):
@@ -72,7 +86,11 @@ def redact(text):
     text = TITLE_NAME.sub(lambda m: f"{m.group(1)} [name]", text)
     text = ROLE_NAME.sub(lambda m: f"{m.group(1)} [name]", text)
     text = THANKS_NAME.sub(lambda m: f"{m.group(1)}[name]", text)
-    return text
+    while True:
+        listed = NAME_LIST.sub(lambda m: f"{m.group(1)}[name]", text)
+        if listed == text:
+            return text
+        text = listed
 
 
 def guess_language(text):
@@ -85,6 +103,17 @@ def long_enough(text):
     if len(CJK.findall(text)) >= MIN_CJK_CHARS:
         return True
     return len(LATIN_WORD.findall(text)) >= MIN_WORDS
+
+
+# On a forum, a link usually backs up an opinion ("it's by Safdie <link>"), so
+# links are removed from forum posts and the rest is judged as usual. A post
+# that was only a link is then too short. On review sites a link stays spam.
+FORUM_SOURCES = {"hardwarezone"}
+URL = re.compile(r"(?:https?://|www\.)\S+", re.I)
+
+
+def strip_urls(text):
+    return re.sub(r"\s+", " ", URL.sub(" ", text)).strip()
 
 
 def is_spam(text):
@@ -117,7 +146,7 @@ def main():
         print(f"no raw files in {RAW.relative_to(ROOT)}; run the scrapers first")
         return
     for f in files:
-        mentions += json.loads(f.read_text())
+        mentions += json.loads(f.read_text(encoding="utf-8"))
 
     seen, reasons, redacted = set(), Counter(), 0
     for m in mentions:
@@ -125,6 +154,8 @@ def main():
             text = clean(m.get("text"))
             safe = redact(text)
             redacted += safe != text
+            if m.get("source") in FORUM_SOURCES:
+                safe = strip_urls(safe)
             m["text"] = safe
             if m.get("original_text"):
                 m["original_text"] = redact(clean(m["original_text"]))
@@ -137,7 +168,7 @@ def main():
         if reason:
             reasons[reason] += 1
 
-    (RAW / "filtered.json").write_text(json.dumps(mentions, indent=2, ensure_ascii=False) + "\n")
+    (RAW / "filtered.json").write_text(json.dumps(mentions, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     kept = sum(m["filter"]["status"] == "kept" for m in mentions)
     detail = ", ".join(f"{n} {r}" for r, n in reasons.most_common()) or "none"
     print(f"{kept} kept of {len(mentions)} (removed: {detail}; personal details blanked in {redacted})")

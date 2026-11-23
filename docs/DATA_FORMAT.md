@@ -21,15 +21,17 @@ Built by `pipeline/build_buildings.py` from the buildings the site shows (`src/a
   "type": "Mixed-use public housing", "year_completed": 2017, "architect": "WOHA",
   "sources": { "google_place_id": null, "tripadvisor_id": null } }
 ```
+Optional: `sources.google_extra_place_ids`, a list of other Google listings that are part of the building (Marina Bay Sands: the hotel, The Shoppes, the SkyPark). Google gives about 5 reviews per listing, so this is how a deep-dive building gets more. Set it with `scrape_public.py --find-listings` / `--add-listings`.
 Private sites (such as a private house) are left out.
 
-Public mentions from `scrape_public.py` also carry `original_text` (the review before Google translated it, or null), `language` and `rating`. Reviewer names are never stored.
+Public mentions from `scrape_public.py` also carry `original_text` (the review before Google translated it, or null), `language`, `rating` and, for Google, `listing` (the name of the listing the review was left on, e.g. "The Shoppes at Marina Bay Sands"). Reviewer names are never stored.
 
 ## mentions.json
 ```json
 { "id": "m00012", "building_id": "kampung-admiralty",
   "group": "public",                 // "public" | "expert"
-  "source": "google",                // google | tripadvisor | sia_award | pda_award | paper
+  "source": "google",                // public: google | tripadvisor | hardwarezone | happycow
+                                     // expert: sia_award | pda_award | paper | archdaily | clc | cna_luxury | uni_xyz
   "source_name": "Google Reviews",
   "date": "2024-05-02", "text": "Stunning facade, but so hot inside.",
   "url": "https://...", "award_id": null,   // set for award citations
@@ -52,3 +54,9 @@ Each award's jury citation is saved as an expert mention with `award_id` set. Th
 - **Common ground:** public mentions ≥ 3 and expert mentions ≥ 1 for a value.
 - **Gap:** only one of those is true.
 - **Thin evidence:** fewer than 10 public voices on a value, or fewer than 30 for a building or area.
+
+## Public comments from web pages
+`pipeline/scrape_web.py` adds public mentions from a hand-picked list of pages in `pipeline/web_sources.json` (HardwareZone forum threads, HappyCow reviews of eateries inside a building). They use the same fields as Google reviews, with `source` set to `hardwarezone` or `happycow` and `url` pointing at the single post or review. Usernames are never kept.
+
+Pages from architecture and planning sites (ArchDaily, the Centre for Liveable Cities, CNA Luxury, uni.xyz) become **expert** mentions, one per article, saved in `pipeline/raw/expert_web.json`. Credits, captions and site boilerplate are removed; for a multi-project article only the paragraphs naming the building are kept. For a private home (Touching Eden House) every sentence about its location or the people who live there is dropped before saving, and no public comments are collected.
+

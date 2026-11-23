@@ -10,13 +10,24 @@ Run from the repo root, with keys in .env (see .env.example):
     python3 pipeline/scrape_public.py                  # 2. fetch reviews for every matched building
     python3 pipeline/scrape_public.py --only bamk      # one building (e.g. the Bishan checkpoint)
     python3 pipeline/scrape_public.py --source google  # one source
+    python3 pipeline/scrape_public.py --check          # list missing or suspicious matches (no API calls)
+
+   Big buildings have several Google listings (Marina Bay Sands: hotel, The
+   Shoppes, SkyPark...), each with its own ~5 reviews. To collect them all:
+
+    python3 pipeline/scrape_public.py --find-listings mbs             # list candidates nearby
+    python3 pipeline/scrape_public.py --find-listings mbs --query "SkyPark Observation Deck"  # a part by name
+    python3 pipeline/scrape_public.py --add-listings mbs PLACE_ID ... # save the ones that are the building
+    python3 pipeline/scrape_public.py --only mbs                      # fetch reviews from every saved listing
 
 1. --find-ids searches each source by building name near its coordinates and
    saves the place id in buildings.json -> sources. It also replaces estimated
    coordinates with Google's. Check pipeline/raw/place_matches.csv afterwards:
    a match far from the building, or with a different name, is probably the
-   wrong place. Fix it by hand in buildings.json (or set it to null) and run
-   again; ids already set are never overwritten.
+   wrong place. If the name finds nothing, each alias is tried in turn (these
+   matches are flagged for checking too). Fix a wrong match by hand in
+   buildings.json (or set it to null) and run again; ids already set are never
+   overwritten.
 
 2. Reviews are merged into the existing raw file by review id, so running this
    every month adds new reviews instead of replacing old ones. That matters,
@@ -97,9 +108,9 @@ def get(url, **kw):
 
 # ---------------------------------------------------------------- Google
 
-def google_find(building, key):
+def google_find(building, key, query):
     body = {
-        "textQuery": f"{building['name']}, Singapore",
+        "textQuery": f"{query}, Singapore",
         "maxResultCount": 1,
         "languageCode": "en",
     }
@@ -120,14 +131,28 @@ def google_find(building, key):
             "address": p.get("formattedAddress", "")}
 
 
+def google_place_ids(building):
+    """The building's main Google listing, then any extra listings inside it
+    (e.g. Marina Bay Sands: the hotel, The Shoppes, the SkyPark). Each listing
+    gives its own ~5 reviews."""
+    src = building["sources"]
+    ids = [src.get("google_place_id")] + list(src.get("google_extra_place_ids") or [])
+    return [i for i in dict.fromkeys(ids) if i]
+
+
 def google_reviews(building, key):
-    place_id = building["sources"].get("google_place_id")
-    if not place_id:
-        return []
+    out = []
+    for place_id in google_place_ids(building):
+        out += google_listing_reviews(building, key, place_id)
+    return out
+
+
+def google_listing_reviews(building, key, place_id):
     data = get(f"{GOOGLE}/places/{place_id}", params={"languageCode": "en"}, headers={
         "X-Goog-Api-Key": key,
-        "X-Goog-FieldMask": "id,googleMapsUri,reviews",
+        "X-Goog-FieldMask": "id,displayName,googleMapsUri,reviews",
     })
+    listing = (data.get("displayName") or {}).get("text")
     out = []
     for rv in data.get("reviews") or []:
         text = (rv.get("text") or {}).get("text") or ""
@@ -140,6 +165,9 @@ def google_reviews(building, key):
             "group": "public",
             "source": "google",
             "source_name": SOURCE_NAMES["google"],
+            # Which Google listing the review was left on, e.g. "The Shoppes at
+            # Marina Bay Sands". Helps the AI filter judge if it is about the building.
+            "listing": listing,
             "date": (rv.get("publishTime") or "")[:10] or None,
             # Google translates to English when asked; the original is kept so
             # the filter step can see the review was not written in English.
@@ -153,10 +181,48 @@ def google_reviews(building, key):
     return out
 
 
+LISTING_FIELDS = ("places.id,places.displayName,places.formattedAddress,places.location,"
+                  "places.userRatingCount,places.primaryTypeDisplayName")
+
+
+def google_listings_near(building, key, radius_m, queries=()):
+    """Google listings within radius_m of the building: what a name search finds
+    plus the most popular places right there. Sorted by number of ratings."""
+    centre = {"latitude": building["lat"], "longitude": building["lng"]}
+    found = {}
+    for query in list(dict.fromkeys(search_names(building) + list(queries))):
+        data = get(f"{GOOGLE}/places:searchText", method="POST", headers={
+            "X-Goog-Api-Key": key, "X-Goog-FieldMask": LISTING_FIELDS,
+        }, json={"textQuery": f"{query}, Singapore", "maxResultCount": 20, "languageCode": "en",
+                 "locationBias": {"circle": {"center": centre, "radius": float(radius_m)}}})
+        for p in data.get("places") or []:
+            found[p["id"]] = p
+    data = get(f"{GOOGLE}/places:searchNearby", method="POST", headers={
+        "X-Goog-Api-Key": key, "X-Goog-FieldMask": LISTING_FIELDS,
+    }, json={"maxResultCount": 20, "rankPreference": "POPULARITY", "languageCode": "en",
+             "locationRestriction": {"circle": {"center": centre, "radius": float(radius_m)}}})
+    for p in data.get("places") or []:
+        found[p["id"]] = p
+
+    out = []
+    for p in found.values():
+        loc = p.get("location") or {}
+        if "latitude" not in loc:
+            continue
+        far = distance_m(building["lat"], building["lng"], loc["latitude"], loc["longitude"])
+        if far > radius_m:
+            continue
+        out.append({"id": p["id"], "name": (p.get("displayName") or {}).get("text", ""),
+                    "type": (p.get("primaryTypeDisplayName") or {}).get("text", ""),
+                    "ratings": p.get("userRatingCount") or 0, "distance_m": round(far),
+                    "address": p.get("formattedAddress", "")})
+    return sorted(out, key=lambda x: -x["ratings"])
+
+
 # ----------------------------------------------------------- Tripadvisor
 
-def tripadvisor_find(building, key):
-    params = {"key": key, "searchQuery": building["name"], "language": "en"}
+def tripadvisor_find(building, key, query):
+    params = {"key": key, "searchQuery": query, "language": "en"}
     if building.get("lat") is not None:
         params["latLong"] = f"{building['lat']},{building['lng']}"
     data = get(f"{TRIPADVISOR}/location/search", params=params, headers={"accept": "application/json"})
@@ -206,6 +272,21 @@ SOURCES = {
 
 # ------------------------------------------------------------------ steps
 
+def search_names(building):
+    """The building's name first, then its aliases, without repeats."""
+    return list(dict.fromkeys([building["name"]] + building.get("aliases", [])))
+
+
+def find_place(find, building, key):
+    """Search by name; if nothing comes back, try each alias in turn.
+    Returns (hit, query that found it) or (None, None)."""
+    for query in search_names(building):
+        hit = find(building, key, query)
+        if hit:
+            return hit, query
+    return None, None
+
+
 def find_ids(buildings, sources):
     rows = []
     for name in sources:
@@ -218,7 +299,7 @@ def find_ids(buildings, sources):
             if b["sources"].get(s["field"]):
                 continue
             try:
-                hit = s["find"](b, key)
+                hit, query = find_place(s["find"], b, key)
             except requests.RequestException as e:
                 print(f"  {b['id']}: {name} search failed ({e})")
                 continue
@@ -234,6 +315,8 @@ def find_ids(buildings, sources):
                 flag = "NOT IN SINGAPORE - not saved"
             elif far is not None and far > (FAR_M if b.get("coords") != "estimated" else 2 * FAR_M):
                 flag = f"CHECK: {far:.0f} m from our location"
+            if query != b["name"]:
+                flag = "; ".join(x for x in (flag, f"CHECK: found via alias '{query}'") if x)
             rows.append([b["id"], b["name"], name, hit["id"], hit["name"], hit["address"],
                          flag or (f"{far:.0f} m" if far is not None else "")])
             if flag.startswith("NOT IN"):
@@ -242,13 +325,112 @@ def find_ids(buildings, sources):
             if name == "google" and b.get("coords") != "google" and hit["lat"] is not None:
                 b["lat"], b["lng"], b["coords"] = round(hit["lat"], 5), round(hit["lng"], 5), "google"
             time.sleep(0.2)
+    report = write_report(rows)
+    flagged = sum(1 for r in rows if is_flagged(r[-1]))
+    print(f"saving ids in {BUILDINGS.relative_to(ROOT)}; {flagged} of {len(rows)} new matches to check "
+          f"in {report.relative_to(ROOT)} (run --check any time to list suspicious matches again)")
+
+
+REPORT_HEADER = ["building_id", "our_name", "source", "place_id", "matched_name", "address", "note"]
+
+
+def is_flagged(note):
+    return note.startswith(("CHECK", "NO MATCH", "NOT IN"))
+
+
+def write_report(rows):
+    """Add this run's rows to place_matches.csv, keeping rows from earlier runs
+    (a later run only searches buildings that still have no id)."""
     report = RAW / "place_matches.csv"
-    with report.open("w", newline="") as f:
+    merged = {}
+    if report.exists():
+        with report.open(newline="", encoding="utf-8") as f:
+            for r in csv.reader(f):
+                if r and r != REPORT_HEADER:
+                    merged[(r[0], r[2])] = r
+    for r in rows:
+        merged[(r[0], r[2])] = r
+    with report.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["building_id", "our_name", "source", "place_id", "matched_name", "address", "note"])
-        w.writerows(rows)
-    flagged = sum(1 for r in rows if r[-1].startswith(("CHECK", "NO MATCH", "NOT IN")))
-    print(f"saving ids in {BUILDINGS.relative_to(ROOT)}; {flagged} to check by hand in {report.relative_to(ROOT)}")
+        w.writerow(REPORT_HEADER)
+        w.writerows(merged.values())
+    return report
+
+
+def map_positions():
+    """Where the site's map puts each building: cg.json lat/lon, or estimated from x/y."""
+    import build_buildings
+    cg = json.loads(build_buildings.CG.read_text(encoding="utf-8"))["buildings"]
+    estimate = build_buildings.coordinate_estimator(cg)
+    out = {}
+    for b in cg:
+        if b.get("lat") is not None:
+            out[b["id"]] = (b["lat"], b["lon"], "site")
+        elif b.get("x") is not None:
+            out[b["id"]] = (*estimate(b["x"], b["y"]), "estimated")
+    return out
+
+
+def check(buildings):
+    """List buildings with no Google id, or whose Google place is far from where
+    the map puts them. No API calls."""
+    positions = map_positions()
+    problems = []
+    for b in buildings:
+        pid = b["sources"].get("google_place_id")
+        if not pid:
+            problems.append((b["id"], b["name"], "NO GOOGLE ID", ""))
+            continue
+        ref = positions.get(b["id"])
+        if b.get("coords") != "google" or not ref:
+            continue
+        far = distance_m(ref[0], ref[1], b["lat"], b["lng"])
+        if far > (FAR_M if ref[2] == "site" else 2 * FAR_M):
+            problems.append((b["id"], b["name"], f"CHECK: {far:.0f} m from the map position",
+                             f"https://www.google.com/maps/place/?q=place_id:{pid}"))
+    for bid, name, note, link in problems:
+        print(f"{bid:16} {name[:36]:36} {note}" + (f"\n{'':16} {link}" if link else ""))
+    print(f"{len(problems)} of {len(buildings)} buildings to check")
+
+
+def find_listings(building, radius_m, queries=()):
+    key = os.environ.get("GOOGLE_PLACES_API_KEY")
+    if not key:
+        sys.exit("GOOGLE_PLACES_API_KEY is not set in .env")
+    if building.get("lat") is None:
+        sys.exit(f"{building['id']} has no coordinates")
+    have = set(google_place_ids(building))
+    rows = google_listings_near(building, key, radius_m, queries)
+    print(f"Google listings within {radius_m} m of {building['name']} (most ratings first).")
+    print("Pick the ones that ARE the building or a part of it, not every shop inside.\n")
+    for i, r in enumerate(rows, 1):
+        mark = "  [saved]" if r["id"] in have else ""
+        print(f"{i:3}. {r['name']}{mark}\n     {r['type'] or 'place'} · {r['ratings']} ratings · "
+              f"{r['distance_m']} m · {r['address']}\n     {r['id']}")
+    report = RAW / f"listings_{building['id']}.csv"
+    with report.open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["place_id", "name", "type", "ratings", "distance_m", "address", "saved"])
+        w.writerows([r["id"], r["name"], r["type"], r["ratings"], r["distance_m"], r["address"],
+                     "yes" if r["id"] in have else ""] for r in rows)
+    print(f"\n{len(rows)} listings, also saved to {report.relative_to(ROOT)}")
+    print(f"Add the ones you want with:  python pipeline/scrape_public.py --add-listings {building['id']} PLACE_ID ...")
+
+
+def edit_listings(building, place_ids, add):
+    src = building["sources"]
+    extra = list(src.get("google_extra_place_ids") or [])
+    for pid in place_ids:
+        if add and pid != src.get("google_place_id") and pid not in extra:
+            extra.append(pid)
+        elif not add and pid in extra:
+            extra.remove(pid)
+    if extra:
+        src["google_extra_place_ids"] = extra
+    else:
+        src.pop("google_extra_place_ids", None)
+    print(f"{building['id']}: {len(google_place_ids(building))} Google listing(s) saved "
+          f"(main + {len(extra)} extra)")
 
 
 def scrape(buildings, sources):
@@ -259,7 +441,7 @@ def scrape(buildings, sources):
             print(f"skip {name}: {s['env']} is not set in .env")
             continue
         path = RAW / f"public_{name}.json"
-        existing = {m["id"]: m for m in json.loads(path.read_text())} if path.exists() else {}
+        existing = {m["id"]: m for m in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
         before, missing_id = len(existing), 0
         for b in buildings:
             if not b["sources"].get(s["field"]):
@@ -271,7 +453,7 @@ def scrape(buildings, sources):
             except requests.RequestException as e:
                 print(f"  {b['id']}: {name} reviews failed ({e})")
             time.sleep(0.2)
-        path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n")
+        path.write_text(json.dumps(list(existing.values()), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"{name}: {len(existing) - before} new, {len(existing)} total in {path.relative_to(ROOT)}"
               + (f" ({missing_id} buildings have no {s['field']}; run --find-ids)" if missing_id else ""))
 
@@ -279,13 +461,24 @@ def scrape(buildings, sources):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--find-ids", action="store_true", help="match buildings to places and save the ids")
+    ap.add_argument("--check", action="store_true",
+                    help="list buildings with no Google id or a match far from the map (no API calls)")
+    ap.add_argument("--find-listings", metavar="ID",
+                    help="list Google listings inside or next to one building, to pick extra ones")
+    ap.add_argument("--radius", type=int, default=250, help="metres, for --find-listings (default 250)")
+    ap.add_argument("--query", action="append", default=[], metavar="TEXT",
+                    help='extra name to search for with --find-listings, e.g. --query "SkyPark Observation Deck"')
+    ap.add_argument("--add-listings", nargs="+", metavar=("ID", "PLACE_ID"),
+                    help="save extra Google listings for a building: ID PLACE_ID [PLACE_ID ...]")
+    ap.add_argument("--remove-listings", nargs="+", metavar=("ID", "PLACE_ID"),
+                    help="remove extra Google listings from a building")
     ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to run (default: all)")
     ap.add_argument("--source", choices=list(SOURCES), action="append", help="default: all sources")
     args = ap.parse_args()
 
     load_env()
     RAW.mkdir(parents=True, exist_ok=True)
-    buildings = json.loads(BUILDINGS.read_text())
+    buildings = json.loads(BUILDINGS.read_text(encoding="utf-8"))
     if any(b.get("sample") for b in buildings):
         sys.exit("buildings.json is still sample data. Run python3 pipeline/build_buildings.py first.")
     chosen = buildings
@@ -296,9 +489,26 @@ def main():
         chosen = [b for b in buildings if b["id"] in args.only]
     sources = args.source or list(SOURCES)
 
-    if args.find_ids:
+    by_id = {b["id"]: b for b in buildings}
+
+    def one(bid):
+        if bid not in by_id:
+            sys.exit(f"unknown building id: {bid}")
+        return by_id[bid]
+
+    edit = args.add_listings or args.remove_listings
+    if edit:
+        if len(edit) < 2:
+            sys.exit("give a building id and at least one place id")
+        edit_listings(one(edit[0]), edit[1:], add=bool(args.add_listings))
+        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    elif args.find_listings:
+        find_listings(one(args.find_listings), args.radius, args.query)
+    elif args.check:
+        check(chosen)
+    elif args.find_ids:
         find_ids(chosen, sources)  # edits the dicts inside `buildings`, then saves all
-        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n")
+        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     else:
         scrape(chosen, sources)
 
