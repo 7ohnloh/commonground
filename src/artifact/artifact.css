@@ -1398,3 +1398,9 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #awardsView .eradar .pm{fill:rgba(240,86,40,.14);stroke:#F05628}
 #awardsView .eradar .trend .tb.on i{background:#F05628}
 #awardsView .dir .dirlink{color:#F05628}
+
+/* ==== Award trends: shorter header, key phrases highlighted, award source pills ==== */
+#awardsView .aw-head p{max-width:680px}
+/* Award badges: one neutral style for every award, so adding an award needs no new colour or CSS */
+#awardsView .awsrc{background:#EFEBE3;color:var(--ink);border:1px solid transparent}
+

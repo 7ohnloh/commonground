@@ -614,7 +614,7 @@ export function initArtifact() {
   // theme of a winner = the theme its jury citation leans on most (from its top expert dimension)
   const DIM2THEME = [5,4,4,2,3,1,5,0,4,5];
   const THEMEOF = b => DIM2THEME[DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1])[0][0]];
-  const SRCS = [{id:'all', label:'All awards'},{id:'sia', label:'SIA', full:'SIA Architectural Design Awards'},{id:'pda', label:'PDA', full:'President’s Design Award'}];
+  const SRCS = [{id:'all', label:'All awards'},{id:'sia', label:'SIA', full:'SIA Architectural Design Awards (2021–2026)'},{id:'pda', label:'PDA', full:'President’s Design Award (2006–2025)'}];
   // Real winners from data/awards.json (pipeline/scrape_expert.py). `values` lists the codebook
   // values each write-up or jury citation mentions (keyword matched), in the same order as DIMS.
   const DKEYS = ['aesthetic','functional','place_attachment','social','cultural','environmental','economic','technical','wellbeing','contextual'];
