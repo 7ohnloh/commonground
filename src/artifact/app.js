@@ -666,14 +666,14 @@ export function initArtifact() {
   }
   // Spider chart: for each of the 10 dimensions, how many of an era's winners have it in their expert write-up.
   // Computed from awards.json `values`, so it needs no extra pipeline output. Other eras can be overlaid to compare.
-  const ERC = ['#2B3FE0','#E0482E','#16735A','#C9971C'];   // one fixed colour per era
+  const ERC = ['#F05628','#D45A7A','#16735A','#C9971C'];   // one fixed colour per era
   AW.cmp = new Set();
   const eraStat = (e, ix, color) => { const ws = WIN.filter(o=>o.y>=e.a && o.y<=e.b && (AW.src==='all' || o.src===AW.src));
     const has = DKEYS.map(k => ws.filter(o=>(o.values||[]).includes(k)));
     return { ix, e, ws, n: ws.length, color: color || ERC[ix % ERC.length], has, v: has.map(h => ws.length ? Math.round(100*h.length/ws.length) : 0) }; };
   const RG = { W:460, H:420, cx:230, cy:210, R:140, n:DKEYS.length };
   const rpt = (i, v) => { const a = -Math.PI/2 + 2*Math.PI*i/RG.n, r = RG.R*v/100; return [RG.cx + r*Math.cos(a), RG.cy + r*Math.sin(a)]; };
-  const BLUE = '#2B3FE0', ORA = '#E0482E';
+  const BLUE = '#F05628', ORA = '#D45A7A';
   AW.cmpE = null; AW.cmpY = null;
   const yStat = (y, color) => eraStat({a:y, b:y, years:String(y)}, -1, color);
   const trunc = (t, n) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t;
@@ -700,14 +700,14 @@ export function initArtifact() {
       const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode ? q.on : (few || q.on || (far(q) && (j===0 || j===pts.length-1)));
       out.push(`<div class="ins"><div class="it">Over time · ${verdict}</div>
         <svg class="trendsvg" viewBox="0 0 ${W} 118" data-pts="${esc(JSON.stringify(pts.map(q=>[+q.x.toFixed(1),+q.y.toFixed(1),q.label,q.p])))}" role="img" aria-label="${esc(name)}: share of winners by ${yrMode?'year':'era'}, ${tr.map(t=>t.label+' '+t.p+'%').join(', ')}">
-          <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B3FE0" stop-opacity=".28"/><stop offset="1" stop-color="#2B3FE0" stop-opacity="0"/></linearGradient></defs>
+          <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F05628" stop-opacity=".28"/><stop offset="1" stop-color="#F05628" stop-opacity="0"/></linearGradient></defs>
           <line x1="${X0-14}" x2="${X1+14}" y1="${YB}" y2="${YB}" stroke="#E4DFD3"/>
           <path d="${area}" fill="url(#trG)"/>
-          <path d="${line}" fill="none" stroke="#2B3FE0" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
-          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#2B3FE0':'#fff'}" stroke="#2B3FE0" stroke-width="${yrMode&&!on?1.5:2}"/>
+          <path d="${line}" fill="none" stroke="#F05628" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#F05628':'#fff'}" stroke="#F05628" stroke-width="${yrMode&&!on?1.5:2}"/>
             ${showP(q,j) ? `<text x="${q.x.toFixed(1)}" y="${(q.y-11).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="${on?700:500}" fill="${on?'#191817':'#5F5A50'}" font-family="Inter Tight, sans-serif">${q.p}%</text>` : ''}
             ${showX(q,j) ? `<text x="${q.x.toFixed(1)}" y="106" text-anchor="middle" font-size="10.5" fill="${on?'#191817':'#8C877D'}" font-weight="${on?600:400}" font-family="Inter Tight, sans-serif">${esc(q.label)}</text>` : ''}`; }).join('')}
-          <g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#2B3FE0" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#2B3FE0" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
+          <g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#F05628" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F05628" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
           <rect class="tov" x="0" y="0" width="${W}" height="118" fill="transparent"/>
         </svg></div>`); }
     // 2. travels with
@@ -851,7 +851,7 @@ export function initArtifact() {
   // Era tabs live inside the chart card. In the era view they pick the era; in the year view they jump to that era's latest year.
   function renderEraTabs(){
     const sel = AW.mode==='year' ? eraIx(AW.year) : AW.era;
-    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===sel}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">● Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
+    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===sel}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
     $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ const i = +b.dataset.e;
       if (AW.mode==='year') { const e = ERAS[i]; let y = e.b; while (y>e.a && !WINS(y, AW.src).length) y--; pickYear(y); } else setEra(i, true); }));
   }

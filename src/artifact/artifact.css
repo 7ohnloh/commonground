@@ -1342,3 +1342,59 @@ body:has(#mapBox.map-expanded){overflow:hidden}
   font-family:'Inter Tight',system-ui,sans-serif;
   font-style:normal;
 }
+
+/* ==== Award trends: match the Heat map look (square panels, paper cards, orange accent, A-D style selectors) ==== */
+#awardsView{--hm-ora:#F05628;--hm-edge:#B5AEA1}
+/* header: same light, large heading and body copy as the Heat map section */
+#awardsView .aw-head h1{font-size:clamp(36px,3.6vw,100px);font-weight:300;line-height:1.05;letter-spacing:-.04em;max-width:none}
+#awardsView .aw-head p{max-width:620px;font-size:16px;line-height:1.5;color:var(--body)}
+#awardsView .aw-head p b{background:none;padding:0;font-weight:600;color:var(--ink)}
+/* panels: square, like the map box and its side panel */
+#awardsView .macro{background:#fff;border:1px solid var(--hm-edge);border-radius:0}
+#awardsView .erasum{background:var(--paper);border:1px solid var(--rule);border-radius:0;box-shadow:0 2px 4px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.12)}
+#awardsView .micro .wins{background:#fff;border:1px solid var(--hm-edge);border-radius:0}
+#awardsView .macro h2,#awardsView .micro h2{font-size:20px;font-weight:600;letter-spacing:-.02em;color:var(--hm-ora)}
+#awardsView .macro .sub,#awardsView .micro .wins .sub{font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .awrow .erasum h3{font-weight:400;letter-spacing:-.03em}
+/* selectors: square cards, orange outline when active (like View A-D) */
+#awardsView .seg{padding:0;background:none;border-radius:0;gap:10px}
+#awardsView .seg button{min-height:40px;padding:0 18px;border:1px solid var(--rule);border-radius:0;background:var(--paper);color:var(--ink);font-size:14px;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s,border-color .2s}
+#awardsView .seg button:hover{transform:translateY(-2px);background:#fff;border-color:var(--ink);box-shadow:0 8px 20px rgba(20,20,20,.08)}
+body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink);border:2px solid var(--hm-ora);padding:0 17px;box-shadow:0 8px 22px rgba(240,86,40,.14)}
+#awardsView .macro .eras{gap:10px;border-bottom:0}
+#awardsView .macro .eras button{border:1px solid var(--rule);border-radius:0;background:var(--paper);padding:12px 14px 14px;transition:transform .2s ease,box-shadow .2s ease,background .2s,border-color .2s}
+#awardsView .macro .eras button:hover{transform:translateY(-2px);background:#fff;border-color:var(--ink);box-shadow:0 8px 20px rgba(20,20,20,.08)}
+#awardsView .macro .eras button[aria-selected=true]{background:#fff;border:2px solid var(--hm-ora);padding:11px 13px 13px;box-shadow:0 8px 22px rgba(240,86,40,.14)}
+#awardsView .macro .eras button[aria-selected=true]::after{display:none}
+#awardsView .macro .eras .nm{font-size:16px;font-weight:400;letter-spacing:-.02em}
+#awardsView .macro .eras button[aria-selected=true] .nm{font-weight:600}
+#awardsView .cdd-btn,#awardsView .dirmore,#awardsView .dirtoggle,#awardsView .dsearch,#awardsView .dsearch input,#awardsView .wl a{border-radius:0}
+#awardsView .cdd-btn:hover{border-color:var(--ink)}
+#awardsView .cdd.open .cdd-btn,#awardsView .cdd-btn:focus-visible{border-color:var(--hm-ora);box-shadow:0 0 0 3px rgba(240,86,40,.15)}
+#awardsView .cdd-menu{border-radius:0;border-color:var(--rule);box-shadow:0 2px 4px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.12)}
+#awardsView .cdd-menu [role=option]{border-radius:0}
+#awardsView .cdd-menu [role=option][aria-selected=true]{background:rgba(240,86,40,.08);color:var(--hm-ora)}
+#awardsView .dirtoggle[aria-pressed=true]{background:rgba(240,86,40,.08);border-color:var(--hm-ora);color:var(--hm-ora)}
+#awardsView .dir .dirreset{color:var(--hm-ora)}
+/* accents that were blue */
+#awardsView .dir .wl .tags span.on,#awardsView .dir .wl .mt .also{background:rgba(240,86,40,.1);color:var(--hm-ora)}
+#awardsView .dir .wl .yrs li:first-child::before{background:var(--hm-ora);border-color:var(--hm-ora)}
+#awardsView .macro .eras .now{color:var(--hm-ora)}
+#awardsView .dir .dsearch input:focus{border-color:var(--hm-ora);box-shadow:0 0 0 3px rgba(240,86,40,.15)}
+
+/* ==== Award trends: era tabs laid out like the Heat map View A-D cards (title left, year badge top right) ==== */
+#awardsView .macro .eras button{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;align-items:start;column-gap:10px;row-gap:10px;min-height:84px;padding:14px 16px 16px;text-align:left}
+#awardsView .macro .eras .yr{display:contents}
+#awardsView .macro .eras .yr>span:first-child{grid-column:1;grid-row:1;align-self:center;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;font-weight:500;letter-spacing:0;color:var(--muted);white-space:nowrap}
+#awardsView .macro .eras .nm{grid-column:1/-1;grid-row:2;align-self:end;font-size:19px;font-weight:400;line-height:1.15;letter-spacing:-.02em;color:var(--ink)}
+#awardsView .macro .eras .now{grid-column:2;grid-row:1;align-self:center;justify-self:end;padding:3px 10px;background:var(--hm-ora);color:#fff;font-size:12.5px;font-weight:500;line-height:1.3}
+#awardsView .macro .eras button[aria-selected=true]{padding:13px 15px 15px}
+#awardsView .macro .eras button[aria-selected=true] .nm{font-weight:600}
+@media (max-width:760px){#awardsView .macro .eras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ==== Award trends: remaining blue highlights (radar axis label and spoke, trend bars, links) to Heat map orange ==== */
+#awardsView .eradar .al.on,#awardsView .eradar .al.pin{fill:#F05628}
+#awardsView .eradar .sp.on,#awardsView .eradar .sp.pin{stroke:rgba(240,86,40,.45)}
+#awardsView .eradar .pm{fill:rgba(240,86,40,.14);stroke:#F05628}
+#awardsView .eradar .trend .tb.on i{background:#F05628}
+#awardsView .dir .dirlink{color:#F05628}
