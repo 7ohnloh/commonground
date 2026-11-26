@@ -21,9 +21,10 @@ Built by `pipeline/build_buildings.py` from the buildings the site shows (`src/a
   "type": "Mixed-use public housing", "year_completed": 2017, "architect": "WOHA",
   "sources": { "google_place_id": null, "tripadvisor_id": null } }
 ```
+Optional: `sources.google_extra_place_ids`, a list of other Google listings that are part of the building (Marina Bay Sands: the hotel, The Shoppes, the SkyPark). Google gives about 5 reviews per listing, so this is how a deep-dive building gets more. Set it with `scrape_public.py --find-listings` / `--add-listings`.
 Private sites (such as a private house) are left out.
 
-Public mentions from `scrape_public.py` also carry `original_text` (the review before Google translated it, or null), `language` and `rating`. Reviewer names are never stored.
+Public mentions from `scrape_public.py` also carry `original_text` (the review before Google translated it, or null), `language`, `rating` and, for Google, `listing` (the name of the listing the review was left on, e.g. "The Shoppes at Marina Bay Sands"). Reviewer names are never stored.
 
 ## mentions.json
 ```json

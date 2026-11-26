@@ -12,6 +12,14 @@ Run from the repo root, with keys in .env (see .env.example):
     python3 pipeline/scrape_public.py --source google  # one source
     python3 pipeline/scrape_public.py --check          # list missing or suspicious matches (no API calls)
 
+   Big buildings have several Google listings (Marina Bay Sands: hotel, The
+   Shoppes, SkyPark...), each with its own ~5 reviews. To collect them all:
+
+    python3 pipeline/scrape_public.py --find-listings mbs             # list candidates nearby
+    python3 pipeline/scrape_public.py --find-listings mbs --query "SkyPark Observation Deck"  # a part by name
+    python3 pipeline/scrape_public.py --add-listings mbs PLACE_ID ... # save the ones that are the building
+    python3 pipeline/scrape_public.py --only mbs                      # fetch reviews from every saved listing
+
 1. --find-ids searches each source by building name near its coordinates and
    saves the place id in buildings.json -> sources. It also replaces estimated
    coordinates with Google's. Check pipeline/raw/place_matches.csv afterwards:
@@ -123,14 +131,28 @@ def google_find(building, key, query):
             "address": p.get("formattedAddress", "")}
 
 
+def google_place_ids(building):
+    """The building's main Google listing, then any extra listings inside it
+    (e.g. Marina Bay Sands: the hotel, The Shoppes, the SkyPark). Each listing
+    gives its own ~5 reviews."""
+    src = building["sources"]
+    ids = [src.get("google_place_id")] + list(src.get("google_extra_place_ids") or [])
+    return [i for i in dict.fromkeys(ids) if i]
+
+
 def google_reviews(building, key):
-    place_id = building["sources"].get("google_place_id")
-    if not place_id:
-        return []
+    out = []
+    for place_id in google_place_ids(building):
+        out += google_listing_reviews(building, key, place_id)
+    return out
+
+
+def google_listing_reviews(building, key, place_id):
     data = get(f"{GOOGLE}/places/{place_id}", params={"languageCode": "en"}, headers={
         "X-Goog-Api-Key": key,
-        "X-Goog-FieldMask": "id,googleMapsUri,reviews",
+        "X-Goog-FieldMask": "id,displayName,googleMapsUri,reviews",
     })
+    listing = (data.get("displayName") or {}).get("text")
     out = []
     for rv in data.get("reviews") or []:
         text = (rv.get("text") or {}).get("text") or ""
@@ -143,6 +165,9 @@ def google_reviews(building, key):
             "group": "public",
             "source": "google",
             "source_name": SOURCE_NAMES["google"],
+            # Which Google listing the review was left on, e.g. "The Shoppes at
+            # Marina Bay Sands". Helps the AI filter judge if it is about the building.
+            "listing": listing,
             "date": (rv.get("publishTime") or "")[:10] or None,
             # Google translates to English when asked; the original is kept so
             # the filter step can see the review was not written in English.
@@ -154,6 +179,44 @@ def google_reviews(building, key):
             "award_id": None,
         })
     return out
+
+
+LISTING_FIELDS = ("places.id,places.displayName,places.formattedAddress,places.location,"
+                  "places.userRatingCount,places.primaryTypeDisplayName")
+
+
+def google_listings_near(building, key, radius_m, queries=()):
+    """Google listings within radius_m of the building: what a name search finds
+    plus the most popular places right there. Sorted by number of ratings."""
+    centre = {"latitude": building["lat"], "longitude": building["lng"]}
+    found = {}
+    for query in list(dict.fromkeys(search_names(building) + list(queries))):
+        data = get(f"{GOOGLE}/places:searchText", method="POST", headers={
+            "X-Goog-Api-Key": key, "X-Goog-FieldMask": LISTING_FIELDS,
+        }, json={"textQuery": f"{query}, Singapore", "maxResultCount": 20, "languageCode": "en",
+                 "locationBias": {"circle": {"center": centre, "radius": float(radius_m)}}})
+        for p in data.get("places") or []:
+            found[p["id"]] = p
+    data = get(f"{GOOGLE}/places:searchNearby", method="POST", headers={
+        "X-Goog-Api-Key": key, "X-Goog-FieldMask": LISTING_FIELDS,
+    }, json={"maxResultCount": 20, "rankPreference": "POPULARITY", "languageCode": "en",
+             "locationRestriction": {"circle": {"center": centre, "radius": float(radius_m)}}})
+    for p in data.get("places") or []:
+        found[p["id"]] = p
+
+    out = []
+    for p in found.values():
+        loc = p.get("location") or {}
+        if "latitude" not in loc:
+            continue
+        far = distance_m(building["lat"], building["lng"], loc["latitude"], loc["longitude"])
+        if far > radius_m:
+            continue
+        out.append({"id": p["id"], "name": (p.get("displayName") or {}).get("text", ""),
+                    "type": (p.get("primaryTypeDisplayName") or {}).get("text", ""),
+                    "ratings": p.get("userRatingCount") or 0, "distance_m": round(far),
+                    "address": p.get("formattedAddress", "")})
+    return sorted(out, key=lambda x: -x["ratings"])
 
 
 # ----------------------------------------------------------- Tripadvisor
@@ -330,6 +393,46 @@ def check(buildings):
     print(f"{len(problems)} of {len(buildings)} buildings to check")
 
 
+def find_listings(building, radius_m, queries=()):
+    key = os.environ.get("GOOGLE_PLACES_API_KEY")
+    if not key:
+        sys.exit("GOOGLE_PLACES_API_KEY is not set in .env")
+    if building.get("lat") is None:
+        sys.exit(f"{building['id']} has no coordinates")
+    have = set(google_place_ids(building))
+    rows = google_listings_near(building, key, radius_m, queries)
+    print(f"Google listings within {radius_m} m of {building['name']} (most ratings first).")
+    print("Pick the ones that ARE the building or a part of it, not every shop inside.\n")
+    for i, r in enumerate(rows, 1):
+        mark = "  [saved]" if r["id"] in have else ""
+        print(f"{i:3}. {r['name']}{mark}\n     {r['type'] or 'place'} · {r['ratings']} ratings · "
+              f"{r['distance_m']} m · {r['address']}\n     {r['id']}")
+    report = RAW / f"listings_{building['id']}.csv"
+    with report.open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["place_id", "name", "type", "ratings", "distance_m", "address", "saved"])
+        w.writerows([r["id"], r["name"], r["type"], r["ratings"], r["distance_m"], r["address"],
+                     "yes" if r["id"] in have else ""] for r in rows)
+    print(f"\n{len(rows)} listings, also saved to {report.relative_to(ROOT)}")
+    print(f"Add the ones you want with:  python pipeline/scrape_public.py --add-listings {building['id']} PLACE_ID ...")
+
+
+def edit_listings(building, place_ids, add):
+    src = building["sources"]
+    extra = list(src.get("google_extra_place_ids") or [])
+    for pid in place_ids:
+        if add and pid != src.get("google_place_id") and pid not in extra:
+            extra.append(pid)
+        elif not add and pid in extra:
+            extra.remove(pid)
+    if extra:
+        src["google_extra_place_ids"] = extra
+    else:
+        src.pop("google_extra_place_ids", None)
+    print(f"{building['id']}: {len(google_place_ids(building))} Google listing(s) saved "
+          f"(main + {len(extra)} extra)")
+
+
 def scrape(buildings, sources):
     for name in sources:
         s = SOURCES[name]
@@ -360,6 +463,15 @@ def main():
     ap.add_argument("--find-ids", action="store_true", help="match buildings to places and save the ids")
     ap.add_argument("--check", action="store_true",
                     help="list buildings with no Google id or a match far from the map (no API calls)")
+    ap.add_argument("--find-listings", metavar="ID",
+                    help="list Google listings inside or next to one building, to pick extra ones")
+    ap.add_argument("--radius", type=int, default=250, help="metres, for --find-listings (default 250)")
+    ap.add_argument("--query", action="append", default=[], metavar="TEXT",
+                    help='extra name to search for with --find-listings, e.g. --query "SkyPark Observation Deck"')
+    ap.add_argument("--add-listings", nargs="+", metavar=("ID", "PLACE_ID"),
+                    help="save extra Google listings for a building: ID PLACE_ID [PLACE_ID ...]")
+    ap.add_argument("--remove-listings", nargs="+", metavar=("ID", "PLACE_ID"),
+                    help="remove extra Google listings from a building")
     ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to run (default: all)")
     ap.add_argument("--source", choices=list(SOURCES), action="append", help="default: all sources")
     args = ap.parse_args()
@@ -377,7 +489,22 @@ def main():
         chosen = [b for b in buildings if b["id"] in args.only]
     sources = args.source or list(SOURCES)
 
-    if args.check:
+    by_id = {b["id"]: b for b in buildings}
+
+    def one(bid):
+        if bid not in by_id:
+            sys.exit(f"unknown building id: {bid}")
+        return by_id[bid]
+
+    edit = args.add_listings or args.remove_listings
+    if edit:
+        if len(edit) < 2:
+            sys.exit("give a building id and at least one place id")
+        edit_listings(one(edit[0]), edit[1:], add=bool(args.add_listings))
+        BUILDINGS.write_text(json.dumps(buildings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    elif args.find_listings:
+        find_listings(one(args.find_listings), args.radius, args.query)
+    elif args.check:
         check(chosen)
     elif args.find_ids:
         find_ids(chosen, sources)  # edits the dicts inside `buildings`, then saves all
