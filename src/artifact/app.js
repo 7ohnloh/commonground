@@ -6,6 +6,7 @@ import ctxData from './data/context.json'
 import awardsData from './data/awards.json'
 import erasData from './data/eras.json'
 import photosData from './data/photos.json'
+import quotesData from './data/quotes.json'
 
 let started = false
 
@@ -572,6 +573,31 @@ export function initArtifact() {
         <div class="tags">${r.dims.map(d=>`<span>${esc(d)}</span>`).join('')}</div></div>
       <span class="open" aria-disabled="true">Source link <span aria-hidden="true">↗</span></span></li>`).join('');
   }
+  // Real quotes with working source links, from pipeline/export_quotes.py (data/quotes.json).
+  // Buildings with no real quotes yet keep the sample list above and its "illustrative" footnote.
+  const QUOTES = (quotesData && quotesData.buildings) || {};
+  const _renderResources = renderResources;
+  renderResources = function(f){
+    const q = QUOTES[RD.b && RD.b.id];
+    const sampleNote = document.querySelector('#sentimentView .res > .note');
+    if (sampleNote) sampleNote.hidden = !!(q && q.items && q.items.length);
+    if (!q || !q.items || !q.items.length) {
+      _renderResources(f);
+      return;
+    }
+    const all = q.items, n = s => all.filter(r=>r.side===s).length;
+    const opts = [['all','All '+all.length],['pub','Public '+n('pub')],['exp','Expert '+n('exp')]];
+    $('resF').innerHTML = opts.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join('');
+    $('resF').querySelectorAll('button').forEach(x=>x.onclick=()=>renderResources(x.dataset.f));
+    const link = u => /^https?:\/\//.test(u||'') ? `<a class="open rq-link" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Source link <span aria-hidden="true">↗</span></a>` : '';
+    const rows = all.filter(r=>f==='all'||r.side===f).map(r=>`<li>
+      <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'}${r.date ? ' · '+esc(String(r.date).slice(0,4)) : ''}</div>
+      <div><div class="src">${esc(r.source||'')}</div><div class="q">“${esc(r.text)}”</div></div>
+      ${link(r.url)}</li>`).join('');
+    const empty = f==='exp' ? 'No expert writing found for this building.' : f==='pub' ? 'No public comments collected for this building.' : '';
+    $('resL').innerHTML = (rows || `<li class="rq-note"><p class="note">${empty}</p></li>`) +
+      `<li class="rq-note"><p class="note">Real excerpts: showing ${all.length} of ${q.public_total} public comments and ${q.expert_total} expert texts collected. Reviewer names are never stored; names inside comments are blanked. Quotes are not yet tagged by value.</p></li>`;
+  };
   
   // ---- Award trends ----
   const YEARS = Array.from({length:21},(_,i)=>2006+i);

@@ -1206,3 +1206,7 @@ body #mapSec .modebar .mode[aria-pressed=true] .t i{background:#F05628;color:#ff
 #mapSec #gAwards text,#mapSec #awardKey text{fill:#fff}
 #mapSec .sw .br i[style*="#D9A51E"]{background:#17161A!important}
 #mapSec .sw .br i[style*="#6B7684"]{background:#F05628!important}
+/* ==== Building page: real quotes with working source links ==== */
+#sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
+#sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
+#sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}
