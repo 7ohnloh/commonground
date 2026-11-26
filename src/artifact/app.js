@@ -15,10 +15,10 @@ export function initArtifact() {
   
   const CG = cgData;
   const DIMS = CG.dims, THIN = 30, NS = 'http://www.w3.org/2000/svg';
-  const DCOL = ['#D6457A','#3D6FD9','#8E5BD8','#F08A24','#D93A2F','#2E9E5B','#C9A227','#5B6B7A','#18A8A0','#B23DB5'];
+  const DCOL = ['#94745A','#F59419','#F76685','#D98DB7','#B92150','#42A9BC','#6C9C60','#084A22','#005F89','#8F71A5'];
   const WHAT = ["Appearance, beauty, facade, form, proportions, materials, visual identity","Accessibility, circulation, spatial layout, convenience, usability, adaptability","Place identity, sense of place, familiarity, belonging, emotional wellbeing, fulfilment","Social interaction, inclusivity, community engagement, sense of belonging, public gathering spaces","Heritage, historical significance, cultural identity, symbolism, collective memory, architectural traditions","Greenery, natural ventilation, energy efficiency, sustainability, climate responsiveness","Property value, commercial activity, tourism, maintenance costs, economic contribution, long-term financial viability","Structural integrity, construction quality, craftsmanship, material durability, design detailing, technical innovation","Physical health, mental wellbeing, psychological restoration, stress reduction, safety, thermal and acoustic comfort, quality of life","Integration with surroundings, urban connectivity, relationship with neighbouring buildings, site responsiveness, neighbourhood character, contribution to the urban landscape"];
   const C = { blue:'#C99A1E', neu:'#EFE8D6', ora:'#A33C5A', ink:'#191817', paper:'#ECE8E0', blueP:'#F5C64F', oraP:'#D45A7A', cov:'#F05628' };
-  const RES = ['#FBEDE6','#F8CBB6','#F4A27F','#F07548','#C7421A'];
+  const RES = ['#FDF5DE','#FAE1A0',C.blueP,'#E0A714',C.blue];
   const CENTRAL = new Set(['DOWNTOWN CORE','MARINA EAST','MARINA SOUTH','MUSEUM','NEWTON','ORCHARD','OUTRAM','RIVER VALLEY','ROCHOR','SINGAPORE RIVER','STRAITS VIEW']);
   const rgb = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
   const hex = a => '#'+a.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('');
@@ -43,7 +43,7 @@ export function initArtifact() {
     { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Yellow = experts write more about a place. Pink = the public does. Darker = bigger gap; pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#C99A1E,#F5C64F 17%,#F5C64F 33%,#EFE8D6 50%,#D45A7A 67%,#D45A7A 83%,#A33C5A)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
     { id:'value', num:'B', label:'Value attribute', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
     { id:'silence', num:'C', label:'Coverage', q:'Where is evidence thin?', drawn:'Darker orange = more evidence collected. Pale or hatched = little or none.', does:'Decide where to collect more data. Avoid conclusions from thin evidence.', ramp:'linear-gradient(90deg,#EFE9DD,#F05628)', lo:'No data', mid:'', hi:'Well covered', hatch:true },
-    { id:'recog', num:'D', label:'Recognition', q:'Do design awards go where people live?', drawn:'Orange = where people live; darker = more residents. Black circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:'linear-gradient(90deg,#FBEDE6,#F8CBB6,#F4A27F,#F07548,#C7421A)', lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
+    { id:'recog', num:'D', label:'Recognition', q:'Do design awards go where people live?', drawn:'Yellow = where people live; darker = more residents. Black circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:`linear-gradient(90deg,${RES.join(',')})`, lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
   ];
   const S = { mode:'gap', dims:[], hover:null, open:null, pinned:false };
   const $ = id => document.getElementById(id);
@@ -175,6 +175,38 @@ export function initArtifact() {
   const zoomBy = f => { const w = Math.max(MINW, Math.min(MAXW, vb[2]*f)), cx = vb[0]+vb[2]/2, cy = vb[1]+vb[3]/2; zoomTo([cx-w/2, cy-w*R/2, w, w*R], 420); };
   $('zIn').onclick = () => zoomBy(.7);
   $('zOut').onclick = () => zoomBy(1/.7);
+  const mapBox = $('mapBox'), expandButton = $('mapExpand');
+  const mapExpanded = () => document.fullscreenElement === mapBox || mapBox.classList.contains('map-expanded');
+  function syncMapExpand() {
+    const expanded = mapExpanded();
+    const label = expanded ? 'Exit full screen' : 'Full screen';
+    expandButton.toggleAttribute('data-expanded', expanded);
+    expandButton.setAttribute('aria-label', label);
+    $('mapExpandText').textContent = label;
+    requestAnimationFrame(applyVB);
+  }
+  expandButton.onclick = async () => {
+    if (document.fullscreenElement === mapBox) {
+      await document.exitFullscreen();
+    } else if (mapBox.classList.contains('map-expanded')) {
+      mapBox.classList.remove('map-expanded');
+    } else {
+      try {
+        await mapBox.requestFullscreen();
+      } catch {
+        mapBox.classList.add('map-expanded');
+      }
+    }
+    syncMapExpand();
+  };
+  document.addEventListener('fullscreenchange', syncMapExpand);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !e.defaultPrevented && mapBox.classList.contains('map-expanded')) {
+      mapBox.classList.remove('map-expanded');
+      syncMapExpand();
+      expandButton.focus({preventScroll:true});
+    }
+  });
   requestAnimationFrame(applyVB);  // apply the starting view once the 870px map box has its size
   
   // ---- Controls ----
@@ -318,6 +350,9 @@ export function initArtifact() {
   const goMap = () => requestAnimationFrame(() => $('mapSec').scrollIntoView({behavior:'smooth', block:'start'}));
   window.addEventListener('hashchange', () => { if (location.hash === '#mapSec') goMap(); });
   $('navMap').addEventListener('click', e => { e.preventDefault(); if (location.hash !== '#mapSec') location.hash = 'mapSec'; else goMap(); });
+  const goFramework = () => requestAnimationFrame(() => $('framework').scrollIntoView({block:'start'}));
+  window.addEventListener('hashchange', () => { if (location.hash === '#framework') goFramework(); });
+  if (location.hash === '#framework') goFramework();
   
   // ---- Building of the day ----
   (() => {
@@ -330,7 +365,7 @@ export function initArtifact() {
   const DVAL = [
    ['How form, proportion, materials and façade give a building a clear and memorable identity.','Shapes the character of streets and skylines, and how a place is recognised.'],
    ['How well layout, circulation and access serve the people using it, and adapt as needs change.','Buildings that work and adapt stay useful for decades, keeping neighbourhoods liveable and reducing waste.'],
-   ['The emotional bond between people and a place. It sustains place identity and sense of place, and supports the emotional wellbeing, fulfilment and happiness of urban users.','Places people are attached to stay cared for and meaningful, and help a city feel like home.'],
+   ['How a place fosters belonging, identity and emotional wellbeing.','Places people care for help a city feel like home.'],
    ['Spaces that invite people to meet, gather and feel they belong, across ages and abilities.','Builds community ties and social cohesion across estates and the wider city.'],
    ['How a building carries heritage, symbolism and local traditions forward.','Keeps collective memory and identity visible as the city changes.'],
    ['Greenery, natural ventilation and energy efficiency that respond to the tropical climate.','Contributes to cooler neighbourhoods, biodiversity and national climate goals.'],
@@ -349,8 +384,7 @@ export function initArtifact() {
     return `<svg class="splash" viewBox="0 0 40 40" aria-hidden="true" fill="${color}"><path d="${d}Z"/>${drops}</svg>`;
   }
   $('dgrid').innerHTML = DIMS.map((d,i)=>`<li style="--c:${DCOL[i]}">
-    <span class="n">${String(i+1).padStart(2,'0')}</span>
-    <div class="nm"><h3>${splash(i+3, DCOL[i])}${esc(FULL(d))}</h3><p class="kw">Tags: ${WHAT[i].split(/,\s*/).slice(0,4).map(esc).join(', ').toLowerCase()}</p></div>
+    <div class="nm"><h3>${splash(i+3, DCOL[i])}${esc(FULL(d))}</h3><p class="kw">${WHAT[i].split(/,\s*/).slice(0,4).map(esc).join(', ').toLowerCase()}</p></div>
     <p class="lv"><span class="lab">At the building</span>${esc(DVAL[i][0])}</p>
     <p class="lv"><span class="lab">Across the city</span>${esc(DVAL[i][1])}</p></li>`).join('');
   
@@ -1053,7 +1087,7 @@ export function initArtifact() {
       const years = `<ol class="yrs${multi ? ' multi' : ''}" aria-label="${multi ? 'Award years' : 'Award year'}">${grp.map(x => `<li>${x.y}</li>`).join('')}</ol>`;
       const line = (x, first) => `<div class="mt"><span class="awsrc ${x.src}">${x.src.toUpperCase()}</span><span class="lv">${esc(x.level || '')}</span>${first && !multi && others.length ? `<span class="also">Also won ${others.map(z => z.src.toUpperCase() + ' ' + z.y).join(', ')}</span>` : ''}${first && o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>`;
       // one block per award: its own line, citation and dimension tags (a single award is just one block)
-      const block = (x, first) => `<div class="aw">${line(x, first)}${x.cite ? `<div class="ct" style="color:var(--body);font-style:italic">“${hl(trunc(x.cite, 260))}”</div>` : ''}${x.dims.length ? `<div class="tags">${x.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>`;
+      const block = (x, first) => `<div class="aw">${line(x, first)}${x.cite ? `<div class="ct" style="color:var(--body)">“${hl(trunc(x.cite, 260))}”</div>` : ''}${x.dims.length ? `<div class="tags">${x.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>`;
       return `<li><div class="yr">${years}</div><div class="bd"><div class="nm">${hl(o.name)}</div>${grp.map((x,i) => block(x, i === 0)).join('')}</div>
         <div class="lks">${multi ? grp.map(x => link(x, x.src.toUpperCase() + ' source')).join('') : link(o)}</div></li>`; }).join('') : none;
     // line each year in a multi-award timeline up with its award's line
@@ -1109,13 +1143,13 @@ export function initArtifact() {
     const paint = on => ps.forEach(([pth,a]) => pth.style.fill = on ? (a.P < THIN ? '#ECE8E0' : ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2)) : '');
     card1.addEventListener('mouseenter',()=>paint(true)); card1.addEventListener('mouseleave',()=>paint(false));
     if (matchMedia('(hover: none)').matches) paint(true);
-    // mini radar of the building of the day
+    // mini radar of the example building
     const s2 = mk('svg',{viewBox:'-120 -80 240 160'}, $('pvRadar'));
-    const b = CG.buildings.find(x=>x.id==='bamk'), n = DIMS.length, R = 62;
+    const b = CG.buildings.find(x=>x.id==='mbs'), n = DIMS.length, R = 62;
     const P = (i,v) => { const a = -Math.PI/2 + i*2*Math.PI/n, r = R*Math.min(1,v/70); return [Math.cos(a)*r, Math.sin(a)*r]; };
     [.5,1].forEach(f=>mk('circle',{r:R*f,fill:'none',stroke:'#D8D3CA','stroke-dasharray':'2 3'},s2));
     DIMS.forEach((d,i)=>{ const [x,y]=P(i,70); mk('line',{x1:0,y1:0,x2:x,y2:y,stroke:'#E4E0D8'},s2); });
-    [['e','#2B3FE0','rgba(43,63,224,.15)'],['p','#E0482E','rgba(224,72,46,.18)']].forEach(([k,c,f],j)=>{
+    [['e','#F5C64F','rgba(245,198,79,.15)'],['p','#D45A7A','rgba(212,90,122,.18)']].forEach(([k,c,f],j)=>{
       const pts = DIMS.map((d,i)=>P(i, k==='p'?pct(b,i).p:pct(b,i).e).map(v=>v.toFixed(1)).join(',')).join(' ');
       const g = mk('polygon',{points:pts,fill:f,stroke:c,'stroke-width':1.6,'stroke-linejoin':'round',class:'pv-poly'},s2); g.style.transitionDelay = (j*.12)+'s';
     });

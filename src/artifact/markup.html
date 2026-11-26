@@ -729,7 +729,10 @@ aside{gap:24px}
 </head>
 <body>
 <header class="mast wrap">
-  <a href="#" class="logo">CommonGround</a>
+  <div class="mast-links">
+    <a href="#" class="logo">CommonGround</a>
+    <a href="#framework" class="framework-link pill">Our Framework <span aria-hidden="true">?</span></a>
+  </div>
   <nav aria-label="Primary"><a href="#mapSec" id="navMap" aria-current="page">Heat map</a><a href="#awards" id="navAw">Award Trends</a></nav>
 </header>
 
@@ -773,9 +776,9 @@ aside{gap:24px}
 </section>
 
 <main class="wrap stage" id="mapSec">
-  <div class="maphd"><span class="mk">Interactive map</span><h2>Explore the evidence</h2><p><b>Pick a view below</b> to recolour the map. Each view answers a different question. Hover a building for details, or search for one.</p></div>
+  <div class="maphd"><span class="pill">Interactive map</span><h2>Explore the evidence</h2><p><b>Pick a view below</b> to recolour the map. Each view answers a different question. Hover a building for details, or search for one.</p></div>
   <div class="modebar" role="group" aria-label="Map mode"><div class="modes" id="modes"></div></div>
-  <div class="mapbox">
+  <div class="mapbox" id="mapBox">
   <aside aria-label="Map filters">
     <section class="sowhat" aria-labelledby="swH" aria-live="polite">
       <div class="swhd"><h2 id="swH">What’s on the map?</h2></div>
@@ -801,7 +804,7 @@ aside{gap:24px}
       <div class="tierf" id="tierF" role="group" aria-label="Buildings shown"><span class="mono">Buildings shown</span><div id="tierBtns"></div></div>
       <div class="key" id="bldKey"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="#B9B09D" opacity=".5"/><circle cx="9" cy="9" r="3" fill="#17161A"/></svg>Building. Glow size = number of voices</div>
     </div>
-    <div class="zoomctl" role="group" aria-label="Map zoom"><button type="button" id="zIn" aria-label="Zoom in" title="Zoom in"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" id="zOut" aria-label="Zoom out" title="Zoom out"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="zoomctl" role="group" aria-label="Map controls"><button type="button" id="zIn" aria-label="Zoom in" title="Zoom in"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" id="zOut" aria-label="Zoom out" title="Zoom out"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" id="mapExpand" aria-label="Full screen"><span id="mapExpandText" aria-hidden="true">Full screen</span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15 15 3M3 10v5h5m2-12h5v5"/><path class="collapse-icon" d="m3 15 4-4m-4 0h4v4m8-12-4 4m0-4v4h4"/></svg></button></div>
     </div>
     <div class="pop" id="pop" role="dialog" aria-labelledby="popT" hidden></div>
     <div class="tip" id="tip" hidden aria-live="polite"></div>
@@ -829,42 +832,45 @@ aside{gap:24px}
   </div>
 </main>
 
-<section class="wrap tools" id="tools">
-  <div class="sechd"><h2 class="serif">Tools</h2><p>Map the evidence, open a building profile, then compare it with award trends.</p></div>
+<section class="wrap tools" id="tools" aria-labelledby="toolsH">
+  <div class="sechd"><h2 id="toolsH">Tools</h2><p>Map the evidence, open a building profile, then compare it with award trends.</p></div>
   <div class="three">
     <div class="tcard here">
-      <div class="prev" id="pvMap" aria-hidden="true"></div>
-      <span class="mono">01 · You are here</span>
+      <div class="current-preview">
+        <div class="prev" id="pvMap" aria-hidden="true"></div>
+        <strong class="current-tool">You are here</strong>
+      </div>
+      <span class="k">01</span>
       <h3>Heat map</h3>
       <p>Four map views: Gap, Value attribute, Coverage and Recognition. Each answers one question about expert and public evidence.</p>
     </div>
-    <a class="tcard" href="#sentiment-bamk">
+    <a class="tcard" href="#sentiment-mbs">
       <div class="prev" id="pvRadar" aria-hidden="true"></div>
-      <span class="mono">02</span>
+      <span class="k">02</span>
       <h3>Sentiment analysis</h3>
       <p>Open one building: context, value fingerprint, and the public and expert excerpts behind it.</p>
-      <span class="arrow">See an example: Bishan–Ang Mo Kio Park <b>→</b></span>
+      <span class="arrow">See an example: Marina Bay Sands <b>→</b></span>
     </a>
     <a class="tcard" href="#awards">
       <div class="prev" id="pvLines" aria-hidden="true"></div>
-      <span class="mono">03</span>
+      <span class="k">03</span>
       <h3>Award trend analysis</h3>
       <p>See which dimensions juries reward over time, then open a single year for its winners and citations.</p>
       <span class="arrow">Open award trends <b>→</b></span>
     </a>
   </div>
 </section>
-<section class="dims"><div class="wrap in dwrap">
+<section class="dims" id="framework" aria-labelledby="frameworkH"><div class="wrap in dwrap">
   <div class="dside">
     <span class="pill">Framework</span>
-    <h2>Ten value <em>dimensions</em></h2>
+    <h2 id="frameworkH">Ten value <em>dimensions</em></h2>
     <p>Each public comment and expert write-up is tagged against these ten dimensions. Each dimension is described at two scales: the building and the city.</p>
   </div>
-  <div class="dmain"><div class="dhead" aria-hidden="true"><span></span><span></span><span>At the building</span><span>Across the city</span></div><ol class="dlist" id="dgrid"></ol></div>
+  <ol class="dlist" id="dgrid" role="list"></ol>
 </div></section>
 
 <section class="wrap cov" id="coverage" aria-labelledby="cvH" style="padding-bottom:80px">
-  <div class="sechd"><h2 class="serif" id="cvH">Dataset coverage</h2><p>Landmarks and everyday places are both included, so patterns are not driven by famous buildings alone.</p></div>
+  <div class="sechd"><h2 id="cvH">Dataset coverage</h2><p>Landmarks and everyday places are both included, so patterns are not driven by famous buildings alone.</p></div>
   <div class="cvstats" id="cvStats"></div>
   <div class="cvcols">
     <div><div class="mono">By profile</div><div class="cvbars" id="cvTier"></div></div>
