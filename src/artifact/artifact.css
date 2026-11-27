@@ -1404,3 +1404,188 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 /* Award badges: one neutral style for every award, so adding an award needs no new colour or CSS */
 #awardsView .awsrc{background:#EFEBE3;color:var(--ink);border:1px solid transparent}
 
+/* ==== Award trends: clearer line chart (one highlighted dimension, soft glow, value pills, clickable key) ==== */
+#awardsView #lc .th{transition:opacity .3s}
+#awardsView #lc .th.dim{opacity:.22}
+#awardsView #lc .th .ln{stroke-width:1.6}
+#awardsView #lc .th.hi .ln{stroke-width:4;filter:drop-shadow(0 5px 7px color-mix(in srgb,var(--c) 45%,transparent))}
+#awardsView #lc .th .dt{opacity:0;transition:opacity .2s}
+#awardsView #lc .th.hi .dt{opacity:1}
+#awardsView #lc .th.hi .ar{opacity:1}
+#awardsView #lc[style*="display: none"]+#awLegend{display:none}
+#awardsView #awLegend{margin-top:14px;padding-top:14px;border-top:1px solid #ECE7DE}
+#awardsView #awLegend .cap{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;min-height:26px;margin-bottom:12px;font-size:14px;color:var(--body)}
+#awardsView #awLegend .cap i{align-self:center;width:12px;height:12px;border-radius:50%}
+#awardsView #awLegend .cap b{font-family:'Inter Tight',system-ui,sans-serif;font-size:18px;font-weight:600;color:var(--ink)}
+#awardsView #awLegend .chips{display:flex;flex-wrap:wrap;gap:8px}
+#awardsView #awLegend .chips button{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 11px;border:1px solid #E4DFD5;border-radius:999px;background:#fff;color:var(--body);font:inherit;font-size:13px;cursor:pointer;transition:background .15s,border-color .15s,color .15s,box-shadow .15s}
+#awardsView #awLegend .chips button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+#awardsView #awLegend .chips button:hover{border-color:var(--c)}
+#awardsView #awLegend .chips button.on{background:color-mix(in srgb,var(--c) 12%,#fff);border-color:var(--c);color:var(--ink);font-weight:600;box-shadow:0 4px 12px color-mix(in srgb,var(--c) 25%,transparent)}
+#awardsView #awLegend .chips button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* ==== Award trends: year bar chart restyled to match the line chart (pill bars on a track, leader emphasised) ==== */
+#awardsView #bc .bar:hover rect{opacity:1}
+#awardsView #bc.hasLead .bar:not(.top) rect:not(.trk):not(.pill){opacity:.72;transition:opacity .2s}
+#awardsView #bc.hasLead .bar:not(.top):hover rect:not(.trk):not(.pill),#awardsView #bc.hasLead .bar:not(.top):focus-visible rect:not(.trk):not(.pill){opacity:1}
+#awardsView #bc .bar:hover .trk{fill:#EBE6DA}
+#awardsView #bc .bar.top rect:not(.trk):not(.pill){filter:drop-shadow(0 6px 8px rgba(25,24,23,.18))}
+#awardsView #bc .bar .trk{animation:none}
+
+/* ==== Award trends: chart header and controls (labelled groups, joined View switch, Awards on the right) ==== */
+#awardsView .macro .hd h2{font-size:30px;line-height:1.1;letter-spacing:-.02em}
+#awardsView .macro .hd .sub{max-width:62ch;margin-top:8px;font-size:15px;line-height:1.5}
+#awardsView .macro .awbar{align-items:flex-end;gap:14px 20px;margin-top:22px}
+#awardsView .macro .awlab{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .macro .awlab span{margin-left:8px;font-family:'Inter Tight',system-ui,sans-serif;font-size:12.5px;letter-spacing:0;text-transform:none}
+#awardsView .macro .awctl{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+#awardsView .macro .awbar .fsel{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .macro .awbar .fsel select{font-family:'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none;height:42px;border-radius:0}
+#awardsView .macro .awbar .awctl+.fsel{margin-left:auto}
+#awardsView .macro .awbar .fsel[hidden]{display:none}
+#awardsView .macro .seg{gap:0}
+#awardsView .macro .seg button{min-width:104px;margin-left:-1px;min-height:42px}
+#awardsView .macro .seg button:first-child{margin-left:0}
+#awardsView .macro .seg button:hover{transform:none;box-shadow:none}
+#awardsView .macro .seg button[aria-pressed=true]{position:relative;z-index:1;box-shadow:none}
+#awardsView .macro .awlab-p{margin:22px 0 10px}
+@media (max-width:760px){#awardsView .macro .awbar .awctl+.fsel{margin-left:0}}
+#awardsView .macro .hd h2{font-size:28px}
+#awardsView .macro .hd .sub .rd{display:block;margin-top:8px;font-size:13.5px;color:var(--muted)}
+
+/* ==== Award trends: tidy header, controls grouped on one aligned row ==== */
+#awardsView .macro .hd h2{font-size:32px}
+#awardsView .macro .hd .sub{max-width:none;margin-top:6px}
+#awardsView .macro .awbar{gap:12px 28px;margin-top:20px;padding-bottom:20px;border-bottom:1px solid #ECE7DE}
+#awardsView .macro .awbar .awctl+.fsel{margin-left:0}
+#awardsView .macro .awlab,#awardsView .macro .awbar .fsel{line-height:14px}
+#awardsView .macro .awbar .fsel select{height:42px;box-sizing:border-box}
+#awardsView .macro .seg button{box-sizing:border-box}
+#awardsView .macro .eras{margin-top:20px}
+#awardsView .macro .awbar .cdd,#awardsView .macro .awbar .cdd-btn{height:42px;box-sizing:border-box}
+#awardsView .macro .awbar .cdd{display:block}
+
+/* ==== Award trends: year buttons for the chosen era (By year view), replacing the Year dropdown ==== */
+#awardsView #yearFsel,#awardsView #yearFsel[hidden]{display:none}
+#awardsView #yearChips{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:14px}
+#awardsView #yearChips[hidden]{display:none}
+#awardsView #yearChips .awlab{margin-right:6px}
+#awardsView #yearChips button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:104px;padding:9px 16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s}
+#awardsView #yearChips button b{font-family:'Inter Tight',system-ui,sans-serif;font-size:16px;font-weight:500;letter-spacing:-.01em}
+#awardsView #yearChips button small{font-size:12px;color:var(--muted)}
+#awardsView #yearChips button:hover{background:#fff;border-color:var(--ink)}
+#awardsView #yearChips button.none b,#awardsView #yearChips button.none small{color:#A9A396}
+#awardsView #yearChips button[aria-pressed=true]{background:#fff;border:2px solid var(--hm-ora);padding:8px 15px;box-shadow:0 8px 22px rgba(240,86,40,.14)}
+#awardsView #yearChips button[aria-pressed=true] b{font-weight:600}
+#awardsView #yearChips button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* ==== Award trends: calmer By year layout (year tabs instead of boxes, fewer divider lines, softer bar tracks) ==== */
+#awardsView .macro .awbar{padding-bottom:0;border-bottom:0}
+#awardsView #yearChips{gap:0 26px;margin-top:20px;padding:0 4px;border-bottom:1px solid #ECE7DE}
+#awardsView #yearChips .awlab,#awardsView #yearChips button small{display:none}
+#awardsView #yearChips button{flex-direction:row;align-items:baseline;min-width:0;padding:6px 0 10px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;box-shadow:none}
+#awardsView #yearChips button b{font-size:17px;font-weight:400;color:var(--muted)}
+#awardsView #yearChips button:hover{background:none;border-color:transparent;border-bottom-color:#CFC9BC}
+#awardsView #yearChips button:hover b{color:var(--ink)}
+#awardsView #yearChips button[aria-pressed=true]{padding:6px 0 10px;border:0;border-bottom:3px solid var(--hm-ora);background:none;box-shadow:none}
+#awardsView #yearChips button[aria-pressed=true] b{color:var(--ink);font-weight:600}
+#awardsView #yearChips button.none b{color:#C9C3B6}
+#awardsView #bc .trk{fill:#F8F5EE}
+
+/* ==== Award trends: reading order (Period, then Follow a value, then the chart) ==== */
+#awardsView .macro .awlab-p{margin:26px 0 10px}
+#awardsView .macro .awlab-p+.eras{margin-top:0}
+#awardsView .macro:has(#lc[style*="display: none"]) #awLegend{display:none}
+#awardsView #awLegend{margin-top:26px;padding-top:0;border-top:0}
+#awardsView #awLegend .awlab{display:block;margin-bottom:10px}
+#awardsView #awLegend .chips{margin-bottom:18px}
+#awardsView #awLegend .cap{margin:0;min-height:0}
+#awardsView .macro #lc{margin-top:6px}
+
+/* ==== Award trends: decluttered chart card (controls beside the title, tidy chip grid, lighter cards, quieter chart) ==== */
+#awardsView .macro .hd{align-items:flex-start;gap:16px 24px}
+#awardsView .macro .hd .awbar{margin:0;padding:0;border:0;gap:10px;align-items:flex-start}
+#awardsView .macro .hd .awbar .awlab{display:none}
+#awardsView .macro .eras{margin-top:24px}
+#awardsView .macro .eras button{min-height:64px;padding:11px 16px 12px;row-gap:6px}
+#awardsView .macro .eras button[aria-selected=true]{padding:10px 15px 11px}
+#awardsView .macro .eras .nm{font-size:18px}
+#awardsView #awLegend{margin-top:24px}
+#awardsView #awLegend .chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:6px}
+#awardsView #awLegend .chips button{justify-content:flex-start;padding:7px 12px 7px 11px;white-space:nowrap}
+@media (max-width:760px){#awardsView #awLegend .chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#awardsView #lc .th.dim{opacity:.14}
+
+/* ==== Award trends: more breathing room in the chart card ==== */
+#awardsView .macro .hd .sub{margin-top:10px}
+#awardsView .macro .eras{margin-top:36px}
+#awardsView #awLegend{margin-top:36px}
+#awardsView #awLegend .awlab{margin-bottom:14px}
+#awardsView #awLegend .chips{gap:12px 12px;margin-bottom:22px}
+#awardsView #awLegend .chips button{padding:9px 14px 9px 12px}
+#awardsView .macro #lc{margin-top:18px}
+#awardsView #yearChips{margin-top:28px}
+#awardsView .macro #bc{margin-top:22px}
+
+/* ==== Award trends: value chips restyled as a compact legend (still clickable) ==== */
+#awardsView #awLegend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:28px}
+#awardsView #awLegend .awlab{display:inline;margin:0 4px 0 0}
+#awardsView #awLegend .chips{display:contents}
+#awardsView #awLegend .chips button{display:inline-flex;align-items:center;gap:7px;padding:3px 0 5px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;box-shadow:none;color:var(--muted);font-size:13.5px}
+#awardsView #awLegend .chips button i{width:9px;height:9px}
+#awardsView #awLegend .chips button:hover{border-color:transparent;color:var(--ink)}
+#awardsView #awLegend .chips button.on{background:none;border-color:transparent;border-bottom-color:var(--c);box-shadow:none;color:var(--ink);font-weight:600}
+#awardsView .macro #lc{margin-top:12px}
+#awardsView #awLegend .awlab{display:none}
+#awardsView #awLegend{gap:8px 18px;justify-content:space-between}
+#awardsView #awLegend .chips button{font-size:13px;gap:6px}
+#awardsView #awLegend{gap:8px 14px}
+
+/* ==== Award trends: legend reads as a key (no tab underline); header controls centred with top padding ==== */
+#awardsView #awLegend .chips button{padding:2px 0;border-bottom:0;color:var(--body)}
+#awardsView #awLegend .chips button i{box-shadow:0 0 0 0 transparent;transition:box-shadow .15s}
+#awardsView #awLegend .chips button.on{border-bottom:0;color:var(--ink);font-weight:600}
+#awardsView #awLegend .chips button.on i{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 28%,transparent)}
+#awardsView .macro .hd{align-items:center;padding-top:14px}
+#awardsView .macro .hd .awbar{align-items:center}
+
+/* ==== Award trends: the Awards dropdown keeps one width, so the header never reflows when an award is picked ==== */
+#awardsView .macro .awbar .cdd{width:156px}
+#awardsView .macro .awbar .cdd-btn{width:100%}
+#awardsView .macro .awbar .cdd-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ==== Award trends: years as a small timeline (dots on a line; hollow dot = no winners that year) ==== */
+#awardsView #yearChips{position:relative;display:flex;gap:0;margin-top:30px;padding:0;border:0}
+#awardsView #yearChips::before{content:'';position:absolute;top:10px;left:calc(50% / var(--n,6));right:calc(50% / var(--n,6));height:2px;background:#E4DFD5}
+#awardsView #yearChips button,#awardsView #yearChips button[aria-pressed=true]{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+#awardsView #yearChips button i{display:grid;place-items:center;width:22px;height:22px}
+#awardsView #yearChips button i::before{content:'';width:10px;height:10px;border-radius:50%;background:#A9A396;border:2px solid #fff;box-sizing:content-box;transition:all .2s}
+#awardsView #yearChips button.none i::before{background:#fff;border-color:#CFC9BC;width:8px;height:8px}
+#awardsView #yearChips button b,#awardsView #yearChips button[aria-pressed=true] b{font-size:15px;font-weight:400;color:var(--muted)}
+#awardsView #yearChips button.none b{color:#C9C3B6}
+#awardsView #yearChips button:hover{background:none;border:0}
+#awardsView #yearChips button:hover i::before{background:var(--ink)}
+#awardsView #yearChips button:hover b{color:var(--ink)}
+#awardsView #yearChips button[aria-pressed=true] i::before{width:16px;height:16px;background:var(--hm-ora);border-color:#fff;box-shadow:0 0 0 4px rgba(240,86,40,.2)}
+#awardsView #yearChips button[aria-pressed=true] b{color:var(--ink);font-weight:600;font-size:16px}
+
+/* ==== Award trends: even vertical rhythm (header, period, years, chart) ==== */
+#awardsView .macro .eras{margin-top:32px}
+#awardsView #yearChips{margin-top:28px}
+#awardsView .macro #bc{margin-top:0}
+
+/* ==== Award trends: shorter hover tooltips (line chart and bar chart) ==== */
+#awardsView .ltip{padding:10px 14px 11px;min-width:150px}
+#awardsView .ltip .y{font-size:15px;margin-bottom:6px}
+#awardsView .ltip .v{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:#fff}
+#awardsView .ltip .v i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+#awardsView .ltip .n{margin-top:3px;font-size:13px;color:#D8D3C8}
+#awardsView .ltip .n b{font-size:16px;color:#fff}
+#awardsView .ltip .ft{margin-top:7px;font-size:11.5px}
+#awardsView .ltip .ft.up{color:#8FD6A5}
+#awardsView .ltip .ft.dn{color:#F2A08E}
+#awardsView .ltip .n{max-width:200px;line-height:1.35}
+#barTip .tt-c{margin-top:6px;font-size:11.5px;color:#A9A396}
+#barTip .tt-c+.tt-c{margin-top:2px}
+#barTip .tt-c.up{color:#8FD6A5}
+#barTip .tt-c.dn{color:#F2A08E}

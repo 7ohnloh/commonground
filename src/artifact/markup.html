@@ -888,12 +888,12 @@ aside{gap:24px}
   </div>
   <div class="awrow">
   <section class="macro" aria-labelledby="mH">
-    <div class="hd"><div><h2 id="mH">Dimensions over time</h2><div class="sub" id="mSub">Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.</div></div></div>
+    <div class="hd"><div><h2 id="mH">How the balance of values has shifted</h2><div class="sub" id="mSub">Each line is one value, tracking how many award winners mention it each year.</div></div>
     <div class="awbar">
-      <div class="seg" id="viewSeg" role="group" aria-label="View"></div>
-      <label class="fsel">Awards <select id="srcSel" aria-label="Award source"></select></label>
+      <div class="awctl"><span class="awlab">View</span><div class="seg" id="viewSeg" role="group" aria-label="View"></div></div>
+      <label class="fsel"><span class="awlab">Awards</span><select id="srcSel" aria-label="Award source"></select></label>
       <label class="fsel" id="yearFsel" hidden>Year <select id="yearSel" aria-label="Year"></select></label>
-    </div>
+    </div></div>
     <div class="eras" id="eraTabs" role="tablist" aria-label="Era"></div>
     <svg id="lc" viewBox="0 0 1000 380" role="img" aria-label="Line chart of award winners by dimension and year."></svg>
     <svg id="bc" viewBox="0 0 1000 380" role="img" aria-label="Bar chart of winners per dimension for the selected year" style="display:none"></svg>

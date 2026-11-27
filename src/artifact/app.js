@@ -630,10 +630,17 @@ export function initArtifact() {
   const ERAS = erasData.map(e => ({ ...e, years: `${e.a}–${e.b}` })), eraIx = y => ERAS.findIndex(e => y>=e.a && y<=e.b);
   const AW = { on: new Set(ACATS.map((_,i)=>i)), year: 2025, era: ERAS.length-1, wf: null, src:'all', focus:null, hov:null, sel:null, built:false, cur:null, tw:null };
   const YMAX = Math.max(8, ...COUNTS.flat());
-  const CH = {L:44, R:976, T:16, B:340};
+  const CH = {L:44, R:976, T:38, B:340};
   const YMX = src => Math.max(4, ...SER(src).flat());
   const cxi = i => CH.L+(CH.R-CH.L)*i/(YEARS.length-1), cyv = v => CH.B-(CH.B-CH.T)*v/(AW.ymax||YMAX), CWD = (CH.R-CH.L)/(YEARS.length-1);
-  const pathOf = arr => arr.map((v,i)=>(i?'L':'M')+cxi(i).toFixed(1)+','+cyv(v).toFixed(1)).join('');
+  // Smooth monotone curve through the points (no overshoot below 0 or above a peak), so the lines read as trends.
+  const pathOf = arr => { const p = arr.map((v,i)=>[cxi(i),cyv(v)]), n = p.length; if (n<2) return '';
+    const dx = [], m = [], t = []; for (let i=0;i<n-1;i++) { dx[i] = p[i+1][0]-p[i][0]; m[i] = (p[i+1][1]-p[i][1])/dx[i]; }
+    t[0] = m[0]; t[n-1] = m[n-2]; for (let i=1;i<n-1;i++) t[i] = m[i-1]*m[i] <= 0 ? 0 : (m[i-1]+m[i])/2;
+    for (let i=0;i<n-1;i++) { if (m[i]===0) { t[i] = t[i+1] = 0; continue; } const a = t[i]/m[i], b = t[i+1]/m[i], s = a*a+b*b; if (s>9) { const k = 3/Math.sqrt(s); t[i] = k*a*m[i]; t[i+1] = k*b*m[i]; } }
+    let d = 'M'+p[0][0].toFixed(1)+','+p[0][1].toFixed(1);
+    for (let i=0;i<n-1;i++) d += 'C'+(p[i][0]+dx[i]/3).toFixed(1)+','+(p[i][1]+t[i]*dx[i]/3).toFixed(1)+' '+(p[i+1][0]-dx[i]/3).toFixed(1)+','+(p[i+1][1]-t[i+1]*dx[i]/3).toFixed(1)+' '+p[i+1][0].toFixed(1)+','+p[i+1][1].toFixed(1);
+    return d; };
   const areaOf = arr => pathOf(arr)+`L${cxi(arr.length-1).toFixed(1)},${CH.B}L${cxi(0).toFixed(1)},${CH.B}Z`;
   
   function buildChart(){
@@ -643,6 +650,7 @@ export function initArtifact() {
     AW.eband = el('rect',{class:'eband',y:CH.T-6,height:CH.B-CH.T+6,rx:10,fill:'#F7F4EC'},svg);
     AW.ymax = YMX(AW.src); AW.grid = el('g',{},svg); drawGrid();
     AW.ylabs = YEARS.map((y,i)=>{ const t = el('text',{x:cxi(i),y:CH.B+24,'text-anchor':'middle','font-size':12,class:'yl','font-family':'Inter Tight, sans-serif'},svg); t.textContent = y; return t; });
+    el('text',{x:0,y:12,'font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg).textContent = 'Winners per year';
     AW.cross = el('line',{class:'cross',x1:0,x2:0,y1:CH.T-6,y2:CH.B,stroke:'#17161A','stroke-dasharray':'3 4'},svg);
     const S0 = SER(AW.src); AW.cur = S0.map(r=>r.slice());
     AW.th = ACATS.map((c,k)=>{
@@ -652,8 +660,18 @@ export function initArtifact() {
       const dots = S0[k].map((v,i)=>el('circle',{class:'dt',cx:cxi(i),cy:cyv(v),r:5,fill:'#fff',stroke:ACOL[k],'stroke-width':2},g));
       return {g, area, ln, dots};
     });
+    AW.vals = el('g',{class:'vals','pointer-events':'none'},svg);
+    // Key under the chart: one chip per dimension (hover or click to highlight it) and a one-line reading of the highlighted one.
+    if (AW.leg) AW.leg.remove();   // buildChart reruns when the card resizes (fitChart)
+    AW.leg = document.createElement('div'); AW.leg.id = 'awLegend';
+    AW.leg.innerHTML = '<span class="awlab">Follow a value</span><div class="chips" role="group" aria-label="Choose a dimension to highlight"></div>';
+    svg.before(AW.leg); AW.cap = null;
+    AW.chips = ACATS.map((c,k)=>{ const b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', ACOL[k]); b.innerHTML = '<i></i>'+esc(c);
+      b.addEventListener('mouseenter',()=>focusTheme(k)); b.addEventListener('mouseleave',()=>focusTheme(null));
+      b.addEventListener('click',()=>{ AW.sel = AW.sel===k ? null : k; focusTheme(null); });
+      AW.leg.querySelector('.chips').appendChild(b); return b; });
     AW.pulse = el('circle',{class:'pulse',r:5,fill:'none',stroke:'#17161A','stroke-width':1.5,opacity:0},svg);
-    const ov = el('rect',{x:CH.L-CWD/2,y:CH.T-6,width:CH.R-CH.L+CWD,height:CH.B-CH.T+40,fill:'transparent',style:'cursor:default'},svg);
+    const ov =el('rect',{x:CH.L-CWD/2,y:CH.T-6,width:CH.R-CH.L+CWD,height:CH.B-CH.T+40,fill:'transparent',style:'cursor:default'},svg);
     ov.addEventListener('pointermove',onChartMove); ov.addEventListener('pointerleave',onChartLeave);
     if (!AW.tip) { AW.tip = document.createElement('div'); AW.tip.className = 'ltip'; AW.tip.hidden = true; $('lc').parentElement.appendChild(AW.tip); }
     AW.built = true; applyVisibility(); updateYear(true); if (AW.onBuilt) AW.onBuilt();
@@ -662,7 +680,7 @@ export function initArtifact() {
   function placeEraBand(){
     if (!AW.eband) return; const e = ERAS[AW.era], i0 = YEARS.indexOf(e.a), i1 = YEARS.indexOf(e.b);
     const x0 = Math.max(CH.L-14, cxi(i0)-CWD/2), x1 = Math.min(CH.R+14, cxi(i1)+CWD/2);
-    AW.eband.setAttribute('x', x0); AW.eband.setAttribute('width', x1-x0);
+    AW.eband.setAttribute('x', x0); AW.eband.setAttribute('width', x1-x0); focusTheme();
   }
   // Spider chart: for each of the 10 dimensions, how many of an era's winners have it in their expert write-up.
   // Computed from awards.json `values`, so it needs no extra pipeline output. Other eras can be overlaid to compare.
@@ -893,11 +911,17 @@ export function initArtifact() {
   }
   function onChartLeave(){ AW.cross.classList.remove('on'); focusTheme(null); if (AW.tip) AW.tip.hidden = true; }
   function showTip(i){
-    const y = YEARS[i], rows = [...AW.on].map(k=>[k, AW.cur[k][i]]).sort((a,b)=>b[1]-a[1]);
-    const total = WINS(y, AW.src).length;
-    const ns = WINS(y,'sia').length, np = WINS(y,'pda').length;
-    AW.tip.innerHTML = `<div class="y">${y}</div>` + (total ? `<div class="rows">${rows.map(([k,v])=>`<div class="r" style="--c:${ACOL[k]};${AW.focus===k?'color:#fff;font-weight:600':AW.focus!==null?'opacity:.55':''}"><span>${esc(ACATS[k])}</span><b>${Math.round(v)}</b></div>`).join('')}</div>` : '')
-      + `<div class="ft">${total ? `${total} winner${total===1?'':'s'}${AW.src==='all' ? ` · ${ns} SIA · ${np} PDA` : ''}` : (AW.src==='sia' ? 'SIA project pages start in 2021' : 'No award held this year')}</div>`;
+    // Short on purpose: the year, the value you are following, and how many of that year's winners mention it.
+    const y = YEARS[i], total = WINS(y, AW.src).length, k = AW.lead != null ? AW.lead : 0;
+    let body;
+    if (!total) body = `<div class="ft">${AW.src==='sia' ? 'SIA project pages start in 2021' : 'No award held this year'}</div>`;
+    else { // the chart already shows the count, so the tooltip adds what it can't: the share of that year's winners, and the change from the year before
+      const share = ws => ws.length ? Math.round(100*ws.filter(o=>o.dims.includes(k)).length/ws.length) : 0, pct = share(WINS(y, AW.src));
+      let pi = i-1; while (pi>=0 && !WINS(YEARS[pi], AW.src).length) pi--;
+      let chg = ''; if (pi>=0) { const pp = share(WINS(YEARS[pi], AW.src)), d = pct-pp, py = YEARS[pi];
+        chg = d>=3 ? `<div class="ft up">▲ up from ${pp}% in ${py}</div>` : d<=-3 ? `<div class="ft dn">▼ down from ${pp}% in ${py}</div>` : `<div class="ft">Steady (${pp}% in ${py})</div>`; }
+      body = `<div class="v" style="--c:${ACOL[k]}"><i></i>${esc(ACATS[k])}</div><div class="n"><b>${pct}%</b> of that year’s ${total} winner${total===1?'':'s'} mention${total===1?'s':''} it</div>` + chg; }
+    AW.tip.innerHTML = `<div class="y">${y}</div>` + body;
     AW.tip.hidden = false;
     const svg = $('lc'), sr = svg.getBoundingClientRect(), pr = svg.parentElement.getBoundingClientRect(), sc = sr.width/1000;
     let x = sr.left - pr.left + cxi(i)*sc + 18; if (x + AW.tip.offsetWidth > pr.width - 8) x = sr.left - pr.left + cxi(i)*sc - AW.tip.offsetWidth - 18;
@@ -907,13 +931,26 @@ export function initArtifact() {
     if (h !== undefined) AW.hov = h;
     const k = AW.hov != null ? AW.hov : (AW.sel != null ? AW.sel : null);
     AW.focus = k;
-    (AW.th||[]).forEach((t,i)=>{ t.g.classList.toggle('dim', k!==null && k!==i); t.g.classList.toggle('hi', k===i); });
+    // Always highlight one dimension: the one you point at or picked, else the era's most-mentioned.
+    const lead = k !== null ? k : eraTop(); AW.lead = lead;
+    (AW.th||[]).forEach((t,i)=>{ t.g.classList.toggle('dim', lead!==i); t.g.classList.toggle('hi', lead===i); });
+    drawVals(); drawLegend();
   }
+  function eraTop(){ const e = ERAS[AW.era] || ERAS[ERAS.length-1], S = SER(AW.src); let best = 0, bv = -1;
+    ACATS.forEach((_,c)=>{ const s = YEARS.reduce((a,y,i)=>a+(y>=e.a && y<=e.b ? S[c][i] : 0), 0); if (s > bv) { bv = s; best = c; } }); return best; }
+  // The count for every year on the highlighted line, as pills in the same style as the bar chart (the highest one filled).
+  function drawVals(){ if (!AW.vals || !AW.cur || AW.lead == null) return; const g = AW.vals, k = AW.lead, a = AW.cur[k]; g.innerHTML = '';
+    const top = a.indexOf(Math.max(...a)), hasTop = Math.max(...a) > 0;
+    a.forEach((v,i)=>{ const r = Math.round(v), x = cxi(i), y = cyv(v), pw = 14+String(r).length*8, isTop = hasTop && i===top;
+      el('rect',{x:x-pw/2,y:y-32,width:pw,height:22,rx:11,fill:isTop?ACOL[k]:'#fff',stroke:ACOL[k],'stroke-width':1.5},g);
+      const t = el('text',{x:x,y:y-16.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:isTop?'#fff':'#191817','font-family':'Inter Tight, sans-serif'},g); t.textContent = r; }); }
+  function drawLegend(){ if (!AW.leg || AW.lead == null) return; const k = AW.lead, a = SER(AW.src)[k], sum = a.reduce((p,v)=>p+v,0), pk = Math.max(...a), total = WIN.filter(o=>AW.src==='all' || o.src===AW.src).length;
+    AW.chips.forEach((c,i)=>{ c.classList.toggle('on', i===k); c.setAttribute('aria-pressed', AW.sel===i); }); }
   function applyVisibility(){
     focusTheme();
   }
   function updateYear(){}
-  function placeDots(){ AW.th.forEach((t,k)=>{ t.ln.setAttribute('d', pathOf(AW.cur[k])); t.area.setAttribute('d', areaOf(AW.cur[k])); t.dots.forEach((d,i)=>d.setAttribute('cy', cyv(AW.cur[k][i]))); }); }
+  function placeDots(){ AW.th.forEach((t,k)=>{ t.ln.setAttribute('d', pathOf(AW.cur[k])); t.area.setAttribute('d', areaOf(AW.cur[k])); t.dots.forEach((d,i)=>d.setAttribute('cy', cyv(AW.cur[k][i]))); }); drawVals(); drawLegend(); }
   function morphTo(src){
     const from = AW.cur.map(r=>r.slice()), to = SER(src), m0 = AW.ymax, m1 = YMX(src);
     cancelAnimationFrame(AW.tw);
@@ -942,7 +979,8 @@ export function initArtifact() {
     if (AW.mode==='era') renderEras();
   }
   function pulseYear(){}
-  $('srcSel').innerHTML = SRCS.map(x=>`<option value="${x.id}">${esc(x.full || x.label)}</option>`).join('');
+  // Short names keep the dropdown the same width for every choice (the full names are in the title attribute).
+  $('srcSel').innerHTML = SRCS.map(x=>`<option value="${x.id}" title="${esc(x.full || x.label)}">${esc(x.id==='all' ? x.label : x.label+' awards')}</option>`).join('');
   $('srcSel').value = AW.src;
   $('srcSel').addEventListener('change',()=>setSource($('srcSel').value));
   // ---- By era / By year ----
@@ -951,20 +989,31 @@ export function initArtifact() {
   let BCB = 340;   // bottom of the bar chart's plot area; grows to fit the card (see fitChart)
   function renderBars(){ barTip().hidden = true;
     const svg = $('bc'), y = AW.year, ws = WINS(y, AW.src), cnt = DIMS.map((_,k)=>ws.filter(o=>o.dims.includes(k)).length);
-    const max = Math.max(4, ...cnt), L = 44, R = 976, T = 36, B = BCB, slot = (R-L)/DIMS.length, bw = slot*.6, step = max <= 4 ? 1 : max <= 10 ? 2 : 5;
-    svg.innerHTML = '';
+    const max = YMX(AW.src), L = 44, R = 976, T = 36, B = BCB, slot = (R-L)/DIMS.length, bw = slot*.6, step = max <= 4 ? 1 : max <= 10 ? 2 : 5;
+    svg.innerHTML = '';   // max is the same for every year, so bars can be compared across years
     for (let v=0; v<=max; v+=step) { const yy = B-(B-T)*v/max; el('line',{x1:L,x2:R,y1:yy,y2:yy,stroke:'#ECE7DE'},svg);
       const t = el('text',{x:L-12,y:yy+4,'text-anchor':'end','font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg); t.textContent = v; }
+    // Pill-shaped bars on a pale track, a gradient of each dimension's colour, and the leading dimension emphasised.
+    const bdefs = el('defs',{},svg), lead = cnt.indexOf(Math.max(...cnt)), hasLead = Math.max(...cnt) > 0;
+    DIMS.forEach((_,i)=>{ const gr = el('linearGradient',{id:'bg'+i,x1:0,y1:0,x2:0,y2:1},bdefs); el('stop',{offset:0,'stop-color':DCOL[i]},gr); el('stop',{offset:1,'stop-color':DCOL[i],'stop-opacity':.55},gr); });
+    svg.classList.toggle('hasLead', hasLead);
     DIMS.forEach((d,i) => {
-      const x = L + slot*i + (slot-bw)/2, h = (B-T)*cnt[i]/max, g = el('g',{class:'bar',tabindex:0},svg);
-      const r = el('rect',{x, y:B-h, width:bw, height:Math.max(h,0), rx:6, fill:DCOL[i]},g);
+      const x = L + slot*i + (slot-bw)/2, h = (B-T)*cnt[i]/max, g = el('g',{class:'bar'+(hasLead && i===lead ? ' top' : ''),tabindex:0},svg);
+      el('rect',{class:'trk',x, y:T, width:bw, height:B-T, rx:bw/2, fill:'#F3EFE6'},g);
+      const r = el('rect',{x, y:B-h, width:bw, height:Math.max(h,0), rx:Math.min(bw/2,h/2), fill:`url(#bg${i})`},g);
       const hit = el('rect',{x:L+slot*i, y:T, width:slot, height:B-T, fill:'transparent'},g);
-      const v = el('text',{x:x+bw/2,y:B-h-8,'text-anchor':'middle','font-size':13,'font-weight':600,fill:'#191817','font-family':'Inter Tight, sans-serif'},g); v.textContent = cnt[i];
+      const pw = 14+String(cnt[i]).length*8, isTop = hasLead && i===lead;
+      el('rect',{class:'pill',x:x+bw/2-pw/2,y:B-h-32,width:pw,height:22,rx:11,fill:isTop?DCOL[i]:'#fff',stroke:DCOL[i],'stroke-width':1.5},g);
+      const v = el('text',{x:x+bw/2,y:B-h-16.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:isTop?'#fff':'#191817','font-family':'Inter Tight, sans-serif'},g); v.textContent = cnt[i];
       const lb = el('text',{x:x+bw/2,y:B+22,'text-anchor':'middle','font-size':12,fill:'#5F5A50','font-family':'Inter Tight, sans-serif'},svg);
       if (d.includes(' ')) d.split(' ').forEach((w,j)=>{ const ts = el('tspan',{x:x+bw/2,dy:j?14:0},lb); ts.textContent = w; }); else lb.textContent = d;
       const tipHTML = () => { const mine = ws.filter(o=>o.dims.includes(i)), pct = ws.length ? Math.round(100*mine.length/ws.length) : 0;
-        return `<div class="tt-h"><i style="background:${DCOL[i]}"></i>${esc(d)}</div><div class="tt-n"><b>${cnt[i]}</b> of ${ws.length} winner${ws.length===1?'':'s'} in ${y}${ws.length?` · ${pct}%`:''}</div>`
-          + (mine.length ? `<ul>${mine.slice(0,4).map(o=>`<li><span class="awsrc ${o.src}">${o.src.toUpperCase()}</span>${esc(o.name)}</li>`).join('')}${mine.length>4?`<li class="more">+${mine.length-4} more</li>`:''}</ul>` : '<div class="tt-n">No winners mention this dimension.</div>'); };
+        if (!ws.length) return `<div class="tt-h"><i style="background:${DCOL[i]}"></i>${esc(d)}</div><div class="tt-n">No winners this year</div>`;
+        // extra context the bars do not show: rank among the values that year, and the change from the previous year with winners
+        const rank = 1 + cnt.filter(c => c > cnt[i]).length, yi = YEARS.indexOf(y); let pi = yi-1; while (pi>=0 && !WINS(YEARS[pi], AW.src).length) pi--;
+        let chg = ''; if (pi>=0) { const pw = WINS(YEARS[pi], AW.src), pp = Math.round(100*pw.filter(o=>o.dims.includes(i)).length/pw.length), dd = pct-pp;
+          chg = dd>=3 ? `<div class="tt-c up">▲ up from ${pp}% in ${YEARS[pi]}</div>` : dd<=-3 ? `<div class="tt-c dn">▼ down from ${pp}% in ${YEARS[pi]}</div>` : `<div class="tt-c">Steady (${pp}% in ${YEARS[pi]})</div>`; }
+        return `<div class="tt-h"><i style="background:${DCOL[i]}"></i>${esc(d)}</div><div class="tt-n"><b>${pct}%</b> of that year’s ${ws.length} winner${ws.length===1?'':'s'} mention${ws.length===1?'s':''} it</div>${chg}<div class="tt-c">${rank===1 ? 'Most mentioned value that year' : `Ranked #${rank} of ${DIMS.length} values that year`}</div>`; };
       const tip = barTip();
       g.addEventListener('mouseenter',e=>{ radarHi(i); tip.innerHTML = tipHTML(); tip.hidden = false; });
       g.addEventListener('mousemove',e=>{ const w = tip.offsetWidth; tip.style.left = Math.min(e.clientX+16, innerWidth-w-8)+'px'; tip.style.top = (e.clientY+16)+'px'; });
@@ -973,11 +1022,21 @@ export function initArtifact() {
     if (!ws.length) { const t = el('text',{x:(L+R)/2,y:180,'text-anchor':'middle','font-size':15,fill:'#8C877D','font-family':'Inter Tight, sans-serif'},svg);
       t.textContent = AW.src==='sia' && y<2021 ? 'SIA project pages start in 2021' : 'No winners for this year'; }
   }
+  // Year buttons for the chosen era (replaces the Year dropdown in the By year view).
+  function renderYearChips(){
+    let box = document.getElementById('yearChips');
+    if (!box) { box = document.createElement('div'); box.id = 'yearChips'; box.setAttribute('role','group'); box.setAttribute('aria-label','Year'); $('eraTabs').after(box); }
+    const e = ERAS[Math.max(0, eraIx(AW.year))], ys = YEARS.filter(y => y>=e.a && y<=e.b);
+    box.innerHTML = '<span class="awlab">Year</span>' + ys.map(y => { const n = WINS(y, AW.src).length;
+      return `<button type="button" data-y="${y}" aria-pressed="${y===AW.year}" class="${n ? '' : 'none'}" title="${n ? n+' winner'+(n===1?'':'s') : 'No winners this year'}"><i></i><b>${y}</b><small>${n ? n+' winner'+(n===1?'':'s') : 'No winners'}</small></button>`; }).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pickYear(+b.dataset.y)));
+    box.style.setProperty('--n', ys.length); box.hidden = false;
+  }
   function renderYear(){
     const y = AW.year, ws = WINS(y, AW.src), ei = eraIx(y), e = ERAS[ei>=0?ei:0], ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
-    renderEraTabs(); $('yearSel').value = y;
-    $('mH').textContent = `Dimensions in ${y}`;
-    $('mSub').textContent = 'Number of winners that year whose write-up mentions each dimension. The scale fits each year. Use the Year menu to change year. Hover a bar to see its winners.';
+    renderEraTabs(); $('yearSel').value = y; renderYearChips();
+    $('mH').textContent = `What was valued in ${y}`;
+    $('mSub').textContent = 'Each bar is one value: how many award winners that year mention it.';
     $('eraSum').innerHTML = `<div class="tx"><div class="k">${y} · ${ws.length} winner${ws.length===1?'':'s'}</div><h3>${y}</h3><p class="ln">Part of “${esc(e.name)}”, ${esc(e.years)}.</p>
       <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>${radarHTML(e)}`;
     bindRadar(); renderBars(); if (AW.onBuilt) AW.onBuilt();
@@ -987,11 +1046,11 @@ export function initArtifact() {
   function setMode(mode){
     AW.mode = mode; const yr = mode === 'year';
     $('viewSeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.m===mode));
-    $('yearFsel').hidden = !yr;
+    $('yearFsel').hidden = !yr; const yc = document.getElementById('yearChips'); if (yc) yc.hidden = !yr;
     $('lc').style.display = yr ? 'none' : ''; $('bc').style.display = yr ? '' : 'none';
     AW.pin = null;
     if (yr) renderYear();
-    else { $('mH').textContent = 'Dimensions over time'; $('mSub').textContent = 'Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.';
+    else { $('mH').textContent = 'How the balance of values has shifted'; $('mSub').textContent = 'Each line is one value, tracking how many award winners mention it each year.';
       AW.era = Math.max(0, eraIx(AW.year)); renderEras(); if (AW.built) updateYear(true); }
     dirSync();
   }
@@ -1115,7 +1174,7 @@ export function initArtifact() {
     const side = Math.abs(macro.offsetTop - aside.offsetTop) < 4, mN = macro.offsetHeight, aN = aside.offsetHeight;
     row.style.alignItems = prev;
     const scale = svg.clientWidth/1000, H0 = (yr ? BCB : CH.B) + 40, MIN = 380;
-    const H = side ? Math.max(MIN, Math.min(560, Math.round(H0 + (aN - mN)/scale))) : MIN;
+    const H = 460;   // fixed height, so the chart looks the same for every era and year (it used to stretch to match the side panel)
     if (Math.abs(H - H0) >= 6) { svg.setAttribute('viewBox', '0 0 1000 ' + H); if (yr) { BCB = H - 40; renderBars(); } else { CH.B = H - 40; buildChart(); } }
     fitBusy = false;
   }
