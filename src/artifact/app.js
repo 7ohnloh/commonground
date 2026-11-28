@@ -666,7 +666,7 @@ export function initArtifact() {
     AW.leg = document.createElement('div'); AW.leg.id = 'awLegend';
     AW.leg.innerHTML = '<span class="awlab">Follow a value</span><div class="chips" role="group" aria-label="Choose a dimension to highlight"></div>';
     svg.before(AW.leg); AW.cap = null;
-    AW.chips = ACATS.map((c,k)=>{ const b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', ACOL[k]); b.innerHTML = '<i></i>'+esc(c);
+    AW.chips = ACATS.map((c,k)=>{ const b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', ACOL[k]); b.innerHTML = '<i>'+splash(k+3, ACOL[k])+'</i>'+esc(c);
       b.addEventListener('mouseenter',()=>focusTheme(k)); b.addEventListener('mouseleave',()=>focusTheme(null));
       b.addEventListener('click',()=>{ AW.sel = AW.sel===k ? null : k; focusTheme(null); });
       AW.leg.querySelector('.chips').appendChild(b); return b; });
@@ -706,7 +706,7 @@ export function initArtifact() {
     const tr = (yrMode ? YEARS.map(y => { const st = yStat(y); return { key:y, label:String(y), on:y===AW.year, p:share(st) }; })
                        : ERAS.map((e,i) => ({ key:i, label:e.years, on:i===cur.ix, p:share(eraStat(e, i)) }))).filter(t => t.p !== null);
     if (tr.length > 1) { const a = tr[0], b = tr[tr.length-1], d = b.p - a.p;
-      const verdict = Math.abs(d) < 6 ? 'holding steady' : d > 0 ? 'rising' : 'fading';
+      const vc = Math.abs(d) < 6 ? 0 : d > 0 ? 1 : -1; cur.tv = vc; const verdict = vc===0 ? 'Mentioned about as often as before' : vc>0 ? 'Mentioned more over time' : 'Mentioned less over time';
       const W = 440, X0 = 40, X1 = W-40, YB = 84, YT = 30, ym = Math.max(...tr.map(t=>t.p), 10)*1.15;
       const k0 = tr[0].key, k1 = tr[tr.length-1].key, few = tr.length <= 8;   // zoom to the years that have winners (e.g. SIA starts in 2021)
       const xOf = (t,j) => yrMode ? X0 + (X1-X0)*(t.key-k0)/(k1-k0) : X0 + (X1-X0)*j/(tr.length-1);
@@ -715,8 +715,8 @@ export function initArtifact() {
         area = line+`L${pts[pts.length-1].x.toFixed(1)},${YB}L${pts[0].x.toFixed(1)},${YB}Z`;
       // year view has many points: label the ends, every 5th year and the selected one, and keep labels from colliding with it
       const cx = (pts.find(q=>q.on)||{}).x, far = q => cx === undefined || Math.abs(q.x - cx) > 30;
-      const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode ? q.on : (few || q.on || (far(q) && (j===0 || j===pts.length-1)));
-      out.push(`<div class="ins"><div class="it">Over time · ${verdict}</div>
+      const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode ? true : (few || q.on || (far(q) && (j===0 || j===pts.length-1)));
+      out.push(`<div class="ins"><div class="it">How it has changed</div>
         <svg class="trendsvg" viewBox="0 0 ${W} 118" data-pts="${esc(JSON.stringify(pts.map(q=>[+q.x.toFixed(1),+q.y.toFixed(1),q.label,q.p])))}" role="img" aria-label="${esc(name)}: share of winners by ${yrMode?'year':'era'}, ${tr.map(t=>t.label+' '+t.p+'%').join(', ')}">
           <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F05628" stop-opacity=".28"/><stop offset="1" stop-color="#F05628" stop-opacity="0"/></linearGradient></defs>
           <line x1="${X0-14}" x2="${X1+14}" y1="${YB}" y2="${YB}" stroke="#E4DFD3"/>
@@ -725,29 +725,32 @@ export function initArtifact() {
           ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#F05628':'#fff'}" stroke="#F05628" stroke-width="${yrMode&&!on?1.5:2}"/>
             ${showP(q,j) ? `<text x="${q.x.toFixed(1)}" y="${(q.y-11).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="${on?700:500}" fill="${on?'#191817':'#5F5A50'}" font-family="Inter Tight, sans-serif">${q.p}%</text>` : ''}
             ${showX(q,j) ? `<text x="${q.x.toFixed(1)}" y="106" text-anchor="middle" font-size="10.5" fill="${on?'#191817':'#8C877D'}" font-weight="${on?600:400}" font-family="Inter Tight, sans-serif">${esc(q.label)}</text>` : ''}`; }).join('')}
-          <g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#F05628" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F05628" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
-          <rect class="tov" x="0" y="0" width="${W}" height="118" fill="transparent"/>
+          ${yrMode ? `<g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#F05628" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F05628" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
+          <rect class="tov" x="0" y="0" width="${W}" height="118" fill="transparent"/>` : ''}
         </svg></div>`); }
-    // 2. travels with
-    if (l.length >= 3) { const co = DKEYS.map((k,j) => ({ j, c: j===foc ? 0 : l.filter(o=>(o.values||[]).includes(k)).length })).sort((p,q)=>q.c-p.c).slice(0,2).filter(x=>x.c);
-      if (co.length) out.push(`<div class="ins"><div class="it">Travels with</div><p>${co.map(x=>`<span class="dot" style="background:${DCOL[x.j]}"></span><b>${esc(DIMS[x.j])}</b> ${Math.round(100*x.c/l.length)}%`).join(' &nbsp; ')}</p><small>of ${l.length} winners mentioning ${esc(name)} also mention these.</small></div>`); }
-    // 3. top-prize skew
-    const allTop = cur.ws.filter(isTop).length, dimTop = l.filter(isTop).length;
-    if (l.length >= 5 && allTop >= 3 && cur.n - allTop >= 3) { const a = Math.round(100*dimTop/l.length), b = Math.round(100*allTop/cur.n);
-      out.push(`<div class="ins"><div class="it">Chance of a top prize</div><p>Winners that mention ${esc(name)} win Design of the Year <b>${a}%</b> of the time. For all winners it is <b>${b}%</b>.</p><small>${a-b>=5 ? 'More likely than average to win the top prize.' : b-a>=5 ? 'Less likely than average to win the top prize.' : 'About average.'}</small></div>`); }
+    // 2. what it goes with: values that turn up alongside this one more (or less) often than they do in the other winners
+    const oth = cur.ws.filter(o=>!(o.values||[]).includes(DKEYS[foc]));
+    if (l.length >= 3 && oth.length >= 3) {
+      const sh = (list,k) => list.filter(o=>(o.values||[]).includes(k)).length/list.length;
+      const rows = DKEYS.map((k,j) => ({ j, a: Math.round(100*sh(l,k)), b: Math.round(100*sh(oth,k)) })).filter(x=>x.j!==foc).map(x=>({ ...x, d: x.a-x.b })).sort((p,q)=>q.d-p.d);
+      const ups = rows.filter(x=>x.d>=8).slice(0,2);
+      const row = x => `<li>${splash(x.j+3, DCOL[x.j])}<div><b>${esc(DIMS[x.j])}</b></div></li>`;
+      out.push(`<div class="ins"><div class="it">Often paired with</div>` + (ups.length
+        ? `<ul class="tw">${ups.map(row).join('')}</ul></div>`
+        : `<p>No pairing stands out.</p></div>`)); }
     return out.join('');
   }
   // Insights about a comparison: which dimensions are mentioned more or less in one period than the other.
   function compareInsights(cur, cmp){
     const d = DIMS.map((_,k) => ({ k, a: cur.v[k], b: cmp.v[k], d: cur.v[k]-cmp.v[k] })), TH = 8;
     const up = d.filter(x=>x.d>=TH).sort((p,q)=>q.d-p.d), dn = d.filter(x=>x.d<=-TH).sort((p,q)=>p.d-q.d), same = d.filter(x=>Math.abs(x.d)<TH);
-    const row = x => `<li><span class="dot" style="background:${DCOL[x.k]}"></span><b>${esc(DIMS[x.k])}</b><span class="dl">${x.b}% → ${x.a}%</span></li>`;
+    const row = x => `<li>${splash(x.k+3, DCOL[x.k])}<b>${esc(DIMS[x.k])}</b><span class="dl">${x.b}% → ${x.a}%</span></li>`;
     const blk = (t, list) => list.length ? `<div class="ins"><div class="it">${t}</div><ul class="shift">${list.map(row).join('')}</ul></div>` : '';
     const big = [...up, ...dn].sort((p,q)=>Math.abs(q.d)-Math.abs(p.d))[0];
-    const head = big ? `Biggest change: <b>${esc(DIMS[big.k])}</b> is mentioned in ${big.a}% of ${esc(cur.e.years)} winners, ${big.d>0?'up from':'down from'} ${big.b}% in ${esc(cmp.e.years)}.` : `The two periods look alike: no dimension changed much.`;
-    return `<div class="k">Insights · ${esc(cur.e.years)} vs ${esc(cmp.e.years)}</div>`
+    const head = big ? `Biggest change: <b>${esc(DIMS[big.k])}</b> is mentioned in ${big.a}% of ${esc(cur.e.years)} winners, ${big.d>0?'up from':'down from'} ${big.b}% in ${esc(cmp.e.years)}.` : `The two periods look alike: no value changed much.`;
+    return `<div class="k">${esc(cur.e.years)} compared with ${esc(cmp.e.years)}</div>`
       + `<p class="fl">${head}</p>`
-      + `<p class="cap">Each % is the share of winners whose write-up mentions that dimension, shown as ${esc(cmp.e.years)} → ${esc(cur.e.years)}.</p>`
+      + `<p class="cap">Each % is the share of winners whose write-up mentions that value, shown as ${esc(cmp.e.years)} → ${esc(cur.e.years)}.</p>`
       + blk('More common in '+esc(cur.e.years), up) + blk('Less common in '+esc(cur.e.years), dn)
       + (same.length ? `<div class="ins"><div class="it">About the same</div><p>${same.map(x=>esc(DIMS[x.k])).join(', ')}</p></div>` : '')
       + `<small class="cap">Compared across ${cmp.n} winner${cmp.n===1?'':'s'} in ${esc(cmp.e.years)} and ${cur.n} in ${esc(cur.e.years)}.</small>`
@@ -783,19 +786,18 @@ export function initArtifact() {
     if (cur.n && cmp && cmp.n) note = compareInsights(cur, cmp);
     else if (cur.n) {
       const l = cur.has[foc], rank = srt.findIndex(x=>x[0]===foc) + 1;
-      let line = `<b>${l.length} of ${cur.n}</b> winners mention ${esc(DIMS[foc])}${rank===1 ? ', the most of any dimension' : `, ranked ${rank} of 10`}.`;
-      if (cmp && cmp.n) { const a = l.length/cur.n, b = cmp.has[foc].length/cmp.n;
-        line += ` ${esc(cmp.e.years)}: ${cmp.has[foc].length} of ${cmp.n}, so ${Math.abs(a-b) < .04 ? 'about as often' : a > b ? 'more often now' : 'less often now'}.`; }
-            note = `<div class="k">Insights · ${esc(DIMS[foc])}</div><p class="fl">${line}</p><p class="def">${esc(WHAT[foc])}</p>`
-        + dimInsights(cur, foc)
-        + '<p class="hint">Click another axis to read about it.</p>';
+      const di = dimInsights(cur, foc), ord = ['','1st','2nd','3rd'][rank] || rank+'th';
+      const tv = cur.tv===1 ? '<b class="up">▲ Rising</b>' : cur.tv===-1 ? '<b class="dn">▼ Fading</b>' : cur.tv===0 ? '<b class="eq">● Steady</b>' : '';
+      note = `<div class="k">About ${esc(DIMS[foc])}</div><div class="facts"><div><small>Winners</small><b>${l.length} of ${cur.n}</b></div><div><small>Rank</small><b>${ord} of 10</b></div>${tv ? `<div><small>Over time</small>${tv}</div>` : ''}</div>
+        <p class="def">Covers ${esc(WHAT[foc].split(', ').slice(0,3).join(', ').toLowerCase())}.</p>`
+        + di;
     }
-    return `<div class="eradar"><div class="k">Dimension profile</div>
+    return `<div class="eradar"><div class="k">Dimension profile</div>${cur.n ? `<p class="rsub">Share of the ${cur.n} winner${cur.n===1?'':'s'} ${yr ? `of ${esc(cur.e.years)}` : `from ${esc(cur.e.years)}`} that mention each value.</p>` : ''}
       <div class="ectags">${sel}${lg}</div>
       <div class="rwrap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Spider chart of ten dimensions for ${esc(cur.e.years)}. ${cur.n ? `Strongest ${DIMS[top[0]]}, weakest ${DIMS[low[0]]}.` : 'No winners.'} Hover an axis for details, click to read more.">
         ${rings}${spokes}${cmp ? layer(cmp,false) : ''}${layer(cur,true)}${labs}</svg>
         <div class="rtip" hidden></div></div>
-      ${read ? `<p class="rd">${read}</p>` : ''}<div class="rpin">${note}</div></div>`;
+      ${read ? `<p class="rd">${read}${cur.n && !cmp ? ' <span>Click a value on the chart to explore it.</span>' : ''}</p>` : ''}<div class="rpin">${note}</div></div>`;
   }
   const radarHi = i => document.querySelectorAll('#eraSum .sp,#eraSum .al').forEach(x => x.classList.toggle('on', +x.dataset.i === i));
   // Custom dropdown menus (native <select> menus cannot be styled). The real <select> stays in the page, hidden, as the source of truth.
@@ -873,27 +875,39 @@ export function initArtifact() {
     $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ const i = +b.dataset.e;
       if (AW.mode==='year') { const e = ERAS[i]; let y = e.b; while (y>e.a && !WINS(y, AW.src).length) y--; pickYear(y); } else setEra(i, true); }));
   }
+  // Winner count with the SIA / PDA split drawn as a bar, so it reads the same for any era or year.
+  function winStat(n, ns, np){
+    const seg = (c, v) => v ? `<i class="${c}" style="flex:${v}"></i>` : '', key = (c, v, l, t) => v ? `<span title="${t}"><i class="${c}"></i>${v} ${l}</span>` : '';
+    return `<div class="wst"><div class="wn"><b>${n}</b><span>winner${n===1?'':'s'}</span></div><div class="wbar" aria-hidden="true">${seg('s', ns)}${seg('p', np)}</div>`
+      + `<div class="wlg">${key('s', ns, 'SIA', 'SIA Architectural Design Awards')}${key('p', np, 'PDA', 'President’s Design Award')}</div></div>`;
+  }
   function renderEras(){
     renderEraTabs();
-    const e = ERAS[AW.era], ws = WIN.filter(o=>o.y>=e.a && o.y<=e.b), ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
-    $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.years)} · ${ws.length} winners</div>
+    const e = ERAS[AW.era], ws = WIN.filter(o=>o.y>=e.a && o.y<=e.b && (AW.src==='all' || o.src===AW.src)), ns = ws.filter(o=>o.src==='sia').length, np = ws.length-ns;
+    $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.years)}</div>
       <h3>${esc(e.name)}</h3><p class="ln">${esc(e.line)}</p>
-      <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>
+      ${winStat(ws.length, ns, np)}</div>
       ${radarHTML(e)}
       `;
     const oth = e===ERAS[ERAS.length-1] ? `${ERAS[0].a}–${e.a-1}` : e===ERAS[0] ? `${e.b+1}–${ERAS[ERAS.length-1].b}` : 'Other eras';
     // Plain-language version: "1 in 4", and a row of 20 squares per period (each square = 5% of winners) instead of percentages.
-    const inN = p => `1 in ${Math.max(2, Math.round(100/Math.max(p,1)))}`, sq = p => Math.max(Math.round(p/5), p>0 ? 1 : 0);
+    const inN = p => p>=78 ? '4 in 5' : p>=60 ? '2 in 3' : `1 in ${Math.max(2, Math.round(100/Math.max(p,1)))}`, sq = p => Math.max(Math.round(p/5), p>0 ? 1 : 0);
     const prevT = s => s.other < 5 ? `Before that it was rare: just ${s.on} ${s.on===1?'winner':'winners'} in ${esc(oth)}.` : s.pct===s.other ? `About the same in ${esc(oth)}.` : `In ${esc(oth)} it was about ${inN(s.other)}.`;
     // Purpose of this block: explain WHY the era has the name it has. A heading names the era, each card is one piece of evidence:
     // the claim in plain words, how this era compares with the others (two simple bars), what it means, and buildings that show it.
     const mx = s => Math.max(s.pct, s.other) * 1.15;
     const bar = (cls, yrs, p) => `<div class="r ${cls}"><em>${esc(yrs)}</em><span class="tr"><i style="width:${(p/mx_)*100}%"></i></span><b>${inN(p)}</b></div>`;
     let mx_ = 1;
-    $('eraStats').innerHTML = `<div class="why"><h2>What makes this the ${esc(e.name)} era</h2><div class="sub">${esc(e.line)} Two patterns in the ${esc(e.years)} winners’ write-ups:</div></div>
-      <div class="sts">${e.stats.map((s,n)=>{ mx_ = mx(s); return `<div class="st sx"><div class="hd"><i>${n+1}</i><b>${inN(s.pct)}</b><span>${esc(/^of\s/.test(s.label) ? s.label.replace(/^of\s+/,'') : 'citations ' + s.label)}</span><small>${s.n} of ${s.of} winners from ${esc(e.years)}</small></div>
-        <div class="cmpb" role="img" aria-label="${s.n} of ${s.of} in ${esc(e.years)}, ${s.on} of ${s.oof} in ${esc(oth)}">${bar('now',e.years,s.pct)}${bar('then',oth,s.other)}</div>
-        <p class="nt">${esc(s.note)}</p>
+    // Two circles whose AREA matches how common the thing is: the earlier years (grey) and this era (orange), plus a plain "N times as common" line.
+    // Split a stat label into WHO it counts ("winners" or "write-ups") and WHAT they do, so the big number always reads "1 in 4 winners ...".
+    const parse = l => { const m = l.match(/^of\s+(winners|citations|write-ups)\s+(.*)$/i); return m ? [m[1].toLowerCase()==='winners' ? 'winners' : 'write-ups', m[2]] : ['write-ups', l]; };
+    const circles = (s, e, oth) => { const top = Math.max(s.pct, s.other, 1), D = 92, d = p => Math.max(14, Math.round(D*Math.sqrt(p/top))), r = s.other > 0 ? s.pct/s.other : 0, o = oth==='Other eras' ? 'other eras' : oth;
+      const dir = s.other <= 0 ? `<b class="up">▲ New</b>, not seen in ${esc(o)}` : r >= 1.15 ? `<b class="up">▲ Up</b> from ${inN(s.other)} (${esc(o)})` : r <= 0.87 ? `<b class="dn">▼ Down</b> from ${inN(s.other)} (${esc(o)})` : `<b class="eq">● Steady</b> at ${inN(s.other)} (${esc(o)})`;
+      return `<div class="cmpb cir" role="img" aria-label="${s.n} of ${s.of} in ${esc(e.years)}, ${s.on} of ${s.oof} in ${esc(oth)}"><p>${dir}</p></div>`; };
+    $('eraStats').innerHTML = `<div class="why"><h2>What makes this the ${esc(e.name)} era</h2><div class="sub">Two things that set ${esc(e.years)} apart from ${oth==='Other eras' ? 'other eras' : esc(oth)}:</div></div>
+      <div class="sts">${e.stats.map((s,n)=>{ mx_ = mx(s); const p = parse(s.label); return `<div class="st sx"><div class="hd"><i>${n+1}</i><b>${inN(s.pct)}</b><em class="unit">${p[0]}</em><small class="ct">(${s.n} of ${s.of})</small><span>${esc(p[1])}</span></div>
+        ${circles(s, e, oth)}
+        <p class="nt"><em>What it means</em>${esc(s.note)}</p>
         <div class="eg"><em>See it in</em>${s.eg.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`; }).join('')}</div>
 `;
     bindRadar(); placeEraBand(); if (AW.onBuilt) AW.onBuilt(); dirSync();
@@ -1045,8 +1059,8 @@ export function initArtifact() {
     renderEraTabs(); $('yearSel').value = y; renderYearChips();
     $('mH').textContent = `What was valued in ${y}`;
     $('mSub').textContent = 'Each bar is one value: how many award winners that year mention it.';
-    $('eraSum').innerHTML = `<div class="tx"><div class="k">${y} · ${ws.length} winner${ws.length===1?'':'s'}</div><h3>${y}</h3><p class="ln">Part of “${esc(e.name)}”, ${esc(e.years)}.</p>
-      <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>${radarHTML(e)}`;
+    $('eraSum').innerHTML = `<div class="tx"><div class="k">${esc(e.name)}</div><h3>${y}</h3>
+      ${winStat(ws.length, ns, np)}</div>${radarHTML(e)}`;
     bindRadar(); renderBars(); if (AW.onBuilt) AW.onBuilt();
     // year view: the values ranking sits under the bar chart (it no longer repeats at the bottom of the page)
     // Year insights: a few plain-language takeaways that explain the bar chart (who leads, what moved, what is missing).
@@ -1258,7 +1272,7 @@ export function initArtifact() {
     const side = Math.abs(macro.offsetTop - aside.offsetTop) < 4, mN = macro.offsetHeight, aN = aside.offsetHeight;
     row.style.alignItems = prev;
     const scale = svg.clientWidth/1000, H0 = (yr ? BCB : CH.B) + 40, MIN = 380;
-    const H = 460;   // fixed height, so the chart looks the same for every era and year (it used to stretch to match the side panel)
+    const H = yr ? 460 : 620;   // fixed heights so the chart looks the same for every era (or year); the era line chart is tall enough to sit level with the side panel
     if (Math.abs(H - H0) >= 6) { svg.setAttribute('viewBox', '0 0 1000 ' + H); if (yr) { BCB = H - 40; renderBars(); } else { CH.B = H - 40; buildChart(); } }
     fitBusy = false;
   }

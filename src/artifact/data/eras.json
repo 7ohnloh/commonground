@@ -2,7 +2,7 @@
   {
     "a": 2006, "b": 2010, "years": "2006–10",
     "name": "Bold icons & skyline",
-    "line": "Confident new landmarks for a global city.",
+    "line": "Winners were bold, eye-catching landmarks that put Singapore on the global map.",
     "stats": [
       { "pct": 68, "other": 13, "n": 15, "of": 22, "on": 19, "oof": 149,
         "label": "of citations use words like icon, landmark or skyline",
@@ -22,7 +22,7 @@
   {
     "a": 2011, "b": 2015, "years": "2011–15",
     "name": "City in a garden",
-    "line": "Gardens, parks and water take centre stage.",
+    "line": "Winners put gardens, parks and water at the heart of the design.",
     "stats": [
       { "pct": 43, "other": 14, "n": 10, "of": 23, "on": 20, "oof": 148,
         "label": "of citations mention gardens",
@@ -42,7 +42,7 @@
   {
     "a": 2016, "b": 2020, "years": "2016–20",
     "name": "Green & communal",
-    "line": "Dense living that brings people together.",
+    "line": "Winners were dense housing and public places designed to bring people together.",
     "stats": [
       { "pct": 84, "other": 41, "n": 16, "of": 19, "on": 63, "oof": 153,
         "label": "of citations touch on social life",
@@ -62,7 +62,7 @@
   {
     "a": 2021, "b": 2026, "years": "2021–26",
     "name": "Homes & reuse",
-    "line": "Private houses arrive, and top prizes go to reuse.",
+    "line": "Private houses join the winners, and the top awards go to reusing existing buildings.",
     "stats": [
       { "pct": 26, "other": 3, "n": 28, "of": 108, "on": 2, "oof": 64,
         "label": "of winners are private houses",
