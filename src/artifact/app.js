@@ -1049,7 +1049,50 @@ export function initArtifact() {
       <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>${radarHTML(e)}`;
     bindRadar(); renderBars(); if (AW.onBuilt) AW.onBuilt();
     // year view: the values ranking sits under the bar chart (it no longer repeats at the bottom of the page)
-    $('eraStats').innerHTML = `<div class="rkblock"><h2>${esc($('tH').textContent)}</h2><div class="sub">${esc($('tSub').textContent)}</div><ol class="rk">${$('rk').innerHTML}</ol></div>`;
+    // Year insights: a few plain-language takeaways that explain the bar chart (who leads, what moved, what is missing).
+    let pi = YEARS.indexOf(y)-1; while (pi>=0 && !WINS(YEARS[pi], AW.src).length) pi--;
+    const pw = pi>=0 ? WINS(YEARS[pi], AW.src) : [], n = ws.length, shr = (l,k) => l.length ? l.filter(o=>o.dims.includes(k)).length/l.length : 0;
+    const cols = DIMS.map((d,k)=>({k, c: ws.filter(o=>o.dims.includes(k)).length, ch: pw.length ? shr(ws,k)-shr(pw,k) : 0}));
+    const names = a => a.map(c=>esc(DIMS[c.k])).join(' · '), pc = v => Math.round(v*100);
+    const top = Math.max(...cols.map(c=>c.c)), low = Math.min(...cols.map(c=>c.c));
+    const lead = cols.filter(c=>c.c===top), least = cols.filter(c=>c.c===low);
+    const up = cols.slice().sort((a,b)=>b.ch-a.ch)[0], dn = cols.slice().sort((a,b)=>a.ch-b.ch)[0];
+    // Plain words instead of percentages: "most winners", "some winners". Each card shows one dot per winner (filled = mentions the value).
+    const say = s => s>=.9 ? 'nearly every winner' : s>=.65 ? 'most winners' : s>=.45 ? 'about half the winners' : s>=.2 ? 'some winners' : s>0 ? 'only a few winners' : 'no winners';
+    const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
+    const dots = k => { const m = ws.filter(o=>o.dims.includes(k)).length, tot = Math.min(n, 30), on = n>30 ? Math.round(m/n*30) : m;
+      return `<div class="dots" aria-hidden="true">${Array.from({length:tot},(_,i)=>`<i${i<on?' class="f"':''}></i>`).join('')}</div><div class="cap">${m} of the ${n} winner${n===1?'':'s'} mention${m===1?'s':''} it</div>`; };
+    const seen = k => { const w = ws.filter(o=>o.dims.includes(k)).sort((a,b)=>b.dims.length-a.dims.length).slice(0,3); return w.length ? `<div class="eg"><em>Seen in</em>${w.map(o=>`<span>${esc(o.name)}</span>`).join('')}</div>` : ''; };
+    const what = k => WHAT[k].split(', ').slice(0,3).join(', ').toLowerCase();
+    const eg = k => ws.filter(o=>o.dims.includes(k)).sort((a,b)=>b.dims.length-a.dims.length).slice(0,2).map(o=>esc(o.name)).join(', ');
+    // "In context": how this year compares with the other years on record (computed, not guessed).
+    const ys = YEARS.filter(yy => yy < y && WINS(yy, AW.src).length), cnt = (yy,k) => WINS(yy, AW.src).filter(o=>o.dims.includes(k)).length;
+    const edge = (yy, k, hi) => { const v = DIMS.map((_,j)=>cnt(yy,j)), t = hi ? Math.max(...v) : Math.min(...v); return v[k]===t; };
+    const run = (k, hi) => { let r = 0; for (let i = ys.length-1; i>=0 && edge(ys[i], k, hi); i--) r++; return r; };
+    const lastEdge = (k, hi) => { for (let i = ys.length-1; i>=0; i--) if (edge(ys[i], k, hi)) return ys[i]; return null; };
+    const since = (k, hi) => { const s0 = shr(ws,k); for (let i = ys.length-1; i>=0; i--) { const s1 = shr(WINS(ys[i], AW.src), k); if (hi ? s1>=s0 : s1<=s0) return ys[i]; } return null; };
+    const ctx = (label, k) => {
+      if (!ys.length) return 'No earlier year to compare with.';
+      if (/Talked/.test(label) || /Hardly/.test(label)) { const hi = /Talked/.test(label), r = run(k, hi), l = lastEdge(k, hi), top = hi ? 'Top value' : 'Least mentioned', on = hi ? 'on top' : 'at the bottom';
+        return r>=2 ? `${top} for ${r+1} years running.` : r===1 ? `Also ${hi ? 'top' : 'least mentioned'} in ${ys[ys.length-1]}.` : l ? `Last ${on} in ${l}.` : `First time ${on}.`; }
+      const hi = /Gaining/.test(label), sy = since(k, hi);
+      return sy ? `${hi ? 'Highest' : 'Lowest'} share since ${sy}.` : `${hi ? 'Highest' : 'Lowest'} share of any year on record.`; };
+    const egs = k => ws.filter(o=>o.dims.includes(k)).sort((a,b)=>b.dims.length-a.dims.length).slice(0,3).map(o=>`<span>${esc(o.name)}</span>`).join('');
+    const why = (label, k) => { const py = pw.length ? YEARS[pi] : null, v = DIMS[k].toLowerCase() + ' qualities';
+      return /Talked/.test(label) ? `Juries wrote about ${v} more than anything else in ${y}.`
+        : /Gaining/.test(label) ? `${v.charAt(0).toUpperCase()+v.slice(1)} came up more often than in ${py}, so juries were paying it more attention.`
+        : /Losing/.test(label) ? `${v.charAt(0).toUpperCase()+v.slice(1)} came up less often than in ${py}, so it mattered less to juries that year.`
+        : `Juries rarely wrote about ${v} in ${y}, so it seldom set a winner apart.`; };
+    const card = (label, k, head, text) => { const m = ws.filter(o=>o.dims.includes(k)).length; return `<div class="ins" style="--c:${DCOL[k]}"><small>${label}</small><strong>${splash(k+3, DCOL[k])}<span>${head}</span></strong><div class="mt"><span class="ct">${m} of ${n} winner${n===1?'':'s'}</span>${/attention/.test(label) ? `<span class="chg">${text}</span>` : ''}</div><p class="cv">${ctx(label,k)}</p><div class="ac"><em>What it suggests</em>${why(label,k)}</div></div>`; };
+        const chg = (k, w) => `<b class="${w==='More'?'up':'dn'}">${w==='More'?'▲ Up':'▼ Down'}</b> from ${pc(shr(pw,k))}% in ${YEARS[pi]}`;
+    const tie = a => names(a.slice(0,3)) + (a.length>3 ? ` +${a.length-3}` : '');
+    const cards = n ? [
+      card('Talked about most', lead[0].k, tie(lead), top===n ? 'Every single winner mentions it.' : `${cap1(say(top/n))} write about it.`),
+      pw.length && up.ch>.1 ? card('Gaining attention', up.k, esc(DIMS[up.k]), chg(up.k, 'More')) : '',
+      pw.length && dn.ch<-.1 ? card('Losing attention', dn.k, esc(DIMS[dn.k]), chg(dn.k, 'Fewer')) : '',
+      card('Hardly mentioned', least[0].k, tie(least), low===0 ? 'None of the winners mention it.' : `${cap1(say(low/n))} write about it.`)
+    ].join('') : '';
+    $('eraStats').innerHTML = `<div class="rkblock"><h2>${esc($('tH').textContent)}</h2><div class="sub">${esc($('tSub').textContent)}</div>${cards ? `<div class="insg">${cards}</div>` : ''}</div>`;
   }
   function setMode(mode){
     AW.mode = mode; const yr = mode === 'year';
@@ -1071,8 +1114,8 @@ export function initArtifact() {
     const pw = pi>=0 ? WINS(YEARS[pi], AW.src) : [];
     const share = (list,k) => list.length ? list.filter(o=>o.dims.includes(k)).length/list.length : 0;
     const rows = DIMS.map((d,k)=>({k, c: ws.filter(o=>o.dims.includes(k)).length, ch: pw.length ? share(ws,k)-share(pw,k) : 0})).sort((a,b)=>b.c-a.c);
-    $('tH').textContent = `Most mentioned in ${y}`;
-    $('tSub').textContent = n ? `Keyword matches in the ${n} winning write-up${n===1?'':'s'}.${pw.length ? ` Share of winners compared with ${YEARS[pi]}.` : ''}` : 'No winners loaded for this year.';
+    $('tH').textContent = `What stood out in ${y}`;
+    $('tSub').textContent = n ? `What the ${n} winner${n===1?'':'s'} of ${y} wrote about most${pw.length ? `, and how that differs from ${YEARS[pi]}` : ''}.` : 'No winners loaded for this year.';
     $('rk').innerHTML = rows.map((r,m)=>`<li><span class="n">${String(m+1).padStart(2,'0')}</span><span class="nm"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DCOL[r.k]};margin-right:8px"></span>${esc(DIMS[r.k])} <small style="color:var(--muted)">${r.c} of ${n}</small></span><span class="ch" style="color:${r.ch>.1?'#1E7A46':r.ch<-.1?'#B33A22':'#55524C'}">${!pw.length?'':r.ch>.1?'▲ rising':r.ch<-.1?'▼ falling':'– steady'}</span></li>`).join('');
     dirSync();
     if (AW.mode==='year') renderYear();
