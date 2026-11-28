@@ -1961,3 +1961,103 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 /* ==== Award trends: yearly insights - labels share one colour (the page's orange) instead of following each value ==== */
 #awardsView .rkblock .ins small,#awardsView .rkblock .ins .ac em{color:var(--hm-ora)}
 #awardsView .rkblock .ins small{color:var(--muted);font-weight:500}
+
+/* ==== Award trends: yearly insights - plain-text examples (qualities + winners) under the count ==== */
+#awardsView .rkblock .ins .mt .qx{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .ins .mt .qx i{font-style:normal;color:var(--muted);margin-right:6px}
+
+/* ==== Award trends: yearly insights - qualities sit with "What it suggests"; "Seen in" removed ==== */
+#awardsView .rkblock .ins .ac .qx{display:block;min-height:4.4em;margin-bottom:14px;font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .ins .ac .qx i{font-style:normal;color:var(--muted);margin-right:6px}
+
+/* ==== Award trends: yearly insights - year-specific "Most often about" line, no gap after the label ==== */
+#awardsView .rkblock .ins .ac .qx{min-height:2.9em;margin-bottom:16px}
+#awardsView .rkblock .ins .ac .qx i{margin-right:0;color:var(--muted)}
+#awardsView .rkblock .ins .ac .qx i::after{content:":"}
+
+/* ==== Award trends: yearly insights - every card has the same count + year-on-year lines, even gap above "Most often about" ==== */
+#awardsView .rkblock .ins .chg{display:block;margin-top:4px}
+#awardsView .rkblock .ins .chg b.eq{color:var(--muted)}
+#awardsView .rkblock .ins .ac{margin-top:20px}
+
+/* ==== Award trends: yearly insights - steadier hover: tint fades in place (no sliding), splash turns without the bounce/overshoot ==== */
+#awardsView .rkblock .ins::before{transform:none;transition:opacity .3s ease}
+#awardsView .rkblock .ins:hover::before{transform:none}
+#awardsView .rkblock .ins strong .splash{transition:transform .3s ease;will-change:transform}
+#awardsView .rkblock .ins:hover strong .splash{transform:scale(1.12) rotate(-12deg)}
+
+/* ==== Award trends: yearly insights - cards share the full width whether a year has 2, 3 or 4 of them ==== */
+#awardsView .rkblock .insg{grid-template-columns:repeat(var(--cols,4),minmax(0,1fr))}
+@media (max-width:900px){#awardsView .rkblock .insg{grid-template-columns:none}}
+
+/* ==== Award trends: yearly insights - room for three lines of "Most often about" so the headings below line up ==== */
+#awardsView .rkblock .ins .ac .qx{min-height:4.35em}
+
+/* ==== Award trends: yearly insights - cards with several tied values: one splash + name per value, hover cycles through their colours ==== */
+#awardsView .rkblock .ins.mc strong{flex-direction:column;align-items:flex-start;gap:4px}
+#awardsView .rkblock .ins.mc strong .mv{display:flex;align-items:center;gap:10px;font-size:clamp(18px,1.45vw,22px);line-height:1.15}
+#awardsView .rkblock .ins.mc strong .mv .splash{width:30px;height:30px;margin-left:0}
+#awardsView .rkblock .ins.mc strong .mv.more{padding-left:40px;font-size:14px;color:var(--muted)}
+@keyframes insCycle{0%,100%{background:var(--c)}33%{background:var(--c1)}66%{background:var(--c2)}}
+#awardsView .rkblock .ins.mc:hover::before{animation:insCycle 3.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){#awardsView .rkblock .ins.mc:hover::before{animation:none}}
+
+/* ==== Award trends: yearly insights - tighter tied-value list, value names never run past the card edge ==== */
+#awardsView .rkblock .ins strong{font-size:clamp(20px,1.5vw,26px)}
+#awardsView .rkblock .ins.mc strong{gap:2px}
+#awardsView .rkblock .ins.mc strong .mv{gap:8px;font-size:clamp(16px,1.2vw,19px)}
+#awardsView .rkblock .ins.mc strong .mv .splash{width:24px;height:24px}
+#awardsView .rkblock .ins.mc strong .mv.more{padding-left:32px;font-size:13px}
+#awardsView .rkblock .ins.mc strong .mv{margin:0;padding:0;min-height:0;border:0}
+#awardsView .rkblock .ins.mc strong .mv.more{padding:0 0 0 32px}
+
+/* ==== Award trends: yearly insights - four or more tied values: all shown, two per row ==== */
+#awardsView .rkblock .ins.many strong{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;align-items:start}
+#awardsView .rkblock .ins.many strong .mv{align-items:flex-start;gap:6px;font-size:15px;line-height:1.2;min-width:0}
+#awardsView .rkblock .ins.many strong .mv .splash{flex:none;width:22px;height:22px}
+
+/* ==== Award trends: yearly insights - one value-name size and splash size on every card, whatever the number of values ==== */
+#awardsView .rkblock .ins strong,#awardsView .rkblock .ins.mc strong .mv,#awardsView .rkblock .ins.many strong .mv{font-size:clamp(17px,1.3vw,20px);line-height:1.2;letter-spacing:-.01em}
+#awardsView .rkblock .ins strong .splash,#awardsView .rkblock .ins.mc strong .mv .splash,#awardsView .rkblock .ins.many strong .mv .splash{width:26px;height:26px;margin-left:0}
+#awardsView .rkblock .ins strong,#awardsView .rkblock .ins.mc strong .mv{gap:10px}
+#awardsView .rkblock .ins.mc strong{gap:8px}
+#awardsView .rkblock .ins.many strong{gap:8px 12px}
+
+/* ==== Award trends: yearly insights - big ties use the same one-per-line list (the two-column grid let long names run into each other) ==== */
+#awardsView .rkblock .ins.many strong{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+#awardsView .rkblock .ins.many strong .mv{align-items:center;gap:10px;min-width:0}
+#awardsView .rkblock .ins strong .mv>span{min-width:0;overflow-wrap:anywhere}
+
+/* ==== Award trends: yearly insights - tied values: one value shown at a time, click the card to step to the next ==== */
+#awardsView .rkblock .ins.mc{cursor:pointer}
+#awardsView .rkblock .ins.mc small{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+#awardsView .rkblock .ins.mc .pg{flex:none;margin:0;padding:0;border:0;background:none;font:inherit;font-size:13px;font-weight:500;color:var(--hm-ora);cursor:pointer}
+#awardsView .rkblock .ins.mc .pg:hover{text-decoration:underline}
+#awardsView .rkblock .ins.mc strong,#awardsView .rkblock .ins.mc.many strong{display:flex;flex-direction:row;align-items:center;gap:10px}
+#awardsView .rkblock .ins.mc:hover::before{animation:none}
+#awardsView .rkblock .ins.mc::before{transition:opacity .3s ease,background-color .3s ease}
+
+/* ==== Award trends: yearly insights - tied values: dots at the bottom right (one per value) replace the "1 of N" text ==== */
+#awardsView .rkblock .ins{padding-bottom:46px}
+#awardsView .rkblock .ins .vdots{position:absolute;right:22px;bottom:18px;display:flex;gap:8px}
+#awardsView .rkblock .ins .vdots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#CFC9BC;cursor:pointer;transition:background-color .25s ease,transform .25s ease}
+#awardsView .rkblock .ins .vdots button:hover{background:var(--hm-edge)}
+#awardsView .rkblock .ins .vdots button.on{background:var(--c);transform:scale(1.25)}
+#awardsView .rkblock .ins.mc small{display:block}
+
+/* ==== Award trends: yearly insights - tied values: every value's splash sits in the card header, the active one lit, so it is clear there is more than one ==== */
+#awardsView .rkblock .ins.mc small{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#awardsView .rkblock .ins .vsw{display:flex;gap:6px;flex:none}
+#awardsView .rkblock .ins .vsw button{width:30px;height:30px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;opacity:.35;filter:saturate(.6);transition:opacity .25s ease,filter .25s ease,transform .25s ease}
+#awardsView .rkblock .ins .vsw button svg{display:block;width:100%;height:100%}
+#awardsView .rkblock .ins .vsw button:hover{opacity:.75}
+#awardsView .rkblock .ins .vsw button.on{opacity:1;filter:none;transform:scale(1.05)}
+#awardsView .rkblock .ins .chg .hint{color:var(--hm-ora)}
+#awardsView .rkblock .ins.mc small>span:first-child{white-space:nowrap}
+#awardsView .rkblock .ins .vsw{gap:2px}
+#awardsView .rkblock .ins .vsw button{width:26px;height:26px}
+
+/* ==== Award trends: yearly insights - the splash switcher shrinks to fit inside the card padding instead of running past it ==== */
+#awardsView .rkblock .ins.mc small>span:first-child{flex:0 0 auto}
+#awardsView .rkblock .ins .vsw{flex:1 1 0;min-width:0;justify-content:flex-end;gap:0}
+#awardsView .rkblock .ins .vsw button{flex:0 1 26px;min-width:14px;height:auto;aspect-ratio:1}

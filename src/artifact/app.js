@@ -1078,21 +1078,54 @@ export function initArtifact() {
       const hi = /Gaining/.test(label), sy = since(k, hi);
       return sy ? `${hi ? 'Highest' : 'Lowest'} share since ${sy}.` : `${hi ? 'Highest' : 'Lowest'} share of any year on record.`; };
     const egs = k => ws.filter(o=>o.dims.includes(k)).sort((a,b)=>b.dims.length-a.dims.length).slice(0,3).map(o=>`<span>${esc(o.name)}</span>`).join('');
-    const why = (label, k) => { const py = pw.length ? YEARS[pi] : null, v = DIMS[k].toLowerCase() + ' qualities';
-      return /Talked/.test(label) ? `Juries wrote about ${v} more than anything else in ${y}.`
-        : /Gaining/.test(label) ? `${v.charAt(0).toUpperCase()+v.slice(1)} came up more often than in ${py}, so juries were paying it more attention.`
-        : /Losing/.test(label) ? `${v.charAt(0).toUpperCase()+v.slice(1)} came up less often than in ${py}, so it mattered less to juries that year.`
-        : `Juries rarely wrote about ${v} in ${y}, so it seldom set a winner apart.`; };
-    const card = (label, k, head, text) => { const m = ws.filter(o=>o.dims.includes(k)).length; return `<div class="ins" style="--c:${DCOL[k]}"><small>${label}</small><strong>${splash(k+3, DCOL[k])}<span>${head}</span></strong><div class="mt"><span class="ct">${m} of ${n} winner${n===1?'':'s'}</span>${/attention/.test(label) ? `<span class="chg">${text}</span>` : ''}</div><p class="cv">${ctx(label,k)}</p><div class="ac"><em>What it suggests</em>${why(label,k)}</div></div>`; };
+    // What each value is about, in plain words, and the specific things year write-ups say under it (matched on the same word stems the tagger uses).
+    const DEF = ['how a building looks and is recognised','how well a building works for the people using it','belonging and a sense of place','bringing people together','heritage and local identity','greenery and climate response','long-term value and local activity','construction and craft','comfort, health and safety','how a building relates to its site and neighbours'];
+    const SPEC = [
+      [['form and facade',/(facade|façade|form|massing|composition|proportion|sculpt)/],['beauty and elegance',/(beaut|elegan|refined|poetic|handsome|delight)/],['striking, iconic looks',/(striking|iconic|visual|expression|minimalis)/]],
+      [['layout and circulation',/(layout|circulation|planning|wayfinding)/],['accessibility',/(accessib|barrier-free|usab)/],['flexibility',/(flexib|adaptab)/],['efficiency',/(efficien|practical|functional)/]],
+      [['identity and character',/(identity|character|sense of place)/],['memory and nostalgia',/(memor|nostalg|beloved|cherish|legacy)/],['belonging and warmth',/(belong|familiar|homely|intimate|emotional|soul)/]],
+      [['community',/(communit|communal|kampung)/],['gathering and interaction',/(gather|interact|shared|togetherness|bonding)/],['public space',/(public space|public realm|civic)/],['residents and neighbours',/(resident|neighbo|multi-generation|inclusiv)/]],
+      [['heritage and history',/(heritage|histor|colonial|the past|monument)/],['conservation and restoration',/(conserv|restor|adaptive re)/],['tradition and culture',/(cultur|tradition|vernacular|shophouse)/]],
+      [['greenery and landscape',/(green|landscap|garden|planting|nature|biophil|biodivers)/],['sustainability and energy',/(sustainab|energy|carbon|solar|rainwater|environmental)/],['ventilation and climate',/(ventilat|passive|climat|tropical)/]],
+      [['cost and affordability',/(cost|budget|afford)/],['commercial and retail activity',/(commercial|retail|business|market)/],['tourism and investment',/(touris|investment|revenue|viab|economic|productivity|maintenance)/]],
+      [['craft and detailing',/(craft|detail|precision|rigo)/],['construction and structure',/(construction|structur|engineer|modular|fabricat)/],['innovation',/(innovat|inventive|technolog|execut)/]],
+      [['comfort and wellbeing',/(comfort|well-?being|wellness|health)/],['daylight and calm',/(daylight|natural light|calm|seren|tranquil|peaceful)/],['privacy and retreat',/(privacy|respite|sanctuary|retreat|restorative|healing|safe)/]],
+      [['surroundings and neighbourhood',/(surrounding|neighbourhood|adjacent|precinct|streetscape|urban fabric)/],['site and setting',/(context|site|setting|terrain|topograph)/],['blending in with the city',/(integrat|blends|respectful|sensitiv|skyline|respon)/]]
+    ];
+    const often = (k, c) => { const w = ws.filter(o=>o.dims.includes(k)), r = SPEC[k].map(([l,rx])=>[l, w.filter(o=>rx.test((o.cite||'').toLowerCase())).length]).filter(x=>x[1]>0).sort((p,q)=>q[1]-p[1]).slice(0,c||2).map(x=>x[0]);
+      return r.length ? r.join(' and ') : SPEC[k][0][0]; };
+    const lst = a => a.length>1 ? a.slice(0,-1).join(', ') + ' and ' + a[a.length-1] : a[0];
+    const why = (label, k, m, ks) => { const py = pw.length ? YEARS[pi] : null, p = DEF[k];
+      if (ks.length>3) return /Talked/.test(label) ? `${ks.length} ideas came up equally often in ${y}, so none clearly led.` : `${m ? 'Few' : 'No'} write-ups were about any of these ${ks.length} ideas, so juries rarely drew on them in ${y}.`;
+      if (ks.length>1) { const ps = lst(ks.map(j=>DEF[j])), more = '';
+        return /Talked/.test(label) ? `These ideas came up equally often in ${y}: ${ps}${more}. None clearly led.`
+          : `${m ? 'Few' : 'No'} write-ups were about these ideas: ${ps}${more}. Juries rarely drew on any of them in ${y}.`; }
+      return /Talked/.test(label) ? `Juries wrote about ${p} more than anything else, so it was the idea that came up most in ${y}.`
+        : /Gaining/.test(label) ? `More ${y} write-ups than ${py} ones were about ${p}, so this idea is gaining ground.`
+        : /Losing/.test(label) ? `Fewer ${y} write-ups than ${py} ones were about ${p}, so this idea is fading from the conversation.`
+        : `${m ? 'Few' : 'No'} write-ups were about ${p}, so juries rarely drew on this idea in ${y}.`; };
+    // Same second line on every card: how the share moved since the previous year with winners.
+    const trend = k => { if (!pw.length) return 'No earlier year to compare'; const a = shr(ws,k), b = shr(pw,k), d = a-b;
+      return d>.05 ? `<b class="up">▲ Up</b> from ${pc(b)}% in ${YEARS[pi]}` : d<-.05 ? `<b class="dn">▼ Down</b> from ${pc(b)}% in ${YEARS[pi]}` : `<b class="eq">● Steady</b> at ${pc(b)}% in ${YEARS[pi]}`; };
+    const card = (label, ks, head) => { const k = ks[0], multi = ks.length>1, hi = /Talked/.test(label), m = ws.filter(o=>o.dims.includes(k)).length;
+      const cnt = `${m} of ${n} winner${n===1?'':'s'}${multi ? ' each' : ''}`, tr = multi ? `Tied for ${hi ? 'the top spot' : 'the bottom spot'}` : trend(k),
+        cv = multi ? `${ks.length} values share the ${hi ? 'top' : 'bottom'} spot.` : ctx(label,k), qx = often(k);
+      return `<div class="ins${multi ? ' mc' : ''}"${multi ? ` data-vs="${encodeURIComponent(JSON.stringify(ks.map(j=>({n:DIMS[j], c:DCOL[j], sp:splash(j+3, DCOL[j]), q:often(j)}))))}"` : ''} style="--c:${DCOL[k]};--c1:${DCOL[ks[1]??k]};--c2:${DCOL[ks[2]??ks[1]??k]}">${multi ? `<small><span>${label}</span><span class="vsw">${ks.map((j,i)=>`<button type="button" data-i="${i}" class="${i ? '' : 'on'}" title="${esc(DIMS[j])}" aria-label="Show ${esc(DIMS[j])}">${splash(j+3, DCOL[j])}</button>`).join('')}</span></small>` : `<small>${label}</small>`}<strong>${multi ? `<span class="mv">${splash(k+3, DCOL[k])}<span>${esc(DIMS[k])}</span></span>` : `${splash(k+3, DCOL[k])}<span>${head}</span>`}</strong><div class="mt"><span class="ct">${cnt}</span><span class="chg">${tr}</span></div><p class="cv">${cv}</p><div class="ac"><span class="qx"><i>Most often about</i> ${esc(qx)}</span><em>What it suggests</em>${why(label,k,m,ks)}</div></div>`; };
         const chg = (k, w) => `<b class="${w==='More'?'up':'dn'}">${w==='More'?'▲ Up':'▼ Down'}</b> from ${pc(shr(pw,k))}% in ${YEARS[pi]}`;
     const tie = a => names(a.slice(0,3)) + (a.length>3 ? ` +${a.length-3}` : '');
-    const cards = n ? [
-      card('Talked about most', lead[0].k, tie(lead), top===n ? 'Every single winner mentions it.' : `${cap1(say(top/n))} write about it.`),
-      pw.length && up.ch>.1 ? card('Gaining attention', up.k, esc(DIMS[up.k]), chg(up.k, 'More')) : '',
-      pw.length && dn.ch<-.1 ? card('Losing attention', dn.k, esc(DIMS[dn.k]), chg(dn.k, 'Fewer')) : '',
-      card('Hardly mentioned', least[0].k, tie(least), low===0 ? 'None of the winners mention it.' : `${cap1(say(low/n))} write about it.`)
-    ].join('') : '';
-    $('eraStats').innerHTML = `<div class="rkblock"><h2>${esc($('tH').textContent)}</h2><div class="sub">${esc($('tSub').textContent)}</div>${cards ? `<div class="insg">${cards}</div>` : ''}</div>`;
+    const cardList = n ? [
+      card('Talked about most', lead.map(c=>c.k), tie(lead)),
+      pw.length && up.ch>.1 ? card('Gaining attention', [up.k], esc(DIMS[up.k])) : '',
+      pw.length && dn.ch<-.1 ? card('Losing attention', [dn.k], esc(DIMS[dn.k])) : '',
+      card('Hardly mentioned', least.map(c=>c.k), tie(least))
+    ].filter(Boolean) : [], cards = cardList.join('');
+    // a year with no winners loaded has nothing to say, so the section is left out
+    $('eraStats').innerHTML = !n ? '' : `<div class="rkblock"><h2>${esc($('tH').textContent)}</h2><div class="sub">${esc($('tSub').textContent)}</div>${cards ? `<div class="insg" style="--cols:${cardList.length}">${cards}</div>` : ''}</div>`;
+    // A card covering several tied values shows one at a time; clicking it moves to the next, and the splashes in its header jump straight to one.
+    $('eraStats').querySelectorAll('.ins.mc').forEach(c => { const vs = JSON.parse(decodeURIComponent(c.dataset.vs)); let i = 0;
+      const show = n => { i = n; const v = vs[i]; c.style.setProperty('--c', v.c); c.querySelector('strong').innerHTML = `<span class="mv">${v.sp}<span>${esc(v.n)}</span></span>`;
+        c.querySelectorAll('.vsw button').forEach((d,j) => d.classList.toggle('on', j===i)); c.querySelector('.qx').lastChild.textContent = ' ' + v.q; };
+      c.addEventListener('click', e => { const d = e.target.closest('.vsw button'); show(d ? +d.dataset.i : (i+1) % vs.length); }); });
   }
   function setMode(mode){
     AW.mode = mode; const yr = mode === 'year';
