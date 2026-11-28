@@ -881,12 +881,20 @@ export function initArtifact() {
       <div class="srcs">${ns ? `<span class="awsrc sia">${ns} SIA</span>` : ''}${np ? `<span class="awsrc pda">${np} PDA</span>` : ''}</div></div>
       ${radarHTML(e)}
       `;
-    $('eraStats').innerHTML = `<div class="sts">${e.stats.map(s=>`<div class="st"><b>${s.pct}%</b><span>${esc(s.label)}</span>
-        <div class="ebar" role="img" aria-label="${s.pct}% in ${esc(e.years)} (${s.n} of ${s.of}), ${s.other}% in other eras (${s.on} of ${s.oof})">
-          <div class="r"><em>${esc(e.years)}</em><span class="tr"><i style="width:${s.pct}%"></i></span><u>${s.n} of ${s.of}</u></div>
-          <div class="r o"><em>Other eras</em><span class="tr"><i style="width:${Math.max(s.other,1)}%"></i></span><u>${s.on} of ${s.oof}</u></div></div>
+    const oth = e===ERAS[ERAS.length-1] ? `${ERAS[0].a}–${e.a-1}` : e===ERAS[0] ? `${e.b+1}–${ERAS[ERAS.length-1].b}` : 'Other eras';
+    // Plain-language version: "1 in 4", and a row of 20 squares per period (each square = 5% of winners) instead of percentages.
+    const inN = p => `1 in ${Math.max(2, Math.round(100/Math.max(p,1)))}`, sq = p => Math.max(Math.round(p/5), p>0 ? 1 : 0);
+    const prevT = s => s.other < 5 ? `Before that it was rare: just ${s.on} ${s.on===1?'winner':'winners'} in ${esc(oth)}.` : s.pct===s.other ? `About the same in ${esc(oth)}.` : `In ${esc(oth)} it was about ${inN(s.other)}.`;
+    // Purpose of this block: explain WHY the era has the name it has. A heading names the era, each card is one piece of evidence:
+    // the claim in plain words, how this era compares with the others (two simple bars), what it means, and buildings that show it.
+    const mx = s => Math.max(s.pct, s.other) * 1.15;
+    const bar = (cls, yrs, p) => `<div class="r ${cls}"><em>${esc(yrs)}</em><span class="tr"><i style="width:${(p/mx_)*100}%"></i></span><b>${inN(p)}</b></div>`;
+    let mx_ = 1;
+    $('eraStats').innerHTML = `<div class="why"><h2>What makes this the ${esc(e.name)} era</h2><div class="sub">${esc(e.line)} Two patterns in the ${esc(e.years)} winners’ write-ups:</div></div>
+      <div class="sts">${e.stats.map((s,n)=>{ mx_ = mx(s); return `<div class="st sx"><div class="hd"><i>${n+1}</i><b>${inN(s.pct)}</b><span>${esc(/^of\s/.test(s.label) ? s.label.replace(/^of\s+/,'') : 'citations ' + s.label)}</span><small>${s.n} of ${s.of} winners from ${esc(e.years)}</small></div>
+        <div class="cmpb" role="img" aria-label="${s.n} of ${s.of} in ${esc(e.years)}, ${s.on} of ${s.oof} in ${esc(oth)}">${bar('now',e.years,s.pct)}${bar('then',oth,s.other)}</div>
         <p class="nt">${esc(s.note)}</p>
-        <div class="eg"><em>Seen in</em>${s.eg.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>
+        <div class="eg"><em>See it in</em>${s.eg.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`; }).join('')}</div>
 `;
     bindRadar(); placeEraBand(); if (AW.onBuilt) AW.onBuilt(); dirSync();
   }
@@ -905,14 +913,14 @@ export function initArtifact() {
   function onChartMove(e){
     const {i, y} = chartAt(e);
     AW.cross.setAttribute('x1', cxi(i)); AW.cross.setAttribute('x2', cxi(i)); AW.cross.classList.add('on');
-    let best = null, bd = 18;
+    let best = null, bd = Infinity;
     AW.on.forEach(k=>{ const d = Math.abs(cyv(AW.cur[k][i]) - y); if (d < bd) { bd = d; best = k; } });
-    focusTheme(best); showTip(i);
+    showTip(i, best);   // lines are only highlighted from the legend, so the chart just reads out the nearest line
   }
   function onChartLeave(){ AW.cross.classList.remove('on'); focusTheme(null); if (AW.tip) AW.tip.hidden = true; }
-  function showTip(i){
+  function showTip(i, near){
     // Short on purpose: the year, the value you are following, and how many of that year's winners mention it.
-    const y = YEARS[i], total = WINS(y, AW.src).length, k = AW.lead != null ? AW.lead : 0;
+    const y = YEARS[i], total = WINS(y, AW.src).length, k = AW.lead != null ? AW.lead : (near != null ? near : 0);
     let body;
     if (!total) body = `<div class="ft">${AW.src==='sia' ? 'SIA project pages start in 2021' : 'No award held this year'}</div>`;
     else { // the chart already shows the count, so the tooltip adds what it can't: the share of that year's winners, and the change from the year before
@@ -931,20 +939,20 @@ export function initArtifact() {
     if (h !== undefined) AW.hov = h;
     const k = AW.hov != null ? AW.hov : (AW.sel != null ? AW.sel : null);
     AW.focus = k;
-    // Always highlight one dimension: the one you point at or picked, else the era's most-mentioned.
-    const lead = k !== null ? k : eraTop(); AW.lead = lead;
-    (AW.th||[]).forEach((t,i)=>{ t.g.classList.toggle('dim', lead!==i); t.g.classList.toggle('hi', lead===i); });
+    // Nothing is highlighted by default: only the legend value you hover over (or click) stands out.
+    const lead = k !== null ? k : null; AW.lead = lead;
+    (AW.th||[]).forEach((t,i)=>{ t.g.classList.toggle('dim', lead!==null && lead!==i); t.g.classList.toggle('hi', lead===i); });
     drawVals(); drawLegend();
   }
   function eraTop(){ const e = ERAS[AW.era] || ERAS[ERAS.length-1], S = SER(AW.src); let best = 0, bv = -1;
     ACATS.forEach((_,c)=>{ const s = YEARS.reduce((a,y,i)=>a+(y>=e.a && y<=e.b ? S[c][i] : 0), 0); if (s > bv) { bv = s; best = c; } }); return best; }
   // The count for every year on the highlighted line, as pills in the same style as the bar chart (the highest one filled).
-  function drawVals(){ if (!AW.vals || !AW.cur || AW.lead == null) return; const g = AW.vals, k = AW.lead, a = AW.cur[k]; g.innerHTML = '';
+  function drawVals(){ if (!AW.vals || !AW.cur) return; if (AW.lead == null) { AW.vals.innerHTML = ''; return; } const g = AW.vals, k = AW.lead, a = AW.cur[k]; g.innerHTML = '';
     const top = a.indexOf(Math.max(...a)), hasTop = Math.max(...a) > 0;
     a.forEach((v,i)=>{ const r = Math.round(v), x = cxi(i), y = cyv(v), pw = 14+String(r).length*8, isTop = hasTop && i===top;
       el('rect',{x:x-pw/2,y:y-32,width:pw,height:22,rx:11,fill:isTop?ACOL[k]:'#fff',stroke:ACOL[k],'stroke-width':1.5},g);
       const t = el('text',{x:x,y:y-16.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:isTop?'#fff':'#191817','font-family':'Inter Tight, sans-serif'},g); t.textContent = r; }); }
-  function drawLegend(){ if (!AW.leg || AW.lead == null) return; const k = AW.lead, a = SER(AW.src)[k], sum = a.reduce((p,v)=>p+v,0), pk = Math.max(...a), total = WIN.filter(o=>AW.src==='all' || o.src===AW.src).length;
+  function drawLegend(){ if (!AW.leg) return; if (AW.lead == null) { AW.chips.forEach((c,i)=>{ c.classList.remove('on'); c.setAttribute('aria-pressed', AW.sel===i); }); return; } const k = AW.lead, a = SER(AW.src)[k], sum = a.reduce((p,v)=>p+v,0), pk = Math.max(...a), total = WIN.filter(o=>AW.src==='all' || o.src===AW.src).length;
     AW.chips.forEach((c,i)=>{ c.classList.toggle('on', i===k); c.setAttribute('aria-pressed', AW.sel===i); }); }
   function applyVisibility(){
     focusTheme();
