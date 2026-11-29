@@ -1342,3 +1342,1289 @@ body:has(#mapBox.map-expanded){overflow:hidden}
   font-family:'Inter Tight',system-ui,sans-serif;
   font-style:normal;
 }
+
+/* ==== Award trends: match the Heat map look (square panels, paper cards, orange accent, A-D style selectors) ==== */
+#awardsView{--hm-ora:#F05628;--hm-edge:#B5AEA1}
+/* header: same light, large heading and body copy as the Heat map section */
+#awardsView .aw-head h1{font-size:clamp(36px,3.6vw,100px);font-weight:300;line-height:1.05;letter-spacing:-.04em;max-width:none}
+#awardsView .aw-head p{max-width:620px;font-size:16px;line-height:1.5;color:var(--body)}
+#awardsView .aw-head p b{background:none;padding:0;font-weight:600;color:var(--ink)}
+/* panels: square, like the map box and its side panel */
+#awardsView .macro{background:#fff;border:1px solid var(--hm-edge);border-radius:0}
+#awardsView .erasum{background:var(--paper);border:1px solid var(--rule);border-radius:0;box-shadow:0 2px 4px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.12)}
+#awardsView .micro .wins{background:#fff;border:1px solid var(--hm-edge);border-radius:0}
+#awardsView .macro h2,#awardsView .micro h2{font-size:20px;font-weight:600;letter-spacing:-.02em;color:var(--hm-ora)}
+#awardsView .macro .sub,#awardsView .micro .wins .sub{font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .awrow .erasum h3{font-weight:400;letter-spacing:-.03em}
+/* selectors: square cards, orange outline when active (like View A-D) */
+#awardsView .seg{padding:0;background:none;border-radius:0;gap:10px}
+#awardsView .seg button{min-height:40px;padding:0 18px;border:1px solid var(--rule);border-radius:0;background:var(--paper);color:var(--ink);font-size:14px;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s,border-color .2s}
+#awardsView .seg button:hover{transform:translateY(-2px);background:#fff;border-color:var(--ink);box-shadow:0 8px 20px rgba(20,20,20,.08)}
+body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink);border:2px solid var(--hm-ora);padding:0 17px;box-shadow:0 8px 22px rgba(240,86,40,.14)}
+#awardsView .macro .eras{gap:10px;border-bottom:0}
+#awardsView .macro .eras button{border:1px solid var(--rule);border-radius:0;background:var(--paper);padding:12px 14px 14px;transition:transform .2s ease,box-shadow .2s ease,background .2s,border-color .2s}
+#awardsView .macro .eras button:hover{transform:translateY(-2px);background:#fff;border-color:var(--ink);box-shadow:0 8px 20px rgba(20,20,20,.08)}
+#awardsView .macro .eras button[aria-selected=true]{background:#fff;border:2px solid var(--hm-ora);padding:11px 13px 13px;box-shadow:0 8px 22px rgba(240,86,40,.14)}
+#awardsView .macro .eras button[aria-selected=true]::after{display:none}
+#awardsView .macro .eras .nm{font-size:16px;font-weight:400;letter-spacing:-.02em}
+#awardsView .macro .eras button[aria-selected=true] .nm{font-weight:600}
+#awardsView .cdd-btn,#awardsView .dirmore,#awardsView .dirtoggle,#awardsView .dsearch,#awardsView .dsearch input,#awardsView .wl a{border-radius:0}
+#awardsView .cdd-btn:hover{border-color:var(--ink)}
+#awardsView .cdd.open .cdd-btn,#awardsView .cdd-btn:focus-visible{border-color:var(--hm-ora);box-shadow:0 0 0 3px rgba(240,86,40,.15)}
+#awardsView .cdd-menu{border-radius:0;border-color:var(--rule);box-shadow:0 2px 4px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.12)}
+#awardsView .cdd-menu [role=option]{border-radius:0}
+#awardsView .cdd-menu [role=option][aria-selected=true]{background:rgba(240,86,40,.08);color:var(--hm-ora)}
+#awardsView .dirtoggle[aria-pressed=true]{background:rgba(240,86,40,.08);border-color:var(--hm-ora);color:var(--hm-ora)}
+#awardsView .dir .dirreset{color:var(--hm-ora)}
+/* accents that were blue */
+#awardsView .dir .wl .tags span.on,#awardsView .dir .wl .mt .also{background:rgba(240,86,40,.1);color:var(--hm-ora)}
+#awardsView .dir .wl .yrs li:first-child::before{background:var(--hm-ora);border-color:var(--hm-ora)}
+#awardsView .macro .eras .now{color:var(--hm-ora)}
+#awardsView .dir .dsearch input:focus{border-color:var(--hm-ora);box-shadow:0 0 0 3px rgba(240,86,40,.15)}
+
+/* ==== Award trends: era tabs laid out like the Heat map View A-D cards (title left, year badge top right) ==== */
+#awardsView .macro .eras button{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;align-items:start;column-gap:10px;row-gap:10px;min-height:84px;padding:14px 16px 16px;text-align:left}
+#awardsView .macro .eras .yr{display:contents}
+#awardsView .macro .eras .yr>span:first-child{grid-column:1;grid-row:1;align-self:center;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;font-weight:500;letter-spacing:0;color:var(--muted);white-space:nowrap}
+#awardsView .macro .eras .nm{grid-column:1/-1;grid-row:2;align-self:end;font-size:19px;font-weight:400;line-height:1.15;letter-spacing:-.02em;color:var(--ink)}
+#awardsView .macro .eras .now{grid-column:2;grid-row:1;align-self:center;justify-self:end;padding:3px 10px;background:var(--hm-ora);color:#fff;font-size:12.5px;font-weight:500;line-height:1.3}
+#awardsView .macro .eras button[aria-selected=true]{padding:13px 15px 15px}
+#awardsView .macro .eras button[aria-selected=true] .nm{font-weight:600}
+@media (max-width:760px){#awardsView .macro .eras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ==== Award trends: remaining blue highlights (radar axis label and spoke, trend bars, links) to Heat map orange ==== */
+#awardsView .eradar .al.on,#awardsView .eradar .al.pin{fill:#F05628}
+#awardsView .eradar .sp.on,#awardsView .eradar .sp.pin{stroke:rgba(240,86,40,.45)}
+#awardsView .eradar .pm{fill:rgba(240,86,40,.14);stroke:#F05628}
+#awardsView .eradar .trend .tb.on i{background:#F05628}
+#awardsView .dir .dirlink{color:#F05628}
+
+/* ==== Award trends: shorter header, key phrases highlighted, award source pills ==== */
+#awardsView .aw-head p{max-width:680px}
+/* Award badges: one neutral style for every award, so adding an award needs no new colour or CSS */
+#awardsView .awsrc{background:#EFEBE3;color:var(--ink);border:1px solid transparent}
+
+/* ==== Award trends: clearer line chart (one highlighted dimension, soft glow, value pills, clickable key) ==== */
+#awardsView #lc .th{transition:opacity .3s}
+#awardsView #lc .th.dim{opacity:.22}
+#awardsView #lc .th .ln{stroke-width:1.6}
+#awardsView #lc .th.hi .ln{stroke-width:4;filter:drop-shadow(0 5px 7px color-mix(in srgb,var(--c) 45%,transparent))}
+#awardsView #lc .th .dt{opacity:0;transition:opacity .2s}
+#awardsView #lc .th.hi .dt{opacity:1}
+#awardsView #lc .th.hi .ar{opacity:1}
+#awardsView #lc[style*="display: none"]+#awLegend{display:none}
+#awardsView #awLegend{margin-top:14px;padding-top:14px;border-top:1px solid #ECE7DE}
+#awardsView #awLegend .cap{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;min-height:26px;margin-bottom:12px;font-size:14px;color:var(--body)}
+#awardsView #awLegend .cap i{align-self:center;width:12px;height:12px;border-radius:50%}
+#awardsView #awLegend .cap b{font-family:'Inter Tight',system-ui,sans-serif;font-size:18px;font-weight:600;color:var(--ink)}
+#awardsView #awLegend .chips{display:flex;flex-wrap:wrap;gap:8px}
+#awardsView #awLegend .chips button{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 11px;border:1px solid #E4DFD5;border-radius:999px;background:#fff;color:var(--body);font:inherit;font-size:13px;cursor:pointer;transition:background .15s,border-color .15s,color .15s,box-shadow .15s}
+#awardsView #awLegend .chips button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+#awardsView #awLegend .chips button:hover{border-color:var(--c)}
+#awardsView #awLegend .chips button.on{background:color-mix(in srgb,var(--c) 12%,#fff);border-color:var(--c);color:var(--ink);font-weight:600;box-shadow:0 4px 12px color-mix(in srgb,var(--c) 25%,transparent)}
+#awardsView #awLegend .chips button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* ==== Award trends: year bar chart restyled to match the line chart (pill bars on a track, leader emphasised) ==== */
+#awardsView #bc .bar:hover rect{opacity:1}
+#awardsView #bc.hasLead .bar:not(.top) rect:not(.trk):not(.pill){opacity:.72;transition:opacity .2s}
+#awardsView #bc.hasLead .bar:not(.top):hover rect:not(.trk):not(.pill),#awardsView #bc.hasLead .bar:not(.top):focus-visible rect:not(.trk):not(.pill){opacity:1}
+#awardsView #bc .bar:hover .trk{fill:#EBE6DA}
+#awardsView #bc .bar.top rect:not(.trk):not(.pill){filter:drop-shadow(0 6px 8px rgba(25,24,23,.18))}
+#awardsView #bc .bar .trk{animation:none}
+
+/* ==== Award trends: chart header and controls (labelled groups, joined View switch, Awards on the right) ==== */
+#awardsView .macro .hd h2{font-size:30px;line-height:1.1;letter-spacing:-.02em}
+#awardsView .macro .hd .sub{max-width:62ch;margin-top:8px;font-size:15px;line-height:1.5}
+#awardsView .macro .awbar{align-items:flex-end;gap:14px 20px;margin-top:22px}
+#awardsView .macro .awlab{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .macro .awlab span{margin-left:8px;font-family:'Inter Tight',system-ui,sans-serif;font-size:12.5px;letter-spacing:0;text-transform:none}
+#awardsView .macro .awctl{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+#awardsView .macro .awbar .fsel{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .macro .awbar .fsel select{font-family:'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none;height:42px;border-radius:0}
+#awardsView .macro .awbar .awctl+.fsel{margin-left:auto}
+#awardsView .macro .awbar .fsel[hidden]{display:none}
+#awardsView .macro .seg{gap:0}
+#awardsView .macro .seg button{min-width:104px;margin-left:-1px;min-height:42px}
+#awardsView .macro .seg button:first-child{margin-left:0}
+#awardsView .macro .seg button:hover{transform:none;box-shadow:none}
+#awardsView .macro .seg button[aria-pressed=true]{position:relative;z-index:1;box-shadow:none}
+#awardsView .macro .awlab-p{margin:22px 0 10px}
+@media (max-width:760px){#awardsView .macro .awbar .awctl+.fsel{margin-left:0}}
+#awardsView .macro .hd h2{font-size:28px}
+#awardsView .macro .hd .sub .rd{display:block;margin-top:8px;font-size:13.5px;color:var(--muted)}
+
+/* ==== Award trends: tidy header, controls grouped on one aligned row ==== */
+#awardsView .macro .hd h2{font-size:32px}
+#awardsView .macro .hd .sub{max-width:none;margin-top:6px}
+#awardsView .macro .awbar{gap:12px 28px;margin-top:20px;padding-bottom:20px;border-bottom:1px solid #ECE7DE}
+#awardsView .macro .awbar .awctl+.fsel{margin-left:0}
+#awardsView .macro .awlab,#awardsView .macro .awbar .fsel{line-height:14px}
+#awardsView .macro .awbar .fsel select{height:42px;box-sizing:border-box}
+#awardsView .macro .seg button{box-sizing:border-box}
+#awardsView .macro .eras{margin-top:20px}
+#awardsView .macro .awbar .cdd,#awardsView .macro .awbar .cdd-btn{height:42px;box-sizing:border-box}
+#awardsView .macro .awbar .cdd{display:block}
+
+/* ==== Award trends: year buttons for the chosen era (By year view), replacing the Year dropdown ==== */
+#awardsView #yearFsel,#awardsView #yearFsel[hidden]{display:none}
+#awardsView #yearChips{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:14px}
+#awardsView #yearChips[hidden]{display:none}
+#awardsView #yearChips .awlab{margin-right:6px}
+#awardsView #yearChips button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:104px;padding:9px 16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s}
+#awardsView #yearChips button b{font-family:'Inter Tight',system-ui,sans-serif;font-size:16px;font-weight:500;letter-spacing:-.01em}
+#awardsView #yearChips button small{font-size:12px;color:var(--muted)}
+#awardsView #yearChips button:hover{background:#fff;border-color:var(--ink)}
+#awardsView #yearChips button.none b,#awardsView #yearChips button.none small{color:#A9A396}
+#awardsView #yearChips button[aria-pressed=true]{background:#fff;border:2px solid var(--hm-ora);padding:8px 15px;box-shadow:0 8px 22px rgba(240,86,40,.14)}
+#awardsView #yearChips button[aria-pressed=true] b{font-weight:600}
+#awardsView #yearChips button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* ==== Award trends: calmer By year layout (year tabs instead of boxes, fewer divider lines, softer bar tracks) ==== */
+#awardsView .macro .awbar{padding-bottom:0;border-bottom:0}
+#awardsView #yearChips{gap:0 26px;margin-top:20px;padding:0 4px;border-bottom:1px solid #ECE7DE}
+#awardsView #yearChips .awlab,#awardsView #yearChips button small{display:none}
+#awardsView #yearChips button{flex-direction:row;align-items:baseline;min-width:0;padding:6px 0 10px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;box-shadow:none}
+#awardsView #yearChips button b{font-size:17px;font-weight:400;color:var(--muted)}
+#awardsView #yearChips button:hover{background:none;border-color:transparent;border-bottom-color:#CFC9BC}
+#awardsView #yearChips button:hover b{color:var(--ink)}
+#awardsView #yearChips button[aria-pressed=true]{padding:6px 0 10px;border:0;border-bottom:3px solid var(--hm-ora);background:none;box-shadow:none}
+#awardsView #yearChips button[aria-pressed=true] b{color:var(--ink);font-weight:600}
+#awardsView #yearChips button.none b{color:#C9C3B6}
+#awardsView #bc .trk{fill:#F8F5EE}
+
+/* ==== Award trends: reading order (Period, then Follow a value, then the chart) ==== */
+#awardsView .macro .awlab-p{margin:26px 0 10px}
+#awardsView .macro .awlab-p+.eras{margin-top:0}
+#awardsView .macro:has(#lc[style*="display: none"]) #awLegend{display:none}
+#awardsView #awLegend{margin-top:26px;padding-top:0;border-top:0}
+#awardsView #awLegend .awlab{display:block;margin-bottom:10px}
+#awardsView #awLegend .chips{margin-bottom:18px}
+#awardsView #awLegend .cap{margin:0;min-height:0}
+#awardsView .macro #lc{margin-top:6px}
+
+/* ==== Award trends: decluttered chart card (controls beside the title, tidy chip grid, lighter cards, quieter chart) ==== */
+#awardsView .macro .hd{align-items:flex-start;gap:16px 24px}
+#awardsView .macro .hd .awbar{margin:0;padding:0;border:0;gap:10px;align-items:flex-start}
+#awardsView .macro .hd .awbar .awlab{display:none}
+#awardsView .macro .eras{margin-top:24px}
+#awardsView .macro .eras button{min-height:64px;padding:11px 16px 12px;row-gap:6px}
+#awardsView .macro .eras button[aria-selected=true]{padding:10px 15px 11px}
+#awardsView .macro .eras .nm{font-size:18px}
+#awardsView #awLegend{margin-top:24px}
+#awardsView #awLegend .chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:6px}
+#awardsView #awLegend .chips button{justify-content:flex-start;padding:7px 12px 7px 11px;white-space:nowrap}
+@media (max-width:760px){#awardsView #awLegend .chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#awardsView #lc .th.dim{opacity:.14}
+
+/* ==== Award trends: more breathing room in the chart card ==== */
+#awardsView .macro .hd .sub{margin-top:10px}
+#awardsView .macro .eras{margin-top:36px}
+#awardsView #awLegend{margin-top:36px}
+#awardsView #awLegend .awlab{margin-bottom:14px}
+#awardsView #awLegend .chips{gap:12px 12px;margin-bottom:22px}
+#awardsView #awLegend .chips button{padding:9px 14px 9px 12px}
+#awardsView .macro #lc{margin-top:18px}
+#awardsView #yearChips{margin-top:28px}
+#awardsView .macro #bc{margin-top:22px}
+
+/* ==== Award trends: value chips restyled as a compact legend (still clickable) ==== */
+#awardsView #awLegend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:28px}
+#awardsView #awLegend .awlab{display:inline;margin:0 4px 0 0}
+#awardsView #awLegend .chips{display:contents}
+#awardsView #awLegend .chips button{display:inline-flex;align-items:center;gap:7px;padding:3px 0 5px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;box-shadow:none;color:var(--muted);font-size:13.5px}
+#awardsView #awLegend .chips button i{width:9px;height:9px}
+#awardsView #awLegend .chips button:hover{border-color:transparent;color:var(--ink)}
+#awardsView #awLegend .chips button.on{background:none;border-color:transparent;border-bottom-color:var(--c);box-shadow:none;color:var(--ink);font-weight:600}
+#awardsView .macro #lc{margin-top:12px}
+#awardsView #awLegend .awlab{display:none}
+#awardsView #awLegend{gap:8px 18px;justify-content:space-between}
+#awardsView #awLegend .chips button{font-size:13px;gap:6px}
+#awardsView #awLegend{gap:8px 14px}
+
+/* ==== Award trends: legend reads as a key (no tab underline); header controls centred with top padding ==== */
+#awardsView #awLegend .chips button{padding:2px 0;border-bottom:0;color:var(--body)}
+#awardsView #awLegend .chips button i{box-shadow:0 0 0 0 transparent;transition:box-shadow .15s}
+#awardsView #awLegend .chips button.on{border-bottom:0;color:var(--ink);font-weight:600}
+#awardsView #awLegend .chips button.on i{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 28%,transparent)}
+#awardsView .macro .hd{align-items:center;padding-top:14px}
+#awardsView .macro .hd .awbar{align-items:center}
+
+/* ==== Award trends: the Awards dropdown keeps one width, so the header never reflows when an award is picked ==== */
+#awardsView .macro .awbar .cdd{width:156px}
+#awardsView .macro .awbar .cdd-btn{width:100%}
+#awardsView .macro .awbar .cdd-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ==== Award trends: years as a small timeline (dots on a line; hollow dot = no winners that year) ==== */
+#awardsView #yearChips{position:relative;display:flex;gap:0;margin-top:30px;padding:0;border:0}
+#awardsView #yearChips::before{content:'';position:absolute;top:10px;left:calc(50% / var(--n,6));right:calc(50% / var(--n,6));height:2px;background:#E4DFD5}
+#awardsView #yearChips button,#awardsView #yearChips button[aria-pressed=true]{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+#awardsView #yearChips button i{display:grid;place-items:center;width:22px;height:22px}
+#awardsView #yearChips button i::before{content:'';width:10px;height:10px;border-radius:50%;background:#A9A396;border:2px solid #fff;box-sizing:content-box;transition:all .2s}
+#awardsView #yearChips button.none i::before{background:#fff;border-color:#CFC9BC;width:8px;height:8px}
+#awardsView #yearChips button b,#awardsView #yearChips button[aria-pressed=true] b{font-size:15px;font-weight:400;color:var(--muted)}
+#awardsView #yearChips button.none b{color:#C9C3B6}
+#awardsView #yearChips button:hover{background:none;border:0}
+#awardsView #yearChips button:hover i::before{background:var(--ink)}
+#awardsView #yearChips button:hover b{color:var(--ink)}
+#awardsView #yearChips button[aria-pressed=true] i::before{width:16px;height:16px;background:var(--hm-ora);border-color:#fff;box-shadow:0 0 0 4px rgba(240,86,40,.2)}
+#awardsView #yearChips button[aria-pressed=true] b{color:var(--ink);font-weight:600;font-size:16px}
+
+/* ==== Award trends: even vertical rhythm (header, period, years, chart) ==== */
+#awardsView .macro .eras{margin-top:32px}
+#awardsView #yearChips{margin-top:28px}
+#awardsView .macro #bc{margin-top:0}
+
+/* ==== Award trends: shorter hover tooltips (line chart and bar chart) ==== */
+#awardsView .ltip{padding:10px 14px 11px;min-width:150px}
+#awardsView .ltip .y{font-size:15px;margin-bottom:6px}
+#awardsView .ltip .v{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:#fff}
+#awardsView .ltip .v i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+#awardsView .ltip .n{margin-top:3px;font-size:13px;color:#D8D3C8}
+#awardsView .ltip .n b{font-size:16px;color:#fff}
+#awardsView .ltip .ft{margin-top:7px;font-size:11.5px}
+#awardsView .ltip .ft.up{color:#8FD6A5}
+#awardsView .ltip .ft.dn{color:#F2A08E}
+#awardsView .ltip .n{max-width:200px;line-height:1.35}
+#barTip .tt-c{margin-top:6px;font-size:11.5px;color:#A9A396}
+#barTip .tt-c+.tt-c{margin-top:2px}
+#barTip .tt-c.up{color:#8FD6A5}
+#barTip .tt-c.dn{color:#F2A08E}
+
+/* ==== Award trends: era stat bars share one track width, show a % on both bars, and name the comparison period ==== */
+#awardsView .erastats .ebar .r{grid-template-columns:96px minmax(0,1fr) 128px}
+#awardsView .erastats .ebar u{display:flex;justify-content:flex-end;gap:8px}
+#awardsView .erastats .ebar u b{min-width:34px;text-align:right;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--ink)}
+#awardsView .erastats .ebar .r.o u b{color:var(--body)}
+#awardsView .erastats .st .cmp{margin-top:-2px;font-size:13px;font-weight:600;color:var(--ink)}
+
+/* ==== Award trends: plain-language stat blocks ("1 in 4" + a row of squares, no percentage columns) ==== */
+#awardsView .erastats .st.sx{display:block}
+#awardsView .erastats .sx .hd{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+#awardsView .erastats .sx .hd b{font-size:44px;white-space:nowrap}
+#awardsView .erastats .sx .hd span{font-size:19px;line-height:1.3;color:var(--ink)}
+#awardsView .erastats .sx .cmp{margin:6px 0 0;font-size:14px;font-weight:400;color:var(--muted)}
+#awardsView .erastats .sx .ebar{gap:8px;margin-top:16px}
+#awardsView .erastats .sx .ebar .r{grid-template-columns:96px 1fr}
+#awardsView .erastats .sx .sqs{display:flex;gap:4px}
+#awardsView .erastats .sx .sqs i{flex:0 1 16px;aspect-ratio:1;max-width:16px;border-radius:4px;background:#EFEBE3}
+#awardsView .erastats .sx .sqs i.f{background:var(--ora)}
+#awardsView .erastats .sx .r.o .sqs i.f{background:#B9B2A4}
+#awardsView .erastats .sx .nt{margin:16px 0 0;font-size:16px;line-height:1.45}
+#awardsView .erastats .sx .sqs i{flex:none;width:16px;height:16px;aspect-ratio:auto}
+#awardsView .erastats .sx .hd span{flex:1 1 0;min-width:200px;text-align:left}
+
+/* ==== Award trends: finding cards (big "1 in N", then-vs-now building grids, takeaway, examples) ==== */
+#awardsView .erastats .sts{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:20px;align-items:stretch}
+#awardsView .erastats .st.sx{display:flex;flex-direction:column;padding:24px;border:1px solid var(--rule);border-radius:18px;background:#fff}
+#awardsView .erastats .sx .trend{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin:12px 0 0;padding:6px 12px;border-radius:999px;font-size:13.5px;line-height:1.3;background:#F3EFE7;color:var(--ink)}
+#awardsView .erastats .sx .trend i{font-style:normal;font-size:10px;color:var(--ora)}
+#awardsView .erastats .sx .trend.dn i,#awardsView .erastats .sx .trend.eq i{color:var(--muted)}
+#awardsView .erastats .sx .cmpg{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 4px;padding:18px;border-radius:14px;background:#FAF8F3}
+#awardsView .erastats .sx .pane{flex:1 1 0;min-width:0}
+#awardsView .erastats .sx .py{margin-bottom:10px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+#awardsView .erastats .sx .pane.now .py{color:var(--ink)}
+#awardsView .erastats .sx .hg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+#awardsView .erastats .sx .hg span{display:block;aspect-ratio:1;max-width:30px}
+#awardsView .erastats .sx .hg svg{display:block;width:100%;height:100%;fill:#E6E1D6}
+#awardsView .erastats .sx .hg .f svg{fill:#B9B2A4}
+#awardsView .erastats .sx .pane.now .hg .f svg{fill:var(--ora)}
+#awardsView .erastats .sx .pn{margin-top:10px;font-size:12.5px;color:var(--muted)}
+#awardsView .erastats .sx .ar2{flex:none;font-size:22px;color:var(--muted)}
+#awardsView .erastats .sx .nt{margin:18px 0 0;padding-left:12px;border-left:3px solid var(--ora);font-size:16px;line-height:1.45;color:var(--ink)}
+#awardsView .erastats .sx .eg{margin-top:auto;padding-top:16px}
+#awardsView .erastats .sx .hd,#awardsView .erastats .sx .eg{justify-content:flex-start;text-align:left}
+#awardsView .erastats .sx .cmpg{justify-content:flex-start;gap:clamp(16px,3vw,36px)}
+#awardsView .erastats .sx .pane{flex:0 1 190px}
+#awardsView .erastats .st.sx{align-items:stretch}
+#awardsView .erastats .sx .hd{align-items:baseline}
+#awardsView .erastats .sx .trend{align-self:flex-start}
+#awardsView .erastats .sx .cmpg{align-self:stretch}
+
+/* ==== Award trends: tidy the finding cards (rows line up across cards, fewer boxes, consistent spacing) ==== */
+#awardsView .erastats .st.sx{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;padding:28px 28px 24px}
+#awardsView .erastats .sx .hd{display:block}
+#awardsView .erastats .sx .hd b{display:block;font-size:56px;line-height:1}
+#awardsView .erastats .sx .hd span{display:block;flex:none;min-width:0;margin-top:10px;font-size:18px;line-height:1.35}
+#awardsView .erastats .sx .trend{align-self:start;justify-self:start;margin:14px 0 0;padding:0;background:none;border-radius:0;font-size:14px;color:var(--muted)}
+#awardsView .erastats .sx .trend i{font-size:9px}
+#awardsView .erastats .sx .cmpg{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:12px;margin:24px 0 0;padding:20px 0 0;border-top:1px solid var(--rule);border-radius:0;background:none}
+#awardsView .erastats .sx .pane{min-width:0}
+#awardsView .erastats .sx .hg{gap:5px;max-width:190px}
+#awardsView .erastats .sx .ar2{align-self:center;font-size:18px;opacity:.6}
+#awardsView .erastats .sx .nt{margin:22px 0 0;padding:0;border-left:0;font-size:15px;line-height:1.45;color:var(--body)}
+#awardsView .erastats .sx .eg{align-self:end;margin:0;padding-top:16px}
+#awardsView .erastats .st.sx{grid-template-columns:minmax(0,1fr)}
+#awardsView .erastats .st.sx>*{grid-column:1}
+
+/* ==== Award trends: square cards, and a key saying what one house stands for ==== */
+#awardsView .erastats .st.sx{grid-row:span 6;border-radius:0}
+#awardsView .erastats .sx .key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin-top:24px;padding-top:16px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted)}
+#awardsView .erastats .sx .key .kh{display:inline-block;width:14px;height:14px}
+#awardsView .erastats .sx .key .kh+.kh,#awardsView .erastats .sx .key .kh.on{margin-left:6px}
+#awardsView .erastats .sx .key svg{display:block;width:100%;height:100%;fill:#E6E1D6}
+#awardsView .erastats .sx .key .kh.on svg{fill:var(--ora)}
+#awardsView .erastats .sx .cmpg{margin-top:14px;padding-top:0;border-top:0}
+#awardsView .erastats .sx .key{display:block;line-height:1.7}
+#awardsView .erastats .sx .key .kh{vertical-align:-2px;margin-right:5px}
+#awardsView .erastats .sx .key .kh.on{margin-left:10px}
+
+/* ==== Award trends: unit chart (one square = one real winner) replaces the house icons ==== */
+#awardsView .erastats .sx .cmpg{display:block;margin-top:14px}
+#awardsView .erastats .sx .pane{flex:none;margin-top:18px}
+#awardsView .erastats .sx .pane:first-child{margin-top:0}
+#awardsView .erastats .sx .py{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px;text-transform:none;letter-spacing:0;font-weight:400}
+#awardsView .erastats .sx .py b{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+#awardsView .erastats .sx .pane.then .py b{color:var(--muted)}
+#awardsView .erastats .sx .py span{font-size:13px;color:var(--muted)}
+#awardsView .erastats .sx .hg{display:flex;flex-wrap:wrap;gap:3px;max-width:none}
+#awardsView .erastats .sx .hg i{display:block;flex:none;width:12px;height:12px;background:#E6E1D6}
+#awardsView .erastats .sx .hg i.f{background:#B9B2A4}
+#awardsView .erastats .sx .pane.now .hg i.f{background:var(--ora)}
+#awardsView .erastats .sx .key{display:flex;align-items:center;gap:6px}
+#awardsView .erastats .sx .key i{display:block;width:10px;height:10px;background:#E6E1D6}
+#awardsView .erastats .sx .key i.on{margin-left:10px;background:var(--ora)}
+#awardsView .erastats .sx .ar2,#awardsView .erastats .sx .pn{display:none}
+
+/* ==== Award trends: "Why this era has its name" evidence cards ==== */
+#awardsView .erastats .why{margin:18px 0 20px}
+#awardsView .erastats .why .k{font-family:'Inter Tight',system-ui,sans-serif;font-size:22px;font-weight:600;color:var(--ink)}
+#awardsView .erastats .why p{margin:6px 0 0;font-size:15px;line-height:1.45;color:var(--body)}
+#awardsView .erastats .st.sx{grid-row:span 4}
+#awardsView .erastats .sx .hd{position:relative;padding-left:0}
+#awardsView .erastats .sx .hd i{display:inline-block;margin-bottom:10px;padding:2px 8px;border:1px solid var(--rule);font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .erastats .sx .hd i::before{content:"Evidence "}
+#awardsView .erastats .sx .cmpb{display:grid;gap:10px;margin-top:22px}
+#awardsView .erastats .sx .cmpb .r{display:grid;grid-template-columns:88px minmax(0,1fr) 64px;gap:12px;align-items:center;font-size:13.5px}
+#awardsView .erastats .sx .cmpb em{font-style:normal;color:var(--ink)}
+#awardsView .erastats .sx .cmpb .r.then em{color:var(--muted)}
+#awardsView .erastats .sx .cmpb .tr{display:block;height:10px;background:#EFEBE3}
+#awardsView .erastats .sx .cmpb .tr i{display:block;height:100%;min-width:3px;background:var(--ora)}
+#awardsView .erastats .sx .cmpb .r.then .tr i{background:#B9B2A4}
+#awardsView .erastats .sx .cmpb b{font-weight:600;text-align:right;white-space:nowrap;color:var(--ink)}
+#awardsView .erastats .sx .cmpb .r.then b{color:var(--muted)}
+#awardsView .erastats .sx .nt{margin-top:20px}
+#awardsView .erastats .sx .cmpb b{font-family:'Inter Tight',system-ui,sans-serif;font-size:15px;line-height:1.2;letter-spacing:0;color:var(--ink)}
+#awardsView .erastats .sx .cmpb .r.then b{color:var(--muted)}
+
+/* ==== Award trends: tighten the "why this era" block so heading, cards and bars read as one unit ==== */
+#awardsView .erastats .why{margin:0 0 16px;padding:0}
+#awardsView .erastats .why .k{font-size:20px}
+#awardsView .erastats .why p{margin-top:4px;max-width:60ch}
+#awardsView .erastats .sts{margin-top:0;padding-top:0;border-top:0;gap:16px}
+#awardsView .erastats .st.sx{padding:22px 24px 20px}
+#awardsView .erastats .sx .hd i{margin-bottom:14px}
+#awardsView .erastats .sx .hd b{font-size:52px}
+#awardsView .erastats .sx .hd span{margin-top:8px;font-size:17px}
+#awardsView .erastats .sx .cmpb{gap:8px;margin-top:20px;padding:14px 16px;background:#FAF8F3}
+#awardsView .erastats .sx .cmpb .r{grid-template-columns:84px 52px minmax(0,1fr);gap:10px}
+#awardsView .erastats .sx .cmpb .r b{grid-column:2;grid-row:1;text-align:left}
+#awardsView .erastats .sx .cmpb .r .tr{grid-column:3;grid-row:1}
+#awardsView .erastats .sx .nt{margin-top:16px}
+#awardsView .erastats .sx .eg{padding-top:14px}
+
+/* ==== Award trends: keep the "why this era" heading next to its cards, and show the basis under each claim ==== */
+#awardsView #eraStats.erastats{justify-content:flex-start}
+#awardsView .erastats .why{margin-bottom:12px}
+#awardsView .erastats .sx .hd small{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+#awardsView .erastats .why{margin-top:48px}
+
+/* ==== Award trends: make the "Why <era>?" heading stand out ==== */
+#awardsView .erastats .why{padding-top:28px;border-top:2px solid var(--ink)}
+#awardsView .erastats .why .k{display:block;font-size:inherit;text-transform:none;letter-spacing:0}
+#awardsView .erastats .why .k small{display:block;margin-bottom:8px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ora)}
+#awardsView .erastats .why .k b{display:block;font-family:'Inter Tight',system-ui,sans-serif;font-size:clamp(30px,2.6vw,44px);font-weight:600;line-height:1.1;letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+#awardsView .erastats .why p{margin-top:12px;font-size:16px}
+
+/* ==== Award trends: calmer "why this era" layout (light rule, one clear title, fewer boxes, even spacing) ==== */
+#awardsView .erastats .why{padding-top:24px;border-top:1px solid var(--rule)}
+#awardsView .erastats .why .k b{font-size:clamp(26px,2.1vw,34px)}
+#awardsView .erastats .why p{margin-top:8px;font-size:15px;max-width:none}
+#awardsView .erastats .st.sx{padding:24px}
+#awardsView .erastats .sx .hd i{display:none}
+#awardsView .erastats .sx .hd b{font-size:40px}
+#awardsView .erastats .sx .hd span{margin-top:6px;font-size:16px}
+#awardsView .erastats .sx .hd small{margin-top:4px;font-size:12.5px}
+#awardsView .erastats .sx .cmpb{margin-top:20px;padding:16px 0 0;background:none;border-top:1px solid var(--rule)}
+#awardsView .erastats .sx .nt{margin-top:18px;font-size:15px}
+#awardsView .erastats .sx .eg{padding-top:16px}
+
+/* ==== Award trends: one-line heading, muted lead-in + bold era name ==== */
+#awardsView .erastats .why .k{font-family:'Inter Tight',system-ui,sans-serif;font-size:clamp(24px,2vw,32px);line-height:1.15;letter-spacing:-.02em}
+#awardsView .erastats .why .k span{font-weight:400;color:var(--muted)}
+#awardsView .erastats .why .k b{display:inline;font-size:inherit;font-weight:600;letter-spacing:inherit;color:var(--ink)}
+#awardsView .erastats .why p{margin-top:10px;color:var(--body)}
+
+/* ==== Award trends: "Why it's called ..." uses the same h2 + .sub style as the other section headings ==== */
+#awardsView .erastats .why{padding-top:0;border-top:0}
+#awardsView .erastats .why h2{margin:0}
+#awardsView .erastats .why .sub{margin-top:2px}
+#awardsView .erastats .why h2{font-size:clamp(28px,2.4vw,40px);line-height:1.1}
+#awardsView .erastats .why .sub{margin-top:8px;font-size:16px}
+#awardsView .erastats .why{margin-bottom:20px}
+
+/* ==== Award trends: "what makes this era" header matches the chart header; cards use the page's orange ==== */
+#awardsView .erastats .why h2{font-size:32px;line-height:1.1}
+#awardsView .erastats .why .sub{max-width:none;margin-top:6px;font-size:15px;line-height:1.5}
+#awardsView .erastats .sx .hd b{color:var(--hm-ora)}
+#awardsView .erastats .sx .cmpb .tr i{background:var(--hm-ora)}
+#awardsView .erastats .sx .cmpb .r.then .tr i{background:var(--hm-edge)}
+#awardsView .erastats .st.sx{background:#FBFBF9}
+#awardsView .erastats .sx .cmpb .tr{background:#ECE7DE}
+
+/* ==== Award trends: divider back above the era block, and the evidence cards stretch to fill the panel ==== */
+#awardsView .erastats .why{margin-top:48px;padding-top:28px;border-top:1px solid var(--rule)}
+#awardsView .macro>#eraStats.erastats{flex:1 1 auto}
+#awardsView .erastats .sts{flex:1 1 auto;grid-template-rows:auto auto 1fr auto}
+
+/* ==== Award trends: yearly view - a few plain-language insights under the bar chart ==== */
+#awardsView .rkblock .insg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+#awardsView .rkblock .ins{padding:20px 22px;border:1px solid var(--rule);border-top:3px solid var(--c);background:#FBFBF9}
+#awardsView .rkblock .ins small{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .rkblock .ins b{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin-top:10px;font-family:'Inter Tight',system-ui,sans-serif;font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-.01em;color:var(--ink)}
+#awardsView .rkblock .ins b i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--c)}
+#awardsView .rkblock .ins p{margin:8px 0 0;font-size:15px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .insg{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+#awardsView .rkblock .ins{padding:18px 18px 20px}
+#awardsView .rkblock .ins b{font-size:20px}
+
+/* ==== Award trends: yearly view uses the same header + divider as the era view, and the insight cards fill the panel ==== */
+#awardsView .rkblock{display:flex;flex-direction:column;flex:1 1 auto;margin-top:48px;padding-top:28px;border-top:1px solid var(--rule)}
+#awardsView .rkblock h2{margin:0;font-size:32px;line-height:1.1}
+#awardsView .rkblock>.sub{max-width:none;margin-top:6px;font-size:15px;line-height:1.5}
+#awardsView .rkblock .insg{flex:1 1 auto;margin-top:20px;align-items:stretch}
+#awardsView .rkblock .ins{display:flex;flex-direction:column;padding:22px}
+#awardsView .rkblock .ins strong{display:block;margin-top:18px;font-family:'Inter Tight',system-ui,sans-serif;font-size:clamp(40px,3.6vw,56px);font-weight:600;line-height:1;letter-spacing:-.03em;color:var(--c)}
+#awardsView .rkblock .ins b{margin-top:auto;padding-top:20px}
+#awardsView .rkblock .ins p{margin-top:6px}
+#awardsView .rkblock .ins strong{font-size:clamp(32px,2.9vw,46px);white-space:nowrap}
+#awardsView .rkblock .ins p{min-height:2.9em}
+
+/* ==== Award trends: insight cards show this year vs last year as two small bars (fills the card, no points) ==== */
+#awardsView .rkblock .ins .mb{display:grid;gap:8px;margin-top:22px}
+#awardsView .rkblock .ins .mb .r{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:13px}
+#awardsView .rkblock .ins .mb em{font-style:normal;color:var(--ink)}
+#awardsView .rkblock .ins .mb .tr{display:block;height:10px;background:#ECE7DE}
+#awardsView .rkblock .ins .mb .tr i{display:block;height:100%;background:var(--c)}
+#awardsView .rkblock .ins .mb .r.then em,#awardsView .rkblock .ins .mb .r.then u{color:var(--muted)}
+#awardsView .rkblock .ins .mb .r.then .tr i{background:var(--hm-edge)}
+#awardsView .rkblock .ins .mb u{text-decoration:none;text-align:right;font-weight:600;color:var(--ink)}
+#awardsView .rkblock .ins .mb .r.then u{font-weight:400}
+#awardsView .rkblock .ins .mb{gap:12px;margin-top:24px}
+#awardsView .rkblock .ins .mb .tr{height:14px}
+#awardsView .rkblock .ins .eg{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px}
+#awardsView .rkblock .ins .eg em{font-style:normal;font-size:12px;color:var(--muted)}
+#awardsView .rkblock .ins b{margin-top:22px;padding-top:0}
+#awardsView .rkblock .ins p{min-height:2.9em}
+#awardsView .rkblock .ins .eg{margin-top:auto;padding-top:14px}
+
+/* ==== Award trends: yearly insight cards in plain words (value name, one dot per winner, one sentence) ==== */
+#awardsView .rkblock .ins strong{margin-top:12px;font-size:clamp(26px,2.2vw,34px);line-height:1.1;letter-spacing:-.02em;white-space:normal;color:var(--c)}
+#awardsView .rkblock .ins .dots{display:flex;flex-wrap:wrap;gap:5px;margin-top:20px}
+#awardsView .rkblock .ins .dots i{display:block;width:12px;height:12px;border-radius:50%;background:#E6E1D6}
+#awardsView .rkblock .ins .dots i.f{background:var(--c)}
+#awardsView .rkblock .ins .cap{margin-top:8px;font-size:13px;color:var(--muted)}
+#awardsView .rkblock .ins p{margin-top:16px;font-size:16px;line-height:1.45;color:var(--ink);min-height:0}
+
+/* ==== Award trends: yearly insights as four clean rows (label | value | one sentence | count), no cards ==== */
+#awardsView .rkblock .insg{display:flex;flex-direction:column;gap:0;margin-top:20px;border-bottom:1px solid var(--rule)}
+#awardsView .rkblock .ins{display:grid;grid-template-columns:170px minmax(0,1.1fr) minmax(0,1.5fr) auto;column-gap:28px;align-items:center;flex:1 1 auto;min-height:84px;padding:18px 0;border:0;border-top:1px solid var(--rule);background:none}
+#awardsView .rkblock .ins small{margin:0}
+#awardsView .rkblock .ins strong{display:flex;align-items:center;gap:12px;margin:0;font-size:clamp(24px,2vw,30px);line-height:1.1;color:var(--ink)}
+#awardsView .rkblock .ins strong i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--c)}
+#awardsView .rkblock .ins p{margin:0;min-height:0;font-size:16px;line-height:1.4;color:var(--body)}
+#awardsView .rkblock .ins .ct{font-size:13px;white-space:nowrap;color:var(--muted)}
+@media (max-width:820px){#awardsView .rkblock .ins{grid-template-columns:1fr;row-gap:6px}}
+
+/* ==== Award trends: yearly insights back to four cards - label, value, one sentence, one simple bar ==== */
+#awardsView .rkblock .insg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px;border-bottom:0}
+#awardsView .rkblock .ins{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:22px;border:1px solid var(--rule);border-top:3px solid var(--c);background:#FBFBF9}
+#awardsView .rkblock .ins strong{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:clamp(26px,2.3vw,34px);line-height:1.1}
+#awardsView .rkblock .ins p{margin:14px 0 0;font-size:16px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .ins .mt{margin-top:auto;padding-top:24px}
+#awardsView .rkblock .ins .mt .tr{display:block;height:10px;background:#ECE7DE}
+#awardsView .rkblock .ins .mt .tr i{display:block;height:100%;background:var(--c)}
+#awardsView .rkblock .ins .ct{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
+@media (max-width:820px){#awardsView .rkblock .ins{grid-template-columns:none}}
+#awardsView .rkblock .ins{padding:24px}
+#awardsView .rkblock .ins strong{margin-top:32px;font-size:clamp(28px,2.7vw,40px)}
+#awardsView .rkblock .ins p{margin-top:18px;font-size:clamp(16px,1.25vw,19px)}
+#awardsView .rkblock .ins .mt .tr{height:12px}
+#awardsView .rkblock .ins strong{margin-top:28px;font-size:clamp(24px,2.1vw,32px);flex-wrap:wrap;overflow-wrap:anywhere}
+#awardsView .rkblock .ins p{font-size:17px}
+#awardsView .rkblock .ins strong{flex-wrap:nowrap;overflow-wrap:normal;gap:8px;font-size:clamp(20px,1.65vw,28px)}
+#awardsView .rkblock .ins strong i{width:12px;height:12px}
+
+/* ==== Award trends: yearly insight cards - lighter value name, a real description of the value, and example winners (no bar) ==== */
+#awardsView .rkblock .ins strong{font-weight:500;font-size:clamp(20px,1.5vw,24px);color:var(--ink);letter-spacing:-.01em}
+#awardsView .rkblock .ins p{margin-top:12px;font-size:15px;line-height:1.5;color:var(--body)}
+#awardsView .rkblock .ins .mt{margin-top:auto;padding-top:20px;border-top:1px solid var(--rule)}
+#awardsView .rkblock .ins .ct{display:block;margin:0;font-size:14px;font-weight:600;color:var(--ink)}
+#awardsView .rkblock .ins .eg2{display:block;margin-top:4px;font-size:13px;line-height:1.4;color:var(--muted)}
+#awardsView .rkblock .ins .chg{display:block;margin-bottom:8px;font-size:14px;line-height:1.4;color:var(--c);filter:brightness(.8)}
+#awardsView .rkblock .ins .mt{min-height:136px;box-sizing:border-box}
+
+/* ==== Award trends: yearly insights as one ruled table-style block that matches the site (no tinted cards, no coloured stripes, rows align across columns) ==== */
+#awardsView .rkblock .insg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto auto auto 1fr;gap:0;margin-top:20px;border:1px solid var(--rule);background:#fff}
+#awardsView .rkblock .ins{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;padding:22px 22px 20px;border:0;border-left:1px solid var(--rule);background:none}
+#awardsView .rkblock .ins:first-child{border-left:0}
+#awardsView .rkblock .ins small{margin:0 0 14px;font-size:11px}
+#awardsView .rkblock .ins strong{margin:0;font-size:22px;font-weight:500;letter-spacing:-.01em}
+#awardsView .rkblock .ins p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+#awardsView .rkblock .ins .mt{min-height:0;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--rule)}
+#awardsView .rkblock .ins .chg{display:block;margin:0 0 6px;font-size:14px;line-height:1.4;color:var(--body);filter:none}
+#awardsView .rkblock .ins .ct{font-size:14.5px;font-weight:500}
+#awardsView .rkblock .ins .eg2{display:block;margin-top:6px;font-size:13px;line-height:1.4;color:var(--muted)}
+@media (max-width:900px){#awardsView .rkblock .insg{display:block}#awardsView .rkblock .ins{display:block;border-left:0;border-top:1px solid var(--rule)}#awardsView .rkblock .ins:first-child{border-top:0}}
+#awardsView .rkblock .ins{grid-template-columns:minmax(0,1fr);column-gap:0;align-items:start;align-content:start}
+#awardsView .rkblock .ins>*{grid-column:1}
+#awardsView .rkblock .ins strong{display:flex;align-items:center;gap:10px}
+
+/* ==== Award trends: yearly insights - clear text hierarchy (label > value > key fact > change > details) ==== */
+#awardsView .rkblock .ins small{margin:0 0 16px;font-size:11px;color:var(--muted)}
+#awardsView .rkblock .ins strong{font-size:clamp(22px,1.8vw,28px);font-weight:500;color:var(--ink)}
+#awardsView .rkblock .ins .mt{margin:10px 0 0;padding:0;border-top:0;min-height:0}
+#awardsView .rkblock .ins .ct{display:block;font-size:16px;font-weight:600;color:var(--ink)}
+#awardsView .rkblock .ins .chg{display:block;margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .ins .cv,#awardsView .rkblock .ins .eg2{margin:0;font-size:13.5px;line-height:1.5;color:var(--body)}
+#awardsView .rkblock .ins .cv{margin-top:20px;padding-top:16px;border-top:1px solid var(--rule)}
+#awardsView .rkblock .ins .eg2{margin-top:14px}
+#awardsView .rkblock .ins .cv em,#awardsView .rkblock .ins .eg2 em{display:block;margin-bottom:3px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .rkblock .ins .chg b{font-weight:600}
+#awardsView .rkblock .ins .chg b.up{color:#1E7A46}
+#awardsView .rkblock .ins .chg b.dn{color:#B33A22}
+#awardsView .rkblock .ins .chg b{display:inline;margin:0;padding:0;font-size:inherit;line-height:inherit;letter-spacing:0}
+
+/* ==== Award trends: yearly insights - count line regular weight, "In context" history line replaces "Covers" ==== */
+#awardsView .rkblock .ins .ct{font-size:15px;font-weight:400;color:var(--body)}
+
+/* ==== Award trends: yearly insights - same "See it in" chips and takeaway style as the era cards ==== */
+#awardsView .rkblock .ins{padding:24px}
+#awardsView .rkblock .ins .cv{margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--rule);font-size:15px;line-height:1.45;color:var(--ink)}
+#awardsView .rkblock .ins .eg{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;gap:5px;margin-top:14px}
+#awardsView .rkblock .ins .eg em{font-style:normal;font-size:11.5px;color:var(--muted);margin-right:2px}
+#awardsView .rkblock .ins .eg span{font-size:11.5px;line-height:1.25;padding:4px 9px;border-radius:999px;background:#F1EDE5;color:var(--body)}
+
+/* ==== Award trends: yearly insights - plain sentence-case label, and examples as a tidy ruled list instead of pills ==== */
+#awardsView .rkblock .ins small{font-family:'Inter Tight',system-ui,sans-serif;font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+#awardsView .rkblock .ins .eg{display:block;margin-top:16px}
+#awardsView .rkblock .ins .eg em{display:block;margin:0 0 4px;font-size:12.5px;color:var(--muted)}
+#awardsView .rkblock .ins .eg span{display:block;padding:8px 0;border-top:1px solid var(--rule);border-radius:0;background:none;font-size:14px;line-height:1.35;color:var(--ink)}
+
+/* ==== Award trends: yearly insights - the key-dimensions splash + colour hover, takeaway first, facts pinned to the bottom, no example list ==== */
+#awardsView .rkblock .insg{grid-template-rows:auto auto 1fr auto}
+#awardsView .rkblock .ins{position:relative;grid-row:span 4;overflow:hidden;transition:background-color .35s ease}
+#awardsView .rkblock .ins::before{content:'';position:absolute;inset:0;background:var(--c);opacity:0;transform:scaleX(.96);transform-origin:left;transition:opacity .35s ease,transform .45s ease;pointer-events:none}
+#awardsView .rkblock .ins:hover::before{opacity:.13;transform:none}
+#awardsView .rkblock .ins>*{position:relative}
+#awardsView .rkblock .ins strong{display:flex;align-items:center;gap:12px;margin:0;font-size:clamp(22px,1.8vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.15;color:var(--ink)}
+#awardsView .rkblock .ins strong .splash{flex:none;width:40px;height:40px;margin-left:-6px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+#awardsView .rkblock .ins:hover strong .splash{transform:scale(1.35) rotate(-12deg)}
+#awardsView .rkblock .ins .cv{margin:18px 0 0;padding:0;border-top:0;font-size:clamp(17px,1.35vw,20px);line-height:1.35;letter-spacing:-.01em;color:var(--ink)}
+#awardsView .rkblock .ins .mt{margin:20px 0 0;padding:14px 0 0;border-top:1px solid var(--rule);align-self:end}
+@media (prefers-reduced-motion: reduce){#awardsView .rkblock .ins::before,#awardsView .rkblock .ins strong .splash{transition:none}}
+
+/* ==== Award trends: yearly insights - adds what the value looks like in a building and a suggested next step ==== */
+#awardsView .rkblock .insg{grid-template-rows:auto auto auto auto 1fr auto}
+#awardsView .rkblock .ins{grid-row:span 6}
+#awardsView .rkblock .ins .ds{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+#awardsView .rkblock .ins .ac{margin:20px 0 0;padding:14px 0 0;border-top:1px solid var(--rule);font-size:15px;line-height:1.45;color:var(--ink);align-self:start}
+#awardsView .rkblock .ins .ac em{display:block;margin-bottom:4px;font-style:normal;font-size:13px;color:var(--muted)}
+#awardsView .rkblock .ins .mt{align-self:start;margin-top:0}
+
+/* ==== Award trends: yearly insights - clear hierarchy (value > takeaway > interpretation > numbers), time-neutral wording ==== */
+#awardsView .rkblock .insg{grid-template-rows:auto auto auto 1fr auto}
+#awardsView .rkblock .ins{grid-row:span 5}
+#awardsView .rkblock .ins .mt{align-self:start;margin:10px 0 0;padding:0;border-top:0}
+#awardsView .rkblock .ins .ct{display:block;font-size:14px;font-weight:400;color:var(--muted)}
+#awardsView .rkblock .ins .chg{display:block;margin:2px 0 0;font-size:14px;color:var(--muted)}
+#awardsView .rkblock .ins .chg b{font-weight:600}
+#awardsView .rkblock .ins .cv{margin:20px 0 0;padding:18px 0 0;border-top:1px solid var(--rule);font-size:clamp(18px,1.4vw,21px);line-height:1.3;letter-spacing:-.01em;color:var(--ink);align-self:start}
+#awardsView .rkblock .ins .ac{margin:18px 0 0;padding:0;border-top:0;align-self:end;font-size:14px;line-height:1.5;color:var(--body)}
+#awardsView .rkblock .ins .ac em{display:block;margin-bottom:4px;font-style:normal;font-size:13px;color:var(--muted)}
+#awardsView .rkblock .ins .ac em{font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;font-weight:500;letter-spacing:0;text-transform:none}
+
+/* ==== Award trends: yearly insights - takeaway smaller than the value name, sections start at the same height ==== */
+#awardsView .rkblock .ins .cv{margin-top:18px;padding-top:16px;font-size:16px;font-weight:500;line-height:1.4;letter-spacing:0}
+#awardsView .rkblock .ins .ac{align-self:start;margin-top:14px;font-size:14px;line-height:1.5;color:var(--muted)}
+#awardsView .rkblock .ins .ac em{margin-bottom:3px;color:var(--body)}
+
+/* ==== Award trends: yearly insights - takeaway + "What it suggests" read as one bottom section under the divider; open space sits above it ==== */
+#awardsView .rkblock .ins .mt{margin-bottom:28px}
+#awardsView .rkblock .ins .cv{align-self:end;box-sizing:content-box;min-height:2.8em;margin:0;padding-top:18px}
+#awardsView .rkblock .ins .ac{align-self:start;margin-top:6px;padding-bottom:2px}
+
+/* ==== Award trends: yearly insights - label and "What it suggests" heading take the value's own (darkened) colour ==== */
+#awardsView .rkblock .ins small{color:color-mix(in srgb,var(--c) 62%,#191817);font-weight:600}
+#awardsView .rkblock .ins .ac em{color:color-mix(in srgb,var(--c) 62%,#191817);font-weight:600}
+#awardsView .rkblock .ins .cv{color:var(--ink)}
+
+/* ==== Award trends: yearly insights - labels share one colour (the page's orange) instead of following each value ==== */
+#awardsView .rkblock .ins small,#awardsView .rkblock .ins .ac em{color:var(--hm-ora)}
+#awardsView .rkblock .ins small{color:var(--muted);font-weight:500}
+
+/* ==== Award trends: yearly insights - plain-text examples (qualities + winners) under the count ==== */
+#awardsView .rkblock .ins .mt .qx{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .ins .mt .qx i{font-style:normal;color:var(--muted);margin-right:6px}
+
+/* ==== Award trends: yearly insights - qualities sit with "What it suggests"; "Seen in" removed ==== */
+#awardsView .rkblock .ins .ac .qx{display:block;min-height:4.4em;margin-bottom:14px;font-size:14px;line-height:1.45;color:var(--body)}
+#awardsView .rkblock .ins .ac .qx i{font-style:normal;color:var(--muted);margin-right:6px}
+
+/* ==== Award trends: yearly insights - year-specific "Most often about" line, no gap after the label ==== */
+#awardsView .rkblock .ins .ac .qx{min-height:2.9em;margin-bottom:16px}
+#awardsView .rkblock .ins .ac .qx i{margin-right:0;color:var(--muted)}
+#awardsView .rkblock .ins .ac .qx i::after{content:":"}
+
+/* ==== Award trends: yearly insights - every card has the same count + year-on-year lines, even gap above "Most often about" ==== */
+#awardsView .rkblock .ins .chg{display:block;margin-top:4px}
+#awardsView .rkblock .ins .chg b.eq{color:var(--muted)}
+#awardsView .rkblock .ins .ac{margin-top:20px}
+
+/* ==== Award trends: yearly insights - steadier hover: tint fades in place (no sliding), splash turns without the bounce/overshoot ==== */
+#awardsView .rkblock .ins::before{transform:none;transition:opacity .3s ease}
+#awardsView .rkblock .ins:hover::before{transform:none}
+#awardsView .rkblock .ins strong .splash{transition:transform .3s ease;will-change:transform}
+#awardsView .rkblock .ins:hover strong .splash{transform:scale(1.12) rotate(-12deg)}
+
+/* ==== Award trends: yearly insights - cards share the full width whether a year has 2, 3 or 4 of them ==== */
+#awardsView .rkblock .insg{grid-template-columns:repeat(var(--cols,4),minmax(0,1fr))}
+@media (max-width:900px){#awardsView .rkblock .insg{grid-template-columns:none}}
+
+/* ==== Award trends: yearly insights - room for three lines of "Most often about" so the headings below line up ==== */
+#awardsView .rkblock .ins .ac .qx{min-height:4.35em}
+
+/* ==== Award trends: yearly insights - cards with several tied values: one splash + name per value, hover cycles through their colours ==== */
+#awardsView .rkblock .ins.mc strong{flex-direction:column;align-items:flex-start;gap:4px}
+#awardsView .rkblock .ins.mc strong .mv{display:flex;align-items:center;gap:10px;font-size:clamp(18px,1.45vw,22px);line-height:1.15}
+#awardsView .rkblock .ins.mc strong .mv .splash{width:30px;height:30px;margin-left:0}
+#awardsView .rkblock .ins.mc strong .mv.more{padding-left:40px;font-size:14px;color:var(--muted)}
+@keyframes insCycle{0%,100%{background:var(--c)}33%{background:var(--c1)}66%{background:var(--c2)}}
+#awardsView .rkblock .ins.mc:hover::before{animation:insCycle 3.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){#awardsView .rkblock .ins.mc:hover::before{animation:none}}
+
+/* ==== Award trends: yearly insights - tighter tied-value list, value names never run past the card edge ==== */
+#awardsView .rkblock .ins strong{font-size:clamp(20px,1.5vw,26px)}
+#awardsView .rkblock .ins.mc strong{gap:2px}
+#awardsView .rkblock .ins.mc strong .mv{gap:8px;font-size:clamp(16px,1.2vw,19px)}
+#awardsView .rkblock .ins.mc strong .mv .splash{width:24px;height:24px}
+#awardsView .rkblock .ins.mc strong .mv.more{padding-left:32px;font-size:13px}
+#awardsView .rkblock .ins.mc strong .mv{margin:0;padding:0;min-height:0;border:0}
+#awardsView .rkblock .ins.mc strong .mv.more{padding:0 0 0 32px}
+
+/* ==== Award trends: yearly insights - four or more tied values: all shown, two per row ==== */
+#awardsView .rkblock .ins.many strong{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;align-items:start}
+#awardsView .rkblock .ins.many strong .mv{align-items:flex-start;gap:6px;font-size:15px;line-height:1.2;min-width:0}
+#awardsView .rkblock .ins.many strong .mv .splash{flex:none;width:22px;height:22px}
+
+/* ==== Award trends: yearly insights - one value-name size and splash size on every card, whatever the number of values ==== */
+#awardsView .rkblock .ins strong,#awardsView .rkblock .ins.mc strong .mv,#awardsView .rkblock .ins.many strong .mv{font-size:clamp(17px,1.3vw,20px);line-height:1.2;letter-spacing:-.01em}
+#awardsView .rkblock .ins strong .splash,#awardsView .rkblock .ins.mc strong .mv .splash,#awardsView .rkblock .ins.many strong .mv .splash{width:26px;height:26px;margin-left:0}
+#awardsView .rkblock .ins strong,#awardsView .rkblock .ins.mc strong .mv{gap:10px}
+#awardsView .rkblock .ins.mc strong{gap:8px}
+#awardsView .rkblock .ins.many strong{gap:8px 12px}
+
+/* ==== Award trends: yearly insights - big ties use the same one-per-line list (the two-column grid let long names run into each other) ==== */
+#awardsView .rkblock .ins.many strong{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+#awardsView .rkblock .ins.many strong .mv{align-items:center;gap:10px;min-width:0}
+#awardsView .rkblock .ins strong .mv>span{min-width:0;overflow-wrap:anywhere}
+
+/* ==== Award trends: yearly insights - tied values: one value shown at a time, click the card to step to the next ==== */
+#awardsView .rkblock .ins.mc{cursor:pointer}
+#awardsView .rkblock .ins.mc small{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+#awardsView .rkblock .ins.mc .pg{flex:none;margin:0;padding:0;border:0;background:none;font:inherit;font-size:13px;font-weight:500;color:var(--hm-ora);cursor:pointer}
+#awardsView .rkblock .ins.mc .pg:hover{text-decoration:underline}
+#awardsView .rkblock .ins.mc strong,#awardsView .rkblock .ins.mc.many strong{display:flex;flex-direction:row;align-items:center;gap:10px}
+#awardsView .rkblock .ins.mc:hover::before{animation:none}
+#awardsView .rkblock .ins.mc::before{transition:opacity .3s ease,background-color .3s ease}
+
+/* ==== Award trends: yearly insights - tied values: dots at the bottom right (one per value) replace the "1 of N" text ==== */
+#awardsView .rkblock .ins{padding-bottom:46px}
+#awardsView .rkblock .ins .vdots{position:absolute;right:22px;bottom:18px;display:flex;gap:8px}
+#awardsView .rkblock .ins .vdots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#CFC9BC;cursor:pointer;transition:background-color .25s ease,transform .25s ease}
+#awardsView .rkblock .ins .vdots button:hover{background:var(--hm-edge)}
+#awardsView .rkblock .ins .vdots button.on{background:var(--c);transform:scale(1.25)}
+#awardsView .rkblock .ins.mc small{display:block}
+
+/* ==== Award trends: yearly insights - tied values: every value's splash sits in the card header, the active one lit, so it is clear there is more than one ==== */
+#awardsView .rkblock .ins.mc small{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#awardsView .rkblock .ins .vsw{display:flex;gap:6px;flex:none}
+#awardsView .rkblock .ins .vsw button{width:30px;height:30px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;opacity:.35;filter:saturate(.6);transition:opacity .25s ease,filter .25s ease,transform .25s ease}
+#awardsView .rkblock .ins .vsw button svg{display:block;width:100%;height:100%}
+#awardsView .rkblock .ins .vsw button:hover{opacity:.75}
+#awardsView .rkblock .ins .vsw button.on{opacity:1;filter:none;transform:scale(1.05)}
+#awardsView .rkblock .ins .chg .hint{color:var(--hm-ora)}
+#awardsView .rkblock .ins.mc small>span:first-child{white-space:nowrap}
+#awardsView .rkblock .ins .vsw{gap:2px}
+#awardsView .rkblock .ins .vsw button{width:26px;height:26px}
+
+/* ==== Award trends: yearly insights - the splash switcher shrinks to fit inside the card padding instead of running past it ==== */
+#awardsView .rkblock .ins.mc small>span:first-child{flex:0 0 auto}
+#awardsView .rkblock .ins .vsw{flex:1 1 0;min-width:0;justify-content:flex-end;gap:0}
+#awardsView .rkblock .ins .vsw button{flex:0 1 26px;min-width:14px;height:auto;aspect-ratio:1}
+
+/* ==== Award trends: side panel (year/era summary + dimension profile) - site type styles: sentence-case labels, orange headings, no mono caps ==== */
+#awardsView .erasum .tx h3{margin:0;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(28px,2.2vw,34px);line-height:1.05;letter-spacing:-.02em;color:var(--hm-ora)}
+#awardsView .erasum .tx .ln{margin:10px 0 0;font-size:16px;line-height:1.45;color:var(--ink)}
+#awardsView .erasum .tx .srcn{margin:6px 0 0;font-size:14px;line-height:1.4;color:var(--muted)}
+#awardsView .erasum .eradar{margin-top:24px;padding-top:22px;border-top:1px solid var(--rule)}
+#awardsView .erasum .eradar .k,#awardsView .erasum .rpin .k{font-family:'Inter Tight',sans-serif;font-size:20px;font-weight:600;letter-spacing:-.01em;text-transform:none;line-height:1.2;color:var(--hm-ora)}
+#awardsView .erasum .eradar .cmp{font-size:14px;color:var(--muted)}
+#awardsView .erasum .eradar .rd{margin:6px 0 0;font-size:15px;line-height:1.4;text-align:left;color:var(--body)}
+#awardsView .erasum .eradar .rd b{font-weight:600;color:var(--ink)}
+#awardsView .erasum .rpin{margin-top:22px;padding-top:22px;border-top:1px solid var(--rule)}
+#awardsView .erasum .rpin .fl{margin:10px 0 0;font-size:16px;font-weight:500;line-height:1.4;color:var(--ink)}
+#awardsView .erasum .rpin .fl b{font-weight:600}
+#awardsView .erasum .rpin .def{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+#awardsView .erasum .rpin .ins{margin-top:20px;padding-top:16px;border-top:1px solid var(--rule)}
+#awardsView .erasum .rpin .ins .it{font-family:'Inter Tight',system-ui,sans-serif;font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+#awardsView .erasum .rpin .ins p{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--ink)}
+#awardsView .erasum .rpin .ins small{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--muted)}
+#awardsView .erasum .rpin .hint{margin:18px 0 0;font-size:14px;color:var(--muted)}
+#awardsView .erasum .rpin .ins .it{font-style:normal}
+#awardsView .erasum .tx .k{font-family:'Inter Tight',system-ui,sans-serif;font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+#awardsView .erasum .tx .k+h3{margin-top:6px}
+#awardsView .erasum .srcs{gap:14px;margin-top:8px}
+#awardsView .erasum .srcs .awsrc{padding:0;border:0;border-radius:0;background:none;font-size:14px;font-weight:500;color:var(--muted)}
+#awardsView .erasum .eradar .rsub{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}
+#awardsView .erasum .tx .srcn{margin:10px 0 0;font-size:15px;color:var(--muted)}
+#awardsView .erasum .tx .srcn b{font-weight:600;color:var(--ink)}
+
+/* ==== Award trends: side panel - winner count as a stat with the SIA / PDA split drawn as a bar ==== */
+#awardsView .erasum .wst{margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
+#awardsView .erasum .wst .wn{display:flex;align-items:baseline;gap:8px}
+#awardsView .erasum .wst .wn b{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:40px;line-height:1;letter-spacing:-.03em;color:var(--ink)}
+#awardsView .erasum .wst .wn span{font-size:16px;color:var(--muted)}
+#awardsView .erasum .wst .wbar{display:flex;gap:2px;height:8px;margin-top:12px}
+#awardsView .erasum .wst .wbar i,#awardsView .erasum .wst .wlg i{display:block;border-radius:0}
+#awardsView .erasum .wst .wbar i{height:100%;min-width:4px}
+#awardsView .erasum .wst i.s{background:var(--ink)}
+#awardsView .erasum .wst i.p{background:#CFC9BD}
+#awardsView .erasum .wst .wlg{display:flex;gap:18px;margin-top:10px;font-size:14px;color:var(--body)}
+#awardsView .erasum .wst .wlg span{display:inline-flex;align-items:center;gap:7px}
+#awardsView .erasum .wst .wlg i{width:9px;height:9px}
+
+/* ==== Award trends: side panel winner stat - smaller number, site colours (orange SIA, warm charcoal PDA) ==== */
+#awardsView .erasum .wst{margin-top:18px;padding-top:16px}
+#awardsView .erasum .wst .wn{gap:6px}
+#awardsView .erasum .wst .wn b{font-size:22px;font-weight:600;letter-spacing:-.01em}
+#awardsView .erasum .wst .wn span{font-size:16px;color:var(--ink)}
+#awardsView .erasum .wst .wbar{height:6px;margin-top:10px}
+#awardsView .erasum .wst i.s{background:var(--hm-ora)}
+#awardsView .erasum .wst i.p{background:#5E5A52}
+
+/* ==== Award trends: side panel insights - plain-language labels, the dimension splashes in place of dots ==== */
+#awardsView .erasum .rpin .splash{display:block;flex:none;width:22px;height:22px}
+#awardsView .erasum .rpin .tw,#awardsView .erasum .rpin .shift{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+#awardsView .erasum .rpin .tw li,#awardsView .erasum .rpin .shift li{display:flex;align-items:center;gap:10px;margin:0;font-size:15px;color:var(--ink)}
+#awardsView .erasum .rpin .tw li b,#awardsView .erasum .rpin .shift li b{font-weight:500}
+#awardsView .erasum .rpin .tw li span,#awardsView .erasum .rpin .shift li .dl{margin-left:auto;font-size:14px;color:var(--muted)}
+#awardsView .erasum .rpin .ins .it{font-size:15px;font-weight:600;color:var(--ink)}
+#awardsView .erasum .rpin .ins svg.trendsvg{margin-top:6px}
+#awardsView .erasum .eradar .rd span{display:block;margin-top:2px;font-size:14px;color:var(--muted)}
+#awardsView .erasum .rpin .ins small,#awardsView .erasum .rpin .ins p{white-space:normal;overflow-wrap:break-word}
+#awardsView .erasum .rpin .tw li,#awardsView .erasum .rpin .shift li{padding:0;min-height:0}
+#awardsView .erasum .rpin .tw li .splash,#awardsView .erasum .rpin .shift li .splash{margin:0}
+
+/* ==== Award trends: side panel insights - takeaway first, question headings, even divider spacing ==== */
+#awardsView .erasum .rpin .fl .cnt{display:block;margin-top:4px;font-size:14px;font-weight:400;color:var(--muted)}
+#awardsView .erasum .rpin .ins p b{font-weight:600}
+#awardsView .erasum .rpin .tw li,#awardsView .erasum .rpin .shift li{border:0;border-top:0;border-bottom:0;box-shadow:none}
+#awardsView .erasum .rpin .tw{margin-top:12px;gap:10px}
+#awardsView .erasum .rpin .ins{margin-top:22px;padding-top:20px}
+
+/* ==== Award trends: side panel "About" - three labelled facts (winners, rank, trend) instead of a sentence ==== */
+#awardsView .erasum .rpin .facts{display:flex;gap:0;margin-top:14px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#awardsView .erasum .rpin .facts>div{flex:1 1 0;min-width:0;padding:12px 0 12px 14px;border-left:1px solid var(--rule)}
+#awardsView .erasum .rpin .facts>div:first-child{padding-left:0;border-left:0}
+#awardsView .erasum .rpin .facts small{display:block;font-size:14px;font-weight:500;color:var(--muted)}
+#awardsView .erasum .rpin .facts b{display:block;margin-top:4px;font-size:17px;font-weight:500;line-height:1.2;color:var(--ink)}
+#awardsView .erasum .rpin .facts b.up{color:#1E7A46}
+#awardsView .erasum .rpin .facts b.dn{color:#B33A22}
+#awardsView .erasum .rpin .facts b.eq{color:var(--body)}
+#awardsView .erasum .rpin .def{margin-top:12px}
+#awardsView .erasum .rpin .facts small{font-family:'Inter Tight',system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:14px}
+
+/* ==== Award trends: side panel "What it goes with" - each partner value with a bar showing how many of the winners also mention it ==== */
+#awardsView .erasum .rpin .tw{gap:14px;margin-top:14px}
+#awardsView .erasum .rpin .tw li{align-items:flex-start;gap:12px}
+#awardsView .erasum .rpin .tw li .splash{margin-top:2px}
+#awardsView .erasum .rpin .tw .tb{flex:1 1 auto;min-width:0}
+#awardsView .erasum .rpin .tw .tn{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+#awardsView .erasum .rpin .tw .tn b{font-size:15px;font-weight:500;color:var(--ink)}
+#awardsView .erasum .rpin .tw .tn span{margin:0;font-size:14px;color:var(--muted)}
+#awardsView .erasum .rpin .tw .tbar{height:6px;margin-top:6px;background:#EFEBE3}
+#awardsView .erasum .rpin .tw .tbar i{display:block;height:100%}
+
+/* ==== Award trends: side panel "What it goes with" - plain words ("most of them") instead of bars ==== */
+#awardsView .erasum .rpin .tw{gap:10px;margin-top:12px}
+#awardsView .erasum .rpin .tw li{align-items:center;gap:10px}
+#awardsView .erasum .rpin .tw li .splash{margin-top:0}
+#awardsView .erasum .rpin .tw li b{font-size:15px;font-weight:500;color:var(--ink)}
+#awardsView .erasum .rpin .tw li span{margin-left:auto;font-size:15px;color:var(--ink)}
+
+/* ==== Award trends: side panel "What it goes with" - pairings that stand out against the other winners, two lines each ==== */
+#awardsView .erasum .rpin .tw{gap:14px;margin-top:12px}
+#awardsView .erasum .rpin .tw li{align-items:flex-start;gap:12px}
+#awardsView .erasum .rpin .tw li .splash{margin-top:1px}
+#awardsView .erasum .rpin .tw li>div{min-width:0}
+#awardsView .erasum .rpin .tw li b{display:block;font-size:15px;font-weight:500;line-height:1.35;color:var(--ink)}
+#awardsView .erasum .rpin .tw li small{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:var(--muted)}
+#awardsView .erasum .rpin .tw li{justify-content:flex-start}
+#awardsView .erasum .rpin .tw li>div{flex:1 1 auto;margin:0;text-align:left}
+#awardsView .erasum .rpin .tw{gap:10px}
+#awardsView .erasum .rpin .tw li{align-items:center}
+#awardsView .erasum .rpin .tw li .splash{margin-top:0}
+
+/* ==== Award trends: era evidence cards - two circles (earlier years vs this era) sized by how common it is, with a plain "N times as common" line ==== */
+#awardsView .erastats .st.sx .cmpb.cir{display:flex;align-items:flex-end;gap:22px;margin-top:18px}
+#awardsView .erastats .st.sx .cmpb.cir .c{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+#awardsView .erastats .st.sx .cmpb.cir .dot{display:block;border-radius:50%;flex:none}
+#awardsView .erastats .st.sx .cmpb.cir .then .dot{background:#CFC9BD}
+#awardsView .erastats .st.sx .cmpb.cir .now .dot{background:var(--hm-ora)}
+#awardsView .erastats .st.sx .cmpb.cir .c b{font-size:15px;font-weight:600;color:var(--ink);line-height:1.1}
+#awardsView .erastats .st.sx .cmpb.cir .c em{font-style:normal;font-size:13px;line-height:1.1;color:var(--muted)}
+#awardsView .erastats .st.sx .cmpb.cir .mult{margin-left:auto;align-self:center;text-align:right}
+#awardsView .erastats .st.sx .cmpb.cir .mult b{display:block;font-family:'Inter Tight',sans-serif;font-size:34px;font-weight:600;letter-spacing:-.02em;line-height:1;color:var(--hm-ora)}
+#awardsView .erastats .st.sx .cmpb.cir .mult span{display:block;margin-top:4px;font-size:14px;line-height:1.3;color:var(--body)}
+
+/* ==== Award trends: era evidence cards - simplified to one line: big multiplier + plain comparison (no circles) ==== */
+#awardsView .erastats .st.sx .cmpb.cir{display:block;margin-top:16px}
+#awardsView .erastats .st.sx .cmpb.cir .mult{display:flex;align-items:center;gap:16px;margin:0;text-align:left}
+#awardsView .erastats .st.sx .cmpb.cir .mult b{flex:none;font-size:40px;line-height:1}
+#awardsView .erastats .st.sx .cmpb.cir .mult b.sm{font-size:24px}
+#awardsView .erastats .st.sx .cmpb.cir .mult span{margin:0;font-size:16px;line-height:1.35;color:var(--ink)}
+#awardsView .erastats .st.sx .cmpb.cir .mult span small{display:block;margin-top:2px;font-size:14px;color:var(--muted)}
+
+/* ==== Award trends: era evidence cards - "1 in N" stays the hero; the comparison is a quieter secondary line ==== */
+#awardsView .erastats .st.sx .cmpb.cir .mult{gap:10px;align-items:baseline}
+#awardsView .erastats .st.sx .cmpb.cir .mult b,#awardsView .erastats .st.sx .cmpb.cir .mult b.sm{font-size:20px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+#awardsView .erastats .st.sx .cmpb.cir .mult span{font-size:15px;color:var(--body)}
+#awardsView .erastats .st.sx .cmpb.cir .mult span small{display:inline;margin:0 0 0 4px;font-size:15px;color:var(--muted)}
+#awardsView .erastats .st.sx .cmpb.cir .mult span small::before{content:"· "}
+
+/* ==== Award trends: era evidence cards - clear order: stat, claim, count | comparison | what it means | examples as plain text ==== */
+#awardsView .erastats .st.sx .hd b{font-size:clamp(44px,3.6vw,56px)}
+#awardsView .erastats .st.sx .cmpb.cir{display:block;margin-top:18px}
+#awardsView .erastats .st.sx .cmpb.cir small{display:block;font-size:14px;font-weight:500;color:var(--muted)}
+#awardsView .erastats .st.sx .cmpb.cir p{margin:4px 0 0;font-size:18px;font-weight:600;line-height:1.3;color:var(--ink)}
+#awardsView .erastats .st.sx .cmpb.cir p span{font-weight:400;color:var(--muted)}
+#awardsView .erastats .st.sx .nt{margin:20px 0 0;font-size:15px;line-height:1.45;color:var(--body)}
+#awardsView .erastats .st.sx .nt em{display:block;margin-bottom:3px;font-style:normal;font-size:14px;font-weight:600;color:var(--hm-ora)}
+#awardsView .erastats .st.sx .eg{display:block;margin-top:16px;font-size:14px;line-height:1.5;color:var(--muted)}
+#awardsView .erastats .st.sx .eg em{display:inline;margin:0 6px 0 0;font-style:normal;font-size:14px;color:var(--muted)}
+#awardsView .erastats .st.sx .eg span{display:inline;padding:0;border-radius:0;background:none;font-size:14px;color:var(--ink)}
+#awardsView .erastats .st.sx .eg span:not(:last-child)::after{content:", ";color:var(--muted)}
+#awardsView .erastats .st.sx .nt em{font-family:'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none;font-size:14px}
+
+/* ==== Award trends: era evidence cards - claim carries the count, one-line comparison like the yearly cards, example pills back ==== */
+#awardsView .erastats .st.sx .hd span{font-size:18px;line-height:1.35}
+#awardsView .erastats .st.sx .cmpb.cir{margin-top:18px}
+#awardsView .erastats .st.sx .cmpb.cir p{margin:0;font-size:16px;font-weight:400;color:var(--body)}
+#awardsView .erastats .st.sx .cmpb.cir p b{font-weight:600}
+#awardsView .erastats .st.sx .cmpb.cir p b.up{color:#1E7A46}
+#awardsView .erastats .st.sx .cmpb.cir p b.dn{color:#B33A22}
+#awardsView .erastats .st.sx .cmpb.cir p b.eq{color:var(--body)}
+#awardsView .erastats .st.sx .eg{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
+#awardsView .erastats .st.sx .eg em{margin:0 4px 0 0}
+#awardsView .erastats .st.sx .eg span{display:inline-block;padding:4px 10px;border-radius:999px;background:#F1EDE5;font-size:13px;color:var(--ink)}
+#awardsView .erastats .st.sx .eg span:not(:last-child)::after{content:none}
+
+/* ==== Award trends: era evidence cards - the "up from" line sits with the stat (top block); the divider moves above "What it means" ==== */
+#awardsView .erastats .st.sx .cmpb.cir{margin-top:10px;padding:0;border-top:0}
+#awardsView .erastats .st.sx .cmpb.cir p{font-size:15px;color:var(--muted)}
+#awardsView .erastats .st.sx .nt{margin-top:22px;padding-top:20px;border-top:1px solid var(--rule);font-size:16px;line-height:1.45;color:var(--ink)}
+#awardsView .erastats .st.sx .nt em{margin-bottom:4px}
+
+/* ==== Award trends: era evidence cards - the big number is followed by WHO it counts ("1 in 4 winners"), then what they do ==== */
+#awardsView .erastats .st.sx .hd b{display:inline-block;vertical-align:baseline}
+#awardsView .erastats .st.sx .hd .unit{display:inline;margin:0 0 0 12px;font-style:normal;font-family:'Inter Tight',system-ui,sans-serif;font-size:24px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+#awardsView .erastats .st.sx .hd .ct{display:inline;margin-left:8px;font-size:15px;color:var(--muted)}
+#awardsView .erastats .st.sx .hd span{margin-top:8px;font-size:19px;line-height:1.35;color:var(--ink)}
+
+/* ==== Award trends: line chart key - the dimension splashes in place of dots ==== */
+#awardsView #awLegend .chips button{gap:6px;padding:3px 0}
+#awardsView #awLegend .chips button i{display:inline-flex;flex:none;width:24px;height:24px;border-radius:0;background:none;box-shadow:none;transition:transform .25s ease}
+#awardsView #awLegend .chips button i svg{display:block;width:100%;height:100%}
+#awardsView #awLegend .chips button:hover i,#awardsView #awLegend .chips button.on i{transform:scale(1.15) rotate(-10deg);box-shadow:none}
+#awardsView #awLegend{gap:8px 10px}
+#awardsView #awLegend .chips button{gap:4px;font-size:13px}
+#awardsView #awLegend .chips button i{width:20px;height:20px}
+@media (max-width:1499px){#awardsView #awLegend{display:block}#awardsView #awLegend .chips{display:grid;grid-template-columns:repeat(5,max-content);justify-content:space-between;gap:10px 8px}}
+
+/* ==== Award trends: era "what makes this era" supporting text ==== */
+#awardsView .erastats .why .sub{max-width:68ch;font-size:16px;line-height:1.55;color:var(--body)}
+
+/* ==== Award trends: line chart tooltip - rank and long-run average line ==== */
+#awardsView .ltip .ft.ins{margin-top:4px;line-height:1.4}
+#awardsView .ltip .ft.ins b{font-weight:600;color:#fff}
+
+/* ==== Award trends: dimension profile - the compared era/year gets its own colour, dashed outline and legend ==== */
+#awardsView .eradar polygon.pm{fill:var(--c);stroke:var(--c);stroke-width:2.5}
+#awardsView .eradar polygon.pm:not(:last-of-type){stroke-width:2;stroke-dasharray:6 4}
+#awardsView .eradar .dm{stroke:#fff;stroke-width:2}
+#awardsView .eradar .ectags .rlg{gap:8px}
+#awardsView .eradar .ectags .rlg span{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font-weight:500}
+#awardsView .eradar .ectags .rlg span i{width:12px;height:12px;margin:0;border:2px solid #fff;box-shadow:0 0 0 1px currentColor}
+#awardsView .eradar .ectags .rlg span:last-child i{border-radius:3px;box-shadow:none;border:0;height:3px;width:16px;background:repeating-linear-gradient(90deg,#1F6F8B 0 6px,transparent 6px 9px)!important}
+
+/* ==== Award trends: comparison panel - big change number, dumbbell rows, chips for "about the same" ==== */
+#awardsView .eradar .chero{display:flex;align-items:center;gap:16px;margin:14px 0 0;padding:16px 18px;background:#fff;border:1px solid var(--rule);border-radius:12px}
+#awardsView .eradar .chero .big{flex:none;display:flex;align-items:baseline;gap:4px;font-family:'Inter Tight',sans-serif;font-size:38px;font-weight:700;letter-spacing:-.03em;line-height:1}
+#awardsView .eradar .chero .big small{font-size:14px;font-weight:600;letter-spacing:0}
+#awardsView .eradar .chero .big.up{color:#1E8A5A}
+#awardsView .eradar .chero .big.dn{color:#D2452B}
+#awardsView .eradar .chero .fl{margin:0;font-size:15px;line-height:1.4}
+#awardsView .eradar .ckey{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:12px 0 0}
+#awardsView .eradar .ckey span{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:500}
+#awardsView .eradar .ckey i{width:10px;height:10px;border-radius:50%}
+#awardsView .eradar .cmpl{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+#awardsView .eradar .cr{display:grid;grid-template-columns:1fr auto;column-gap:12px;row-gap:6px;align-items:center;margin:0;padding:0;border:0}
+#awardsView .eradar .cn{display:flex;align-items:center;gap:10px;min-width:0}
+#awardsView .eradar .cn .splash{flex:none;width:28px;height:28px;margin:0}
+#awardsView .eradar .cn b{font-size:16px;font-weight:600;color:var(--ink)}
+#awardsView .eradar .dp{font-style:normal;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;font-variant-numeric:tabular-nums}
+#awardsView .eradar .dp.up{color:#1E8A5A;background:rgba(30,138,90,.12)}
+#awardsView .eradar .dp.dn{color:#C23C25;background:rgba(210,69,43,.12)}
+#awardsView .eradar .ct{grid-column:1/3;grid-row:2;position:relative;height:8px;margin:4px 8px 0;border-radius:4px;background:#ECE7DE}
+#awardsView .eradar .ct .sg{position:absolute;top:2px;height:4px;background:#B5AEA1;opacity:.7;border-radius:2px}
+#awardsView .eradar .ct .pt{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+#awardsView .eradar .cv{grid-column:2;grid-row:1;display:flex;align-items:baseline;gap:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+#awardsView .eradar .cv b{font-size:16px;font-weight:700;color:var(--ink)}
+#awardsView .eradar .csame{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#awardsView .eradar .csame span{display:inline-flex;align-items:center;gap:6px;padding:4px 12px 4px 6px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-size:14px;color:var(--ink)}
+#awardsView .eradar .csame .splash{width:20px;height:20px;margin:0}
+#awardsView .eradar .csame em{font-style:normal;font-size:12px;color:var(--muted)}
+#awardsView .eradar .dp,#awardsView .eradar .csame em,#awardsView .eradar .chero .big small{font-family:'Inter Tight',system-ui,sans-serif}
+#awardsView .eradar .chero .big{font-size:30px;white-space:nowrap}
+
+/* ==== Award trends: comparison panel - tighter layout for the narrow column ==== */
+#awardsView .eradar .chero{flex-direction:column;align-items:flex-start;gap:10px;padding:18px 20px}
+#awardsView .eradar .chero .big{font-size:40px}
+#awardsView .eradar .chero .fl{font-size:15px;line-height:1.45;max-width:none}
+#awardsView .eradar .ckey{display:block;margin:14px 0 0;line-height:1.4}
+#awardsView .eradar .ckey .kg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px}
+#awardsView .eradar .cr .dp{display:none}
+#awardsView .eradar .cmpl{gap:20px;margin-top:16px}
+#awardsView .eradar .cn b{font-size:17px}
+#awardsView .eradar .cv{font-size:15px}
+#awardsView .eradar .cv b{font-size:18px}
+#awardsView .eradar .ct{height:10px;margin:6px 7px 0}
+#awardsView .eradar .ct .sg{top:3px}
+#awardsView .eradar .csame{gap:8px 10px}
+
+/* ==== Award trends: comparison panel - the headline names the value first, the numbers support it ==== */
+#awardsView .eradar .chero.hx{gap:8px}
+#awardsView .eradar .chero .eb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .eradar .chero .hn{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px}
+#awardsView .eradar .chero .hn .splash{flex:none;width:40px;height:40px;margin:0 0 0 -4px}
+#awardsView .eradar .chero .hn b{font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:var(--ink)}
+#awardsView .eradar .chero .hs{font-style:normal;font-family:'Inter Tight',sans-serif;font-size:14px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+#awardsView .eradar .chero .hs.up{color:#1E8A5A;background:rgba(30,138,90,.12)}
+#awardsView .eradar .chero .hs.dn{color:#C23C25;background:rgba(210,69,43,.12)}
+
+/* ==== Award trends: comparison panel - title shows the two periods as colour-keyed chips ==== */
+#awardsView .erasum .eradar .k.cvs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;color:var(--ink)}
+#awardsView .eradar .cvs small{flex:0 0 100%;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .eradar .cvs .cp{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border:1.5px solid var(--rule);border-radius:999px;background:#fff;font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.2;color:var(--ink)}
+#awardsView .eradar .cvs .cp i{width:12px;height:12px;border-radius:50%}
+#awardsView .eradar .cvs em{font-style:normal;font-family:'Inter Tight',sans-serif;font-size:14px;font-weight:500;color:var(--muted)}
+#awardsView .eradar .ckey{margin-top:12px}
+
+/* ==== Award trends: comparison panel - the percentage note sits under the first group heading ==== */
+#awardsView .eradar .ins .ckey{margin:6px 0 0;font-size:13px}
+
+/* ==== Award trends: comparison panel - compact sizing so the right column is not taller than the left ==== */
+#awardsView .eradar .chero{padding:12px 16px;gap:4px;margin-top:10px}
+#awardsView .eradar .chero .hn .splash{width:28px;height:28px}
+#awardsView .eradar .chero .hn b{font-size:22px}
+#awardsView .eradar .chero .hs{font-size:12px;padding:2px 8px}
+#awardsView .eradar .chero .fl{font-size:13.5px;line-height:1.4}
+#awardsView .eradar .chero .eb{font-size:10px}
+#awardsView .eradar .rpin{margin-top:10px;padding-top:10px}
+#awardsView .eradar .cmpl{gap:10px;margin-top:10px}
+#awardsView .eradar .cn{gap:8px}
+#awardsView .eradar .cn .splash{width:22px;height:22px}
+#awardsView .eradar .cn b{font-size:14.5px}
+#awardsView .eradar .cv{font-size:13px}
+#awardsView .eradar .cv b{font-size:15px}
+#awardsView .eradar .cr{row-gap:2px}
+#awardsView .eradar .ct{height:6px;margin:4px 6px 0}
+#awardsView .eradar .ct .sg{top:1px;height:4px}
+#awardsView .eradar .ct .pt{width:12px;height:12px;margin:-6px 0 0 -6px}
+#awardsView .eradar .ins{margin-top:10px;padding-top:10px}
+#awardsView .eradar .ins .it,#awardsView .eradar .ins .ckey{font-size:12.5px}
+#awardsView .eradar .csame{gap:6px;margin-top:8px}
+#awardsView .eradar .csame span{font-size:12.5px;padding:2px 10px 2px 5px}
+#awardsView .eradar .csame .splash{width:16px;height:16px}
+
+/* ==== Award trends: compare chips - pick any number of eras or years to overlay ==== */
+#awardsView .eradar .cch{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+#awardsView .eradar .cch .cl{flex:0 0 100%;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+#awardsView .eradar .cch .cc{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:0 13px 0 10px;border:1.5px solid var(--rule);border-radius:999px;background:#fff;color:var(--muted);font:500 13px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:border-color .15s,color .15s,background .15s}
+#awardsView .eradar .cch .cc i{width:11px;height:11px;border-radius:50%;border:2px solid var(--c);background:transparent;box-sizing:border-box}
+#awardsView .eradar .cch .cc:hover{border-color:var(--c);color:var(--ink)}
+#awardsView .eradar .cch .cc[aria-pressed=true]{border-color:var(--c);color:var(--ink);background:#fff;font-weight:600}
+#awardsView .eradar .cch .cc[aria-pressed=true] i,#awardsView .eradar .cch .cc.cu i{background:var(--c)}
+#awardsView .eradar .cch .cc.cu{cursor:default;border-style:dashed;color:var(--ink);font-weight:600}
+#awardsView .eradar .cch .cc small{margin-left:2px;font:400 11px 'Inter Tight',sans-serif;color:var(--muted)}
+#awardsView .eradar .cch .cc.ca{border-style:dashed;padding:0 12px;color:var(--ink)}
+#awardsView .eradar .cch .cc.ca:hover{border-color:var(--ink)}
+#awardsView .eradar .chero .hs.eq{color:var(--ink);background:#ECE7DE}
+#awardsView .eradar .cch{justify-content:flex-start;gap:8px}
+
+/* ==== Award trends: compare chips - smaller, on one line, "Select all" as a text link beside the label ==== */
+#awardsView .eradar .cch{gap:6px;margin-top:10px}
+#awardsView .eradar .cch .ch{flex:0 0 100%;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px}
+#awardsView .eradar .cch .ch .cl{flex:0 1 auto}
+#awardsView .eradar .cch .ca{border:0;background:none;padding:0;font:500 12.5px 'Inter Tight',sans-serif;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#awardsView .eradar .cch .ca:hover{color:var(--ink)}
+#awardsView .eradar .cch .cc{min-height:28px;padding:0 11px 0 9px;gap:6px;font-size:12.5px;border-width:1px}
+#awardsView .eradar .cch .cc[aria-pressed=true]{border-width:1.5px}
+#awardsView .eradar .cch .cc i{width:9px;height:9px}
+#awardsView .eradar .cch .cc.cu small{display:none}
+
+/* ==== Award trends: comparing several periods - heatmap table ==== */
+#awardsView .eradar .hmw{margin-top:10px;overflow-x:auto}
+#awardsView .eradar .hm{width:100%;border-collapse:separate;border-spacing:3px;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px}
+#awardsView .eradar .hm th,#awardsView .eradar .hm td{padding:0;border:0;background:none;font-weight:500}
+#awardsView .eradar .hm thead th{padding:0 2px 6px;font-size:11.5px;font-weight:600;color:var(--muted);text-align:center;vertical-align:bottom;white-space:nowrap}
+#awardsView .eradar .hm thead th.cu{color:var(--ink)}
+#awardsView .eradar .hm thead th i{display:block;width:9px;height:9px;margin:0 auto 4px;border-radius:50%}
+#awardsView .eradar .hm tbody th{text-align:left;white-space:nowrap;padding-right:8px;color:var(--ink)}
+#awardsView .eradar .hm tbody th .splash{display:inline-block;width:20px;height:20px;margin:0 8px 0 0;vertical-align:middle}
+#awardsView .eradar .hm tbody th span{vertical-align:middle}
+#awardsView .eradar .hm tbody tr:not(.mv) th{color:var(--muted)}
+#awardsView .eradar .hm td{min-width:46px;height:30px;text-align:center;border-radius:6px;font-variant-numeric:tabular-nums;font-weight:600}
+
+/* ==== Award trends: year compare - chips grouped by era, small; heatmap keeps the value names in view ==== */
+#awardsView .eradar .cyr{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+#awardsView .eradar .cyr .cg{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:8px}
+#awardsView .eradar .cyr .cgl{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.04em;color:var(--muted)}
+#awardsView .eradar .cyr .cgc{display:flex;flex-wrap:wrap;gap:5px}
+#awardsView .eradar .cch .cc.yc{min-height:26px;padding:0 10px;font-size:12px}
+#awardsView .eradar .cch .cc.yc i{display:none}
+#awardsView .eradar .cch .cc.yc[aria-pressed=true]{background:var(--c);color:#fff;border-color:var(--c)}
+#awardsView .eradar .cnote{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+#awardsView .eradar .hm tbody th,#awardsView .eradar .hm thead th:first-child{position:sticky;left:0;z-index:1;background:var(--card,#FBFAF7)}
+#awardsView .eradar .cch.cyr{align-items:stretch;justify-content:flex-start}
+#awardsView .eradar .cyr .cgl{text-align:left}
+#awardsView .eradar .hm.wide thead th i{display:none}
+
+/* ==== Award trends: compare with ONE era or year - segmented buttons (eras) or a dropdown (years), plus a small key ==== */
+#awardsView .eradar .cmpx{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px}
+#awardsView .eradar .cmpx .cl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .eradar .seg{display:flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;background:#fff}
+#awardsView .eradar .seg button{min-height:30px;padding:0 13px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:500 13px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:background .15s,color .15s}
+#awardsView .eradar .seg button:hover{color:var(--ink);background:#F2EEE6}
+#awardsView .eradar .seg button[aria-pressed=true]{background:#1F6F8B;color:#fff;font-weight:600}
+#awardsView .eradar .seg button[data-v=""][aria-pressed=true]{background:var(--ink)}
+#awardsView .eradar .rlg2{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font:500 13px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .rlg2 span{display:inline-flex;align-items:center;gap:8px}
+#awardsView .eradar .rlg2 i{display:inline-block;width:22px;height:0;border-top:3px solid #F05628}
+#awardsView .eradar .rlg2 i.b{border-top:3px dashed #1F6F8B}
+#awardsView .eradar .cmpx{flex-direction:row;align-items:center;flex-wrap:wrap;gap:10px}
+#awardsView .eradar .cmpx .cl{font:500 14px 'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--muted)}
+
+/* ==== Award trends: comparison rows - two labelled bars per value instead of dots on one track ==== */
+#awardsView .eradar .kk{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font:500 13px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .kk span{display:inline-flex;align-items:center;gap:7px}
+#awardsView .eradar .kk i{width:10px;height:10px;border-radius:50%}
+#awardsView .eradar .cm2{gap:14px}
+#awardsView .eradar .cr2{display:flex;flex-direction:column;gap:4px;margin:0;padding:0;border:0}
+#awardsView .eradar .cr2 .cn{margin-bottom:2px}
+#awardsView .eradar .cr2 .pb{display:grid;grid-template-columns:1fr 44px;align-items:center;gap:10px}
+#awardsView .eradar .cr2 .bt{display:block;height:10px;border-radius:5px;background:#ECE7DE;overflow:hidden}
+#awardsView .eradar .cr2 .bt i{display:block;height:100%;border-radius:5px}
+#awardsView .eradar .cr2 .pb b{font:600 13px 'Inter Tight',sans-serif;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+#awardsView .eradar .cr2{align-items:stretch}
+#awardsView .eradar .cr2 .pb{width:100%}
+
+/* ==== Award trends: comparison - this period in orange, the compared one in warm grey; calmer rows ==== */
+#awardsView .eradar .rlg2 i.b{border-top-color:#8F887A}
+#awardsView .eradar .kk{gap:4px 18px;font-size:13px}
+#awardsView .eradar .cm2{gap:0;margin-top:6px}
+#awardsView .eradar .cr2{gap:5px;padding:14px 0;border-bottom:1px solid #ECE7DE}
+#awardsView .eradar .cr2:last-child{border-bottom:0;padding-bottom:4px}
+#awardsView .eradar .cr2 .cn{margin-bottom:4px}
+#awardsView .eradar .cr2 .cn b{font-size:15px}
+#awardsView .eradar .cr2 .cn .splash{width:24px;height:24px}
+#awardsView .eradar .cr2 .bt{height:8px;border-radius:4px;background:#F0ECE4}
+#awardsView .eradar .cr2 .bt i{border-radius:4px}
+#awardsView .eradar .cr2 .pb{grid-template-columns:1fr 38px;gap:12px}
+#awardsView .eradar .cr2 .pb b{font-size:13px;font-weight:500;color:var(--muted)}
+#awardsView .eradar .cr2 .cn + .pb b{font-weight:700;font-size:14px;color:var(--ink)}
+#awardsView .eradar .cr2 .cn + .pb .bt{height:10px;border-radius:5px}
+
+/* ==== Award trends: comparison cards - each value in its own colour, big number + "was", solid vs light bars ==== */
+#awardsView .eradar .kk i.s{background:#4A463F}
+#awardsView .eradar .kk i.l{background:#CFC8B8}
+#awardsView .eradar .cm3{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+#awardsView .eradar .cr3{display:block;margin:0;padding:14px 16px 16px;background:#fff;border:1px solid var(--rule);border-radius:14px;border-left:4px solid var(--c)}
+#awardsView .eradar .ch3{display:flex;align-items:center;gap:10px}
+#awardsView .eradar .ch3 .splash{flex:none;width:30px;height:30px;margin:0}
+#awardsView .eradar .ch3>b{font:600 16px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .big3{margin-left:auto;text-align:right;line-height:1.1}
+#awardsView .eradar .big3 strong{display:block;font:700 26px 'Inter Tight',sans-serif;letter-spacing:-.02em;color:var(--c)}
+#awardsView .eradar .big3 small{display:block;margin-top:2px;font:500 12px 'Inter Tight',sans-serif;color:var(--muted)}
+#awardsView .eradar .bt3{display:flex;flex-direction:column;gap:5px;margin-top:12px}
+#awardsView .eradar .bt3 span{display:block;border-radius:5px;background:#F0ECE4;overflow:hidden}
+#awardsView .eradar .bt3 .n{height:10px}
+#awardsView .eradar .bt3 .o{height:6px}
+#awardsView .eradar .bt3 i{display:block;height:100%;border-radius:5px;background:var(--c)}
+#awardsView .eradar .bt3 .o i{opacity:.35}
+#awardsView .eradar .big3 strong{color:var(--ink)}
+
+/* ==== Award trends: comparison table - one column per period, a thin bar under each number ==== */
+#awardsView .eradar .tb4{margin-top:12px}
+#awardsView .eradar .hd4,#awardsView .eradar .rw4{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px;align-items:center;column-gap:14px}
+#awardsView .eradar .hd4{padding-bottom:8px;border-bottom:1px solid var(--ink)}
+#awardsView .eradar .hd4 span{display:flex;align-items:center;gap:6px;font:600 12px 'Inter Tight',sans-serif;color:var(--muted);white-space:nowrap}
+#awardsView .eradar .hd4 span i{width:9px;height:9px;border-radius:50%;background:#B5AEA1}
+#awardsView .eradar .hd4 .n{color:var(--ink)}
+#awardsView .eradar .hd4 .n i{background:#F05628}
+#awardsView .eradar .rw4{padding:11px 0;border-bottom:1px solid #ECE7DE}
+#awardsView .eradar .rw4:last-child{border-bottom:0}
+#awardsView .eradar .rw4 .cn{gap:9px}
+#awardsView .eradar .rw4 .cn .splash{width:22px;height:22px}
+#awardsView .eradar .rw4 .cn b{font:600 14.5px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .cl4 b{display:block;font:500 15px 'Inter Tight',sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
+#awardsView .eradar .cl4.n b{font-weight:700;color:var(--ink)}
+#awardsView .eradar .cl4 span{display:block;height:4px;margin-top:5px;border-radius:2px;background:#EFEAE0;overflow:hidden}
+#awardsView .eradar .cl4 i{display:block;height:100%;border-radius:2px;background:#B5AEA1}
+#awardsView .eradar .cl4.n i{background:#F05628}
+
+/* ==== Award trends: dimension profile - key under the chart, less empty space so the column is shorter ==== */
+#awardsView .eradar .rwrap{padding:0}
+#awardsView .eradar .rlg2{justify-content:center;margin:2px 0 0}
+#awardsView .eradar .cmpx{margin-top:10px}
+#awardsView .eradar .rsub{margin-top:4px}
+#awardsView .erasum .eradar{margin-top:16px;padding-top:16px}
+#awardsView .eradar .rpin{margin-top:6px}
+
+/* ==== Award trends: "Strongest value" tag on the default value detail ==== */
+#awardsView .erasum .rpin .k .dtag{display:inline-block;margin-left:10px;padding:2px 9px;border-radius:999px;background:rgba(240,86,40,.12);color:#C23C25;font:600 11px 'Inter Tight',sans-serif;font-style:normal;letter-spacing:0;vertical-align:middle}
+
+/* ==== Award trends: value detail - more room between the blocks ==== */
+#awardsView .eradar .rd{margin-bottom:6px}
+#awardsView .eradar .rpin{margin-top:18px;padding-top:20px}
+#awardsView .eradar .rpin>.k{margin-bottom:14px}
+#awardsView .eradar .rpin .facts{padding:14px 0}
+#awardsView .eradar .rpin .def{margin-top:14px}
+#awardsView .eradar .rpin .ins{margin-top:22px;padding-top:20px}
+#awardsView .eradar .rpin .ins .it{margin-bottom:8px}
+#awardsView .eradar .rpin .tw{gap:14px;margin-top:12px}
+#awardsView .eradar .rpin .tw .splash{width:34px;height:34px}
+#awardsView .eradar .trendsvg{margin-top:12px}
+#awardsView .eradar .trendsvg{max-width:560px}
+
+/* ==== Award trends: dimension profile title in black; richer spider-chart tooltip ==== */
+#awardsView .erasum .eradar>.k{color:var(--ink)}
+#awardsView .eradar .rtip .tr u strong{font:700 14px 'Inter Tight',sans-serif;color:#fff;margin-right:4px}
+#awardsView .eradar .rtip .tr u .sm{font:400 11px 'Inter Tight',sans-serif;color:#A9A396}
+#awardsView .eradar .rtip .ri{margin:8px 0 0;padding-top:7px;border-top:1px solid #3A3833;font-size:12px;color:#CFC6B4;white-space:nowrap}
+#awardsView .eradar .rtip .ri b{color:#fff;font-size:12px}
+#awardsView .eradar .rtip .ri .up{color:#8FD6A5}
+#awardsView .eradar .rtip .ri .dn{color:#F2A08E}
+
+/* ==== Award trends: Browse winners - title matches the other sections, tidier filters, clearer "more than one award" switch ==== */
+#awardsView .micro .dir h2{font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+#awardsView .micro .dir .sub{margin-top:8px;font-size:15px;line-height:1.5}
+#awardsView .dir .dirbar{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 16px;margin-top:20px}
+#awardsView .dir .dirbar .dsearch{flex:1 1 280px;min-width:240px;height:44px}
+#awardsView .dir .dirbar .dsearch input{height:42px}
+#awardsView .dir .dirbar .fsel{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-family:'JetBrains Mono',monospace;font-size:11px;line-height:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .dir .dirbar .fsel .cdd-btn{height:44px;font-family:'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none}
+#awardsView .dir .dirbar .dirtoggle{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 4px 0 8px;border:0;background:transparent;color:var(--ink);font-size:14px;font-weight:500}
+#awardsView .dir .dirbar .dirtoggle:hover{background:transparent}
+#awardsView .dir .dirbar .dirtoggle[aria-pressed=true]{background:transparent;border:0;color:var(--ink);font-weight:600}
+#awardsView .dir .dirtoggle .sw{position:relative;flex:none;width:36px;height:20px;border-radius:999px;background:#CFC8B8;transition:background .15s}
+#awardsView .dir .dirtoggle .sw::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .15s}
+#awardsView .dir .dirtoggle[aria-pressed=true] .sw{background:#F05628}
+#awardsView .dir .dirtoggle[aria-pressed=true] .sw::after{transform:translateX(16px)}
+#awardsView .dir .dirbar .dirreset{height:44px;padding:0 4px;border:0;background:none;font:500 13px 'Inter Tight',sans-serif;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#awardsView .dir .dirbar .dirreset[hidden]{display:none}
+#awardsView .dir .dircount{margin-top:16px}
+#awardsView .dir .dirbar .dirtoggle .sw{display:block;box-sizing:border-box;width:36px;height:20px;min-height:0;align-self:center;flex:none;padding:0;margin:0}
+
+/* ==== Award trends: winner rows - "Also won" is a quiet tag by the title; Source / Sentiment links are light text links on the first line of each award ==== */
+#awardsView .dir .wl .nm .also{display:inline-flex;align-items:center;vertical-align:middle;margin-left:12px;height:22px;padding:0 10px;border-radius:999px;background:#F0ECE4;color:var(--muted);font:500 12px 'Inter Tight',sans-serif;letter-spacing:0}
+#awardsView .dir .wl .ct{max-width:92ch}
+#awardsView .dir .wl .lks{width:auto;min-width:150px}
+#awardsView .dir .wl .lks a{left:auto;right:0;justify-content:flex-end;min-height:0;height:auto;padding:4px 0;border:0;background:none;color:var(--muted);font:500 14px 'Inter Tight',system-ui,sans-serif;text-decoration:underline;text-decoration-color:#CFC8B8;text-underline-offset:4px;transition:color .15s,text-decoration-color .15s}
+#awardsView .dir .wl .lks a:hover{background:none;color:var(--ink);text-decoration-color:var(--ink)}
+#awardsView .dir .wl .lks a[href^="#sentiment"]{color:#F05628;font-weight:600;text-decoration-color:rgba(240,86,40,.4)}
+#awardsView .dir .wl .lks a[href^="#sentiment"]:hover{color:#C23C25;text-decoration-color:#C23C25}
+@media (max-width:760px){#awardsView .dir .wl .lks{min-width:0}#awardsView .dir .wl .lks a{justify-content:flex-start;padding:2px 0}}
+
+/* ==== Award trends: several awards - one "Open source" button with a menu to pick which award page to open ==== */
+#awardsView .dir .wl .lkdd{position:absolute;right:0}
+#awardsView .dir .wl .lkb{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 12px 0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 13.5px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:border-color .15s}
+#awardsView .dir .wl .lkb:hover,#awardsView .dir .wl .lkdd.open .lkb{border-color:var(--ink)}
+#awardsView .dir .wl .lkb svg{transition:transform .15s}
+#awardsView .dir .wl .lkdd.open .lkb svg{transform:rotate(180deg)}
+#awardsView .dir .wl .lkm{position:absolute;right:0;top:calc(100% + 6px);z-index:20;min-width:200px;padding:6px;background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 28px rgba(23,22,26,.14)}
+#awardsView .dir .wl .lkm[hidden]{display:none}
+#awardsView .dir .wl .lks .lkm a{position:static;display:flex;justify-content:space-between;align-items:center;gap:14px;width:auto;padding:9px 10px;border-radius:8px;color:var(--ink);font:500 13.5px 'Inter Tight',sans-serif;text-decoration:none}
+#awardsView .dir .wl .lks .lkm a:hover{background:#F4F0E8;color:var(--ink)}
+#awardsView .dir .wl li.lk-open{position:relative;z-index:6}
+
+/* ==== Award trends: Browse winners - equal-width filters with a softer hover, and one button style for every Source / Sentiment / Open source link ==== */
+#awardsView .dir .dirbar .fsel .cdd-btn{width:156px;justify-content:space-between;gap:10px}
+#awardsView .dir .dirbar .fsel .cdd-btn:hover{border-color:#B5AEA1}
+#awardsView .dir .dirbar .fsel .cdd.open .cdd-btn{border-color:var(--ink)}
+#awardsView .dir .wl .lks{width:168px;min-width:168px}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:168px;height:36px;min-height:0;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 13.5px 'Inter Tight',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s}
+#awardsView .dir .wl .lks>a:hover,#awardsView .dir .wl .lkb:hover,#awardsView .dir .wl .lkdd.open .lkb{background:#fff;border-color:var(--ink);color:var(--ink);text-decoration:none}
+#awardsView .dir .wl .lks>a[href^="#sentiment"],#awardsView .dir .wl .lks>a[href^="#sentiment"]:hover{color:var(--ink);font-weight:500;text-decoration:none}
+#awardsView .dir .wl .lkdd{width:168px}
+#awardsView .dir .wl .lkm{min-width:168px}
+@media (max-width:760px){#awardsView .dir .wl .lks{width:auto;min-width:0}#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb,#awardsView .dir .wl .lkdd{width:168px}}
+
+/* ==== Award trends: winner row buttons - no blue focus ring after a click, slightly smaller, still one shared style ==== */
+#awardsView .dir .wl .lks{width:140px;min-width:140px}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb,#awardsView .dir .wl .lkdd{width:140px}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb{height:34px;font-size:13px}
+#awardsView .dir .wl .lkb:focus,#awardsView .dir .wl .lks>a:focus{outline:none}
+#awardsView .dir .wl .lkb:focus-visible,#awardsView .dir .wl .lks>a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#awardsView .dir .wl .lkdd.open .lkb{box-shadow:none}
+#awardsView .dir .wl .lkm{min-width:190px}
+
+/* ==== Award trends: Browse winners - Dimension is a multi-select with ticks ==== */
+#awardsView .dir .mdd{position:relative;display:inline-block}
+#awardsView .dir .mdd .cdd-btn{width:156px}
+#awardsView .dir .mdd .cdd-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#awardsView .dir .mdd-menu{min-width:240px;max-height:none;padding:6px}
+#awardsView .dir .mdd-menu [role=option]{display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:9px 10px;font-size:14px;color:var(--ink);text-align:left}
+#awardsView .dir .mdd-menu [role=option][aria-selected=true]{background:rgba(240,86,40,.08);color:var(--ink);font-weight:600}
+#awardsView .dir .mdd-menu .mck{flex:none;position:relative;width:16px;height:16px;border:1.5px solid #B5AEA1;border-radius:4px;background:#fff;box-sizing:border-box}
+#awardsView .dir .mdd-menu [aria-selected=true] .mck{background:#F05628;border-color:#F05628}
+#awardsView .dir .mdd-menu [aria-selected=true] .mck::after{content:'';position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#awardsView .dir .mdd-menu .mdot{flex:none;width:9px;height:9px;border-radius:50%}
+#awardsView .dir .mdd-menu .mfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px;padding:10px 10px 6px;border-top:1px solid #ECE7DE;font:400 12px 'Inter Tight',sans-serif;color:var(--muted)}
+#awardsView .dir .mdd-menu .mclr{border:0;background:none;padding:0;font:500 12.5px 'Inter Tight',sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#awardsView .dir .mdd-menu{text-transform:none;letter-spacing:0;line-height:1.4;font-family:'Inter Tight',system-ui,sans-serif}
+
+/* ==== Award trends: filtered dimension tags - dark outline instead of orange ==== */
+#awardsView .dir .wl .tags span.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--ink)}
+#awardsView .dir .mdd-menu [role=option][aria-selected=true]{background:#F4F0E8}
+#awardsView .dir .mdd-menu [aria-selected=true] .mck{background:var(--ink);border-color:var(--ink)}
+#awardsView .dir .wl .tags span.on{background:#fff;color:var(--ink);font-weight:500;box-shadow:inset 0 0 0 1px #B5AEA1}
+
+/* ==== Award trends: Browse winners - pagination (10 per page) ==== */
+#awardsView .dir .dirpager{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
+#awardsView .dir .dirpager[hidden]{display:none}
+#awardsView .dir .pgnote{font:400 13px 'Inter Tight',system-ui,sans-serif;color:var(--muted)}
+#awardsView .dir .pgbtns{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#awardsView .dir .pgbtns button{min-width:36px;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 13.5px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:border-color .15s,background .15s}
+#awardsView .dir .pgbtns button:hover:not(:disabled){border-color:var(--ink)}
+#awardsView .dir .pgbtns button.cur{background:var(--ink);border-color:var(--ink);color:#fff}
+#awardsView .dir .pgbtns button:disabled{color:#B5AEA1;cursor:default}
+#awardsView .dir .pgbtns button:focus{outline:none}
+#awardsView .dir .pgbtns button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#awardsView .dir .pgdots{padding:0 2px;color:var(--muted)}
+#awardsView .dir .pgbtns button.cur{background:#F0ECE4;border-color:#B5AEA1;color:var(--ink);font-weight:600}
+#awardsView .dir .pgbtns button.cur{background:#F05628;border-color:#F05628;color:#fff;font-weight:600}
+#awardsView .dir .pgbtns button:hover:not(:disabled):not(.cur){border-color:#F05628;color:#F05628}
+#awardsView .dir .pgbtns button{width:36px;padding:0;font-variant-numeric:tabular-nums}
+#awardsView .dir .pgbtns{gap:6px}
+#awardsView .dir .pgdots{width:20px;text-align:center}

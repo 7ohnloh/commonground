@@ -882,18 +882,18 @@ aside{gap:24px}
 
 <section class="wrap" id="awardsView" hidden>
   <div class="aw-head">
-    <div class="eyebrow">Award trends · SIA Architectural Design Awards + President’s Design Award</div>
-    <h1>Award Trends, 2006–2026</h1>
-    <p>Each line shows <b>how often a dimension appears</b> in winning projects across the <b>SIA Architectural Design Awards</b> and the <b>President’s Design Award (PDA)</b>. Switch to <b>By year</b> to see each year’s winners.</p>
+    <div class="eyebrow">Award trends</div>
+    <h1>Explore what juries value</h1>
+    <p>The <b>values winning projects talk about</b>, and how that shifts over time.</p>
   </div>
   <div class="awrow">
   <section class="macro" aria-labelledby="mH">
-    <div class="hd"><div><h2 id="mH">Dimensions over time</h2><div class="sub" id="mSub">Number of winners whose write-up mentions each of the ten dimensions. Hover to compare years.</div></div></div>
+    <div class="hd"><div><h2 id="mH">How the balance of values has shifted</h2><div class="sub" id="mSub">Each line is one value, tracking how many award winners mention it each year.</div></div>
     <div class="awbar">
-      <div class="seg" id="viewSeg" role="group" aria-label="View"></div>
-      <label class="fsel">Awards <select id="srcSel" aria-label="Award source"></select></label>
+      <div class="awctl"><span class="awlab">View</span><div class="seg" id="viewSeg" role="group" aria-label="View"></div></div>
+      <label class="fsel"><span class="awlab">Awards</span><select id="srcSel" aria-label="Award source"></select></label>
       <label class="fsel" id="yearFsel" hidden>Year <select id="yearSel" aria-label="Year"></select></label>
-    </div>
+    </div></div>
     <div class="eras" id="eraTabs" role="tablist" aria-label="Era"></div>
     <svg id="lc" viewBox="0 0 1000 380" role="img" aria-label="Line chart of award winners by dimension and year."></svg>
     <svg id="bc" viewBox="0 0 1000 380" role="img" aria-label="Bar chart of winners per dimension for the selected year" style="display:none"></svg>
@@ -908,15 +908,15 @@ aside{gap:24px}
       <div class="sub" id="dirSub">Every SIA and PDA winner we have scraped. Open a source link to read the project page.</div>
       <div class="dirbar">
         <label class="dsearch"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="dSearch" type="search" placeholder="Search name, firm or quote" aria-label="Search winners" autocomplete="off"></label>
-        <label class="fsel">Dimension <select id="dDim" aria-label="Dimension"></select></label>
+        <div class="fsel">Dimension <span class="cdd mdd" id="dDim"></span></div>
         <label class="fsel">Era <select id="dEra" aria-label="Era"></select></label>
         <label class="fsel">Year <select id="dYear" aria-label="Year"></select></label>
-        <button type="button" class="dirtoggle" id="dBoth" aria-pressed="false" title="Projects that won more than one award (e.g. both SIA and PDA)">Multiple awards</button>
+        <button type="button" class="dirtoggle" id="dBoth" aria-pressed="false" title="Show only projects that won more than one award (for example both SIA and PDA), with all their awards together"><span class="sw" aria-hidden="true"></span>Won more than one award</button>
         <button type="button" class="dirreset" id="dReset" hidden>Reset to match chart</button>
       </div>
       <div class="dircount" id="dCount" aria-live="polite"></div>
       <ul class="wl" id="wl"></ul>
-      <button type="button" class="dirmore" id="dMore" hidden></button>
+      <nav class="dirpager" id="dPager" aria-label="Winners pages" hidden></nav>
     </section>
   </div>
   <div class="awnote">Winner lists are real: scraped from singaporearchitect.sg (SIA, 2021–2026) and pda.designsingapore.org (2006–2025; architecture, landscape, interior and other built projects). Themes are a first pass: each winner's write-up or jury citation is matched by keyword against the 10 values, and a winner counts under every theme it mentions. PDA citations are longer than SIA write-ups, so they match more themes. AI tagging will replace this.</div>
