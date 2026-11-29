@@ -1216,41 +1216,61 @@ export function initArtifact() {
   const REAL = awardsData;
   // ---- Winner directory: filter by dimension, era and year. It starts out matching the chart and keeps following it
   // until the user changes one of its own filters ("Reset to match chart" re-syncs).
-  const D = { dim:null, era:null, year:null, synced:true, shown:20, q:'', both:false };
+  const D = { dims:[], era:null, year:null, synced:true, page:0, per:10, q:'', both:false };
   // Projects that appear under more than one award (SIA, PDA, or any added later), matched on project name
   // (ignoring case, punctuation and a few filler words). GROUPS maps each winner entry to all the entries of its project, newest first.
   const nameKey = n => n.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w => w && !['the','of','at','and','world'].includes(w)).sort().join(' ');
   const GROUPS = (() => { const g = {}; WIN.forEach(o => { (g[nameKey(o.name)] = g[nameKey(o.name)] || []).push(o); });
     const map = new Map(); Object.values(g).forEach(list => { if (new Set(list.map(o=>o.src)).size < 2) return;
       const sorted = [...list].sort((p,q) => q.y - p.y || p.src.localeCompare(q.src)); list.forEach(o => map.set(o, sorted)); }); return map; })();
-  const dirChart = () => AW.mode==='year' ? { dim:null, era:null, year:AW.year }
-    : { dim:(AW.pin!=null && !(AW.cmpE && AW.cmpE.length)) ? AW.pin : null, era:AW.era, year:null };
+  const dirChart = () => AW.mode==='year' ? { dims:[], era:null, year:AW.year }
+    : { dims:(AW.pin!=null && !(AW.cmpE && AW.cmpE.length)) ? [AW.pin] : [], era:AW.era, year:null };
   function dirInit(){
-    $('dDim').innerHTML = '<option value="">All dimensions</option>' + DIMS.map((d,k)=>`<option value="${k}">${esc(d)}</option>`).join('');
+    // Dimension is a multi-select: tick as many values as you like; a winner must mention ALL the ticked values
+    const md = $('dDim');
+    md.innerHTML = `<button type="button" class="cdd-btn" aria-haspopup="listbox" aria-expanded="false"><span class="cdd-lab"></span><i class="cdd-chev"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>`
+      + `<div class="cdd-menu mdd-menu" role="listbox" aria-multiselectable="true" hidden>${DIMS.map((d,k)=>`<button type="button" role="option" data-k="${k}" aria-selected="false"><span class="mck" aria-hidden="true"></span><i class="mdot" style="background:${DCOL[k]}"></i><span>${esc(d)}</span></button>`).join('')}<div class="mfoot"><span>Shows winners that mention all ticked values.</span><button type="button" class="mclr">Clear</button></div></div>`;
+    const mbtn = md.querySelector('.cdd-btn'), mmenu = md.querySelector('.mdd-menu');
+    const mclose = () => { md.classList.remove('open'); mmenu.hidden = true; mbtn.setAttribute('aria-expanded', 'false'); };
+    mbtn.addEventListener('click', e => { e.stopPropagation(); const open = mmenu.hidden; document.querySelectorAll('.cdd.open').forEach(w => { if (w !== md) w.querySelector('.cdd-btn').click(); });
+      md.classList.toggle('open', open); mmenu.hidden = !open; mbtn.setAttribute('aria-expanded', open); });
+    mmenu.addEventListener('click', e => { e.stopPropagation(); const o = e.target.closest('[role=option]'), c = e.target.closest('.mclr');
+      if (o) { const k = +o.dataset.k; D.dims = D.dims.includes(k) ? D.dims.filter(x => x !== k) : [...D.dims, k].sort((p,q) => p-q); dirUser(); }
+      else if (c) { D.dims = []; dirUser(); } });
+    document.addEventListener('click', e => { if (!md.contains(e.target)) mclose(); }); document.addEventListener('keydown', e => { if (e.key === 'Escape') mclose(); });
     $('dEra').innerHTML = '<option value="">All eras</option>' + ERAS.map((e,i)=>`<option value="${i}">${esc(e.years)}</option>`).join('');
     $('dYear').innerHTML = '<option value="">All years</option>' + [...YEARS].reverse().map(y=>`<option value="${y}">${y}</option>`).join('');
     const num = v => v === '' ? null : +v;
-    $('dDim').addEventListener('change', () => { D.dim = num($('dDim').value); dirUser(); });
     $('dEra').addEventListener('change', () => { D.era = num($('dEra').value); if (D.year != null && eraIx(D.year) !== D.era) D.year = null; dirUser(); });
     $('dYear').addEventListener('change', () => { D.year = num($('dYear').value); if (D.year != null) D.era = eraIx(D.year); dirUser(); });
     $('dReset').addEventListener('click', () => { D.synced = true; D.both = false; dirSync(); });
-    $('dBoth').addEventListener('click', () => { D.both = !D.both; D.shown = 20; dirApply(); });
-    $('dSearch').addEventListener('input', () => { D.q = $('dSearch').value; D.shown = 20; dirRender(); });
-    $('wl').addEventListener('click', e => { if (e.target.closest('#dAll')) { D.era = D.year = D.dim = null; D.synced = false; dirApply(); } });
-    $('dMore').addEventListener('click', () => { D.shown += 20; dirRender(); });
-    ['dDim','dEra','dYear'].forEach(id => enhanceSelect($(id)));
+    $('dBoth').addEventListener('click', () => { D.both = !D.both; D.page = 0; dirApply(); });
+    $('dSearch').addEventListener('input', () => { D.q = $('dSearch').value; D.page = 0; dirRender(); });
+    $('wl').addEventListener('click', e => { if (e.target.closest('#dAll')) { D.era = D.year = null; D.dims = []; D.synced = false; dirApply(); } });
+    // pagination: previous / next and numbered pages; a new page scrolls back to the top of the list
+    $('dPager').addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b || b.disabled) return; D.page = +b.dataset.p; dirRender(); $('dir').scrollIntoView({ block:'start', behavior:'smooth' }); });
+    // award-source menus: click the button to open, click anywhere else (or press Escape) to close
+    const closeLk = except => document.querySelectorAll('#wl .lkdd.open').forEach(d => { if (d === except) return; d.classList.remove('open'); d.querySelector('.lkm').hidden = true; d.querySelector('.lkb').setAttribute('aria-expanded', 'false'); d.closest('li').classList.remove('lk-open'); });
+    $('wl').addEventListener('click', e => { const b = e.target.closest('.lkb'); if (!b) return; e.stopPropagation(); const d = b.closest('.lkdd'), open = !d.classList.contains('open'); closeLk(d);
+      d.classList.toggle('open', open); d.querySelector('.lkm').hidden = !open; b.setAttribute('aria-expanded', open); d.closest('li').classList.toggle('lk-open', open); });
+    document.addEventListener('click', () => closeLk()); document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLk(); });
+    ['dEra','dYear'].forEach(id => enhanceSelect($(id)));
   }
-  function dirUser(){ D.synced = false; D.shown = 20; dirApply(); }
-  function dirSync(){ if (!$('dDim')) return; if (D.synced) { Object.assign(D, dirChart()); if (D.year != null) D.era = eraIx(D.year); D.shown = 20; } dirApply(); }
+  function dirUser(){ D.synced = false; D.page = 0; dirApply(); }
+  function dirSync(){ if (!$('dDim')) return; if (D.synced) { Object.assign(D, dirChart()); if (D.year != null) D.era = eraIx(D.year); D.page = 0; } dirApply(); }
   function dirApply(){
-    $('dDim').value = D.dim == null ? '' : String(D.dim); $('dEra').value = D.era == null ? '' : String(D.era); $('dYear').value = D.year == null ? '' : String(D.year);
+    // the Year list only offers years inside the chosen era (and only years that have winners for the current source)
+    $('dYear').innerHTML = `<option value="">${D.era == null ? 'All years' : 'All of ' + esc(ERAS[D.era].years)}</option>` + [...YEARS].reverse().filter(y => (D.era == null || eraIx(y) === D.era) && WINS(y, AW.src).length).map(y=>`<option value="${y}">${y}</option>`).join('');
+    { const n = D.dims.length, lb = $('dDim').querySelector('.cdd-lab'); lb.textContent = n === 0 ? 'All dimensions' : n === 1 ? DIMS[D.dims[0]] : n + ' dimensions'; $('dDim').title = n ? D.dims.map(k => DIMS[k]).join(' + ') : '';
+      $('dDim').querySelectorAll('[role=option]').forEach(o => o.setAttribute('aria-selected', D.dims.includes(+o.dataset.k))); }
+    $('dEra').value = D.era == null ? '' : String(D.era); $('dYear').value = D.year == null ? '' : String(D.year);
     $('dReset').hidden = D.synced && !D.both; $('dBoth').setAttribute('aria-pressed', D.both); dirRender();
   }
   function dirRender(){
     const e = D.era != null ? ERAS[D.era] : null;
     const toks = D.q.toLowerCase().split(/\s+/).filter(Boolean), hay = o => [o.name, o.firm, o.level, o.cite].join(' ').toLowerCase();
     const hl = t => { const h = esc(t); return toks.length ? h.replace(new RegExp('(' + toks.map(k => esc(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi'), '<mark>$1</mark>') : h; };
-    let recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && (D.dim == null || o.dims.includes(D.dim))
+    let recs = WIN.filter(o => (AW.src==='all' || o.src===AW.src) && D.dims.every(k => o.dims.includes(k))
         && (D.year != null ? o.y === D.year : (!e || (o.y >= e.a && o.y <= e.b))) && toks.every(k => hay(o).includes(k)) && (!D.both || GROUPS.has(o)))
       .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name));
     // "Multiple awards": show each project once, with a timeline of all its awards (instead of one row per award)
@@ -1258,20 +1278,27 @@ export function initArtifact() {
       recs = recs.reduce((acc, o) => { if (seen.has(o)) return acc; const grp = GROUPS.get(o); grp.forEach(x => seen.add(x));
         acc.push({ ...grp[0], _group: grp }); return acc; }, [])
         .sort((p,q) => q.y - p.y || p.name.localeCompare(q.name)); }
-    const part = [D.both ? 'Multiple awards' : null, toks.length ? '“' + D.q.trim() + '”' : null, D.dim != null ? DIMS[D.dim] : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
+    const part = [D.both ? 'Won more than one award' : null, toks.length ? '“' + D.q.trim() + '”' : null, D.dims.length ? D.dims.map(k => DIMS[k]).join(' + ') : null, D.year != null ? String(D.year) : (e ? e.years : null), AW.src==='all' ? null : AW.src.toUpperCase()].filter(Boolean);
     $('dCount').innerHTML = `<b>${recs.length}</b> ${D.both ? 'project' : 'winner'}${recs.length===1?'':'s'}${part.length ? ' · ' + esc(part.join(' · ')) : ''}`;
-    const narrowed = D.dim != null || D.era != null || D.year != null;
+    const narrowed = D.dims.length > 0 || D.era != null || D.year != null;
     const none = `<li class="none">No winners match${toks.length ? ' “' + esc(D.q.trim()) + '”' : ' these filters'}${narrowed ? ' with the current filters' : ''}.${AW.src==='sia' ? ' SIA project pages start in 2021.' : ''}${narrowed && toks.length ? ' <button type="button" class="dirlink" id="dAll">Search all years and dimensions</button>' : ''}</li>`;
-    const link = (x, lab = 'Source') => { const bb = x.bid && CG.buildings.find(z=>z.id===x.bid); return bb ? `<a href="#sentiment-${bb.id}">Sentiment analysis →</a>` : `<a href="${esc(x.url)}" target="_blank" rel="noopener">${lab} ↗</a>`; };
-    $('wl').innerHTML = recs.length ? recs.slice(0, D.shown).map(o=>{
+    const link = (x, lab = 'Source') => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${lab} ↗</a>`;
+    const sentLink = grp => { const bb = grp.map(x => x.bid && CG.buildings.find(z=>z.id===x.bid)).find(Boolean); return bb ? `<a href="#sentiment-${bb.id}">Sentiment analysis →</a>` : ''; };
+    // One destination = a plain "Source" button. More than one (several awards, and/or the sentiment analysis page) = ONE button that opens a small menu to pick where to go.
+    const lkMenu = (grp, multi) => { const sent = sentLink(grp), n = grp.length + (sent ? 1 : 0);
+      if (n === 1) return link(grp[0]);
+      const items = grp.map(x => link(x, multi ? x.src.toUpperCase() + ' ' + x.y + ' award' : x.src.toUpperCase() + ' source')).concat(sent || []);
+      return `<div class="lkdd"><button type="button" class="lkb" aria-haspopup="menu" aria-expanded="false">Source<svg width="11" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="lkm" role="menu" hidden>${items.map(h => h.replace('<a ', '<a role="menuitem" ')).join('')}</div></div>`; };
+    D.page = Math.max(0, Math.min(D.page, Math.ceil(recs.length / D.per) - 1));
+    $('wl').innerHTML = recs.length ? recs.slice(D.page * D.per, (D.page + 1) * D.per).map(o=>{
       const grp = o._group || [o], multi = !!o._group, others = !multi && GROUPS.has(o) ? GROUPS.get(o).filter(x => x !== o) : [];
       // left column: one dot + year per award; a project with several awards gets a vertical timeline joining them
       const years = `<ol class="yrs${multi ? ' multi' : ''}" aria-label="${multi ? 'Award years' : 'Award year'}">${grp.map(x => `<li>${x.y}</li>`).join('')}</ol>`;
-      const line = (x, first) => `<div class="mt"><span class="awsrc ${x.src}">${x.src.toUpperCase()}</span><span class="lv">${esc(x.level || '')}</span>${first && !multi && others.length ? `<span class="also">Also won ${others.map(z => z.src.toUpperCase() + ' ' + z.y).join(', ')}</span>` : ''}${first && o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>`;
+      const line = (x, first) => `<div class="mt"><span class="awsrc ${x.src}">${x.src.toUpperCase()}</span><span class="lv">${esc(x.level || '')}</span>${first && o.firm ? `<span class="fm">${hl(o.firm)}</span>` : ''}</div>`;
       // one block per award: its own line, citation and dimension tags (a single award is just one block)
-      const block = (x, first) => `<div class="aw">${line(x, first)}${x.cite ? `<div class="ct" style="color:var(--body)">“${hl(trunc(x.cite, 260))}”</div>` : ''}${x.dims.length ? `<div class="tags">${x.dims.map(k=>`<span class="${k===D.dim?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>`;
-      return `<li><div class="yr">${years}</div><div class="bd"><div class="nm">${hl(o.name)}</div>${grp.map((x,i) => block(x, i === 0)).join('')}</div>
-        <div class="lks">${multi ? grp.map(x => link(x, x.src.toUpperCase() + ' source')).join('') : link(o)}</div></li>`; }).join('') : none;
+      const block = (x, first) => `<div class="aw">${line(x, first)}${x.cite ? `<div class="ct" style="color:var(--body)">“${hl(trunc(x.cite, 260))}”</div>` : ''}${x.dims.length ? `<div class="tags">${x.dims.map(k=>`<span class="${D.dims.includes(k)?'on':''}" style="--c:${DCOL[k]}">${esc(DIMS[k])}</span>`).join('')}</div>` : ''}</div>`;
+      return `<li><div class="yr">${years}</div><div class="bd"><div class="nm">${hl(o.name)}${!multi && others.length ? `<span class="also">Also won ${others.map(z => z.src.toUpperCase() + ' ' + z.y).join(', ')}</span>` : ''}</div>${grp.map((x,i) => block(x, i === 0)).join('')}</div>
+        <div class="lks">${lkMenu(grp, multi)}</div></li>`; }).join('') : none;
     // line each year in a multi-award timeline up with its award's line
     const alignYears = () => $('wl').querySelectorAll('li').forEach(li => { const ys = [...li.querySelectorAll('.yrs.multi li')]; if (ys.length < 2) return;
       const mts = [...li.querySelectorAll('.bd .mt')], top = ys[0].getBoundingClientRect().top;
@@ -1279,12 +1306,19 @@ export function initArtifact() {
         y.style.marginTop = Math.max(8, Math.round((r.top + r.height/2) - (prev.bottom + y.offsetHeight/2))) + 'px'; }); });
     // centre each award's Source button on its own block, all the same width
     const alignLinks = () => $('wl').querySelectorAll('li').forEach(li => { const lk = li.querySelector('.lks'); if (!lk) return;
-      const blocks = [...li.querySelectorAll('.bd .aw')], as = [...lk.querySelectorAll('a')], base = lk.getBoundingClientRect().top;
-      as.forEach((a, i) => { const b = blocks[i]; if (!b) return; const r = b.getBoundingClientRect(); a.style.top = Math.round(r.top + r.height/2 - base - a.offsetHeight/2) + 'px'; }); });
+      const blocks = [...li.querySelectorAll('.bd .aw')], as = [...lk.children], base = lk.getBoundingClientRect().top;
+      as.forEach((a, i) => { const b = blocks[i]; if (!b) return; const r = (b.querySelector('.mt') || b).getBoundingClientRect(); a.style.top = Math.round(r.top + r.height/2 - base - a.offsetHeight/2) + 'px'; }); });
     const alignAll = () => { alignYears(); alignLinks(); };
     alignAll(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignAll);
     if (!window._dirResize) { window._dirResize = true; addEventListener('resize', () => { clearTimeout(window._dirRT); window._dirRT = setTimeout(() => { if ($('wl')) dirRender(); }, 150); }); }
-    const rest = recs.length - D.shown; $('dMore').hidden = rest <= 0; if (rest > 0) $('dMore').textContent = `Show ${Math.min(20, rest)} more (${rest} left)`;
+    // pager: Prev, 1 2 3 … last, Next, plus a "Showing a-b of n" note
+    const pages = Math.ceil(recs.length / D.per), cur = D.page, pg = $('dPager'); pg.hidden = pages <= 1;
+    if (pages > 1) { const nums = [...new Set([0, cur - 1, cur, cur + 1, pages - 1].filter(n => n >= 0 && n < pages))].sort((p, q) => p - q);
+      const bt = (n, lab, extra = '', aria = '') => `<button type="button" data-p="${n}" class="${extra}"${extra.includes('cur') ? ' aria-current="page"' : ''}${extra.includes('off') ? ' disabled' : ''} aria-label="${aria || 'Page ' + lab}">${lab}</button>`;
+      pg.innerHTML = `<span class="pgnote">Showing ${cur * D.per + 1}–${Math.min(recs.length, (cur + 1) * D.per)} of ${recs.length}</span><div class="pgbtns">`
+        + bt(cur - 1, '‹', cur === 0 ? 'off' : '', 'Previous page')
+        + nums.map((n, i) => (i && n - nums[i - 1] > 1 ? '<span class="pgdots">…</span>' : '') + bt(n, n + 1, n === cur ? 'cur' : '')).join('')
+        + bt(cur + 1, '›', cur === pages - 1 ? 'off' : '', 'Next page') + '</div>'; }
   }
   // Make the line chart as tall as it needs to be so the chart card matches the radar panel beside it (no empty space).
   let fitBusy = false;

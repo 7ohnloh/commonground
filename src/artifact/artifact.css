@@ -2525,3 +2525,106 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #awardsView .eradar .rtip .ri b{color:#fff;font-size:12px}
 #awardsView .eradar .rtip .ri .up{color:#8FD6A5}
 #awardsView .eradar .rtip .ri .dn{color:#F2A08E}
+
+/* ==== Award trends: Browse winners - title matches the other sections, tidier filters, clearer "more than one award" switch ==== */
+#awardsView .micro .dir h2{font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+#awardsView .micro .dir .sub{margin-top:8px;font-size:15px;line-height:1.5}
+#awardsView .dir .dirbar{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 16px;margin-top:20px}
+#awardsView .dir .dirbar .dsearch{flex:1 1 280px;min-width:240px;height:44px}
+#awardsView .dir .dirbar .dsearch input{height:42px}
+#awardsView .dir .dirbar .fsel{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-family:'JetBrains Mono',monospace;font-size:11px;line-height:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .dir .dirbar .fsel .cdd-btn{height:44px;font-family:'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none}
+#awardsView .dir .dirbar .dirtoggle{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 4px 0 8px;border:0;background:transparent;color:var(--ink);font-size:14px;font-weight:500}
+#awardsView .dir .dirbar .dirtoggle:hover{background:transparent}
+#awardsView .dir .dirbar .dirtoggle[aria-pressed=true]{background:transparent;border:0;color:var(--ink);font-weight:600}
+#awardsView .dir .dirtoggle .sw{position:relative;flex:none;width:36px;height:20px;border-radius:999px;background:#CFC8B8;transition:background .15s}
+#awardsView .dir .dirtoggle .sw::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .15s}
+#awardsView .dir .dirtoggle[aria-pressed=true] .sw{background:#F05628}
+#awardsView .dir .dirtoggle[aria-pressed=true] .sw::after{transform:translateX(16px)}
+#awardsView .dir .dirbar .dirreset{height:44px;padding:0 4px;border:0;background:none;font:500 13px 'Inter Tight',sans-serif;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#awardsView .dir .dirbar .dirreset[hidden]{display:none}
+#awardsView .dir .dircount{margin-top:16px}
+#awardsView .dir .dirbar .dirtoggle .sw{display:block;box-sizing:border-box;width:36px;height:20px;min-height:0;align-self:center;flex:none;padding:0;margin:0}
+
+/* ==== Award trends: winner rows - "Also won" is a quiet tag by the title; Source / Sentiment links are light text links on the first line of each award ==== */
+#awardsView .dir .wl .nm .also{display:inline-flex;align-items:center;vertical-align:middle;margin-left:12px;height:22px;padding:0 10px;border-radius:999px;background:#F0ECE4;color:var(--muted);font:500 12px 'Inter Tight',sans-serif;letter-spacing:0}
+#awardsView .dir .wl .ct{max-width:92ch}
+#awardsView .dir .wl .lks{width:auto;min-width:150px}
+#awardsView .dir .wl .lks a{left:auto;right:0;justify-content:flex-end;min-height:0;height:auto;padding:4px 0;border:0;background:none;color:var(--muted);font:500 14px 'Inter Tight',system-ui,sans-serif;text-decoration:underline;text-decoration-color:#CFC8B8;text-underline-offset:4px;transition:color .15s,text-decoration-color .15s}
+#awardsView .dir .wl .lks a:hover{background:none;color:var(--ink);text-decoration-color:var(--ink)}
+#awardsView .dir .wl .lks a[href^="#sentiment"]{color:#F05628;font-weight:600;text-decoration-color:rgba(240,86,40,.4)}
+#awardsView .dir .wl .lks a[href^="#sentiment"]:hover{color:#C23C25;text-decoration-color:#C23C25}
+@media (max-width:760px){#awardsView .dir .wl .lks{min-width:0}#awardsView .dir .wl .lks a{justify-content:flex-start;padding:2px 0}}
+
+/* ==== Award trends: several awards - one "Open source" button with a menu to pick which award page to open ==== */
+#awardsView .dir .wl .lkdd{position:absolute;right:0}
+#awardsView .dir .wl .lkb{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 12px 0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 13.5px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:border-color .15s}
+#awardsView .dir .wl .lkb:hover,#awardsView .dir .wl .lkdd.open .lkb{border-color:var(--ink)}
+#awardsView .dir .wl .lkb svg{transition:transform .15s}
+#awardsView .dir .wl .lkdd.open .lkb svg{transform:rotate(180deg)}
+#awardsView .dir .wl .lkm{position:absolute;right:0;top:calc(100% + 6px);z-index:20;min-width:200px;padding:6px;background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 28px rgba(23,22,26,.14)}
+#awardsView .dir .wl .lkm[hidden]{display:none}
+#awardsView .dir .wl .lks .lkm a{position:static;display:flex;justify-content:space-between;align-items:center;gap:14px;width:auto;padding:9px 10px;border-radius:8px;color:var(--ink);font:500 13.5px 'Inter Tight',sans-serif;text-decoration:none}
+#awardsView .dir .wl .lks .lkm a:hover{background:#F4F0E8;color:var(--ink)}
+#awardsView .dir .wl li.lk-open{position:relative;z-index:6}
+
+/* ==== Award trends: Browse winners - equal-width filters with a softer hover, and one button style for every Source / Sentiment / Open source link ==== */
+#awardsView .dir .dirbar .fsel .cdd-btn{width:156px;justify-content:space-between;gap:10px}
+#awardsView .dir .dirbar .fsel .cdd-btn:hover{border-color:#B5AEA1}
+#awardsView .dir .dirbar .fsel .cdd.open .cdd-btn{border-color:var(--ink)}
+#awardsView .dir .wl .lks{width:168px;min-width:168px}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:168px;height:36px;min-height:0;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 13.5px 'Inter Tight',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s}
+#awardsView .dir .wl .lks>a:hover,#awardsView .dir .wl .lkb:hover,#awardsView .dir .wl .lkdd.open .lkb{background:#fff;border-color:var(--ink);color:var(--ink);text-decoration:none}
+#awardsView .dir .wl .lks>a[href^="#sentiment"],#awardsView .dir .wl .lks>a[href^="#sentiment"]:hover{color:var(--ink);font-weight:500;text-decoration:none}
+#awardsView .dir .wl .lkdd{width:168px}
+#awardsView .dir .wl .lkm{min-width:168px}
+@media (max-width:760px){#awardsView .dir .wl .lks{width:auto;min-width:0}#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb,#awardsView .dir .wl .lkdd{width:168px}}
+
+/* ==== Award trends: winner row buttons - no blue focus ring after a click, slightly smaller, still one shared style ==== */
+#awardsView .dir .wl .lks{width:140px;min-width:140px}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb,#awardsView .dir .wl .lkdd{width:140px}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb{height:34px;font-size:13px}
+#awardsView .dir .wl .lkb:focus,#awardsView .dir .wl .lks>a:focus{outline:none}
+#awardsView .dir .wl .lkb:focus-visible,#awardsView .dir .wl .lks>a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#awardsView .dir .wl .lkdd.open .lkb{box-shadow:none}
+#awardsView .dir .wl .lkm{min-width:190px}
+
+/* ==== Award trends: Browse winners - Dimension is a multi-select with ticks ==== */
+#awardsView .dir .mdd{position:relative;display:inline-block}
+#awardsView .dir .mdd .cdd-btn{width:156px}
+#awardsView .dir .mdd .cdd-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#awardsView .dir .mdd-menu{min-width:240px;max-height:none;padding:6px}
+#awardsView .dir .mdd-menu [role=option]{display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:9px 10px;font-size:14px;color:var(--ink);text-align:left}
+#awardsView .dir .mdd-menu [role=option][aria-selected=true]{background:rgba(240,86,40,.08);color:var(--ink);font-weight:600}
+#awardsView .dir .mdd-menu .mck{flex:none;position:relative;width:16px;height:16px;border:1.5px solid #B5AEA1;border-radius:4px;background:#fff;box-sizing:border-box}
+#awardsView .dir .mdd-menu [aria-selected=true] .mck{background:#F05628;border-color:#F05628}
+#awardsView .dir .mdd-menu [aria-selected=true] .mck::after{content:'';position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#awardsView .dir .mdd-menu .mdot{flex:none;width:9px;height:9px;border-radius:50%}
+#awardsView .dir .mdd-menu .mfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px;padding:10px 10px 6px;border-top:1px solid #ECE7DE;font:400 12px 'Inter Tight',sans-serif;color:var(--muted)}
+#awardsView .dir .mdd-menu .mclr{border:0;background:none;padding:0;font:500 12.5px 'Inter Tight',sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#awardsView .dir .mdd-menu{text-transform:none;letter-spacing:0;line-height:1.4;font-family:'Inter Tight',system-ui,sans-serif}
+
+/* ==== Award trends: filtered dimension tags - dark outline instead of orange ==== */
+#awardsView .dir .wl .tags span.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--ink)}
+#awardsView .dir .mdd-menu [role=option][aria-selected=true]{background:#F4F0E8}
+#awardsView .dir .mdd-menu [aria-selected=true] .mck{background:var(--ink);border-color:var(--ink)}
+#awardsView .dir .wl .tags span.on{background:#fff;color:var(--ink);font-weight:500;box-shadow:inset 0 0 0 1px #B5AEA1}
+
+/* ==== Award trends: Browse winners - pagination (10 per page) ==== */
+#awardsView .dir .dirpager{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
+#awardsView .dir .dirpager[hidden]{display:none}
+#awardsView .dir .pgnote{font:400 13px 'Inter Tight',system-ui,sans-serif;color:var(--muted)}
+#awardsView .dir .pgbtns{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#awardsView .dir .pgbtns button{min-width:36px;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 13.5px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:border-color .15s,background .15s}
+#awardsView .dir .pgbtns button:hover:not(:disabled){border-color:var(--ink)}
+#awardsView .dir .pgbtns button.cur{background:var(--ink);border-color:var(--ink);color:#fff}
+#awardsView .dir .pgbtns button:disabled{color:#B5AEA1;cursor:default}
+#awardsView .dir .pgbtns button:focus{outline:none}
+#awardsView .dir .pgbtns button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#awardsView .dir .pgdots{padding:0 2px;color:var(--muted)}
+#awardsView .dir .pgbtns button.cur{background:#F0ECE4;border-color:#B5AEA1;color:var(--ink);font-weight:600}
+#awardsView .dir .pgbtns button.cur{background:#F05628;border-color:#F05628;color:#fff;font-weight:600}
+#awardsView .dir .pgbtns button:hover:not(:disabled):not(.cur){border-color:#F05628;color:#F05628}
+#awardsView .dir .pgbtns button{width:36px;padding:0;font-variant-numeric:tabular-nums}
+#awardsView .dir .pgbtns{gap:6px}
+#awardsView .dir .pgdots{width:20px;text-align:center}
