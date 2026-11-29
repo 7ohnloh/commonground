@@ -2250,3 +2250,278 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #awardsView #awLegend .chips button{gap:4px;font-size:13px}
 #awardsView #awLegend .chips button i{width:20px;height:20px}
 @media (max-width:1499px){#awardsView #awLegend{display:block}#awardsView #awLegend .chips{display:grid;grid-template-columns:repeat(5,max-content);justify-content:space-between;gap:10px 8px}}
+
+/* ==== Award trends: era "what makes this era" supporting text ==== */
+#awardsView .erastats .why .sub{max-width:68ch;font-size:16px;line-height:1.55;color:var(--body)}
+
+/* ==== Award trends: line chart tooltip - rank and long-run average line ==== */
+#awardsView .ltip .ft.ins{margin-top:4px;line-height:1.4}
+#awardsView .ltip .ft.ins b{font-weight:600;color:#fff}
+
+/* ==== Award trends: dimension profile - the compared era/year gets its own colour, dashed outline and legend ==== */
+#awardsView .eradar polygon.pm{fill:var(--c);stroke:var(--c);stroke-width:2.5}
+#awardsView .eradar polygon.pm:not(:last-of-type){stroke-width:2;stroke-dasharray:6 4}
+#awardsView .eradar .dm{stroke:#fff;stroke-width:2}
+#awardsView .eradar .ectags .rlg{gap:8px}
+#awardsView .eradar .ectags .rlg span{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font-weight:500}
+#awardsView .eradar .ectags .rlg span i{width:12px;height:12px;margin:0;border:2px solid #fff;box-shadow:0 0 0 1px currentColor}
+#awardsView .eradar .ectags .rlg span:last-child i{border-radius:3px;box-shadow:none;border:0;height:3px;width:16px;background:repeating-linear-gradient(90deg,#1F6F8B 0 6px,transparent 6px 9px)!important}
+
+/* ==== Award trends: comparison panel - big change number, dumbbell rows, chips for "about the same" ==== */
+#awardsView .eradar .chero{display:flex;align-items:center;gap:16px;margin:14px 0 0;padding:16px 18px;background:#fff;border:1px solid var(--rule);border-radius:12px}
+#awardsView .eradar .chero .big{flex:none;display:flex;align-items:baseline;gap:4px;font-family:'Inter Tight',sans-serif;font-size:38px;font-weight:700;letter-spacing:-.03em;line-height:1}
+#awardsView .eradar .chero .big small{font-size:14px;font-weight:600;letter-spacing:0}
+#awardsView .eradar .chero .big.up{color:#1E8A5A}
+#awardsView .eradar .chero .big.dn{color:#D2452B}
+#awardsView .eradar .chero .fl{margin:0;font-size:15px;line-height:1.4}
+#awardsView .eradar .ckey{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:12px 0 0}
+#awardsView .eradar .ckey span{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:500}
+#awardsView .eradar .ckey i{width:10px;height:10px;border-radius:50%}
+#awardsView .eradar .cmpl{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+#awardsView .eradar .cr{display:grid;grid-template-columns:1fr auto;column-gap:12px;row-gap:6px;align-items:center;margin:0;padding:0;border:0}
+#awardsView .eradar .cn{display:flex;align-items:center;gap:10px;min-width:0}
+#awardsView .eradar .cn .splash{flex:none;width:28px;height:28px;margin:0}
+#awardsView .eradar .cn b{font-size:16px;font-weight:600;color:var(--ink)}
+#awardsView .eradar .dp{font-style:normal;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;font-variant-numeric:tabular-nums}
+#awardsView .eradar .dp.up{color:#1E8A5A;background:rgba(30,138,90,.12)}
+#awardsView .eradar .dp.dn{color:#C23C25;background:rgba(210,69,43,.12)}
+#awardsView .eradar .ct{grid-column:1/3;grid-row:2;position:relative;height:8px;margin:4px 8px 0;border-radius:4px;background:#ECE7DE}
+#awardsView .eradar .ct .sg{position:absolute;top:2px;height:4px;background:#B5AEA1;opacity:.7;border-radius:2px}
+#awardsView .eradar .ct .pt{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+#awardsView .eradar .cv{grid-column:2;grid-row:1;display:flex;align-items:baseline;gap:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+#awardsView .eradar .cv b{font-size:16px;font-weight:700;color:var(--ink)}
+#awardsView .eradar .csame{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#awardsView .eradar .csame span{display:inline-flex;align-items:center;gap:6px;padding:4px 12px 4px 6px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-size:14px;color:var(--ink)}
+#awardsView .eradar .csame .splash{width:20px;height:20px;margin:0}
+#awardsView .eradar .csame em{font-style:normal;font-size:12px;color:var(--muted)}
+#awardsView .eradar .dp,#awardsView .eradar .csame em,#awardsView .eradar .chero .big small{font-family:'Inter Tight',system-ui,sans-serif}
+#awardsView .eradar .chero .big{font-size:30px;white-space:nowrap}
+
+/* ==== Award trends: comparison panel - tighter layout for the narrow column ==== */
+#awardsView .eradar .chero{flex-direction:column;align-items:flex-start;gap:10px;padding:18px 20px}
+#awardsView .eradar .chero .big{font-size:40px}
+#awardsView .eradar .chero .fl{font-size:15px;line-height:1.45;max-width:none}
+#awardsView .eradar .ckey{display:block;margin:14px 0 0;line-height:1.4}
+#awardsView .eradar .ckey .kg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px}
+#awardsView .eradar .cr .dp{display:none}
+#awardsView .eradar .cmpl{gap:20px;margin-top:16px}
+#awardsView .eradar .cn b{font-size:17px}
+#awardsView .eradar .cv{font-size:15px}
+#awardsView .eradar .cv b{font-size:18px}
+#awardsView .eradar .ct{height:10px;margin:6px 7px 0}
+#awardsView .eradar .ct .sg{top:3px}
+#awardsView .eradar .csame{gap:8px 10px}
+
+/* ==== Award trends: comparison panel - the headline names the value first, the numbers support it ==== */
+#awardsView .eradar .chero.hx{gap:8px}
+#awardsView .eradar .chero .eb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .eradar .chero .hn{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px}
+#awardsView .eradar .chero .hn .splash{flex:none;width:40px;height:40px;margin:0 0 0 -4px}
+#awardsView .eradar .chero .hn b{font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:var(--ink)}
+#awardsView .eradar .chero .hs{font-style:normal;font-family:'Inter Tight',sans-serif;font-size:14px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+#awardsView .eradar .chero .hs.up{color:#1E8A5A;background:rgba(30,138,90,.12)}
+#awardsView .eradar .chero .hs.dn{color:#C23C25;background:rgba(210,69,43,.12)}
+
+/* ==== Award trends: comparison panel - title shows the two periods as colour-keyed chips ==== */
+#awardsView .erasum .eradar .k.cvs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;color:var(--ink)}
+#awardsView .eradar .cvs small{flex:0 0 100%;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .eradar .cvs .cp{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border:1.5px solid var(--rule);border-radius:999px;background:#fff;font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.2;color:var(--ink)}
+#awardsView .eradar .cvs .cp i{width:12px;height:12px;border-radius:50%}
+#awardsView .eradar .cvs em{font-style:normal;font-family:'Inter Tight',sans-serif;font-size:14px;font-weight:500;color:var(--muted)}
+#awardsView .eradar .ckey{margin-top:12px}
+
+/* ==== Award trends: comparison panel - the percentage note sits under the first group heading ==== */
+#awardsView .eradar .ins .ckey{margin:6px 0 0;font-size:13px}
+
+/* ==== Award trends: comparison panel - compact sizing so the right column is not taller than the left ==== */
+#awardsView .eradar .chero{padding:12px 16px;gap:4px;margin-top:10px}
+#awardsView .eradar .chero .hn .splash{width:28px;height:28px}
+#awardsView .eradar .chero .hn b{font-size:22px}
+#awardsView .eradar .chero .hs{font-size:12px;padding:2px 8px}
+#awardsView .eradar .chero .fl{font-size:13.5px;line-height:1.4}
+#awardsView .eradar .chero .eb{font-size:10px}
+#awardsView .eradar .rpin{margin-top:10px;padding-top:10px}
+#awardsView .eradar .cmpl{gap:10px;margin-top:10px}
+#awardsView .eradar .cn{gap:8px}
+#awardsView .eradar .cn .splash{width:22px;height:22px}
+#awardsView .eradar .cn b{font-size:14.5px}
+#awardsView .eradar .cv{font-size:13px}
+#awardsView .eradar .cv b{font-size:15px}
+#awardsView .eradar .cr{row-gap:2px}
+#awardsView .eradar .ct{height:6px;margin:4px 6px 0}
+#awardsView .eradar .ct .sg{top:1px;height:4px}
+#awardsView .eradar .ct .pt{width:12px;height:12px;margin:-6px 0 0 -6px}
+#awardsView .eradar .ins{margin-top:10px;padding-top:10px}
+#awardsView .eradar .ins .it,#awardsView .eradar .ins .ckey{font-size:12.5px}
+#awardsView .eradar .csame{gap:6px;margin-top:8px}
+#awardsView .eradar .csame span{font-size:12.5px;padding:2px 10px 2px 5px}
+#awardsView .eradar .csame .splash{width:16px;height:16px}
+
+/* ==== Award trends: compare chips - pick any number of eras or years to overlay ==== */
+#awardsView .eradar .cch{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+#awardsView .eradar .cch .cl{flex:0 0 100%;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+#awardsView .eradar .cch .cc{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:0 13px 0 10px;border:1.5px solid var(--rule);border-radius:999px;background:#fff;color:var(--muted);font:500 13px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:border-color .15s,color .15s,background .15s}
+#awardsView .eradar .cch .cc i{width:11px;height:11px;border-radius:50%;border:2px solid var(--c);background:transparent;box-sizing:border-box}
+#awardsView .eradar .cch .cc:hover{border-color:var(--c);color:var(--ink)}
+#awardsView .eradar .cch .cc[aria-pressed=true]{border-color:var(--c);color:var(--ink);background:#fff;font-weight:600}
+#awardsView .eradar .cch .cc[aria-pressed=true] i,#awardsView .eradar .cch .cc.cu i{background:var(--c)}
+#awardsView .eradar .cch .cc.cu{cursor:default;border-style:dashed;color:var(--ink);font-weight:600}
+#awardsView .eradar .cch .cc small{margin-left:2px;font:400 11px 'Inter Tight',sans-serif;color:var(--muted)}
+#awardsView .eradar .cch .cc.ca{border-style:dashed;padding:0 12px;color:var(--ink)}
+#awardsView .eradar .cch .cc.ca:hover{border-color:var(--ink)}
+#awardsView .eradar .chero .hs.eq{color:var(--ink);background:#ECE7DE}
+#awardsView .eradar .cch{justify-content:flex-start;gap:8px}
+
+/* ==== Award trends: compare chips - smaller, on one line, "Select all" as a text link beside the label ==== */
+#awardsView .eradar .cch{gap:6px;margin-top:10px}
+#awardsView .eradar .cch .ch{flex:0 0 100%;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px}
+#awardsView .eradar .cch .ch .cl{flex:0 1 auto}
+#awardsView .eradar .cch .ca{border:0;background:none;padding:0;font:500 12.5px 'Inter Tight',sans-serif;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#awardsView .eradar .cch .ca:hover{color:var(--ink)}
+#awardsView .eradar .cch .cc{min-height:28px;padding:0 11px 0 9px;gap:6px;font-size:12.5px;border-width:1px}
+#awardsView .eradar .cch .cc[aria-pressed=true]{border-width:1.5px}
+#awardsView .eradar .cch .cc i{width:9px;height:9px}
+#awardsView .eradar .cch .cc.cu small{display:none}
+
+/* ==== Award trends: comparing several periods - heatmap table ==== */
+#awardsView .eradar .hmw{margin-top:10px;overflow-x:auto}
+#awardsView .eradar .hm{width:100%;border-collapse:separate;border-spacing:3px;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px}
+#awardsView .eradar .hm th,#awardsView .eradar .hm td{padding:0;border:0;background:none;font-weight:500}
+#awardsView .eradar .hm thead th{padding:0 2px 6px;font-size:11.5px;font-weight:600;color:var(--muted);text-align:center;vertical-align:bottom;white-space:nowrap}
+#awardsView .eradar .hm thead th.cu{color:var(--ink)}
+#awardsView .eradar .hm thead th i{display:block;width:9px;height:9px;margin:0 auto 4px;border-radius:50%}
+#awardsView .eradar .hm tbody th{text-align:left;white-space:nowrap;padding-right:8px;color:var(--ink)}
+#awardsView .eradar .hm tbody th .splash{display:inline-block;width:20px;height:20px;margin:0 8px 0 0;vertical-align:middle}
+#awardsView .eradar .hm tbody th span{vertical-align:middle}
+#awardsView .eradar .hm tbody tr:not(.mv) th{color:var(--muted)}
+#awardsView .eradar .hm td{min-width:46px;height:30px;text-align:center;border-radius:6px;font-variant-numeric:tabular-nums;font-weight:600}
+
+/* ==== Award trends: year compare - chips grouped by era, small; heatmap keeps the value names in view ==== */
+#awardsView .eradar .cyr{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+#awardsView .eradar .cyr .cg{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:8px}
+#awardsView .eradar .cyr .cgl{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.04em;color:var(--muted)}
+#awardsView .eradar .cyr .cgc{display:flex;flex-wrap:wrap;gap:5px}
+#awardsView .eradar .cch .cc.yc{min-height:26px;padding:0 10px;font-size:12px}
+#awardsView .eradar .cch .cc.yc i{display:none}
+#awardsView .eradar .cch .cc.yc[aria-pressed=true]{background:var(--c);color:#fff;border-color:var(--c)}
+#awardsView .eradar .cnote{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+#awardsView .eradar .hm tbody th,#awardsView .eradar .hm thead th:first-child{position:sticky;left:0;z-index:1;background:var(--card,#FBFAF7)}
+#awardsView .eradar .cch.cyr{align-items:stretch;justify-content:flex-start}
+#awardsView .eradar .cyr .cgl{text-align:left}
+#awardsView .eradar .hm.wide thead th i{display:none}
+
+/* ==== Award trends: compare with ONE era or year - segmented buttons (eras) or a dropdown (years), plus a small key ==== */
+#awardsView .eradar .cmpx{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px}
+#awardsView .eradar .cmpx .cl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#awardsView .eradar .seg{display:flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;background:#fff}
+#awardsView .eradar .seg button{min-height:30px;padding:0 13px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:500 13px 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:background .15s,color .15s}
+#awardsView .eradar .seg button:hover{color:var(--ink);background:#F2EEE6}
+#awardsView .eradar .seg button[aria-pressed=true]{background:#1F6F8B;color:#fff;font-weight:600}
+#awardsView .eradar .seg button[data-v=""][aria-pressed=true]{background:var(--ink)}
+#awardsView .eradar .rlg2{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font:500 13px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .rlg2 span{display:inline-flex;align-items:center;gap:8px}
+#awardsView .eradar .rlg2 i{display:inline-block;width:22px;height:0;border-top:3px solid #F05628}
+#awardsView .eradar .rlg2 i.b{border-top:3px dashed #1F6F8B}
+#awardsView .eradar .cmpx{flex-direction:row;align-items:center;flex-wrap:wrap;gap:10px}
+#awardsView .eradar .cmpx .cl{font:500 14px 'Inter Tight',system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--muted)}
+
+/* ==== Award trends: comparison rows - two labelled bars per value instead of dots on one track ==== */
+#awardsView .eradar .kk{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font:500 13px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .kk span{display:inline-flex;align-items:center;gap:7px}
+#awardsView .eradar .kk i{width:10px;height:10px;border-radius:50%}
+#awardsView .eradar .cm2{gap:14px}
+#awardsView .eradar .cr2{display:flex;flex-direction:column;gap:4px;margin:0;padding:0;border:0}
+#awardsView .eradar .cr2 .cn{margin-bottom:2px}
+#awardsView .eradar .cr2 .pb{display:grid;grid-template-columns:1fr 44px;align-items:center;gap:10px}
+#awardsView .eradar .cr2 .bt{display:block;height:10px;border-radius:5px;background:#ECE7DE;overflow:hidden}
+#awardsView .eradar .cr2 .bt i{display:block;height:100%;border-radius:5px}
+#awardsView .eradar .cr2 .pb b{font:600 13px 'Inter Tight',sans-serif;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+#awardsView .eradar .cr2{align-items:stretch}
+#awardsView .eradar .cr2 .pb{width:100%}
+
+/* ==== Award trends: comparison - this period in orange, the compared one in warm grey; calmer rows ==== */
+#awardsView .eradar .rlg2 i.b{border-top-color:#8F887A}
+#awardsView .eradar .kk{gap:4px 18px;font-size:13px}
+#awardsView .eradar .cm2{gap:0;margin-top:6px}
+#awardsView .eradar .cr2{gap:5px;padding:14px 0;border-bottom:1px solid #ECE7DE}
+#awardsView .eradar .cr2:last-child{border-bottom:0;padding-bottom:4px}
+#awardsView .eradar .cr2 .cn{margin-bottom:4px}
+#awardsView .eradar .cr2 .cn b{font-size:15px}
+#awardsView .eradar .cr2 .cn .splash{width:24px;height:24px}
+#awardsView .eradar .cr2 .bt{height:8px;border-radius:4px;background:#F0ECE4}
+#awardsView .eradar .cr2 .bt i{border-radius:4px}
+#awardsView .eradar .cr2 .pb{grid-template-columns:1fr 38px;gap:12px}
+#awardsView .eradar .cr2 .pb b{font-size:13px;font-weight:500;color:var(--muted)}
+#awardsView .eradar .cr2 .cn + .pb b{font-weight:700;font-size:14px;color:var(--ink)}
+#awardsView .eradar .cr2 .cn + .pb .bt{height:10px;border-radius:5px}
+
+/* ==== Award trends: comparison cards - each value in its own colour, big number + "was", solid vs light bars ==== */
+#awardsView .eradar .kk i.s{background:#4A463F}
+#awardsView .eradar .kk i.l{background:#CFC8B8}
+#awardsView .eradar .cm3{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+#awardsView .eradar .cr3{display:block;margin:0;padding:14px 16px 16px;background:#fff;border:1px solid var(--rule);border-radius:14px;border-left:4px solid var(--c)}
+#awardsView .eradar .ch3{display:flex;align-items:center;gap:10px}
+#awardsView .eradar .ch3 .splash{flex:none;width:30px;height:30px;margin:0}
+#awardsView .eradar .ch3>b{font:600 16px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .big3{margin-left:auto;text-align:right;line-height:1.1}
+#awardsView .eradar .big3 strong{display:block;font:700 26px 'Inter Tight',sans-serif;letter-spacing:-.02em;color:var(--c)}
+#awardsView .eradar .big3 small{display:block;margin-top:2px;font:500 12px 'Inter Tight',sans-serif;color:var(--muted)}
+#awardsView .eradar .bt3{display:flex;flex-direction:column;gap:5px;margin-top:12px}
+#awardsView .eradar .bt3 span{display:block;border-radius:5px;background:#F0ECE4;overflow:hidden}
+#awardsView .eradar .bt3 .n{height:10px}
+#awardsView .eradar .bt3 .o{height:6px}
+#awardsView .eradar .bt3 i{display:block;height:100%;border-radius:5px;background:var(--c)}
+#awardsView .eradar .bt3 .o i{opacity:.35}
+#awardsView .eradar .big3 strong{color:var(--ink)}
+
+/* ==== Award trends: comparison table - one column per period, a thin bar under each number ==== */
+#awardsView .eradar .tb4{margin-top:12px}
+#awardsView .eradar .hd4,#awardsView .eradar .rw4{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px;align-items:center;column-gap:14px}
+#awardsView .eradar .hd4{padding-bottom:8px;border-bottom:1px solid var(--ink)}
+#awardsView .eradar .hd4 span{display:flex;align-items:center;gap:6px;font:600 12px 'Inter Tight',sans-serif;color:var(--muted);white-space:nowrap}
+#awardsView .eradar .hd4 span i{width:9px;height:9px;border-radius:50%;background:#B5AEA1}
+#awardsView .eradar .hd4 .n{color:var(--ink)}
+#awardsView .eradar .hd4 .n i{background:#F05628}
+#awardsView .eradar .rw4{padding:11px 0;border-bottom:1px solid #ECE7DE}
+#awardsView .eradar .rw4:last-child{border-bottom:0}
+#awardsView .eradar .rw4 .cn{gap:9px}
+#awardsView .eradar .rw4 .cn .splash{width:22px;height:22px}
+#awardsView .eradar .rw4 .cn b{font:600 14.5px 'Inter Tight',sans-serif;color:var(--ink)}
+#awardsView .eradar .cl4 b{display:block;font:500 15px 'Inter Tight',sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
+#awardsView .eradar .cl4.n b{font-weight:700;color:var(--ink)}
+#awardsView .eradar .cl4 span{display:block;height:4px;margin-top:5px;border-radius:2px;background:#EFEAE0;overflow:hidden}
+#awardsView .eradar .cl4 i{display:block;height:100%;border-radius:2px;background:#B5AEA1}
+#awardsView .eradar .cl4.n i{background:#F05628}
+
+/* ==== Award trends: dimension profile - key under the chart, less empty space so the column is shorter ==== */
+#awardsView .eradar .rwrap{padding:0}
+#awardsView .eradar .rlg2{justify-content:center;margin:2px 0 0}
+#awardsView .eradar .cmpx{margin-top:10px}
+#awardsView .eradar .rsub{margin-top:4px}
+#awardsView .erasum .eradar{margin-top:16px;padding-top:16px}
+#awardsView .eradar .rpin{margin-top:6px}
+
+/* ==== Award trends: "Strongest value" tag on the default value detail ==== */
+#awardsView .erasum .rpin .k .dtag{display:inline-block;margin-left:10px;padding:2px 9px;border-radius:999px;background:rgba(240,86,40,.12);color:#C23C25;font:600 11px 'Inter Tight',sans-serif;font-style:normal;letter-spacing:0;vertical-align:middle}
+
+/* ==== Award trends: value detail - more room between the blocks ==== */
+#awardsView .eradar .rd{margin-bottom:6px}
+#awardsView .eradar .rpin{margin-top:18px;padding-top:20px}
+#awardsView .eradar .rpin>.k{margin-bottom:14px}
+#awardsView .eradar .rpin .facts{padding:14px 0}
+#awardsView .eradar .rpin .def{margin-top:14px}
+#awardsView .eradar .rpin .ins{margin-top:22px;padding-top:20px}
+#awardsView .eradar .rpin .ins .it{margin-bottom:8px}
+#awardsView .eradar .rpin .tw{gap:14px;margin-top:12px}
+#awardsView .eradar .rpin .tw .splash{width:34px;height:34px}
+#awardsView .eradar .trendsvg{margin-top:12px}
+#awardsView .eradar .trendsvg{max-width:560px}
+
+/* ==== Award trends: dimension profile title in black; richer spider-chart tooltip ==== */
+#awardsView .erasum .eradar>.k{color:var(--ink)}
+#awardsView .eradar .rtip .tr u strong{font:700 14px 'Inter Tight',sans-serif;color:#fff;margin-right:4px}
+#awardsView .eradar .rtip .tr u .sm{font:400 11px 'Inter Tight',sans-serif;color:#A9A396}
+#awardsView .eradar .rtip .ri{margin:8px 0 0;padding-top:7px;border-top:1px solid #3A3833;font-size:12px;color:#CFC6B4;white-space:nowrap}
+#awardsView .eradar .rtip .ri b{color:#fff;font-size:12px}
+#awardsView .eradar .rtip .ri .up{color:#8FD6A5}
+#awardsView .eradar .rtip .ri .dn{color:#F2A08E}
