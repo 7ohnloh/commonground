@@ -18,7 +18,7 @@
    "cx": 487.1,
    "cy": 245.1,
    "P": 510,
-   "E": 50,
+   "E": 5,
    "pub": [
     84,
     111,
@@ -32,16 +32,16 @@
     76
    ],
    "exp": [
-    22,
-    16,
-    10,
-    19,
-    24,
-    23,
-    10,
-    21,
-    9,
-    17
+    3,
+    2,
+    0,
+    3,
+    0,
+    3,
+    2,
+    2,
+    1,
+    3
    ],
    "pop": 88,
    "awards": 2
@@ -52,7 +52,7 @@
    "cx": 324.0,
    "cy": 242.3,
    "P": 23,
-   "E": 14,
+   "E": 16,
    "pub": [
     4,
     3,
@@ -66,19 +66,19 @@
     0
    ],
    "exp": [
-    4,
-    1,
-    4,
     5,
+    2,
+    4,
+    6,
+    9,
+    4,
+    4,
     7,
-    3,
-    4,
-    5,
     0,
-    5
+    7
    ],
    "pop": 158,
-   "awards": 0
+   "awards": 2
   },
   {
    "id": "BUKIT MERAH",
@@ -86,7 +86,7 @@
    "cx": 455.9,
    "cy": 413.4,
    "P": 617,
-   "E": 103,
+   "E": 67,
    "pub": [
     145,
     125,
@@ -100,19 +100,19 @@
     139
    ],
    "exp": [
-    49,
-    23,
-    23,
+    29,
+    9,
     15,
-    38,
-    45,
-    15,
-    38,
-    21,
-    45
+    16,
+    23,
+    35,
+    11,
+    26,
+    12,
+    37
    ],
    "pop": 151,
-   "awards": 2
+   "awards": 7
   },
   {
    "id": "BUKIT PANJANG",
@@ -154,7 +154,7 @@
    "cx": 392.3,
    "cy": 292.8,
    "P": 146,
-   "E": 13,
+   "E": 14,
    "pub": [
     26,
     16,
@@ -168,19 +168,19 @@
     28
    ],
    "exp": [
-    3,
+    4,
     2,
     3,
-    5,
-    1,
-    7,
+    6,
+    2,
+    8,
     0,
-    3,
+    4,
     4,
     5
    ],
    "pop": 78,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "CENTRAL WATER CATCHMENT",
@@ -188,7 +188,7 @@
    "cx": 442.3,
    "cy": 219.9,
    "P": 360,
-   "E": 5,
+   "E": 7,
    "pub": [
     44,
     115,
@@ -205,16 +205,16 @@
     2,
     1,
     0,
-    2,
     3,
-    2,
+    4,
+    4,
     0,
-    3,
-    1,
-    2
+    4,
+    2,
+    4
    ],
    "pop": 0,
-   "awards": 0
+   "awards": 2
   },
   {
    "id": "CHANGI",
@@ -236,19 +236,19 @@
     52
    ],
    "exp": [
-    8,
+    9,
     12,
     5,
+    3,
     1,
-    2,
-    7,
-    2,
-    9,
-    2,
+    8,
+    4,
+    10,
+    1,
     7
    ],
    "pop": 2,
-   "awards": 1
+   "awards": 2
   },
   {
    "id": "CHANGI BAY",
@@ -426,7 +426,7 @@
    "cx": 710.1,
    "cy": 188.3,
    "P": 292,
-   "E": 23,
+   "E": 24,
    "pub": [
     16,
     80,
@@ -441,18 +441,18 @@
    ],
    "exp": [
     11,
-    4,
+    5,
     0,
     8,
     8,
-    11,
+    12,
     7,
     5,
-    4,
-    10
+    5,
+    11
    ],
    "pop": 147,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "PAYA LEBAR",
@@ -766,7 +766,7 @@
    "cx": 532.0,
    "cy": 274.3,
    "P": 388,
-   "E": 13,
+   "E": 14,
    "pub": [
     33,
     51,
@@ -780,19 +780,19 @@
     90
    ],
    "exp": [
-    5,
+    6,
     2,
-    0,
-    2,
+    1,
     3,
     3,
+    4,
     0,
     4,
     0,
-    7
+    8
    ],
    "pop": 120,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "WESTERN WATER CATCHMENT",
@@ -800,7 +800,7 @@
    "cx": 152.1,
    "cy": 167.0,
    "P": 75,
-   "E": 1,
+   "E": 6,
    "pub": [
     26,
     36,
@@ -814,19 +814,19 @@
     16
    ],
    "exp": [
+    4,
+    4,
     1,
-    0,
-    0,
-    0,
-    0,
+    2,
     1,
-    0,
-    0,
-    0,
-    0
+    4,
+    1,
+    5,
+    1,
+    5
    ],
    "pop": 0,
-   "awards": 0
+   "awards": 5
   },
   {
    "id": "YISHUN",
@@ -834,7 +834,7 @@
    "cx": 498.6,
    "cy": 117.8,
    "P": 37,
-   "E": 6,
+   "E": 5,
    "pub": [
     7,
     12,
@@ -848,19 +848,19 @@
     6
    ],
    "exp": [
+    2,
+    2,
+    1,
+    1,
+    2,
     3,
-    1,
-    1,
     0,
-    2,
-    2,
     1,
     2,
-    1,
-    2
+    3
    ],
    "pop": 221,
-   "awards": 1
+   "awards": 2
   },
   {
    "id": "DOWNTOWN CORE",
@@ -868,7 +868,7 @@
    "cx": 518.3,
    "cy": 376.3,
    "P": 4901,
-   "E": 269,
+   "E": 196,
    "pub": [
     1265,
     1412,
@@ -882,19 +882,19 @@
     766
    ],
    "exp": [
-    128,
-    76,
+    95,
     50,
-    31,
-    74,
-    76,
     36,
-    108,
-    36,
-    111
+    26,
+    62,
+    45,
+    29,
+    82,
+    29,
+    85
    ],
    "pop": 3,
-   "awards": 3
+   "awards": 9
   },
   {
    "id": "MARINA EAST",
@@ -970,7 +970,7 @@
    "cx": 476.6,
    "cy": 341.9,
    "P": 717,
-   "E": 46,
+   "E": 48,
    "pub": [
     207,
     254,
@@ -985,18 +985,18 @@
    ],
    "exp": [
     23,
-    16,
-    7,
-    5,
-    4,
-    9,
-    8,
     17,
-    5,
+    7,
+    7,
+    4,
+    10,
+    9,
+    17,
+    6,
     18
    ],
    "pop": 1,
-   "awards": 0
+   "awards": 2
   },
   {
    "id": "WOODLANDS",
@@ -1004,7 +1004,7 @@
    "cx": 372.7,
    "cy": 54.0,
    "P": 691,
-   "E": 44,
+   "E": 34,
    "pub": [
     101,
     310,
@@ -1018,16 +1018,16 @@
     142
    ],
    "exp": [
-    21,
-    9,
-    5,
-    11,
     14,
-    18,
+    9,
     3,
-    17,
-    7,
-    10
+    9,
+    9,
+    13,
+    2,
+    14,
+    8,
+    9
    ],
    "pop": 255,
    "awards": 2
@@ -1038,7 +1038,7 @@
    "cx": 549.9,
    "cy": 387.7,
    "P": 475,
-   "E": 63,
+   "E": 36,
    "pub": [
     62,
     92,
@@ -1052,16 +1052,16 @@
     132
    ],
    "exp": [
-    24,
+    15,
+    14,
+    11,
+    14,
+    13,
+    9,
+    4,
     16,
     11,
-    21,
-    18,
-    19,
-    11,
-    22,
-    9,
-    36
+    21
    ],
    "pop": 0,
    "awards": 3
@@ -1072,7 +1072,7 @@
    "cx": 504.0,
    "cy": 354.3,
    "P": 887,
-   "E": 66,
+   "E": 48,
    "pub": [
     236,
     218,
@@ -1086,19 +1086,19 @@
     218
    ],
    "exp": [
-    34,
-    12,
-    15,
-    16,
+    17,
+    7,
+    13,
     14,
-    28,
+    13,
+    20,
     2,
-    28,
-    23,
-    37
+    17,
+    19,
+    25
    ],
    "pop": 0,
-   "awards": 1
+   "awards": 4
   },
   {
    "id": "HOUGANG",
@@ -1106,7 +1106,7 @@
    "cx": 586.0,
    "cy": 226.5,
    "P": 0,
-   "E": 0,
+   "E": 1,
    "pub": [
     0,
     0,
@@ -1120,19 +1120,19 @@
     0
    ],
    "exp": [
+    1,
     0,
     0,
+    1,
+    1,
     0,
     0,
+    1,
     0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1
    ],
    "pop": 227,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "JURONG EAST",
@@ -1140,7 +1140,7 @@
    "cx": 280.5,
    "cy": 328.0,
    "P": 738,
-   "E": 45,
+   "E": 24,
    "pub": [
     211,
     184,
@@ -1154,16 +1154,16 @@
     110
    ],
    "exp": [
-    18,
-    8,
     9,
-    7,
-    22,
-    23,
+    4,
+    6,
+    4,
+    12,
+    12,
     0,
-    19,
-    9,
-    24
+    8,
+    5,
+    13
    ],
    "pop": 76,
    "awards": 1
@@ -1242,7 +1242,7 @@
    "cx": 604.6,
    "cy": 353.6,
    "P": 818,
-   "E": 32,
+   "E": 4,
    "pub": [
     205,
     191,
@@ -1256,16 +1256,16 @@
     113
    ],
    "exp": [
-    8,
-    7,
-    5,
-    6,
-    4,
-    20,
+    2,
+    2,
+    1,
     0,
-    6,
-    16,
-    8
+    1,
+    1,
+    0,
+    2,
+    1,
+    1
    ],
    "pop": 47,
    "awards": 1
@@ -1344,7 +1344,7 @@
    "cx": 627.3,
    "cy": 131.5,
    "P": 117,
-   "E": 23,
+   "E": 27,
    "pub": [
     32,
     28,
@@ -1358,19 +1358,19 @@
     14
    ],
    "exp": [
-    11,
-    2,
-    7,
+    14,
     4,
+    7,
+    7,
     8,
-    15,
+    17,
     0,
-    5,
-    1,
-    9
+    9,
+    3,
+    12
    ],
    "pop": 175,
-   "awards": 0
+   "awards": 4
   },
   {
    "id": "QUEENSTOWN",
@@ -1378,7 +1378,7 @@
    "cx": 372.5,
    "cy": 356.0,
    "P": 447,
-   "E": 25,
+   "E": 34,
    "pub": [
     114,
     131,
@@ -1392,19 +1392,19 @@
     54
    ],
    "exp": [
-    8,
-    6,
-    7,
-    7,
-    4,
     16,
-    0,
+    10,
+    9,
+    11,
     6,
+    23,
+    1,
+    13,
     8,
-    9
+    14
    ],
    "pop": 96,
-   "awards": 1
+   "awards": 11
   },
   {
    "id": "SOUTHERN ISLANDS",
@@ -1514,7 +1514,7 @@
    "cx": 537.9,
    "cy": 334.4,
    "P": 440,
-   "E": 26,
+   "E": 27,
    "pub": [
     125,
     112,
@@ -1534,13 +1534,13 @@
     3,
     11,
     4,
-    4,
+    5,
     16,
     1,
     17
    ],
    "pop": 101,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "SIMPANG",
@@ -1684,7 +1684,7 @@
    "cx": 454.5,
    "cy": 339.0,
    "P": 209,
-   "E": 43,
+   "E": 16,
    "pub": [
     51,
     85,
@@ -1698,16 +1698,16 @@
     44
    ],
    "exp": [
-    20,
-    5,
     10,
+    4,
+    4,
     2,
+    3,
+    4,
+    3,
     7,
-    15,
-    2,
-    22,
     1,
-    18
+    5
    ],
    "pop": 22,
    "awards": 1
@@ -1718,7 +1718,7 @@
    "cx": 495.9,
    "cy": 386.1,
    "P": 1167,
-   "E": 61,
+   "E": 52,
    "pub": [
     262,
     334,
@@ -1732,19 +1732,19 @@
     195
    ],
    "exp": [
-    19,
-    9,
+    16,
+    10,
     6,
     19,
-    35,
+    32,
+    8,
     9,
-    7,
-    16,
+    12,
     9,
     20
    ],
    "pop": 18,
-   "awards": 3
+   "awards": 5
   },
   {
    "id": "RIVER VALLEY",
@@ -1752,7 +1752,7 @@
    "cx": 476.8,
    "cy": 353.2,
    "P": 0,
-   "E": 0,
+   "E": 1,
    "pub": [
     0,
     0,
@@ -1768,17 +1768,17 @@
    "exp": [
     0,
     0,
+    1,
+    0,
+    1,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
     0
    ],
    "pop": 10,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "ROCHOR",
@@ -1786,7 +1786,7 @@
    "cx": 512.0,
    "cy": 344.2,
    "P": 842,
-   "E": 26,
+   "E": 25,
    "pub": [
     174,
     193,
@@ -1803,16 +1803,16 @@
     7,
     2,
     2,
-    5,
+    6,
     20,
-    3,
     2,
-    7,
+    2,
+    6,
     1,
     13
    ],
    "pop": 12,
-   "awards": 0
+   "awards": 1
   },
   {
    "id": "SINGAPORE RIVER",
@@ -1820,7 +1820,7 @@
    "cx": 487.3,
    "cy": 368.1,
    "P": 121,
-   "E": 15,
+   "E": 17,
    "pub": [
     22,
     14,
@@ -1834,19 +1834,19 @@
     44
    ],
    "exp": [
-    7,
+    9,
     2,
+    3,
+    1,
+    17,
+    1,
+    1,
+    8,
     2,
-    1,
-    15,
-    1,
-    1,
-    7,
-    1,
-    7
+    8
    ],
    "pop": 3,
-   "awards": 0
+   "awards": 2
   },
   {
    "id": "STRAITS VIEW",
@@ -1894,9 +1894,9 @@
    "year": "2012",
    "arch": "Atelier Dreiseitl, with PUB & NParks",
    "award": "WAF Landscape of the Year 2012",
-   "aw": 2,
+   "aw": 1,
    "P": 318,
-   "E": 21,
+   "E": 1,
    "pub": [
     70,
     38,
@@ -1910,16 +1910,16 @@
     64
    ],
    "exp": [
-    5,
-    9,
-    2,
-    10,
-    10,
-    11,
+    0,
+    0,
+    0,
     1,
-    6,
-    5,
-    4
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
    ],
    "tier": "known",
    "ext": 0,
@@ -1932,7 +1932,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2012/bishan-ang-mo-kio-park/",
      "cite": "With political leadership and committed designers, a significant new physical and social environment has taken shape"
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "kadm",
@@ -1944,9 +1945,9 @@
    "year": "2017",
    "arch": "WOHA",
    "award": "WAF World Building of the Year 2018",
-   "aw": 2,
+   "aw": 1,
    "P": 214,
-   "E": 12,
+   "E": 1,
    "pub": [
     22,
     103,
@@ -1960,16 +1961,16 @@
     33
    ],
    "exp": [
-    8,
-    2,
-    2,
-    4,
-    5,
-    7,
-    2,
-    5,
+    1,
+    1,
     0,
-    3
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
    ],
    "tier": "known",
    "ext": 0,
@@ -1982,7 +1983,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2020/kampung-admiralty/",
      "cite": "The architects conceived Kampung Admiralty as an urban tropical village for seniors."
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "intl",
@@ -2035,9 +2037,9 @@
    "year": "2012",
    "arch": "Grant Associates / WilkinsonEyre",
    "award": "WAF World Building of the Year 2012",
-   "aw": 3,
+   "aw": 2,
    "P": 157,
-   "E": 30,
+   "E": 2,
    "pub": [
     8,
     36,
@@ -2051,16 +2053,16 @@
     48
    ],
    "exp": [
-    12,
-    5,
+    2,
+    2,
     1,
-    7,
-    7,
-    13,
-    8,
-    9,
     0,
-    18
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
    ],
    "tier": "icon",
    "ext": 0,
@@ -2081,7 +2083,8 @@
      "url": "https://singaporearchitect.sg/awards/projects/garden-pod-at-gardens-by-the-bay",
      "cite": "The jury commends the architect’s intentional use of this small-scaled project to test bed sustainable principles"
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "jewl",
@@ -2095,7 +2098,7 @@
    "award": "",
    "aw": 1,
    "P": 64,
-   "E": 2,
+   "E": 1,
    "pub": [
     19,
     27,
@@ -2112,12 +2115,12 @@
     1,
     1,
     0,
-    0,
     1,
-    0,
     0,
     1,
     1,
+    1,
+    0,
     1
    ],
    "tier": "icon",
@@ -2131,7 +2134,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2020/jewel-changi-airport/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "pinn",
@@ -2145,7 +2149,7 @@
    "award": "",
    "aw": 1,
    "P": 13,
-   "E": 7,
+   "E": 1,
    "pub": [
     5,
     3,
@@ -2159,15 +2163,15 @@
     0
    ],
    "exp": [
-    2,
+    1,
+    1,
+    1,
+    1,
     0,
-    2,
-    3,
-    3,
-    2,
     0,
-    4,
-    2,
+    1,
+    0,
+    1,
     1
    ],
    "tier": "known",
@@ -2181,7 +2185,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2010/pinnacle-at-duxton/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "skyv",
@@ -2195,7 +2200,7 @@
    "award": "",
    "aw": 1,
    "P": 25,
-   "E": 2,
+   "E": 1,
    "pub": [
     8,
     12,
@@ -2211,14 +2216,14 @@
    "exp": [
     1,
     1,
-    0,
     1,
     1,
     1,
+    1,
     0,
     0,
     0,
-    1
+    0
    ],
    "tier": "everyday",
    "ext": 0,
@@ -2231,7 +2236,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2016/skyville-at-dawson/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "oasi",
@@ -2245,7 +2251,7 @@
    "award": "",
    "aw": 1,
    "P": 363,
-   "E": 6,
+   "E": 1,
    "pub": [
     146,
     161,
@@ -2259,16 +2265,16 @@
     47
    ],
    "exp": [
-    3,
-    2,
+    1,
     0,
     0,
-    2,
-    2,
     1,
-    3,
+    0,
     1,
-    4
+    1,
+    0,
+    0,
+    1
    ],
    "tier": "known",
    "ext": 0,
@@ -2281,7 +2287,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2018/oasia-hotel-downtown/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "ngal",
@@ -2295,7 +2302,7 @@
    "award": "",
    "aw": 1,
    "P": 412,
-   "E": 31,
+   "E": 1,
    "pub": [
     34,
     73,
@@ -2309,16 +2316,16 @@
     116
    ],
    "exp": [
-    8,
-    10,
-    6,
+    1,
     0,
-    5,
-    16,
+    1,
     0,
-    10,
-    3,
-    17
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
    ],
    "tier": "icon",
    "ext": 0,
@@ -2331,7 +2338,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2015/national-gallery-singapore/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "espl",
@@ -2343,9 +2351,9 @@
    "year": "2002",
    "arch": "DP Architects & Michael Wilford",
    "award": "",
-   "aw": 0,
+   "aw": 2,
    "P": 41,
-   "E": 3,
+   "E": 2,
    "pub": [
     17,
     17,
@@ -2360,19 +2368,20 @@
    ],
    "exp": [
     1,
+    0,
+    0,
     1,
     0,
     0,
     0,
     1,
-    1,
-    1,
     0,
-    1
+    2
    ],
    "tier": "icon",
    "ext": 0,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "otah",
@@ -2509,7 +2518,7 @@
    "award": "",
    "aw": 1,
    "P": 26,
-   "E": 17,
+   "E": 1,
    "pub": [
     2,
     6,
@@ -2523,16 +2532,16 @@
     7
    ],
    "exp": [
-    10,
-    4,
-    4,
+    0,
+    0,
+    0,
     1,
-    9,
-    10,
-    5,
-    8,
-    5,
-    3
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
    ],
    "tier": "everyday",
    "ext": 0,
@@ -2545,7 +2554,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2016/enabling-village/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "lasl",
@@ -2557,9 +2567,9 @@
    "year": "2007",
    "arch": "RSP Architects",
    "award": "",
-   "aw": 0,
+   "aw": 1,
    "P": 250,
-   "E": 2,
+   "E": 1,
    "pub": [
     37,
     104,
@@ -2576,17 +2586,18 @@
     1,
     0,
     0,
-    0,
     1,
     1,
     0,
-    1,
+    0,
+    0,
     0,
     1
    ],
    "tier": "known",
    "ext": 0,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "ktph",
@@ -2600,7 +2611,7 @@
    "award": "",
    "aw": 1,
    "P": 11,
-   "E": 3,
+   "E": 1,
    "pub": [
     1,
     5,
@@ -2614,14 +2625,14 @@
     1
    ],
    "exp": [
-    1,
     0,
     1,
+    1,
+    1,
+    1,
+    1,
     0,
-    2,
-    1,
-    1,
-    1,
+    0,
     1,
     1
    ],
@@ -2636,7 +2647,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2011/khoo-teck-puat-hospital/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "hend",
@@ -2648,9 +2660,9 @@
    "year": "2008",
    "arch": "IJP Corporation with RSP Architects",
    "award": "",
-   "aw": 0,
+   "aw": 1,
    "P": 18,
-   "E": 25,
+   "E": 1,
    "pub": [
     7,
     7,
@@ -2664,20 +2676,21 @@
     6
    ],
    "exp": [
-    12,
-    11,
-    5,
-    3,
-    9,
-    5,
+    1,
     0,
-    8,
-    4,
-    11
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
    ],
    "tier": "known",
    "ext": 0,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "nlib",
@@ -2730,9 +2743,9 @@
    "year": "2006",
    "arch": "LOOK Architects",
    "award": "",
-   "aw": 0,
+   "aw": 1,
    "P": 164,
-   "E": 26,
+   "E": 1,
    "pub": [
     7,
     66,
@@ -2746,20 +2759,21 @@
     7
    ],
    "exp": [
-    15,
-    6,
-    8,
-    8,
-    14,
-    11,
-    8,
-    14,
-    4,
-    12
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
    ],
    "tier": "everyday",
    "ext": 0,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "shub",
@@ -2814,7 +2828,7 @@
    "award": "",
    "aw": 1,
    "P": 71,
-   "E": 17,
+   "E": 1,
    "pub": [
     14,
     29,
@@ -2828,16 +2842,16 @@
     7
    ],
    "exp": [
-    10,
-    7,
-    3,
-    5,
-    8,
-    10,
-    2,
-    4,
-    2,
-    6
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
    ],
    "tier": "icon",
    "ext": 0,
@@ -2850,7 +2864,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2011/marina-bay-sands-integrated-resort-singapore/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "sutd",
@@ -2946,7 +2961,7 @@
    "award": "",
    "aw": 1,
    "P": 406,
-   "E": 22,
+   "E": 1,
    "pub": [
     128,
     142,
@@ -2960,16 +2975,16 @@
     32
    ],
    "exp": [
-    9,
-    4,
-    4,
-    3,
-    11,
-    12,
     0,
-    12,
-    4,
-    12
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
    ],
    "tier": "known",
    "ext": 0,
@@ -2982,7 +2997,8 @@
      "url": "https://singaporearchitect.sg/awards/projects/jurong-lake-gardens-central--east",
      "cite": "The development of Jurong Lake Gardens revitalises the historic Chinese and Japanese Gardens"
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "gsm",
@@ -3119,7 +3135,7 @@
    "award": "",
    "aw": 1,
    "P": 104,
-   "E": 28,
+   "E": 1,
    "pub": [
     25,
     47,
@@ -3133,16 +3149,16 @@
     28
    ],
    "exp": [
-    11,
-    2,
-    6,
     1,
-    5,
-    12,
+    1,
     0,
-    16,
+    1,
+    1,
+    1,
+    1,
+    1,
     0,
-    14
+    1
    ],
    "tier": "icon",
    "ext": 0,
@@ -3155,7 +3171,8 @@
      "url": "https://singaporearchitect.sg/awards/projects/gallop-extension-at-singapore-botanic-gardens",
      "cite": "Interventions introduced with “sensitivity and restraint” (jury, paraphrased)"
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "wwp",
@@ -3454,9 +3471,9 @@
    "year": "1887",
    "arch": "",
    "award": "",
-   "aw": 0,
+   "aw": 1,
    "P": 273,
-   "E": 8,
+   "E": 1,
    "pub": [
     56,
     99,
@@ -3470,20 +3487,21 @@
     77
    ],
    "exp": [
-    5,
-    2,
     1,
-    3,
-    4,
-    5,
+    1,
     0,
     1,
     1,
-    5
+    1,
+    0,
+    1,
+    1,
+    1
    ],
    "tier": "known",
    "ext": 0,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "prpk",
@@ -3511,16 +3529,16 @@
     44
    ],
    "exp": [
+    0,
     1,
     0,
     0,
     0,
+    1,
     0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1,
+    1,
+    1
    ],
    "tier": "known",
    "ext": 0,
@@ -3533,7 +3551,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2013/parkroyal-on-pickering/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "nex",
@@ -3797,9 +3816,9 @@
    "year": "1928",
    "arch": "",
    "award": "",
-   "aw": 0,
+   "aw": 1,
    "P": 370,
-   "E": 16,
+   "E": 1,
    "pub": [
     133,
     108,
@@ -3813,22 +3832,23 @@
     47
    ],
    "exp": [
-    11,
-    4,
-    4,
-    2,
-    2,
-    3,
-    3,
-    10,
     1,
-    4
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
    ],
    "tier": "icon",
    "ext": 1,
    "lat": 1.2863,
    "lon": 103.853,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "capi",
@@ -4100,7 +4120,7 @@
    "award": "",
    "aw": 1,
    "P": 229,
-   "E": 15,
+   "E": 1,
    "pub": [
     50,
     44,
@@ -4114,16 +4134,16 @@
     38
    ],
    "exp": [
-    8,
-    6,
-    3,
-    2,
     1,
-    3,
-    3,
-    7,
     1,
-    6
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
    ],
    "tier": "known",
    "ext": 1,
@@ -4138,7 +4158,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2023/capitaspring/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "mar1",
@@ -4281,7 +4302,7 @@
    "award": "",
    "aw": 1,
    "P": 473,
-   "E": 29,
+   "E": 1,
    "pub": [
     115,
     85,
@@ -4295,16 +4316,16 @@
     72
    ],
    "exp": [
-    7,
-    6,
-    5,
-    6,
-    3,
-    19,
+    1,
+    1,
+    1,
     0,
-    5,
-    15,
-    7
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
    ],
    "tier": "icon",
    "ext": 1,
@@ -4319,7 +4340,8 @@
      "url": "https://singaporearchitect.sg/awards/projects/east-coast-park-rejuvenation",
      "cite": "The jury particularly appreciated the re-adaptation of old existing structures such as the former Big Splash"
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "fcp",
@@ -4935,7 +4957,7 @@
    "award": "",
    "aw": 1,
    "P": 38,
-   "E": 14,
+   "E": 1,
    "pub": [
     4,
     5,
@@ -4949,16 +4971,16 @@
     1
    ],
    "exp": [
-    14,
-    4,
-    2,
-    3,
     1,
-    5,
     0,
-    12,
-    5,
-    9
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
    ],
    "tier": "everyday",
    "ext": 1,
@@ -4973,7 +4995,8 @@
      "url": "https://pda.designsingapore.org/award-recipients/2011/school-of-the-arts/",
      "cite": ""
     }
-   ]
+   ],
+   "expReal": true
   },
   {
    "id": "scs",
@@ -5114,9 +5137,9 @@
    "year": "2008",
    "arch": "Kisho Kurokawa",
    "award": "",
-   "aw": 0,
+   "aw": 1,
    "P": 33,
-   "E": 0,
+   "E": 1,
    "pub": [
     3,
     9,
@@ -5130,22 +5153,23 @@
     4
    ],
    "exp": [
+    1,
     0,
     0,
     0,
     0,
     0,
     0,
+    1,
     0,
-    0,
-    0,
-    0
+    1
    ],
    "tier": "everyday",
    "ext": 1,
    "lat": 1.2989,
    "lon": 103.7877,
-   "real": []
+   "real": [],
+   "expReal": true
   },
   {
    "id": "dxp",
@@ -6450,7 +6474,7 @@
    "award": "",
    "aw": 1,
    "P": 3,
-   "E": 9,
+   "E": 1,
    "pub": [
     1,
     0,
@@ -6464,16 +6488,16 @@
     0
    ],
    "exp": [
-    7,
-    3,
     1,
     0,
-    2,
-    6,
     0,
-    5,
-    4,
-    6
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
    ],
    "tier": "everyday",
    "ext": 0,
@@ -6488,7 +6512,2319 @@
     }
    ],
    "placeholder": true,
-   "private": true
+   "private": true,
+   "expReal": true
+  },
+  {
+   "id": "tyne",
+   "name": "House of Tan Yeok Nee",
+   "x": 495.5,
+   "y": 355.7,
+   "area": "RIVER VALLEY",
+   "type": "Civic",
+   "year": "1885",
+   "arch": "DP Architects In Collaboration With Dr. Yeo Kang Shua",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2986,
+   "lon": 103.8433,
+   "real": [
+    {
+     "y": 2026,
+     "name": "House of Tan Yeok Nee",
+     "firm": "DP Architects In Collaboration With Dr. Yeo Kang Shua",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/house-of-tan-yeok-nee",
+     "cite": "The Jury recognises the project for the rigour and commitment of its restoration process of Singapore’s last traditional Teochew-style mansion."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "mfsp",
+   "name": "My First Skool, Pasir Ris Drive 6",
+   "x": 721.1,
+   "y": 209.9,
+   "area": "PASIR RIS",
+   "type": "Education",
+   "year": "",
+   "arch": "LAUD Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3709,
+   "lon": 103.9558,
+   "real": [
+    {
+     "y": 2026,
+     "name": "MY FIRST SKOOL at 3 Pasir Ris Drive 6",
+     "firm": "LAUD Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/my-first-skool-at-3-pasir-ris-drive-6",
+     "cite": "A clear and thoughtful organisation of an early-learning environment."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "pdd",
+   "name": "Punggol Digital District",
+   "x": 625.5,
+   "y": 122.0,
+   "area": "PUNGGOL",
+   "type": "Mixed-use",
+   "year": "2024",
+   "arch": "WOHA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.4145,
+   "lon": 103.9082,
+   "real": [
+    {
+     "y": 2026,
+     "name": "Punggol Digital District",
+     "firm": "WOHA Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/punggol-digital-district",
+     "cite": "The project is commended for its ambition and complexity of its district-scale planning - coordinating multiple institutional, infrastructural and transport requirements."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sitp",
+   "name": "Singapore Institute of Technology (Campus Heart)",
+   "x": 635.2,
+   "y": 124.4,
+   "area": "PUNGGOL",
+   "type": "Education",
+   "year": "2024",
+   "arch": "WOHA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.4133,
+   "lon": 103.913,
+   "real": [
+    {
+     "y": 2025,
+     "name": "Singapore Institute of Technology (Campus Heart)",
+     "firm": "WOHA Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/singapore-institute-of-technology-campus-heart",
+     "cite": "The Singapore Institute of Technology Campus Heart is organised as a “Campus-in-a-Park” with its buildings encircling the site’s existing vegetation."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sjc",
+   "name": "Surbana Jurong Campus",
+   "x": 191.3,
+   "y": 245.4,
+   "area": "WESTERN WATER CATCHMENT",
+   "type": "Office",
+   "year": "",
+   "arch": "SJ Group In Collaboration With Safdie Architects",
+   "award": "",
+   "aw": 2,
+   "P": 0,
+   "E": 2,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.3533,
+   "lon": 103.6916,
+   "real": [
+    {
+     "y": 2026,
+     "name": "Surbana Jurong Campus",
+     "firm": "SJ Group In Collaboration With Safdie Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/surbana-jurong-campus",
+     "cite": "The project displays exceptional clarity and architectural character for a large and complex workplace programme."
+    },
+    {
+     "y": 2025,
+     "name": "SJ Campus",
+     "firm": "Safdie Architects in collaboration with Surbana Jurong (SJ Group)",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2025/surbana-jurong-campus/",
+     "cite": "SJ Campus reconceives the traditional corporate headquarters as a campus that integrates harmoniously with the public realm."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "tmsk",
+   "name": "Temasek Shophouse",
+   "x": 502.1,
+   "y": 354.8,
+   "area": "MUSEUM",
+   "type": "Heritage shophouse",
+   "year": "",
+   "arch": "SJ Group",
+   "award": "",
+   "aw": 2,
+   "P": 0,
+   "E": 2,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2991,
+   "lon": 103.8466,
+   "real": [
+    {
+     "y": 2026,
+     "name": "Temasek Shophouse",
+     "firm": "SJ Group",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/temasek-shophouse",
+     "cite": "The Jury commends Temasek Shophouse for transforming a historic building into an active and inclusive urban gathering place."
+    },
+    {
+     "y": 2022,
+     "name": "The Temasek Shophouse",
+     "firm": "Surbana Jurong Consultants",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/the-temasek-shophouse",
+     "cite": "The Jury commends the Team’s effort to reinstate the former glory of The Temasek Shophouse, through this conservation project."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "cnpy",
+   "name": "The Canopy, Science Park",
+   "x": 379.8,
+   "y": 369.2,
+   "area": "QUEENSTOWN",
+   "type": "Research",
+   "year": "",
+   "arch": "SJ Group In Collaboration With Serie + Multiply",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2919,
+   "lon": 103.7856,
+   "real": [
+    {
+     "y": 2026,
+     "name": "The Canopy, 1 and 7 Science Park Drive at Geneo",
+     "firm": "SJ Group In Collaboration With Serie + Multiply",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/the-canopy-1-and-7-science-park-drive-at-geneo",
+     "cite": "The Jury recognises the project specifically for the public place-making qualities of its connective canopy and associated public realm."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "kscn",
+   "name": "Keppel South Central",
+   "x": 493.3,
+   "y": 404.5,
+   "area": "BUKIT MERAH",
+   "type": "Office",
+   "year": "",
+   "arch": "Architects 61 with NBBJ Architecture",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2744,
+   "lon": 103.8422,
+   "real": [
+    {
+     "y": 2025,
+     "name": "Keppel South Central",
+     "firm": "Architects 61 with NBBJ Architecture",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/keppel-south-central",
+     "cite": "Located at the intersection of three diverse Singapore neighbourhoods, the 33-story Keppel South Central serves as a vertical village, with a large public plaza at its heart."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "mrfh",
+   "name": "Mandai Rainforest Hotel",
+   "x": 391.7,
+   "y": 136.8,
+   "area": "CENTRAL WATER CATCHMENT",
+   "type": "Hotel",
+   "year": "",
+   "arch": "WOW Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.4072,
+   "lon": 103.7916,
+   "real": [
+    {
+     "y": 2025,
+     "name": "Mandai Rainforest Hotel",
+     "firm": "WOW Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/mandai-rainforest-hotel",
+     "cite": "The resort and its systems adopt a biophilic attitude by blending into nature and becoming part of it, while creating an engaging and comfortable environment for the guests."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "mcre",
+   "name": "New Mandai Crematorium",
+   "x": 428.0,
+   "y": 123.6,
+   "area": "YISHUN",
+   "type": "Civic",
+   "year": "",
+   "arch": "CPG Consultants",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.4137,
+   "lon": 103.8097,
+   "real": [
+    {
+     "y": 2025,
+     "name": "New Mandai Crematorium",
+     "firm": "CPG Consultants",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/new-mandai-crematorium",
+     "cite": "The New Mandai Crematorium is the fourth generation of public crematoria built in Singapore over the past 62 years."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sjch",
+   "name": "St. Joseph's Church",
+   "x": 342.4,
+   "y": 217.1,
+   "area": "BUKIT BATOK",
+   "type": "Church",
+   "year": "1912",
+   "arch": "ONG&ONG",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.3674,
+   "lon": 103.767,
+   "real": [
+    {
+     "y": 2025,
+     "name": "St. Joseph Church",
+     "firm": "ONG&ONG",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/st.-joseph-church",
+     "cite": "The present St. Joseph's Church building dates from 1912 and was gazetted as a National Monument of Singapore in 2005. It was in dire need of thorough restoration."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "c21",
+   "name": "21 Carpenter",
+   "x": 503.7,
+   "y": 375.9,
+   "area": "SINGAPORE RIVER",
+   "type": "Hotel",
+   "year": "",
+   "arch": "WOHA Architects",
+   "award": "",
+   "aw": 2,
+   "P": 0,
+   "E": 2,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    2,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2886,
+   "lon": 103.8474,
+   "real": [
+    {
+     "y": 2025,
+     "name": "21 Carpenter",
+     "firm": "WOHA Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2025/21-carpenter/",
+     "cite": "21 Carpenter is a well-crafted boutique hotel that interweaves and juxtaposes the contemporary rear block with four conserved shophouses in a cohesive way that honours its history."
+    },
+    {
+     "y": 2024,
+     "name": "21 Carpenter",
+     "firm": "WOHA Architects",
+     "level": "SIA Design of the Year + Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/21-carpenter",
+     "cite": "The jury appreciates the contributions of this adaptive reuse project to the skyline, characterized by its moderate scale but highly complex volumetric composition."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "bpar",
+   "name": "Bird Paradise",
+   "x": 367.9,
+   "y": 138.8,
+   "area": "CENTRAL WATER CATCHMENT",
+   "type": "Zoo",
+   "year": "2023",
+   "arch": "Mandai Wildlife Group in collaboration with RSP Architects Planners & Engineers",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "icon",
+   "ext": 1,
+   "lat": 1.4062,
+   "lon": 103.7797,
+   "real": [
+    {
+     "y": 2025,
+     "name": "Bird Paradise",
+     "firm": "Mandai Wildlife Group in collaboration with RSP Architects Planners & Engineers",
+     "level": "PDA · Design of the Year · Experience Design",
+     "url": "https://pda.designsingapore.org/award-recipients/2025/bird-paradise/",
+     "cite": "Bird Paradise offers a world-class, immersive experience that redefines urban zoos and animal conservation."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "dlta",
+   "name": "Delta Sport Centre",
+   "x": 449.9,
+   "y": 372.0,
+   "area": "BUKIT MERAH",
+   "type": "Sports",
+   "year": "",
+   "arch": "Red Bean Architects",
+   "award": "",
+   "aw": 2,
+   "P": 0,
+   "E": 2,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2905,
+   "lon": 103.8206,
+   "real": [
+    {
+     "y": 2025,
+     "name": "Delta Sport Centre",
+     "firm": "Red Bean Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2025/delta-sport-centre/",
+     "cite": "Delta Sport Centre is a successful adaptive reuse project that creates impactful outcomes for its surrounding communities by retaining and re-using existing structures with small, deliberate design interventions."
+    },
+    {
+     "y": 2023,
+     "name": "Delta Sport Centre",
+     "firm": "Red Bean Architects",
+     "level": "SIA Design of the Year + Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/delta-sport-centre2",
+     "cite": "Delta Sports Centre is exemplary in the addressing and reutilisation of an existing structure, demonstrating a sensitive and thoughtful approach."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "btrs",
+   "name": "Bukit Timah Railway Station",
+   "x": 371.5,
+   "y": 283.0,
+   "area": "BUKIT TIMAH",
+   "type": "Heritage",
+   "year": "1932",
+   "arch": "Kay Ngee Tan Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.3347,
+   "lon": 103.7815,
+   "real": [
+    {
+     "y": 2024,
+     "name": "Bukit Timah Railway Station & 9 Mile Platform",
+     "firm": "Kay Ngee Tan Architects",
+     "level": "SIA Design Award · Public Place Making",
+     "url": "https://singaporearchitect.sg/awards/projects/bukit-timah-railway-station--9-mile-platform",
+     "cite": "The Bukit Timah Railway Station and Staff Quarters are two heritage railway structures located along the Rail Corridor."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "cbs",
+   "name": "Church of the Blessed Sacrament",
+   "x": 406.2,
+   "y": 361.4,
+   "area": "QUEENSTOWN",
+   "type": "Church",
+   "year": "1965",
+   "arch": "RDC Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2958,
+   "lon": 103.7988,
+   "real": [
+    {
+     "y": 2024,
+     "name": "Church of The Blessed Sacrament",
+     "firm": "RDC Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/church-of-the-blessed-sacrament",
+     "cite": "The Church of The Blessed Sacrament at 1 Commonwealth Drive opened in 1965 by Archbishop Michael Olcomendy, Iversen & Van Sitteren Partners as the Architects."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "cnbvm",
+   "name": "Church of the Nativity of the Blessed Virgin Mary",
+   "x": 605.6,
+   "y": 204.6,
+   "area": "HOUGANG",
+   "type": "Church",
+   "year": "1901",
+   "arch": "RDC Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3736,
+   "lon": 103.8983,
+   "real": [
+    {
+     "y": 2024,
+     "name": "Church of The Navity of the Blessed Virgin Mary",
+     "firm": "RDC Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/church-of-the-navity-of-the-blessed-virgin-mary",
+     "cite": "Church of Nativity of the Blessed Virgin Mary, designed in a Neo-Gothic style, has been a prominent feature in Hougang since 1901, offering education, religious support to the community."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "ppor",
+   "name": "Pan Pacific Orchard",
+   "x": 468.6,
+   "y": 338.0,
+   "area": "ORCHARD",
+   "type": "Hotel",
+   "year": "2023",
+   "arch": "WOHA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.3074,
+   "lon": 103.8299,
+   "real": [
+    {
+     "y": 2024,
+     "name": "Pan Pacific Orchard",
+     "firm": "WOHA Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/pan-pacific-orchard",
+     "cite": "Pan Pacific Orchard proposes a new prototype for highly liveable, tropical, high-density, high-rises."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sccci",
+   "name": "Singapore Chinese Chamber of Commerce and Industry",
+   "x": 509.7,
+   "y": 366.7,
+   "area": "DOWNTOWN CORE",
+   "type": "Civic",
+   "year": "",
+   "arch": "SCDA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2932,
+   "lon": 103.8504,
+   "real": [
+    {
+     "y": 2024,
+     "name": "Singapore Chinese Chamber of Commerce and Industry",
+     "firm": "SCDA Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/singapore-chinese-chamber-of-commerce-and-industry",
+     "cite": "The Singapore Chinese Chamber of Commerce & Industry (SCCCI) stands as an emblem of the Chinese business community in Singapore."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "jtc3",
+   "name": "JTC CleanTech Three",
+   "x": 196.1,
+   "y": 244.8,
+   "area": "WESTERN WATER CATCHMENT",
+   "type": "Research",
+   "year": "",
+   "arch": "Architects 61",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3536,
+   "lon": 103.694,
+   "real": [
+    {
+     "y": 2023,
+     "name": "JTC Cleantech Three",
+     "firm": "Architects 61",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/jtc-cleantech-three",
+     "cite": "At its core, the project reveals a simple plan of linear buildings, yet it manages to surprise and engage visitors with unexpected elements thoughtfully interspersed throughout the space."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "ntus",
+   "name": "NTU Academic Building South",
+   "x": 170.1,
+   "y": 266.9,
+   "area": "WESTERN WATER CATCHMENT",
+   "type": "Education",
+   "year": "",
+   "arch": "RSP Architects Planners & Engineers",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3427,
+   "lon": 103.681,
+   "real": [
+    {
+     "y": 2023,
+     "name": "NTU Academic Building South",
+     "firm": "RSP Architects Planners & Engineers",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/ntu-academic-building-south",
+     "cite": "The jury is impressed with the Design Team’s effort in utilising a relatively locally untested material- Mass Engineered Timber in the tropics on an extensive urban scale."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "com3",
+   "name": "NUS School of Computing COM3",
+   "x": 357.5,
+   "y": 363.7,
+   "area": "QUEENSTOWN",
+   "type": "Education",
+   "year": "",
+   "arch": "LAUD Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2946,
+   "lon": 103.7745,
+   "real": [
+    {
+     "y": 2023,
+     "name": "NUS School of Computing COM3",
+     "firm": "LAUD Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/nus-school-of-computing-com3",
+     "cite": "This project is successful in achieving its design aspiration as a ‘bridge building’ both physically through linkages between buildings and as an important social connector."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sde13",
+   "name": "NUS SDE 1 & 3",
+   "x": 350.3,
+   "y": 358.0,
+   "area": "QUEENSTOWN",
+   "type": "Education",
+   "year": "",
+   "arch": "CPG Consultants",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2975,
+   "lon": 103.7709,
+   "real": [
+    {
+     "y": 2023,
+     "name": "NUS SDE 1 & 3",
+     "firm": "CPG Consultants",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/nus-sde1--3-",
+     "cite": "The jury appreciated the emphasis on the importance of adaptive reuse in contemporary architecture and appreciated that the handsome proportions and language of the existing building had been retained and improved on…"
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "soka",
+   "name": "Punggol Soka Centre",
+   "x": 605.5,
+   "y": 129.1,
+   "area": "PUNGGOL",
+   "type": "Community",
+   "year": "",
+   "arch": "Formwerkz Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.411,
+   "lon": 103.8982,
+   "real": [
+    {
+     "y": 2023,
+     "name": "Punggol Soka Centre",
+     "firm": "Formwerkz Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/punggol-soka-centre",
+     "cite": "The Punggol Soka Centre presents a sophisticated urban response to a challenging corner site."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "stct",
+   "name": "State Courts Towers",
+   "x": 495.6,
+   "y": 381.0,
+   "area": "OUTRAM",
+   "type": "Civic",
+   "year": "2019",
+   "arch": "Serie + Multiply Consultants in collaboration with CPG Consultants",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2861,
+   "lon": 103.8434,
+   "real": [
+    {
+     "y": 2023,
+     "name": "State Courts Towers",
+     "firm": "Serie + Multiply Consultants in collaboration with CPG Consultants",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2023/state-courts-towers/",
+     "cite": "Demonstrating a thorough understanding of the complexities of the programming and circulation requirements of a court complex, the design of the State Courts Towers not only achieved a clear segregation in the…"
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "r61",
+   "name": "61 Robinson",
+   "x": 507.5,
+   "y": 394.7,
+   "area": "DOWNTOWN CORE",
+   "type": "Office",
+   "year": "",
+   "arch": "Forum Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2793,
+   "lon": 103.8493,
+   "real": [
+    {
+     "y": 2022,
+     "name": "A Scintillating Tapestry at 61 Robinson Road",
+     "firm": "Forum Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/a-scintillating-tapestry-at-61-robinson-road",
+     "cite": "It is quite the challenge to introduce a new, strong, formal language as intervention within an existing Post-Modern Art-Deco building."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sjps",
+   "name": "St James Power Station",
+   "x": 458.5,
+   "y": 424.1,
+   "area": "BUKIT MERAH",
+   "type": "Heritage",
+   "year": "1927",
+   "arch": "W Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2647,
+   "lon": 103.8249,
+   "real": [
+    {
+     "y": 2022,
+     "name": "Additions and Alterations to St James Power Station",
+     "firm": "W Architects",
+     "level": "SIA Design Award",
+     "url": "https://singaporearchitect.sg/awards/projects/additions-and-alterations-to-st-james-power-station",
+     "cite": "The Jury commends the architects for embracing the complexity and scale of this building, where the interior and exterior spaces are executed masterfully and with great attention, down to the level of construction…"
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "alkf",
+   "name": "Alkaff CourtView & Alkaff LakeView",
+   "x": 552.7,
+   "y": 279.9,
+   "area": "TOA PAYOH",
+   "type": "Public housing",
+   "year": "",
+   "arch": "MKPL Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3362,
+   "lon": 103.8718,
+   "real": [
+    {
+     "y": 2022,
+     "name": "Alkaff CourtView & Alkaff LakeView",
+     "firm": "MKPL Architects",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/alkaff-courtview--alkaff-lakeview",
+     "cite": "The Jury recognises the Architect’s successful implementation of a Housing Development Board project that reflects the concept of living in a park."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "nue7",
+   "name": "NUS E7",
+   "x": 351.3,
+   "y": 351.4,
+   "area": "QUEENSTOWN",
+   "type": "Research",
+   "year": "",
+   "arch": "architects 61",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3007,
+   "lon": 103.7714,
+   "real": [
+    {
+     "y": 2021,
+     "name": "NUS E7",
+     "firm": "architects 61",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/nus-e7",
+     "cite": "NUS E7 is a research facility nested in the centre of the NUS campus. The jury commended the project for its beautiful façade design."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "skpk",
+   "name": "SkyParc @ Dawson",
+   "x": 431.1,
+   "y": 360.4,
+   "area": "QUEENSTOWN",
+   "type": "Public housing",
+   "year": "",
+   "arch": "DESIGN LINK ARCHITECTS",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2963,
+   "lon": 103.8112,
+   "real": [
+    {
+     "y": 2021,
+     "name": "SkyParc @ Dawson",
+     "firm": "DESIGN LINK ARCHITECTS",
+     "level": "SIA Merit Award",
+     "url": "https://singaporearchitect.sg/awards/projects/skyparc--dawson",
+     "cite": "Amidst stringent requirements for public housing, the Jury commends SkyParc@Dawson for its efforts at being able to synergize landscape and views on multiple levels through thoughtful layered composition."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sktr",
+   "name": "SkyTerrace @ Dawson",
+   "x": 431.0,
+   "y": 362.8,
+   "area": "QUEENSTOWN",
+   "type": "Public housing",
+   "year": "2015",
+   "arch": "SCDA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.2951,
+   "lon": 103.8112,
+   "real": [
+    {
+     "y": 2016,
+     "name": "SkyTerrace @ Dawson",
+     "firm": "SCDA Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2016/skyterrace-at-dawson/",
+     "cite": "SkyTerrace @ Dawson is a fresh and innovative project that provides a solution for public housing in Singapore with a specific focus on the concept of multi-generational living."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sprk",
+   "name": "Sparkletots Large Preschool at Punggol",
+   "x": 623.5,
+   "y": 144.7,
+   "area": "PUNGGOL",
+   "type": "Education",
+   "year": "",
+   "arch": "LAUD Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.4033,
+   "lon": 103.9072,
+   "real": [
+    {
+     "y": 2020,
+     "name": "Sparkletots Large Preschool at Punggol",
+     "firm": "LAUD Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2020/sparkletots-large-preschool-at-punggol/",
+     "cite": "Sparkletots Large Preschool at Punggol reinvents the notion of a conventional childcare centre in Singapore by providing safety, security and inclusiveness through the inventive use of a circular form."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "mdcp",
+   "name": "Mediacorp Campus",
+   "x": 393.0,
+   "y": 361.9,
+   "area": "QUEENSTOWN",
+   "type": "Office",
+   "year": "2015",
+   "arch": "Maki and Associates",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2956,
+   "lon": 103.7922,
+   "real": [
+    {
+     "y": 2018,
+     "name": "Mediacorp Campus",
+     "firm": "Maki and Associates",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2018/mediacorp-campus/",
+     "cite": "Mediacorp Campus is a simple expression of a complex spatial programme."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "t4",
+   "name": "Changi Airport Terminal 4",
+   "x": 776.8,
+   "y": 276.0,
+   "area": "CHANGI",
+   "type": "Airport",
+   "year": "2017",
+   "arch": "Changi Airport Group (S)",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "tier": "icon",
+   "ext": 1,
+   "lat": 1.3381,
+   "lon": 103.9836,
+   "real": [
+    {
+     "y": 2018,
+     "name": "Singapore Changi Airport Terminal 4",
+     "firm": "Changi Airport Group (S)",
+     "level": "PDA · Design of the Year · Design Strategy & Management",
+     "url": "https://pda.designsingapore.org/award-recipients/2018/singapore-changi-airport-terminal-4/",
+     "cite": "Singapore Changi Airport Terminal 4 (T4) is a study in the design of user experiences. We all travel and fly, and airports are often one of the biggest pain points of the journey."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "whh",
+   "name": "The Warehouse Hotel",
+   "x": 483.7,
+   "y": 374.7,
+   "area": "OUTRAM",
+   "type": "Hotel",
+   "year": "2017",
+   "arch": "Asylum Creative",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2892,
+   "lon": 103.8375,
+   "real": [
+    {
+     "y": 2018,
+     "name": "The Warehouse Hotel",
+     "firm": "Asylum Creative",
+     "level": "PDA · Design of the Year · Interior Design",
+     "url": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/",
+     "cite": "The Warehouse Hotel has set the benchmark for a Singaporean boutique hotel."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "ndc",
+   "name": "National Design Centre",
+   "x": 515.9,
+   "y": 356.0,
+   "area": "DOWNTOWN CORE",
+   "type": "Civic",
+   "year": "2014",
+   "arch": "SCDA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2985,
+   "lon": 103.8535,
+   "real": [
+    {
+     "y": 2016,
+     "name": "National Design Centre",
+     "firm": "SCDA Architects",
+     "level": "PDA · Design of the Year · Interior Design",
+     "url": "https://pda.designsingapore.org/award-recipients/2016/national-design-centre/",
+     "cite": "The National Design Centre is a study of transformation and adaptive reuse. Its design is noteworthy for its restrained intervention that allows light to be the defining element of the spaces."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "lorc",
+   "name": "library@orchard",
+   "x": 487.7,
+   "y": 352.0,
+   "area": "ORCHARD",
+   "type": "Library",
+   "year": "2014",
+   "arch": "Singapore Polytechnic in collaboration with DIA Brand Consultants, New Space Architects, National Library Board",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.3004,
+   "lon": 103.8394,
+   "real": [
+    {
+     "y": 2015,
+     "name": "library@orchard",
+     "firm": "Singapore Polytechnic in collaboration with DIA Brand Consultants, New Space Architects, National Library Board",
+     "level": "PDA · Design of the Year · Interior Design",
+     "url": "https://pda.designsingapore.org/award-recipients/2015/library-at-orchard/",
+     "cite": "library@orchard is a testament to the process and approach of the entire design team to define a library experience that is more relevant and accessible to the public."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "jeg",
+   "name": "Jurong Eco-Garden",
+   "x": 193.6,
+   "y": 246.4,
+   "area": "WESTERN WATER CATCHMENT",
+   "type": "Park",
+   "year": "",
+   "arch": "Atelier Dreiseitl Asia (Now known as Ramboll Studio Dreiseitl)",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3528,
+   "lon": 103.6927,
+   "real": [
+    {
+     "y": 2014,
+     "name": "Jurong Eco-Garden",
+     "firm": "Atelier Dreiseitl Asia (Now known as Ramboll Studio Dreiseitl)",
+     "level": "PDA · Design of the Year · Landscape Design",
+     "url": "https://pda.designsingapore.org/award-recipients/2014/jurong-eco-garden/",
+     "cite": "Led by the idea of the Green Core as a fundamental guiding principle in planning the site, the designers of Jurong Eco-Garden gave a high level of consideration to users and the natural inhabitants that influence the…"
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "sand",
+   "name": "Sandcrawler",
+   "x": 387.4,
+   "y": 353.0,
+   "area": "QUEENSTOWN",
+   "type": "Office",
+   "year": "2014",
+   "arch": "Aedas",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2999,
+   "lon": 103.7894,
+   "real": [
+    {
+     "y": 2014,
+     "name": "SANDCRAWLER",
+     "firm": "Aedas",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2014/sandcrawler/",
+     "cite": "The Sandcrawler skilfully weaves together an elegant office building and a public garden that relate well to their environment."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "satb",
+   "name": "Satay by the Bay",
+   "x": 546.6,
+   "y": 388.9,
+   "area": "MARINA SOUTH",
+   "type": "Hawker centre",
+   "year": "2013",
+   "arch": "Linghao Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.2822,
+   "lon": 103.8688,
+   "real": [
+    {
+     "y": 2013,
+     "name": "Satay by the Bay",
+     "firm": "Linghao Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2013/satay-by-the-bay/",
+     "cite": "Located next to the Marina Bay waterways and nestled between the Gardens by the Bay and the Marina Barrage, Satay by the Bay reinterprets the quintessential Singapore food centre."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "stmr",
+   "name": "Stadium MRT Station",
+   "x": 559.7,
+   "y": 347.3,
+   "area": "KALLANG",
+   "type": "Infrastructure",
+   "year": "2010",
+   "arch": "WOHA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3028,
+   "lon": 103.8753,
+   "real": [
+    {
+     "y": 2010,
+     "name": "Stadium MRT Station",
+     "firm": "WOHA Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2010/stadium-mrt-station/",
+     "cite": "The dramatic volume the architects have delivered makes this a landmark station appropriate to the importance of the new stadium facility that it will serve."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "rp",
+   "name": "Republic Polytechnic",
+   "x": 379.3,
+   "y": 60.6,
+   "area": "WOODLANDS",
+   "type": "Education",
+   "year": "2007",
+   "arch": "Maki & Associates",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "known",
+   "ext": 1,
+   "lat": 1.445,
+   "lon": 103.7854,
+   "real": [
+    {
+     "y": 2009,
+     "name": "Republic Polytechnic",
+     "firm": "Maki & Associates",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2009/republic-polytechnic/",
+     "cite": "The Republic Polytechnic, an ambitious and complex campus, brings order and high execution to institutional design."
+    }
+   ],
+   "expReal": true
+  },
+  {
+   "id": "smota",
+   "name": "Church of St Mary of the Angels",
+   "x": 327.2,
+   "y": 257.9,
+   "area": "BUKIT BATOK",
+   "type": "Church",
+   "year": "2003",
+   "arch": "WOHA Architects",
+   "award": "",
+   "aw": 1,
+   "P": 0,
+   "E": 1,
+   "pub": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exp": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "tier": "everyday",
+   "ext": 1,
+   "lat": 1.3471,
+   "lon": 103.7594,
+   "real": [
+    {
+     "y": 2006,
+     "name": "Church of St Mary of the Angels",
+     "firm": "WOHA Architects",
+     "level": "PDA · Design of the Year · Architecture",
+     "url": "https://pda.designsingapore.org/award-recipients/2006/church-of-stmary-of-the-angels/",
+     "cite": "The Church of St Mary of the Angels demonstrates the depth and richness embedded in architecture and urban design, regardless of the physical size."
+    }
+   ],
+   "expReal": true
   }
  ]
 }
