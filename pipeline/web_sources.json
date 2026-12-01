@@ -1,5 +1,5 @@
 {
-  "_about": "Public web pages to collect comments from, per building id. Used by pipeline/scrape_web.py. keep: 'all' = every post (the page is about the building); 'mentions' = only posts that name the building. match = extra names to look for (the building name and aliases are always used). must_mention = text the page must contain, to make sure a listing is really in this building.",
+  "_about": "Public web pages to collect comments from, per building id. Used by pipeline/scrape_web.py. keep: 'all' = every post (the page is about the building); 'mentions' = only posts that name the building. match = extra names to look for (the building name and aliases are always used). must_mention = text the page must contain, to make sure a listing is really in this building. type: 'blog' = a personal blog post, kept as one public comment.",
   "fortune-centre": {
     "match": [
       "fortune centre",
@@ -90,6 +90,18 @@
       {
         "url": "https://www.happycow.net/reviews/vege-pot-central-singapore-72843",
         "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/any-vegans-vegetarians-here.6807699/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/cheap-lunch.7207255/",
+        "keep": "mentions"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/meatless-meals.7216729/",
+        "keep": "mentions"
       }
     ]
   },
@@ -205,6 +217,30 @@
       {
         "url": "https://knowledgehub.clc.gov.sg/publications-library/building-a-regenerative-future-for-our-cities/op-eds-and-other-resources/from-garden-city-to-city-in-nature--how-singapore-s-green-blue-networks-embody-regenerative-urban-living/",
         "keep": "mentions"
+      },
+      {
+        "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle",
+        "type": "blog",
+        "keep": "all"
+      },
+      {
+        "url": "https://mydomesticart.blogspot.com/2017/02/bishan-ang-mo-kio-park-pond-gardens-and.html",
+        "type": "blog",
+        "keep": "all"
+      },
+      {
+        "url": "https://hikingthegreenisle.com/bishan-park/",
+        "type": "blog",
+        "keep": "all"
+      },
+      {
+        "url": "https://blogs.nicholas.duke.edu/singapore/yunas-otterly-amazing-birthday",
+        "type": "blog",
+        "keep": "all"
+      },
+      {
+        "url": "https://forums.hardwarezone.com.sg/threads/jogging-and-motivation-thread.6863001/",
+        "keep": "mentions"
       }
     ]
   },
@@ -260,6 +296,16 @@
       },
       {
         "url": "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--kampung-admiralty---a-model-for-integration-and-co-location/",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/",
+        "type": "blog",
+        "keep": "all"
+      },
+      {
+        "url": "https://republicanpost.sg/?p=10424",
+        "type": "blog",
         "keep": "all"
       }
     ],
