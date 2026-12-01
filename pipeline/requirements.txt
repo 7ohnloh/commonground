@@ -1,5 +1,5 @@
 requests>=2.32
 beautifulsoup4>=4.12
 playwright>=1.45
-anthropic>=0.40
+anthropic>=2.15
 python-dotenv>=1.0

@@ -51,6 +51,8 @@ pipeline/               Python, run once by hand
   scrape_public.py      Google and Tripadvisor reviews (needs API keys in .env)
   scrape_web.py         public posts from listed forum and review pages (web_sources.json), for the deep dives
   scan_attention.py     where each building sits on the public / expert quadrant (chart + CSV in pipeline/raw/)
+  classify.py           tags public comments with the 10 values using Claude (needs an Anthropic API key)
+  build_public_map_data.py  real public numbers into cg.json (partner of build_map_data.py)
   scrape_expert.py      SIA and PDA award write-ups -> awards.json
   filter_basic.py       removes short, spam and duplicate comments; blanks personal names (PDPA)
   codebook.json         the 10 values and how to tag them
