@@ -214,8 +214,34 @@ def apply_tags(mentions, cache):
     return tagged, off
 
 
+def import_tags(mentions, by_id, cache):
+    """Tags made outside this script (e.g. by Claude in a chat, no API key), keyed by comment id:
+    {id: {"off_topic": bool, "tags": [...]}}. Evidence is checked against the comment text here.
+    Returns (imported, tags dropped because the evidence was not in the comment, ids not found).
+    Optional rule "_rest_off_topic": {"sources": [...], "buildings": [...]} marks every other kept public
+    comment from those sources and buildings off topic (used when only the on-topic ones were listed)."""
+    by_id = dict(by_id)
+    rest = by_id.pop("_rest_off_topic", None) or {}
+    seen, imported, dropped = set(), 0, 0
+    for m in mentions:
+        r = by_id.get(m.get("id"))
+        if (r is None and m.get("source") in rest.get("sources", []) and m.get("building_id") in rest.get("buildings", [])
+                and (m.get("filter") or {}).get("status") == "kept"):
+            r = {"off_topic": True, "tags": []}
+        if r is None or m.get("group") != "public" or not m.get("text"):
+            continue
+        seen.add(m["id"])
+        tags = clean_tags(r.get("tags") or [], m["text"])
+        dropped += len(r.get("tags") or []) - len(tags)
+        cache[cache_key(m)] = {"off_topic": bool(r.get("off_topic")), "tags": tags}
+        imported += 1
+    return imported, dropped, sorted(set(by_id) - seen)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--import", dest="import_file", metavar="FILE",
+                    help="add tags made elsewhere (keyed by comment id) to the cache; no API calls")
     ap.add_argument("--dry-run", action="store_true", help="count comments and estimate cost; no API calls")
     ap.add_argument("--limit", type=int, help="tag at most this many new comments (a trial run)")
     ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to tag (default: all)")
@@ -232,6 +258,25 @@ def main():
     for path in (ROOT / "src" / "artifact" / "data" / "cg.json",):
         for b in json.loads(path.read_text(encoding="utf-8"))["buildings"]:
             names[b["id"]] = b["name"]
+
+    if args.import_file:
+        by_id = json.loads(Path(args.import_file).read_text(encoding="utf-8"))
+        n, dropped, missing = import_tags(mentions, by_id, cache)
+        cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"Imported tags for {n} comments into {cache_file.relative_to(ROOT)}"
+              f" ({dropped} tags dropped: evidence not found in the comment).")
+        if missing:
+            print(f"{len(missing)} ids in {args.import_file} are not in filtered.json (ignored): {', '.join(missing[:10])}")
+        todo_left = [m for m in mentions if m.get("group") == "public" and (m.get("filter") or {}).get("status") == "kept"
+                     and m.get("text") and cache_key(m) not in cache]
+        if todo_left:
+            print(f"{len(todo_left)} kept public comments still have no tags; their buildings keep the sample pattern.")
+        tagged, off = apply_tags(mentions, cache)
+        out = RAW / "tagged.json"
+        out.write_text(json.dumps(mentions, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"Wrote {out.relative_to(ROOT)}: {tagged} public comments tagged, {off} of them marked off topic.")
+        print("Next: python3 pipeline/build_public_map_data.py")
+        return
 
     todo = [m for m in mentions if m.get("group") == "public" and (m.get("filter") or {}).get("status") == "kept"
             and m.get("text") and cache_key(m) not in cache and (not args.only or m["building_id"] in args.only)]
