@@ -60,3 +60,12 @@ Each award's jury citation is saved as an expert mention with `award_id` set. Th
 
 Pages from architecture and planning sites (ArchDaily, the Centre for Liveable Cities, CNA Luxury, uni.xyz) become **expert** mentions, one per article, saved in `pipeline/raw/expert_web.json`. Credits, captions and site boilerplate are removed; for a multi-project article only the paragraphs naming the building are kept. For a private home (Touching Eden House) every sentence about its location or the people who live there is dropped before saving, and no public comments are collected.
 
+## Public numbers on the map (cg.json)
+`pipeline/build_public_map_data.py` is the public-side partner of `build_map_data.py` (expert side). For each building with kept public comments it writes:
+- `P`: number of kept public comments (real), with `pubReal: true`
+- `pub`: per value, in `dims` order. Real counts when every comment has AI tags from `pipeline/classify.py` (then `pubTagged: true`); otherwise the building's sample pattern scaled to the real `P`.
+
+Planning areas move by the same amounts. Private homes never get public numbers.
+
+`pipeline/classify.py` writes `pipeline/raw/tagged.json`: `filtered.json` with `tags` on each kept public comment (`dimension`, `polarity`, `evidence` copied from the comment), and `filter.reason: "off_topic"` for comments that say nothing about the place.
+
