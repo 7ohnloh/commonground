@@ -89,3 +89,13 @@ Planning areas move by the same amounts. Private homes never get public numbers.
 
 `pipeline/classify.py` writes `pipeline/raw/tagged.json`: `filtered.json` with `tags` on each kept public comment (`dimension`, `polarity`, `evidence` copied from the comment), and `filter.reason: "off_topic"` for comments that say nothing about the place.
 
+## quotes.json (site)
+`src/artifact/data/quotes.json`, written by `pipeline/export_quotes.py` from `pipeline/raw/filtered.json`. The "Sources behind this" list on a building page shows these instead of its sample quotes. Never edit by hand.
+```json
+{ "generated": "2026-11-26", "note": "...",
+  "buildings": { "fortune-centre": { "public_total": 352, "expert_total": 0,
+    "items": [ { "side": "pub", "source": "HardwareZone Forums", "date": "2024-12-17",
+                 "text": "Short excerpt, up to about 45 words…", "url": "https://..." } ] } } }
+```
+Up to 8 public quotes per building (sources take turns) and up to 6 expert texts. Only kept items with a link are used. A private home never gets public quotes.
+

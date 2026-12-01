@@ -1,0 +1,793 @@
+{
+ "generated": "2026-12-01",
+ "note": "Real excerpts with source links, written by pipeline/export_quotes.py. Do not edit by hand.",
+ "buildings": {
+  "bamk": {
+   "public_total": 19,
+   "expert_total": 2,
+   "items": [
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-12-26",
+     "text": "It's true, I have ever seen an otter laosai in Bishan Park before. Smell was horrid though, then again the same could be said for almost all fecal matter.",
+     "url": "https://forums.hardwarezone.com.sg/posts/154799632/"
+    },
+    {
+     "side": "pub",
+     "source": "Blog (travelfeed.com)",
+     "date": "2024-08-04",
+     "text": "I woke up at 7:30 this morning, feeling energized from last night's sleep. Instead of wasting that energy on nothing, I headed to Bishan Park, which is located halfway between Bishan and Ang Moh Kio estates.",
+     "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-12-26",
+     "text": "Those prefer primary/secondary forest in the adjacent reserve. Spitting cobras are fairly common in Bishan Park. As well as reticulated pythons.",
+     "url": "https://forums.hardwarezone.com.sg/posts/154800177/"
+    },
+    {
+     "side": "pub",
+     "source": "Blog (blogs.nicholas.duke.edu)",
+     "date": "2023-03-02",
+     "text": "I started my day a little later than planned, but that didn’t stop me from getting my morning “copi” fix.",
+     "url": "https://blogs.nicholas.duke.edu/singapore/yunas-otterly-amazing-birthday"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2025-01-05",
+     "text": "I think the long-tailed shrike is there too And you left out the white-breasted waterhen (amaurornis phoenicurus)",
+     "url": "https://forums.hardwarezone.com.sg/posts/154906185/"
+    },
+    {
+     "side": "pub",
+     "source": "Blog (hikingthegreenisle.com)",
+     "date": null,
+     "text": "Bishan-Ang Mo Kio Park (or more commonly known as Bishan Park) is sandwiched in between two large housing estates – Bishan and Ang Mo Kio – and is one of the few large urban parks in Singapore with a size rivaling that of the Singapore…",
+     "url": "https://hikingthegreenisle.com/bishan-park/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-12-26",
+     "text": "Bishan Ang mo kio park 1. Grey herons 2. Purple herons 3. Water hen 4. Sunbird 5. Yellow-vented bulbul 6. Jungle fowl 5. White throat kingfisher ( if you are lucky) 6. Crows 7. Javan myna 8. Common myna 9. Dove 10. Tree sparrows 11.",
+     "url": "https://forums.hardwarezone.com.sg/posts/154794719/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-12-26",
+     "text": "WTKF aplenty in BP leh... if you tell me BCKF or BEKF I would say it's ultra lucky.",
+     "url": "https://forums.hardwarezone.com.sg/posts/154794770/"
+    },
+    {
+     "side": "exp",
+     "source": "ArchDaily",
+     "date": "2026-10-31",
+     "text": "The transformation of the Kallang River at Bishan–Ang Mo Kio Park offers one of the clearest examples of this approach. A 2.7-kilometer stretch of the former concrete canal was redesigned as a naturalized river , bringing the waterway into the surrounding park.",
+     "url": "https://www.archdaily.com/1186715/planned-overflow-how-singapore-balances-floods-canals-and-public-space"
+    },
+    {
+     "side": "exp",
+     "source": "Centre for Liveable Cities",
+     "date": null,
+     "text": "Our long-term socio-ecological research programmes, including long-term forest ecology monitoring, provide measurement systems that track regenerative outcomes across decades. This enables true adaptive management, validating strategies through evidence-based assessment.",
+     "url": "https://knowledgehub.clc.gov.sg/publications-library/building-a-regenerative-future-for-our-cities/op-eds-and-other-resources/from-garden-city-to-city-in-nature--how-singapore-s-green-blue-networks-embody-regenerative-urban-living/"
+    }
+   ],
+   "values": {
+    "Aesthetic": [
+     {
+      "text": "It’s a stunning piece of architecture that blends seamlessly with the peaceful surroundings.",
+      "polarity": "+",
+      "source": "Blog (travelfeed.com)",
+      "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+     }
+    ],
+    "Functional": [
+     {
+      "text": "My journey started at the Bright Hill MRT station, just a six-minute walk to the park.",
+      "polarity": "+",
+      "source": "Blog (travelfeed.com)",
+      "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+     },
+     {
+      "text": "…and achieve that daily goal… …space for the rollerblading enthusiasts to hone their skill… …and even a Dog Run, which provides a large field for the dogs to run around and expend energy… …and an excuse for the dog owner to chat up that other…",
+      "polarity": "+",
+      "source": "Blog (hikingthegreenisle.com)",
+      "url": "https://hikingthegreenisle.com/bishan-park/"
+     },
+     {
+      "text": "[name] explained that parks like this are “greenified” rainwater canals that still direct rainwater while also functioning as green spaces for wildlife and people.",
+      "polarity": "+",
+      "source": "Blog (blogs.nicholas.duke.edu)",
+      "url": "https://blogs.nicholas.duke.edu/singapore/yunas-otterly-amazing-birthday"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "By walking around this part, it brings out good memories of my childhood.",
+      "polarity": "+",
+      "source": "Blog (travelfeed.com)",
+      "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+     }
+    ],
+    "Social": [
+     {
+      "text": "With ample wide open spaces, there is something for everyone in the park, including several playgrounds for the kids… …an expansive lawn for the aerobics buff to chalk up some MVPA and achieve that daily goal… …space for the rollerblading enthusiasts to hone their skill……",
+      "polarity": "+",
+      "source": "Blog (hikingthegreenisle.com)",
+      "url": "https://hikingthegreenisle.com/bishan-park/"
+     },
+     {
+      "text": "A lot of doggos, got people bring parrots and other pet birds.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154800518/"
+     },
+     {
+      "text": "We followed the paths a bit more and made a quick stop at an “allotment garden.” It was fascinating to see the locals growing their own produce in such a busy city.",
+      "polarity": "+",
+      "source": "Blog (blogs.nicholas.duke.edu)",
+      "url": "https://blogs.nicholas.duke.edu/singapore/yunas-otterly-amazing-birthday"
+     }
+    ],
+    "Cultural": [
+     {
+      "text": "This is the future we should aim for, a legacy for the next generations.",
+      "polarity": "+",
+      "source": "Blog (travelfeed.com)",
+      "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+     }
+    ],
+    "Environmental": [
+     {
+      "text": "Spitting cobras are fairly common in Bishan Park.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154800177/"
+     },
+     {
+      "text": "The Kallang River snakes along the backbone of the park, making it a conducive environment for the water creatures to hang out.",
+      "polarity": "+",
+      "source": "Blog (hikingthegreenisle.com)",
+      "url": "https://hikingthegreenisle.com/bishan-park/"
+     },
+     {
+      "text": "It's true, I have ever seen an otter laosai in Bishan Park before.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154799632/"
+     }
+    ],
+    "Economic": [
+     {
+      "text": "A small patch of garden enriched with nectar plants has been thoughtfully set aside to entice the butterflies to migrate to Bishan, a well-sought after area with high real estate value.",
+      "polarity": "+",
+      "source": "Blog (hikingthegreenisle.com)",
+      "url": "https://hikingthegreenisle.com/bishan-park/"
+     }
+    ],
+    "Technical": [
+     {
+      "text": "We also noticed some little lawn mower robots on the grass, mowing away even in the rain.",
+      "polarity": "+",
+      "source": "Blog (blogs.nicholas.duke.edu)",
+      "url": "https://blogs.nicholas.duke.edu/singapore/yunas-otterly-amazing-birthday"
+     }
+    ],
+    "Wellbeing": [
+     {
+      "text": "Situated within a densely populated urban residential area, Bishan Park with its wide open spaces and lush greenery offers us restless city dwellers a convenient location to stretch our legs and get close to nature without having to venture too far.",
+      "polarity": "+",
+      "source": "Blog (hikingthegreenisle.com)",
+      "url": "https://hikingthegreenisle.com/bishan-park/"
+     },
+     {
+      "text": "can come here relax and eat $5 value meal.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154800502/"
+     },
+     {
+      "text": "Bishan Park still serves as a spot for jogging, running, or just a leisurely stroll.",
+      "polarity": "+",
+      "source": "Blog (travelfeed.com)",
+      "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+     }
+    ],
+    "Contextual": [
+     {
+      "text": "This setup keeps them safe from harm and creates a perfect balance between nature and urban life.",
+      "polarity": "+",
+      "source": "Blog (travelfeed.com)",
+      "url": "https://travelfeed.com/@curamax/my-visit-to-bishan-park-a-hidden-gem-in-singapore-s-urban-jungle"
+     },
+     {
+      "text": "Pretty sure it came either from nearby construction site or factory.",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154687636/"
+     },
+     {
+      "text": "Bishan-Ang Mo Kio Park (or more commonly known as Bishan Park) is sandwiched in between two large housing estates – Bishan and Ang Mo Kio – and is one of the few large urban parks in Singapore with a size rivaling that of the Singapore…",
+      "polarity": "+",
+      "source": "Blog (hikingthegreenisle.com)",
+      "url": "https://hikingthegreenisle.com/bishan-park/"
+     }
+    ]
+   }
+  },
+  "fortune-centre": {
+   "public_total": 147,
+   "expert_total": 0,
+   "items": [
+    {
+     "side": "pub",
+     "source": "HappyCow",
+     "date": "2025-11-10",
+     "text": "Amazing food, loved their thunder tea rice so much. Owner/s and/or staff are super nice too. Fortune Centre gets very busy though and people are rushing around. Definitely would recommend though.",
+     "url": "https://www.happycow.net/reviews/pine-tree-cafe-central-singapore-21001#2065374"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-04-23",
+     "text": "orchard gateway that circle going up and up and up mscp at marine parade at Rolands Queens hotel at bugis fortune centre also, the entrance and exit points vivo city.. mmm.. just very mafan for manual car drivers rike moi if got jam",
+     "url": "https://forums.hardwarezone.com.sg/posts/152135909/"
+    },
+    {
+     "side": "pub",
+     "source": "HappyCow",
+     "date": "2025-09-19",
+     "text": "My favourite in the Fortune Centre. The food is fantastic here. My very favourite is the mutton curry, which comes with several of the roti options. It's a creamy version, I think Jaffna or Sri Lankan style?",
+     "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465#2030593"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-03-21",
+     "text": "No reason for me to go fortune centre",
+     "url": "https://forums.hardwarezone.com.sg/posts/151730982/"
+    },
+    {
+     "side": "pub",
+     "source": "HappyCow",
+     "date": "2024-05-20",
+     "text": "Local Fare, Vegan Options for Bakes. Allium-free vegetarian eatery at Fortune Centre, brought to us by the team behind Hot Cakes Vegetarian! Their savoury menu is fully vegan and features tasty local fare, with some newly added dishes such as Kambing Soup.",
+     "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465#1295693"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-03-21",
+     "text": "Fortune centre is all about Japanese food leh",
+     "url": "https://forums.hardwarezone.com.sg/posts/151730997/"
+    },
+    {
+     "side": "pub",
+     "source": "HappyCow",
+     "date": "2024-02-11",
+     "text": "Kaya toast wasn't for me. Admittedly I only came here to try the kaya toast and I'm not sure what I was expecting but I wasn't the biggest fan. It essentially just seemed like toast with an incredibly sweet spread inside.",
+     "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465#1565357"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-12-17",
+     "text": "Today went down sim lim for some shopping. Then feel like eating jap food. Din know Japanese Curry Express GG liao. Used to be my fav lunch location last time when I was working nearby then.",
+     "url": "https://forums.hardwarezone.com.sg/posts/154711661/"
+    }
+   ],
+   "values": {
+    "Aesthetic": [
+     {
+      "text": "Certainly not a picturesque location...or so it seems until your meal arrives.",
+      "polarity": "-",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358#22963"
+     },
+     {
+      "text": "The location is very basic, in a brightly lit mall, but the food was amazing.",
+      "polarity": "-",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/su-shi-piao-xiang-central-singapore-236#2040242"
+     },
+     {
+      "text": "The stall is small and inside of a centre so there isn't much ambience, but it is clean enough and doesn't detract from the good food!",
+      "polarity": "-",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/living-wholesome-central-singapore-243398#1078920"
+     }
+    ],
+    "Functional": [
+     {
+      "text": "Short walk from Bugis or Bencoolen MRT Station.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/bodhi-deli-central-singapore-103361#1305159"
+     },
+     {
+      "text": "orchard gateway that circle going up and up and up mscp at marine parade at Rolands Queens hotel at bugis fortune centre also, the entrance and exit points vivo city..",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/152135909/"
+     },
+     {
+      "text": "Few minutes' walk from Bencoolen MRT or Bugis MRT.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465#1295693"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "Used to be my fav lunch location last time when I was working nearby then.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154711661/"
+     },
+     {
+      "text": "Thank you and I will be back😄yayyyy for a new haunt in Fortune center.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/living-wholesome-central-singapore-243398#1179239"
+     },
+     {
+      "text": "No reason for me to go fortune centre",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/151730982/"
+     }
+    ],
+    "Social": [
+     {
+      "text": "A weekly affair for us to eat there.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/tian-yuan-central-singapore-21134#1101196"
+     },
+     {
+      "text": "I have tried about half the menu now, over several visits with my partner.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/seva-cafe-central-singapore-333465#2030593"
+     },
+     {
+      "text": "It may be a bit more oily and salty than the healthy whole food I'm used to but I'm happy to be able to eat local foods with my meateater friends together.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/gokul-vegetarian-restaurant-central-singapore-26929#743592"
+     }
+    ],
+    "Cultural": [
+     {
+      "text": "Fortune Centre is the place to try out all types of vegan/vegetarian food in Singapore.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/pine-tree-cafe-central-singapore-21001#366247"
+     },
+     {
+      "text": "One will be overwhelm and spoilt with vegetarian choices that can be found in this humble place - Fortune Centre.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/gokul-vegetarian-restaurant-central-singapore-26929#59094"
+     },
+     {
+      "text": "It's a building containing many little restaurants, most of them vegetarian.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358#2098970"
+     }
+    ],
+    "Economic": [
+     {
+      "text": "Now lvl 4 becum food haven.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154722207/"
+     },
+     {
+      "text": "Don’t be put off by the premises, after all js an old and a bit run down shopping centre.",
+      "polarity": "-",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358#1356728"
+     }
+    ],
+    "Wellbeing": [
+     {
+      "text": "Was astoundingly quiet for being inside a mall.",
+      "polarity": "+",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/vege-pot-central-singapore-72843#526828"
+     },
+     {
+      "text": "Fortune Centre gets very busy though and people are rushing around.",
+      "polarity": "-",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/pine-tree-cafe-central-singapore-21001#2065374"
+     },
+     {
+      "text": "Tucked away on the 4th floor, it's not as hectic as downstairs.",
+      "polarity": "-",
+      "source": "HappyCow",
+      "url": "https://www.happycow.net/reviews/new-green-pasture-cafe-central-singapore-10358#253049"
+     }
+    ]
+   }
+  },
+  "kadm": {
+   "public_total": 4,
+   "expert_total": 2,
+   "items": [
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2025-03-24",
+     "text": "alot of the new \"hawker centre\" all like that. i rem going down to kampung admiralty, the food price there is borderline ridiculous",
+     "url": "https://forums.hardwarezone.com.sg/posts/155674270/"
+    },
+    {
+     "side": "pub",
+     "source": "Blog (ladyironchef.com)",
+     "date": "2019-12-19",
+     "text": "With Kampung Admiralty, gone are the days of kampungs where the first thing that comes to mind are run-down houses made out of concrete and faded paint.",
+     "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2025-03-31",
+     "text": "New ones have no soul. Yishun Park, Kampong Admiralty. Kind of biased, but hawker centres had to be old school where the cooks are not employed.",
+     "url": "https://forums.hardwarezone.com.sg/posts/155744066/"
+    },
+    {
+     "side": "pub",
+     "source": "Blog (republicanpost.sg)",
+     "date": "2017-12-13",
+     "text": "If a 20-minute commute to Yishun Park Hawker Centre is not your cup of tea, the Kampung Admiralty Hawker Centre is your next best bet. Opened in September this year, the hawker centre is located next to Admiralty MRT station.",
+     "url": "https://republicanpost.sg/?p=10424"
+    },
+    {
+     "side": "exp",
+     "source": "ArchDaily",
+     "date": "2018-10-25",
+     "text": "Text description provided by the architects. Kampung Admiralty is Singapore ’s first integrated public development that brings together a mix of public facilities and services under one roof.",
+     "url": "https://www.archdaily.com/904646/kampung-admiralty-woha"
+    },
+    {
+     "side": "exp",
+     "source": "Centre for Liveable Cities",
+     "date": null,
+     "text": "The development of integrated, co-located HDB models is an example of systemic innovation in action.",
+     "url": "https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--kampung-admiralty---a-model-for-integration-and-co-location/"
+    }
+   ],
+   "values": {
+    "Aesthetic": [
+     {
+      "text": "It also makes for a very aesthetic Instagram photo if you want a photo where you’re surrounded by greenery (without the hassle of stepping into an actual forest).",
+      "polarity": "+",
+      "source": "Blog (ladyironchef.com)",
+      "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+     }
+    ],
+    "Functional": [
+     {
+      "text": "Kampung Admiralty, located just beside Admiralty station, is a mixed-use retirement estate that melds housing for the elderly, childcare centres, medical services and an array of food options.",
+      "polarity": "+",
+      "source": "Blog (ladyironchef.com)",
+      "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+     },
+     {
+      "text": "Opened in September this year, the hawker centre is located next to Admiralty MRT station.",
+      "polarity": "+",
+      "source": "Blog (republicanpost.sg)",
+      "url": "https://republicanpost.sg/?p=10424"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "New ones have no soul.",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/155744066/"
+     }
+    ],
+    "Social": [
+     {
+      "text": "Every single facility here is open to the public.",
+      "polarity": "+",
+      "source": "Blog (ladyironchef.com)",
+      "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+     },
+     {
+      "text": "…food, I think that RP students can finally have a change in food choices to grab dinner with their friends after school or Interest Group (meetings).” The average price of the food at the hawker centre is around $6.…",
+      "polarity": "+",
+      "source": "Blog (republicanpost.sg)",
+      "url": "https://republicanpost.sg/?p=10424"
+     }
+    ],
+    "Cultural": [
+     {
+      "text": "With more buildings and residences that have similar concepts to that of Kampung Admiralty, Singaporeans could perhaps be able to take a breather in this fast-paced world we live in, fostering that old kampong spirit from the past.",
+      "polarity": "+",
+      "source": "Blog (ladyironchef.com)",
+      "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+     },
+     {
+      "text": "It houses 43 food stalls offering a variety of local cuisine, cashless payment options and 900 seats.",
+      "polarity": "+",
+      "source": "Blog (republicanpost.sg)",
+      "url": "https://republicanpost.sg/?p=10424"
+     }
+    ],
+    "Environmental": [
+     {
+      "text": "It’s a lush hidden paradise, full of life, greenery and vibrant flowers.",
+      "polarity": "+",
+      "source": "Blog (ladyironchef.com)",
+      "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+     }
+    ],
+    "Economic": [
+     {
+      "text": "However, every stall offers at least two budget meals which costs less than $2.80 each.",
+      "polarity": "+",
+      "source": "Blog (republicanpost.sg)",
+      "url": "https://republicanpost.sg/?p=10424"
+     },
+     {
+      "text": "i rem going down to kampung admiralty, the food price there is borderline ridiculous",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/155674270/"
+     }
+    ],
+    "Wellbeing": [
+     {
+      "text": "Here, the elderly have a place to learn new skills, keep healthy and active.",
+      "polarity": "+",
+      "source": "Blog (ladyironchef.com)",
+      "url": "https://www.ladyironchef.com/2019/12/kampung-admiralty-singapore/"
+     }
+    ]
+   }
+  },
+  "mbs": {
+   "public_total": 29,
+   "expert_total": 3,
+   "items": [
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2025-10-19",
+     "text": "i don't like going MBS. always get the feeling of the aura there not good.",
+     "url": "https://forums.hardwarezone.com.sg/posts/157621891/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-11-22",
+     "text": "Mbs is strategically located better than RWS as it is serve by bayfront mrt. More convenient for gamblers to go mbs than rws. In good times, gamblers got loads of money to contribute mbs profit.",
+     "url": "https://forums.hardwarezone.com.sg/posts/154467371/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-11-22",
+     "text": "You are right, their MBS hotel has become an icon in Singapore well known around the world.... the hotel take up rate very high... and have to book in advance... More than a decade before they start to build MBS...",
+     "url": "https://forums.hardwarezone.com.sg/posts/154471691/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-11-21",
+     "text": "If MBS falls, it will tank the entire Singapore financial system Only under current administration we allow such nonsense",
+     "url": "https://forums.hardwarezone.com.sg/posts/154466569/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2024-10-24",
+     "text": "Properties near Kallang, Suntec area will huat with more expats and tourists with MBS expansion",
+     "url": "https://forums.hardwarezone.com.sg/posts/154176022/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2023-12-05",
+     "text": "Raffles City Chongqing, knn, as usual sinkie betrayed singapore. Reduce MBS power Stop saying same architect means din copy. It's like saying iPhone designer is allowed to make another iPhone clone for Samsung",
+     "url": "https://forums.hardwarezone.com.sg/posts/150405336/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2023-12-05",
+     "text": "Honestly, can't really say it's a copy. Maybe the general shape with that thingy on top looks similar. But the design language is quite different from MBS lah.",
+     "url": "https://forums.hardwarezone.com.sg/posts/150405502/"
+    },
+    {
+     "side": "pub",
+     "source": "HardwareZone Forums",
+     "date": "2023-12-05",
+     "text": "Yeah, I told the same thing to my in-laws last month when I was there, in Chongqing. I said the building design copy Singapore's MBS because we built in first.",
+     "url": "https://forums.hardwarezone.com.sg/posts/150405511/"
+    },
+    {
+     "side": "exp",
+     "source": "ArchDaily",
+     "date": "2025-08-04",
+     "text": "Safdie Architects has broken ground on a long-anticipated expansion to Marina Bay Sands in Singapore . Led by Moshe Safdie , who also conceived the original 2010 development , the new project is located on a site adjacent to the existing resort.",
+     "url": "https://www.archdaily.com/1015344/singapores-marina-bay-sands-announces-expansion-project-by-safdie-architects"
+    },
+    {
+     "side": "exp",
+     "source": "ArchDaily",
+     "date": "2019-04-04",
+     "text": "Safdie Architects have announced an expansion to the Marina Bay Sands Resort in Singapore . Linking to the existing resort and waterfront development, the project takes cues from the original three hotel towers completed in 2011.",
+     "url": "https://www.archdaily.com/914423/safdie-architects-design-a-fourth-tower-for-marina-bay-sands-in-singapore"
+    },
+    {
+     "side": "exp",
+     "source": "Centre for Liveable Cities",
+     "date": null,
+     "text": "The Singapore government has laid the groundwork for private developers to participate in the development of sustainable districts.",
+     "url": "https://knowledgehub.clc.gov.sg/publications-library/sustainable-districts-for-sustainable-cities/"
+    }
+   ],
+   "values": {
+    "Aesthetic": [
+     {
+      "text": "Now like hand Kenna chop off one finger",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/157621598/"
+     },
+     {
+      "text": "Why I feel like the building shaped like 3 incense sticks planted there..",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/157621848/"
+     },
+     {
+      "text": "looks the same...boring added new T stone for who now",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154174144/"
+     }
+    ],
+    "Functional": [
+     {
+      "text": "Mbs is strategically located better than RWS as it is serve by bayfront mrt.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154467371/"
+     },
+     {
+      "text": "this integrated resort concept pales in comparison to genting RWS",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154176121/"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "I said the building design copy Singapore's MBS because we built in first.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/150405511/"
+     },
+     {
+      "text": "always get the feeling of the aura there not good.",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/157621891/"
+     }
+    ],
+    "Social": [
+     {
+      "text": "yeah , 1 more place to hang out",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/156802262/"
+     },
+     {
+      "text": "Sound good but on a negative note, it will bring in more scam, crime, prostitution Sinkie doesn't like to work in hospitality, shift work and having to face customer and guest Thus is better to have more option",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154175936/"
+     },
+     {
+      "text": "Yes is 1 more casino to lose.",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/156802301/"
+     }
+    ],
+    "Cultural": [
+     {
+      "text": "You are right, their MBS hotel has become an icon in Singapore well known around the world....",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154471691/"
+     },
+     {
+      "text": "Marina Bay Sands Hotel: Its structure is said to resemble a ship carrying wealth and the Chinese character for \"river\" [06:33].",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/157224190/"
+     },
+     {
+      "text": "Reduce MBS power Stop saying same architect means din copy.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/150405336/"
+     }
+    ],
+    "Economic": [
+     {
+      "text": "the hotel take up rate very high...",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154471691/"
+     },
+     {
+      "text": "Mbs won’t fail, too big to fail lah",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154466693/"
+     },
+     {
+      "text": "Their hotel room is the most expensive in SG Confirm earn alot given the profit make from room, casino & F&B If our gahmen were to waive off the entrance fees for locals, it will surely boost their profit",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154174348/"
+     }
+    ],
+    "Contextual": [
+     {
+      "text": "Properties near Kallang, Suntec area will huat with more expats and tourists with MBS expansion",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154176022/"
+     },
+     {
+      "text": "Mbs is strategically located better than RWS as it is serve by bayfront mrt.",
+      "polarity": "+",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/154467371/"
+     },
+     {
+      "text": "-Expensive homes (Marina Bay) -Defend the rich (NS Square) -More jobs for foreigners -High end f&b = inflation for locals 15k seats concert arena + 55 storey hotel = Big jam",
+      "polarity": "-",
+      "source": "HardwareZone Forums",
+      "url": "https://forums.hardwarezone.com.sg/posts/156802117/"
+     }
+    ]
+   }
+  },
+  "touching-eden-house": {
+   "public_total": 0,
+   "expert_total": 2,
+   "items": [
+    {
+     "side": "exp",
+     "source": "CNA Luxury",
+     "date": "2025-02-23",
+     "text": "“At the fringe of utopia, time moves at its own languid pace. Butterflies flit through sunbeams, and the air, heavy with the perfume of blossoms, resonates with the gentle hum of life.",
+     "url": "https://cnaluxury.channelnewsasia.com/obsessions/luxury-home-tour-touching-eden-house-singapore-257401"
+    },
+    {
+     "side": "exp",
+     "source": "uni.xyz Journal",
+     "date": "2024-05-18",
+     "text": "Green architecture has gained significant traction in recent years as more architects and designers strive to create structures that harmonize with their natural surroundings. A shining example of this movement is the Touching Eden House in Singapore, designed by Wallflower Architecture + Design .",
+     "url": "https://uni.xyz/journals/green-architecture-in-singapore-a-closer"
+    }
+   ]
+  }
+ }
+}
