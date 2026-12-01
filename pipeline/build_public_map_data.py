@@ -28,8 +28,8 @@ match only 3-33% of public comments, because the public writes "so peaceful",
 "cheap", "otters", not "biophilic" or "massing". Counting with them would make
 the public side look far less value-rich than it is.
 
-Planning areas: P and pub change by the same amount as their buildings did, as
-build_map_data.py does for E and exp. Private homes never get public numbers.
+Planning areas: the changed buildings' old numbers are taken out of the area and
+their real numbers put in (the rest of the area, still sample, never below zero). Private homes never get public numbers.
 Writes cg.json in the same layout, so the diff shows only numbers that
 changed. Running it again gives the same result.
 """
@@ -75,8 +75,13 @@ def scaled(sample, old_total, new_total):
 
 
 def apply(cg, counts, order, log=print):
-    """Write real public numbers into cg (in place). Returns (buildings changed, areas changed)."""
-    delta = {}  # area id -> [P change, pub changes]
+    """Write real public numbers into cg (in place). Returns (buildings changed, areas changed).
+
+    Planning areas: what the area held for the changed buildings is taken out and
+    their real numbers are put in. The sample areas are not always consistent with
+    their buildings (e.g. ROCHOR's sample P is lower than the sum of its buildings'),
+    so the part left after taking a building out is never allowed below zero."""
+    old = {}  # area id -> [P of changed buildings before, pub before, P after, pub after]
     changed_b = []
     for b in cg["buildings"]:
         if b["id"] not in counts or b.get("private"):
@@ -85,9 +90,11 @@ def apply(cg, counts, order, log=print):
         pub = tagged if tagged is not None else scaled(b["pub"], b["P"], P)
         if (b["P"], b["pub"], b.get("pubReal"), b.get("pubTagged")) != (P, pub, True, tagged is not None or None):
             changed_b.append(f"  {b['name']} ({b['id']}): P {b['P']} -> {P}   pub {b['pub']} -> {pub}")
-        d = delta.setdefault(b["area"], [0, [0] * len(order)])
-        d[0] += P - b["P"]
-        d[1] = [x + n - o for x, n, o in zip(d[1], pub, b["pub"])]
+        d = old.setdefault(b["area"], [0, [0] * len(order), 0, [0] * len(order)])
+        d[0] += b["P"]
+        d[1] = [x + v for x, v in zip(d[1], b["pub"])]
+        d[2] += P
+        d[3] = [x + v for x, v in zip(d[3], pub)]
         b["P"], b["pub"], b["pubReal"] = P, pub, True
         if tagged is not None:
             b["pubTagged"] = True
@@ -96,13 +103,15 @@ def apply(cg, counts, order, log=print):
 
     changed_a = []
     for a in cg["areas"]:
-        dP, dpub = delta.get(a["id"], (0, [0] * len(order)))
-        if not dP and not any(dpub):
+        if a["id"] not in old:
             continue
-        new_P, new_pub = a["P"] + dP, [x + y for x, y in zip(a["pub"], dpub)]
-        if min(new_P, *new_pub) < 0:
-            raise SystemExit(f"Area {a['id']}: public counts would go below zero")
-        changed_a.append(f"  {a['id']}: P {a['P']} -> {new_P}")
+        oP, opub, nP, npub = old[a["id"]]
+        new_P = max(0, a["P"] - oP) + nP
+        new_pub = [max(0, x - o) + n for x, o, n in zip(a["pub"], opub, npub)]
+        if (new_P, new_pub) == (a["P"], a["pub"]):
+            continue
+        clipped = a["P"] < oP or any(x < o for x, o in zip(a["pub"], opub))
+        changed_a.append(f"  {a['id']}: P {a['P']} -> {new_P}" + ("  (sample area was smaller than its buildings)" if clipped else ""))
         a["P"], a["pub"] = new_P, new_pub
     return changed_b, changed_a
 
