@@ -80,6 +80,7 @@ For each comment:
 - polarity is "+" when the comment values that quality, "-" when it criticises its absence or failure ("so hot inside" is wellbeing "-").
 - Comments are often informal, Singlish, or translated. Read them generously: "so shiok to chill here" is wellbeing "+"; "food got no soul" about a new hawker centre is place_attachment "-".
 - Food, prices and shops count only when the comment ties them to the place: "cheap vegetarian food, my go-to since young" is economic and place_attachment; "the laksa was bland" alone has no tag.
+- A review of food or a stall inside the place still counts when it shows: social life there (meeting or catching up with friends or family, a regular weekly lunch, a hangout, eating with colleagues) -> social; local or Singapore food culture (hawker food, local or heritage dishes such as laksa, nasi lemak or lei cha, affordable local fare, "eat like a local") -> cultural. "We come every Saturday for lunch with the family" is social; "affordable hawker classics like mee rebus" is cultural.
 - off_topic is true only when the comment says nothing about the place itself: a pasted news article, a promotion, an argument with another forum user, or a dish review with no word about the place. A short but real opinion about the place is not off topic.
 - Names of people have been replaced with [name]; ignore them."""
 

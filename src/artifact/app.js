@@ -240,7 +240,7 @@ export function initArtifact() {
     if (S.mode==='gap') { const g=gap(a.P,a.E,mP,mE); l1 = none ? 'No buildings tracked here yet' : thin ? 'Not enough evidence yet' : (Math.abs(g)<.15 ? 'Balanced attention' : (g>0?'Public-led':'Expert-led')); l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert across '+a.n+' building'+(a.n===1?'':'s'); }
     if (S.mode==='silence') { l1 = none ? 'No buildings tracked here yet' : thin ? 'Thin evidence: collect more data here' : 'Enough evidence to read'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert'; }
     if (S.mode==='value') {
-      if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; }
+      if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert (needs '+THIN+' public)'; }
       else if (!S.dims.length) l1 = 'Pick values to compare';
       else { const r = S.dims.map(i=>[i, ((a.pub[i]+a.exp[i])/(a.P+a.E))/dimMean[i]]).sort((x,y)=>y[1]-x[1]); l1 = 'Most vocal about '+DIMS[r[0][0]]; l2 = r.map(([i,v])=>DIMS[i]+' '+(v>=1?'+':'')+Math.round((v-1)*100)+'%').join(' · ')+' vs city average'; }
     }
@@ -297,7 +297,8 @@ export function initArtifact() {
         ${row('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
         ${row('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
       </div>
-      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence. Treat as inconclusive.</div>' : ''}
+      <div class="meta">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}</div>
+      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence (needs '+THIN+'+ public, 3+ expert). Treat as inconclusive.</div>' : ''}
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
     $('pop').hidden = false; placePop(); readout();
   }
@@ -466,7 +467,7 @@ export function initArtifact() {
     RD.b = b;
     $('svName').textContent = b.name;
     const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ')+b.year : '';
-    $('svSub').textContent = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
+    $('svSub').textContent = [title(b.area), b.type, yr, fmt(b.P)+' public comments · '+fmt(b.E)+' expert sources'+(b.P < THIN || b.E < 3 ? ' (thin evidence)' : '')].filter(Boolean).join(' · ');
     const I = INFO[b.id] || ['—','—','—','—','—','—','—'];
     $('svStory').textContent = I[6]; $('svPhoto').innerHTML = photoHTML(b); $('svAwards').innerHTML = awardsHTML(b);
     const ph = s => `<span class="ph">[${s}]</span>`;
