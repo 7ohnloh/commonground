@@ -2642,3 +2642,7 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #awardsView .rkblock .ins .vsw button i{display:block;width:12px;height:12px;border-radius:50%;transition:transform .25s ease}
 #awardsView .rkblock .ins .vsw button.on{transform:none}
 #awardsView .rkblock .ins .vsw button.on i{transform:scale(1.35)}
+/* ==== Building page: real quotes with working source links ==== */
+#sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
+#sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
+#sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}

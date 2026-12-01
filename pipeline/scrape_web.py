@@ -19,6 +19,9 @@ Sites it can read
 - HardwareZone forums (source "hardwarezone"). keep "all" for a thread about
   the building, "mentions" for a general thread: only posts that name it.
   Quoted replies are removed, so nobody's words are counted twice.
+- Personal blogs (source "blog"): a page listed with "type": "blog" becomes one
+  public comment (one person's voice), read the same way as an article. Only
+  personal or visitor blogs, not newspapers, magazines or food guides.
 - HappyCow (source "happycow"): reviews of an eatery inside the building.
   The page must contain one of the building's `must_mention` texts (e.g. its
   street address), so a listing elsewhere is never counted.
@@ -246,7 +249,8 @@ def drop_private(paragraphs):
 
 def collect_article(building, cfg, page, refresh=False):
     url = page["url"]
-    source, source_name = article_site(url)
+    blog = page.get("type") == "blog"  # a personal blog post: one public voice, not an expert text
+    source, source_name = ("blog", "Blog (" + urlparse(url).netloc.removeprefix("www.") + ")") if blog else article_site(url)
     html = fetch(url, refresh)
     if html is None:
         return []
@@ -263,7 +267,7 @@ def collect_article(building, cfg, page, refresh=False):
     return [{
         "id": mention_id(source, url),
         "building_id": building["id"],
-        "group": "expert",
+        "group": "public" if blog else "expert",
         "source": source,
         "source_name": source_name,
         "listing": None,
@@ -285,7 +289,7 @@ PARSERS = {"hardwarezone": hardwarezone_posts, "happycow": happycow_reviews}
 def collect_page(building, cfg, page, refresh=False):
     """Raw mentions from one listed page and its next pages."""
     url, keep = page["url"], page.get("keep", "mentions")
-    if article_site(url):
+    if article_site(url) or page.get("type") == "blog":
         return collect_article(building, cfg, page, refresh)
     site = site_of(url)
     if site is None:

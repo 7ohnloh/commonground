@@ -73,6 +73,14 @@ THANKS_NAME = re.compile(
 # "Thank you [name], Weylin and Edel": names listed straight after a blanked one.
 NAME_LIST = re.compile(rf"(\[name\](?:,\s*|\s+and\s+|\s*&\s*)){NOT_A_PERSON}{NAME}\b(?!\s+[A-Z])")
 
+# First names that the patterns above miss, found by people reading the data
+# (staff thanked in reviews, people in blog posts). Whole word, case-sensitive.
+# Add to this list whenever a name shows up in quotes or tags.
+KNOWN_NAMES = ["Mark", "Hima", "Shawn", "Marvin", "Weylin", "Nicole", "Sophia", "Charles", "Leslie", "Valen",
+               "Fazail", "Hui Huat", "Pei Si", "Hemlata", "Ling Ling", "Jaeda Aaliyah", "Tom", "Misa", "Yuna",
+               "Nurfirdaus"]
+KNOWN_NAME = re.compile(r"(?<![\w\[])(?:" + "|".join(sorted(map(re.escape, KNOWN_NAMES), key=len, reverse=True)) + r")(?![\w])")
+
 
 def clean(text):
     text = html.unescape(text or "")
@@ -86,6 +94,7 @@ def redact(text):
     text = TITLE_NAME.sub(lambda m: f"{m.group(1)} [name]", text)
     text = ROLE_NAME.sub(lambda m: f"{m.group(1)} [name]", text)
     text = THANKS_NAME.sub(lambda m: f"{m.group(1)}[name]", text)
+    text = KNOWN_NAME.sub("[name]", text)
     while True:
         listed = NAME_LIST.sub(lambda m: f"{m.group(1)}[name]", text)
         if listed == text:

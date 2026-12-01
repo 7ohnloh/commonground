@@ -136,5 +136,20 @@ class ApplyTags(unittest.TestCase):
         self.assertEqual(ms[3]["filter"]["status"], "kept")
 
 
+class ImportTags(unittest.TestCase):
+    def test_import_checks_evidence_and_applies_rest_rule(self):
+        ms = [m(1, "so peaceful here"), m(2, "the laksa was bland"), m(3, "nice", status="removed")]
+        ms[1]["source"] = ms[2]["source"] = "happycow"
+        by_id = {"c1": {"off_topic": False, "tags": [{"dimension": "wellbeing", "polarity": "+", "evidence": "so peaceful"},
+                                                     {"dimension": "aesthetic", "polarity": "+", "evidence": "not in text"}]},
+                 "c9": {"off_topic": False, "tags": []},
+                 "_rest_off_topic": {"sources": ["happycow"], "buildings": ["mbs"]}}
+        cache = {}
+        self.assertEqual(cl.import_tags(ms, by_id, cache), (2, 1, ["c9"]))
+        self.assertEqual(cache[cl.cache_key(ms[0])]["tags"], [{"dimension": "wellbeing", "polarity": "+", "evidence": "so peaceful"}])
+        self.assertTrue(cache[cl.cache_key(ms[1])]["off_topic"], "unlisted comment from a rest-rule source")
+        self.assertNotIn(cl.cache_key(ms[2]), cache, "removed comments are left alone")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -44,6 +44,7 @@ src/
       awards.json       real SIA / PDA awards (written by pipeline/scrape_expert.py)
       eras.json         era names and readings for Award trends
       photos.json       photo credits (images in public/photos/)
+      quotes.json       real quotes with source links (written by pipeline/export_quotes.py)
       sites/            3D models for the three deep dives
   deepdive/             3D viewer (three.js)
 pipeline/               Python, run once by hand
@@ -53,6 +54,7 @@ pipeline/               Python, run once by hand
   scan_attention.py     where each building sits on the public / expert quadrant (chart + CSV in pipeline/raw/)
   classify.py           tags public comments with the 10 values using Claude (needs an Anthropic API key)
   build_public_map_data.py  real public numbers into cg.json (partner of build_map_data.py)
+  export_quotes.py      real quotes with source links for the building pages -> src/artifact/data/quotes.json
   scrape_expert.py      SIA and PDA award write-ups -> awards.json
   filter_basic.py       removes short, spam and duplicate comments; blanks personal names (PDPA)
   codebook.json         the 10 values and how to tag them

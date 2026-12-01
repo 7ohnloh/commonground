@@ -76,11 +76,14 @@ class Apply(unittest.TestCase):
         self.assertNotIn("pubReal", data["buildings"][2])
         self.assertEqual(data["areas"][1]["P"], 0)
 
-    def test_area_cannot_go_negative(self):
+    def test_area_smaller_than_its_buildings_never_goes_negative(self):
         data = cg()
-        data["areas"][0]["P"] = 10
-        with self.assertRaises(SystemExit):
-            bp.apply(data, {"fc": (1, None)}, ORDER)
+        data["areas"][0]["P"], data["areas"][0]["pub"] = 10, [1, 1, 1]  # sample area < its buildings
+        bp.apply(data, {"fc": (3, [1, 0, 2])}, ORDER)
+        self.assertEqual((data["areas"][0]["P"], data["areas"][0]["pub"]), (3, [1, 0, 2]))
+        once = copy.deepcopy(data)
+        bp.apply(data, {"fc": (3, [1, 0, 2])}, ORDER)
+        self.assertEqual(data, once, "running again changes nothing")
 
     def test_scaled_never_exceeds_total(self):
         self.assertEqual(bp.scaled([10, 0], 10, 3), [3, 0])
