@@ -441,6 +441,8 @@ export function initArtifact() {
    exp:[["A composed, legible form with a restrained material palette.","The massing is confident without being showy."],["Circulation is clear and the plan adapts well to changing use.","A plan that anticipates how use will shift over decades."],["The place builds familiarity and belonging through repeated, everyday use.","Residents form a lasting bond with it over time."],["Shared spaces are generous and genuinely public.","It makes room for everyday encounters across generations."],["It reinterprets local typologies without pastiche.","Memory of place is carried into a contemporary language."],["Passive strategies and greenery are integral, not applied.","Climate response drives the architecture rather than decorating it."],["A robust model for long-term value and upkeep.","Demonstrates that public value and commercial viability can align."],["Detailing and construction are carried out with precision.","An inventive structural approach, carefully resolved."],["Comfort, daylight and air are treated as design priorities.","Restorative qualities are designed in, not left to chance."],["The project knits carefully into its surroundings.","It responds to the street, the skyline and the neighbours in equal measure."]]
   };
   // Real public quote for value i (quotes.json "values", from tagged comments), or null.
+  // Source name, linked to the original post when there is a link.
+  const srcLink = q => /^https?:\/\//.test(q.url||'') ? `<a class="rq-src" href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.source)} <span aria-hidden="true">↗</span></a>` : esc(q.source);
   const realQ = (b, i, n=0) => { const v = (((quotesData && quotesData.buildings) || {})[b.id] || {}).values; const q = v && v[DIMS[i]]; return q && q.length ? q[n % q.length] : null; };
   const pickV = (side, i, b, n=0) => { const pool = VOICE[side][i]; const h = [...(b.id+side)].reduce((s,c)=>s+c.charCodeAt(0),0); return pool[(h+n) % pool.length]; };
   const citation = b => { const top = DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1]).slice(0,2).map(x=>x[0]);
@@ -499,7 +501,7 @@ export function initArtifact() {
     $('svSum').innerHTML = `<div><div class="k">Summary</div></div>` +
       ['shared','pub','exp','thin'].map(k=>`<div class="grp"><span class="tag" style="--c:${CAT[k].c};--tc:${CAT[k].tc}">${CAT[k].tag}</span><div class="txt"><b>${esc(list(groups[k]))}</b> ${CAT[k].note}</div></div>`).join('') +
       `<div class="gap"><div class="k">Biggest gap</div><div class="big"><span>${esc(DIMS[best.i])}</span><span>${Math.abs(best.d)} points more from ${best.d>0?'the public':'experts'}</span></div>
-       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+esc(q.source)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : '“'+esc(pickV('pub',best.i,b))+'”<br><span style="color:#8C877D;font-size:12px">Sample text, not a real review</span>')(realQ(b,best.i))}</span></div>
+       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+srcLink(q)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : '“'+esc(pickV('pub',best.i,b))+'”<br><span style="color:#8C877D;font-size:12px">Sample text, not a real review</span>')(realQ(b,best.i))}</span></div>
        <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Sample text, not yet a real citation' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
     drawRadar(); renderResources('all');
   }
@@ -574,7 +576,7 @@ export function initArtifact() {
     const b = RD.b, k = classify(b,i), s = pct(b,i), C = CAT[k], d = FULL(DIMS[i]);
     const tp = themesFor(b,i,'pub'), te = themesFor(b,i,'exp');
     const side = (c, who, n, tot, th) => `<div style="--c:${c}"><div class="h">${who}: ${n} of ${tot} mention it</div>
-      ${n ? (who==='Public' && b.pubTagged ? (q => q ? `<div class="qt">“${esc(q.text)}”</div><div class="th">${esc(q.source)}</div>` : `<div class="th">No quote to show yet</div>`)(realQ(b,i)) : `<div class="th">Mostly about ${esc(th[0])} and ${esc(th[1])} (sample)</div><div class="qt">“${esc(pickV(who==='Public'?'pub':'exp', i, b))}”</div>`) : `<div class="th">Not mentioned yet</div>`}</div>`;
+      ${n ? (who==='Public' && b.pubTagged ? (q => q ? `<div class="qt">“${esc(q.text)}”</div><div class="th">${srcLink(q)}</div>` : `<div class="th">No quote to show yet</div>`)(realQ(b,i)) : `<div class="th">Mostly about ${esc(th[0])} and ${esc(th[1])} (sample)</div><div class="qt">“${esc(pickV(who==='Public'?'pub':'exp', i, b))}”</div>`) : `<div class="th">Not mentioned yet</div>`}</div>`;
     const cmp = RD.cmp ? `<p>${esc(RD.cmp.name)}: ${Math.round(series.cmp[i])}% average mention.</p>` : '';
     $('rtip').innerHTML = `<div class="d">${esc(d)}</div>
       <span class="cat" style="--c:${k==='shared'||k==='quiet'||k==='thin'?'#5E5A52':C.c}">${C.tag}</span>
@@ -629,7 +631,7 @@ export function initArtifact() {
     const link = u => /^https?:\/\//.test(u||'') ? `<a class="open rq-link" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Source link <span aria-hidden="true">↗</span></a>` : '';
     const rows = all.filter(r=>f==='all'||r.side===f).map(r=>`<li>
       <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'}${r.date ? ' · '+esc(String(r.date).slice(0,4)) : ''}</div>
-      <div><div class="src">${esc(r.source||'')}</div><div class="q">“${esc(r.text)}”</div></div>
+      <div><div class="src">${srcLink({source: r.source||'', url: r.url})}</div><div class="q">“${esc(r.text)}”</div></div>
       ${link(r.url)}</li>`).join('');
     const empty = f==='exp' ? 'No expert writing found for this building.' : f==='pub' ? 'No public comments collected for this building.' : '';
     $('resL').innerHTML = (rows || `<li class="rq-note"><p class="note">${empty}</p></li>`) +
