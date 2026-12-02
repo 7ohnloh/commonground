@@ -101,8 +101,19 @@ def file_info(names):
     return out
 
 
+def clean_artist(text):
+    """A plain author name from Commons' free-text Artist field."""
+    text = re.sub(r"\s+", " ", text).strip()
+    m = re.search(r"(?:taken|photo(?:graph)?(?:ed)?|img|image) by ([^.,;]+)", text, re.I)
+    if m:
+        text = m.group(1)
+    text = re.sub(r"\s*\((?:talk|uploads|contribs)\)", "", text, flags=re.I)
+    text = re.sub(r"\s+from [A-Z][\w ,]+$", "", text)
+    return text.strip(" .,;")[:60] or "Unknown author"
+
+
 def credit(f):
-    artist = re.sub(r"\s+", " ", f["artist"])[:80]
+    artist = clean_artist(f["artist"])
     return f"Photo: {artist}, {f['licence']}, via Wikimedia Commons"
 
 
