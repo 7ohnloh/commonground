@@ -1,54 +1,439 @@
 {
- "bamk": {
-  "src": "photos/bamk.jpg",
-  "credit": "Team-supplied photo (source to confirm)"
- },
- "kadm": {
-  "src": "photos/kadm.jpg",
-  "credit": "Team-supplied photo (source to confirm)"
- },
- "gmc": {
-  "src": "photos/gmc.jpg",
-  "credit": "Team-supplied photo (source to confirm)"
- },
- "sota": {
-  "src": "photos/sota.jpg",
-  "credit": "Team-supplied photo (source to confirm)"
- },
- "tbe": {
-  "src": "photos/tbe.jpg",
-  "credit": "Photo: Stacked"
- },
- "gsm": {
-  "src": "photos/gsm.jpg",
-  "credit": "Team-supplied photo (source to confirm)"
- },
- "jung": {
-  "src": "photos/jung.jpg",
-  "credit": "Photo: Jungle (official website)"
- },
- "oasi": {
-  "src": "photos/oasi.jpg",
-  "credit": "Photo: Wikipedia"
- },
- "fusi": {
-  "src": "photos/fusi.jpg",
-  "credit": "Photo: Play Facto School"
- },
- "sbg": {
-  "src": "photos/sbg.jpg",
-  "credit": "Photo: Singapore Botanic Gardens (Facebook)"
- },
- "pinn": {
-  "src": "photos/pinn.jpg",
-  "credit": "Photo: Heritage Collection"
- },
- "zoo": {
-  "src": "photos/zoo.jpg",
-  "credit": "Photo: Singapore Zoo"
- },
- "hive": {
-  "src": "photos/hive.jpg",
-  "credit": "Photo: NTU"
- }
+  "bamk": {
+    "src": "photos/bamk.jpg",
+    "credit": "Team-supplied photo (source to confirm)"
+  },
+  "kadm": {
+    "src": "photos/kadm.jpg",
+    "credit": "Team-supplied photo (source to confirm)"
+  },
+  "gmc": {
+    "src": "photos/gmc.jpg",
+    "credit": "Team-supplied photo (source to confirm)"
+  },
+  "sota": {
+    "src": "photos/sota.jpg",
+    "credit": "Team-supplied photo (source to confirm)"
+  },
+  "tbe": {
+    "src": "photos/tbe.jpg",
+    "credit": "Photo: Stacked"
+  },
+  "gsm": {
+    "src": "photos/gsm.jpg",
+    "credit": "Team-supplied photo (source to confirm)"
+  },
+  "jung": {
+    "src": "photos/jung.jpg",
+    "credit": "Photo: Jungle (official website)"
+  },
+  "oasi": {
+    "src": "photos/oasi.jpg",
+    "credit": "Photo: Wikipedia"
+  },
+  "fusi": {
+    "src": "photos/fusi.jpg",
+    "credit": "Photo: Play Facto School"
+  },
+  "sbg": {
+    "src": "photos/sbg.jpg",
+    "credit": "Photo: Singapore Botanic Gardens (Facebook)"
+  },
+  "pinn": {
+    "src": "photos/pinn.jpg",
+    "credit": "Photo: Heritage Collection"
+  },
+  "zoo": {
+    "src": "photos/zoo.jpg",
+    "credit": "Photo: Singapore Zoo"
+  },
+  "hive": {
+    "src": "photos/hive.jpg",
+    "credit": "Photo: NTU"
+  },
+  "intl": {
+    "src": "photos/intl.jpg",
+    "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Interlace_Singapore.jpg"
+  },
+  "gbtb": {
+    "src": "photos/gbtb.jpg",
+    "credit": "Photo: Shiny Things., CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg"
+  },
+  "jewl": {
+    "src": "photos/jewl.jpg",
+    "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jewel_Changi_Airport_13-11-2023(1).jpg"
+  },
+  "ngal": {
+    "src": "photos/ngal.jpg",
+    "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg"
+  },
+  "espl": {
+    "src": "photos/espl.jpg",
+    "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg"
+  },
+  "ktph": {
+    "src": "photos/ktph.jpg",
+    "credit": "Photo: KTPH, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Link_bridge_at_KTPH.jpg"
+  },
+  "hend": {
+    "src": "photos/hend.jpg",
+    "credit": "Photo: Kok Leng Yeo from Singapore., CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:HendersonWaves-Singapore-externalview-20090220.jpg"
+  },
+  "blib": {
+    "src": "photos/blib.jpg",
+    "credit": "Photo: Someformofhuman, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bishan_Library_MG_9559_for_wiki.jpg"
+  },
+  "shub": {
+    "src": "photos/shub.jpg",
+    "credit": "Photo: Jnzl's Photos, CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_futsal_buildings_at_Jln_Benaan_Kapal_ship_building_road_warehouse_workshops_in_front_of_Geylang_River.jpg"
+  },
+  "mbs": {
+    "src": "photos/mbs.jpg",
+    "credit": "Photo: This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg"
+  },
+  "jlg": {
+    "src": "photos/jlg.jpg",
+    "credit": "Photo: Brhb25, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinese_Garden.JPG"
+  },
+  "mpcb": {
+    "src": "photos/mpcb.jpg",
+    "credit": "Photo: Sengkang, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Marine_Parade_Community_Building,_Sep_07.JPG"
+  },
+  "tphub": {
+    "src": "photos/tphub.jpg",
+    "credit": "Photo: Hydroxpert, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-07-10-L1000712_-_HDB_Hub_cropped.jpg"
+  },
+  "srp": {
+    "src": "photos/srp.jpg",
+    "credit": "Photo: Nigos, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sengkang_Riverside_Park,_16_Dec_2021_-_1.jpg"
+  },
+  "lgl": {
+    "src": "photos/lgl.jpg",
+    "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Guilin_Park,_Singapore_(3823573035).jpg"
+  },
+  "mbar": {
+    "src": "photos/mbar.jpg",
+    "credit": "Photo: Bob Tan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Closeup_300522.jpg"
+  },
+  "prpk": {
+    "src": "photos/prpk.jpg",
+    "credit": "Photo: Erwin Soo from Singapore, Singapore, CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Parkroyal_on_Pickering_(8579805153).crop.jpg"
+  },
+  "hbb": {
+    "src": "photos/hbb.jpg",
+    "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:North-eastern_shore_of_Bedok_Reservoir.jpg"
+  },
+  "raff": {
+    "src": "photos/raff.jpg",
+    "credit": "Photo: Anthere, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
+  },
+  "flyr": {
+    "src": "photos/flyr.jpg",
+    "credit": "Photo: DvTor8303, CC0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Flyer_20250903.jpg"
+  },
+  "merl": {
+    "src": "photos/merl.jpg",
+    "credit": "Photo: Bjørn Christian Tørrissen, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg"
+  },
+  "full": {
+    "src": "photos/full.jpg",
+    "credit": "Photo: Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Hotel_Fullerton_(01).jpg"
+  },
+  "capi": {
+    "src": "photos/capi.jpg",
+    "credit": "Photo: Jacklee, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Plaza,_Capitol_Piazza,_Singapore_-_20150610.jpg"
+  },
+  "rcty": {
+    "src": "photos/rcty.jpg",
+    "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Swiss_Hotel_The_Stamford_viewed_from_UOB_Plaza_1_(cropped).jpg"
+  },
+  "sunt": {
+    "src": "photos/sunt.jpg",
+    "credit": "Photo: Majush, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Suntec_city.JPG"
+  },
+  "ion": {
+    "src": "photos/ion.jpg",
+    "credit": "Photo: chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1_ion_orchard_road_singapore_2012.jpg"
+  },
+  "ngac": {
+    "src": "photos/ngac.jpg",
+    "credit": "Photo: Nicolas Lannuzel, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngee_Ann_City,_2009.jpg"
+  },
+  "cspr": {
+    "src": "photos/cspr.jpg",
+    "credit": "Photo: Koronowo, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CapitaSpring1.jpg"
+  },
+  "mar1": {
+    "src": "photos/mar1.jpg",
+    "credit": "Photo: LittleT889, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_One.jpg"
+  },
+  "ecp": {
+    "src": "photos/ecp.jpg",
+    "credit": "Photo: S5A-0043, CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_East_Coast_Park_Zone_B_2026-01-25.jpg"
+  },
+  "fcp": {
+    "src": "photos/fcp.jpg",
+    "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Canning_Park_09-11-2023(1).jpg"
+  },
+  "smos": {
+    "src": "photos/smos.jpg",
+    "credit": "Photo: Chainwit., CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_07.jpg"
+  },
+  "btrt": {
+    "src": "photos/btrt.jpg",
+    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg"
+  },
+  "thk": {
+    "src": "photos/thk.jpg",
+    "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg"
+  },
+  "lps": {
+    "src": "photos/lps.jpg",
+    "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_2.jpg"
+  },
+  "acm": {
+    "src": "photos/acm.jpg",
+    "credit": "Photo: Alexey Komarov, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Empress_Place_Building_2023-03-22.jpg"
+  },
+  "vtc": {
+    "src": "photos/vtc.jpg",
+    "credit": "Photo: TTangMonuments, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_Theatre_and_Victoria_Concert_Hall,_with_54m_high_Clock_Tower.jpg"
+  },
+  "arth": {
+    "src": "photos/arth.jpg",
+    "credit": "Photo: Balon Greyjoy, CC0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:20190819_The_Arts_House-1.jpg"
+  },
+  "chij": {
+    "src": "photos/chij.jpg",
+    "credit": "Photo: Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CHIJMES_3,_Jan_06.JPG"
+  },
+  "cath": {
+    "src": "photos/cath.jpg",
+    "credit": "Photo: Img by Calvin Teo, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Cathay_Building.jpg"
+  },
+  "pmus": {
+    "src": "photos/pmus.jpg",
+    "credit": "Photo: GoAheadFan95, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Peranakan_Museum_(Old_Tao_Nan_School),_August_2024.jpg"
+  },
+  "scs": {
+    "src": "photos/scs.jpg",
+    "credit": "Photo: Actuall7, CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Science_Centre_Singapore,_2025.jpg"
+  },
+  "jth": {
+    "src": "photos/jth.jpg",
+    "credit": "Photo: Smuconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jurong_Town_Hall,_Singapore_-_20150611-04.jpg"
+  },
+  "dxp": {
+    "src": "photos/dxp.jpg",
+    "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Duxton_Plain_Park.JPG"
+  },
+  "krp": {
+    "src": "photos/krp.jpg",
+    "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Canopy_Walk_Kent_Ridge_Park_Singapore_2.jpg"
+  },
+  "ccx": {
+    "src": "photos/ccx.jpg",
+    "credit": "Photo: Kbseah, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Complex_Market_and_Food_Centre,_exterior.jpg"
+  },
+  "npc": {
+    "src": "photos/npc.jpg",
+    "credit": "Photo: ILoveYishun, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Northpoint_Link_Entrance.jpg"
+  },
+  "shab": {
+    "src": "photos/shab.jpg",
+    "credit": "Photo: MTCKSG, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sky_Habitat_at_Dawn.jpg"
+  },
+  "drag": {
+    "src": "photos/drag.jpg",
+    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Original_%22Toa_Payoh_Dragon_Playground%22,_Singapore_(2025)_-_img_09.jpg"
+  },
+  "amkh": {
+    "src": "photos/amkh.jpg",
+    "credit": "Photo: Derekcsy (talk) (Uploads), Public domain, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Amkhub1.jpg"
+  },
+  "bedr": {
+    "src": "photos/bedr.jpg",
+    "credit": "Photo: chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1_bedok_reservoir_panorama_2010.jpg"
+  },
+  "admp": {
+    "src": "photos/admp.jpg",
+    "credit": "Photo: Gemsdare, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Admiralty_Park_South.jpg"
+  },
+  "wrl": {
+    "src": "photos/wrl.jpg",
+    "credit": "Photo: GoAheadFan95, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Regional_Library.jpg"
+  },
+  "wayp": {
+    "src": "photos/wayp.jpg",
+    "credit": "Photo: Deoma12, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Watertown_Night_View.jpg"
+  },
+  "pwp": {
+    "src": "photos/pwp.jpg",
+    "credit": "Photo: Erwin Soo, CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Punggol_Waterway_Park_2013.jpg"
+  },
+  "maxw": {
+    "src": "photos/maxw.jpg",
+    "credit": "Photo: Aaaatu, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre.jpg"
+  },
+  "btnr": {
+    "src": "photos/btnr.jpg",
+    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_hike_to_the_Bukit_Timah_Summit_(2025)_-_img_12.jpg"
+  },
+  "sbwr": {
+    "src": "photos/sbwr.jpg",
+    "credit": "Photo: Thaejas, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_Banner.JPG"
+  },
+  "hpv": {
+    "src": "photos/hpv.jpg",
+    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_(2025)_-_img_15.jpg"
+  },
+  "bbc": {
+    "src": "photos/bbc.jpg",
+    "credit": "Photo: *angys*, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bras_Basah_Complex_(230819).jpg"
+  },
+  "labp": {
+    "src": "photos/labp.jpg",
+    "credit": "Photo: Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Labrador_Park_20060419.jpg"
+  },
+  "hort": {
+    "src": "photos/hort.jpg",
+    "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Silver_Garden_HortPark_Singapore.jpg"
+  },
+  "jun8": {
+    "src": "photos/jun8.jpg",
+    "credit": "Photo: Russianroulette2004, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Junction_8_at_dusk.jpg"
+  },
+  "clem": {
+    "src": "photos/clem.jpg",
+    "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Clementi_Mall,_Singapore,_March_2026.jpg"
+  },
+  "tyne": {
+    "src": "photos/tyne.jpg",
+    "credit": "Photo: Robert Sim, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:House_of_Tan_Yeok_Nee_-_20250719_-_RSKY_-_02.jpg"
+  },
+  "pdd": {
+    "src": "photos/pdd.jpg",
+    "credit": "Photo: ScribblingGeek, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Punggol_Digital_District.jpg"
+  },
+  "tmsk": {
+    "src": "photos/tmsk.jpg",
+    "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Temasek_Shophouse_20251115_134729.jpg"
+  },
+  "bpar": {
+    "src": "photos/bpar.jpg",
+    "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bird_Paradise_entrance.jpg"
+  },
+  "dlta": {
+    "src": "photos/dlta.jpg",
+    "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Delta_Sport_Centre.jpg"
+  },
+  "btrs": {
+    "src": "photos/btrs.jpg",
+    "credit": "Photo: Kok Ah Pek, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:BukitTimahRailwayStation3.jpg"
+  },
+  "sccci": {
+    "src": "photos/sccci.jpg",
+    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Chinese_Chamber_of_Commerce_and_Industry_(SCCC)_2023_img_02.jpg"
+  },
+  "sjps": {
+    "src": "photos/sjps.jpg",
+    "credit": "Photo: Westliche, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:SJPSDay.jpg"
+  },
+  "whh": {
+    "src": "photos/whh.jpg",
+    "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Warehouse_boutique_hotel,_Robertson_Quay_-_2022-08-14.jpg"
+  },
+  "ndc": {
+    "src": "photos/ndc.jpg",
+    "credit": "Photo: ScribblingGeek, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Design_Centre,_Singapore.jpg"
+  },
+  "lorc": {
+    "src": "photos/lorc.jpg",
+    "credit": "Photo: Banej, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Library@Orchard,_Singapore,_July_2017.jpg"
+  },
+  "stmr": {
+    "src": "photos/stmr.jpg",
+    "credit": "Photo: zhenkang, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CC6_Stadium_MRT_Exit_A_20201007_143331.jpg"
+  },
+  "smota": {
+    "src": "photos/smota.jpg",
+    "credit": "Photo: Snhaetnhlaonncg (Nathan Choe)., CC BY 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Mary_of_the_Angels,_Singapore_-_20100122-01.jpg"
+  }
 }
