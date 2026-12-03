@@ -2646,3 +2646,14 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
 #sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
 #sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}
+/* ==== Map: "Map limits" button beside the three map views ==== */
+#mapSec .modebar{display:flex;align-items:stretch;gap:16px}
+#mapSec .modebar .modes{flex:1 1 auto;grid-template-columns:repeat(3,minmax(0,1fr))}
+#mapSec .modebar .mode.lim{flex:0 0 220px;align-self:center;border:1px dashed #F05628!important;border-radius:12px;padding:10px 14px!important;background:transparent;color:var(--ink);gap:2px}
+#mapSec .modebar .mode.lim::after{display:none}
+#mapSec .modebar .mode.lim .t b{font-size:15px;font-weight:500}
+#mapSec .modebar .mode.lim .q{font-size:12.5px;color:var(--muted)}
+#mapSec .modebar .mode.lim:hover{background:#FDEDE5!important}
+#mapSec .modebar .mode.lim[aria-pressed=true]{background:#F05628!important;border-style:solid!important;color:#fff}
+#mapSec .modebar .mode.lim[aria-pressed=true] .q{color:#fff}
+@media (max-width:760px){#mapSec .modebar{flex-direction:column;gap:10px}#mapSec .modebar .modes{grid-template-columns:repeat(2,minmax(0,1fr))}#mapSec .modebar .modes .mode:nth-child(3){grid-column:1/-1}#mapSec .modebar .mode.lim{flex:0 0 auto;align-self:stretch}}
