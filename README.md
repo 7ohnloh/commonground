@@ -92,8 +92,9 @@ To get it, after Dae has invited your GitHub account:
 ```bash
 git clone https://github.com/heyitsdae/commongrounddata.git pipeline/raw
 ```
-After running the scrapers or `classify.py`, save the new data for everyone (from inside `pipeline/raw`):
+After running the scrapers, `filter_basic.py` or `classify.py`, check the counts, then save the new data for everyone:
 ```bash
-git add -A && git commit -m "What changed" && git push
+python pipeline/save_raw.py -m "What changed, e.g. re-scraped Google for kadm"
 ```
+It pulls teammates' updates, commits and pushes, and stops without pushing if a file looks like a key, is over 100 MB, or a teammate changed the same file. `--check` shows what it would save.
 To read the comments in a spreadsheet: `python pipeline/export_comments.py`, then open `pipeline/raw/exports/comments.csv`.
