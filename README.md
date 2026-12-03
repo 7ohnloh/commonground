@@ -83,3 +83,17 @@ Most features live in the same three files (`markup.html`, `app.js`, `artifact.c
 - Google and Tripadvisor return only a few reviews per place, and Google limits storing review text.
 - Reviewer names are never stored, and names inside comments are blanked (PDPA).
 - 3D building shapes © OpenStreetMap contributors.
+
+## Raw data (team only)
+
+The scraped comments, tags and saved web pages (`pipeline/raw/`) are not in this repo. They live in a separate **private** repo, `heyitsdae/commonground-data`, shared only with invited team members. It holds full comment texts from Google, HardwareZone and HappyCow, so never make it public or share it by link.
+
+To get it, after Dae has invited your GitHub account:
+```bash
+git clone https://github.com/heyitsdae/commonground-data.git pipeline/raw
+```
+After running the scrapers or `classify.py`, save the new data for everyone (from inside `pipeline/raw`):
+```bash
+git add -A && git commit -m "What changed" && git push
+```
+To read the comments in a spreadsheet: `python pipeline/export_comments.py`, then open `pipeline/raw/exports/comments.csv`.
