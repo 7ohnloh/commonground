@@ -1435,11 +1435,11 @@ export function initArtifact() {
       const g = rich.map(a=>[a, gap(a.P,a.E,mP,mE)]);
       const ex = g.filter(x=>x[1]<-.15).sort((a,b)=>a[1]-b[1]).slice(0,3).map(x=>title(x[0].id));
       const pu = g.filter(x=>x[1]>.15).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>title(x[0].id));
-      const bg = CG.buildings.filter(b=>b.P>=THIN).map(b=>[b, gap(b.P,b.E,mBP,mBE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
+      const bg = realBs.map(b=>[b, gap(b.P,b.E,mRP,mRE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
       sub = 'Gap view';
       html = card('Expert-led areas', `Experts write most about <b>${nameList(ex)}</b>.`, 'Expert writing is concentrated in central areas.', 'Check whether the qualities experts cite are noticed by the people who use these places.')
            + card('Public-led areas', `The public talk most about <b>${nameList(pu)}</b>.`, 'Everyday places get more public attention than expert attention.', 'Possible design value that is not yet documented by the profession.')
-           + card('Largest gaps', 'Buildings where expert and public attention differ most.', '', 'Candidates for a case study or a talk.', bChips(bg));
+           + card('Largest gaps', 'Buildings where expert and public attention differ most.', `Only the ${realBs.length} buildings with real data on both sides.`, 'Candidates for a case study or a talk.', bChips(bg));
     }
     if (m==='silence') {
       const none = CG.areas.filter(a=>a.P+a.E===0).length;
