@@ -691,7 +691,7 @@ export function initArtifact() {
     return { ix, e, ws, n: ws.length, color: color || ERC[ix % ERC.length], has, v: has.map(h => ws.length ? Math.round(100*h.length/ws.length) : 0) }; };
   const RG = { W:460, H:420, cx:230, cy:210, R:140, n:DKEYS.length };
   const rpt = (i, v) => { const a = -Math.PI/2 + 2*Math.PI*i/RG.n, r = RG.R*v/100; return [RG.cx + r*Math.cos(a), RG.cy + r*Math.sin(a)]; };
-  const BLUE = '#F05628', ORA = '#8F887A';
+  const BLUE = '#F5C64F', ORA = '#8F887A';
   AW.cmpE = []; AW.cmpY = [];
   const CMC = [ORA, '#C9971C', '#16735A', '#7A4FA0', '#D45A7A', '#8A6D3B', '#4A5568', '#B83280'];   // colours for compared periods (the main one stays orange)
   const yStat = (y, color) => eraStat({a:y, b:y, years:String(y)}, -1, color);
@@ -719,14 +719,14 @@ export function initArtifact() {
       const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode ? true : (few || q.on || (far(q) && (j===0 || j===pts.length-1)));
       out.push(`<div class="ins"><div class="it">How it has changed</div>
         <svg class="trendsvg" viewBox="0 0 ${W} 118" data-pts="${esc(JSON.stringify(pts.map(q=>[+q.x.toFixed(1),+q.y.toFixed(1),q.label,q.p])))}" role="img" aria-label="${esc(name)}: share of winners by ${yrMode?'year':'era'}, ${tr.map(t=>t.label+' '+t.p+'%').join(', ')}">
-          <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F05628" stop-opacity=".28"/><stop offset="1" stop-color="#F05628" stop-opacity="0"/></linearGradient></defs>
+          <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C64F" stop-opacity=".28"/><stop offset="1" stop-color="#F5C64F" stop-opacity="0"/></linearGradient></defs>
           <line x1="${X0-14}" x2="${X1+14}" y1="${YB}" y2="${YB}" stroke="#E4DFD3"/>
           <path d="${area}" fill="url(#trG)"/>
-          <path d="${line}" fill="none" stroke="#F05628" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
-          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#F05628':'#fff'}" stroke="#F05628" stroke-width="${yrMode&&!on?1.5:2}"/>
+          <path d="${line}" fill="none" stroke="#C99A1E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#F5C64F':'#fff'}" stroke="#C99A1E" stroke-width="${yrMode&&!on?1.5:2}"/>
             ${showP(q,j) ? `<text x="${q.x.toFixed(1)}" y="${(q.y-11).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="${on?700:500}" fill="${on?'#191817':'#5F5A50'}" font-family="Inter Tight, sans-serif">${q.p}%</text>` : ''}
             ${showX(q,j) ? `<text x="${q.x.toFixed(1)}" y="106" text-anchor="middle" font-size="10.5" fill="${on?'#191817':'#8C877D'}" font-weight="${on?600:400}" font-family="Inter Tight, sans-serif">${esc(q.label)}</text>` : ''}`; }).join('')}
-          ${yrMode ? `<g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#F05628" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F05628" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
+          ${yrMode ? `<g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#C99A1E" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F5C64F" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
           <rect class="tov" x="0" y="0" width="${W}" height="118" fill="transparent"/>` : ''}
         </svg></div>`); }
     // 2. what it goes with: values that turn up alongside this one more (or less) often than they do in the other winners
@@ -846,25 +846,8 @@ export function initArtifact() {
       const dx = q.x-RG.cx, dy = q.y-RG.cy; if (Math.hypot(dx,dy) < 12) return -1;
       let ang = Math.atan2(dy,dx) + Math.PI/2; if (ang < 0) ang += 2*Math.PI;
       return Math.round(ang / (2*Math.PI/RG.n)) % RG.n; };
-    const show = i => {
-      const {cur, others} = AW.rd, all = [cur, ...others];
-      radarHi(i);
-      // each period: the share of its winners that mention this value (n of N as small print), then one line on what it means
-      const ord = n => ['','1st','2nd','3rd'][n] || n+'th', rk = st => 1 + st.v.filter(x => x > st.v[i]).length;
-      let note;
-      if (others.length) { const o = others[0], d = cur.v[i] - o.v[i];
-        note = Math.abs(d) < 3 ? `● About the same as in ${esc(o.e.years)}` : d > 0 ? `<span class="up">▲ More common than in ${esc(o.e.years)}</span>` : `<span class="dn">▼ Less common than in ${esc(o.e.years)}</span>`; }
-      else note = cur.n ? `Ranks <b>${ord(rk(cur))}</b> of ${RG.n} values in ${esc(cur.e.years)}` : '';
-      tip.innerHTML = `<b>${esc(DIMS[i])}</b>`
-        + all.map(st => `<div class="tr" style="--c:${st.color}"><i></i><span>${esc(st.e.years)}</span><u><strong>${st.v[i]}%</strong> <span class="sm">${st.has[i].length} of ${st.n}</span></u></div>`).join('')
-        + (note ? `<p class="ri">${note}</p>` : '');
-      tip.hidden = false;
-      const sr = svg.getBoundingClientRect(), wr = wrap.getBoundingClientRect(), [px,py] = rpt(i,100), k = sr.width/RG.W;
-      let x = sr.left - wr.left + px*k, y = sr.top - wr.top + (py-20)*k;
-      const w = tip.offsetWidth, h = tip.offsetHeight, top = py < RG.cy;
-      x = Math.max(0, Math.min(wr.width - w, x - w/2)); y = top ? y - h - 34 : y + 34;
-      tip.style.left = x + 'px'; tip.style.top = Math.max(0, Math.min(wr.height - h, y)) + 'px';
-    };
+    // hovering an axis only highlights it on the chart (no popup)
+    const show = i => radarHi(i);
     // hover readout on the "Over time" line graph: exact share for the nearest era / year
     root.querySelectorAll('.trendsvg').forEach(tsvg => {
       let pts = []; try { pts = JSON.parse(tsvg.dataset.pts || '[]'); } catch (e) {}

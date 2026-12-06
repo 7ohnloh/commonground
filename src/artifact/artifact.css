@@ -848,7 +848,7 @@ aside{gap:24px}
 .eradar .dm{fill:var(--c)}
 .eradar .sp.on{stroke:rgba(43,63,224,.4);stroke-dasharray:none;stroke-width:1.25}
 .eradar .al.on{font-weight:600;fill:#2B3FE0}
-.eradar .rwrap svg{cursor:crosshair}
+.eradar .rwrap svg{cursor:pointer}
 .eradar .rwrap{position:relative}
 .eradar .ectags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
 .eradar .ectags span{font-size:12px;color:var(--muted);margin-right:2px}
@@ -2642,3 +2642,11 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #awardsView .rkblock .ins .vsw button i{display:block;width:12px;height:12px;border-radius:50%;transition:transform .25s ease}
 #awardsView .rkblock .ins .vsw button.on{transform:none}
 #awardsView .rkblock .ins .vsw button.on i{transform:scale(1.35)}
+
+/* ==== Award trends: expert yellow only on the winners bar and the spider chart; everything else keeps the orange accent ==== */
+#awardsView .erasum .wst i.s{background:#F5C64F}
+#awardsView .eradar .pm{fill:rgba(245,198,79,.2);stroke:#C99A1E}
+#awardsView .eradar .dm,#awardsView .eradar .dr{fill:#F5C64F}
+#awardsView .eradar .sp.on,#awardsView .eradar .sp.pin{stroke:rgba(201,154,30,.6)}
+#awardsView .eradar .rlg i.m,#awardsView .eradar .hd4 .n i,#awardsView .eradar .cl4.n i{background:#F5C64F}
+#awardsView .eradar .rlg2 i{border-top-color:#C99A1E}
