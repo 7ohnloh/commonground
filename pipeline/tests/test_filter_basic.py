@@ -160,5 +160,11 @@ class Main(unittest.TestCase):
         self.assertEqual(out["e1"]["filter"]["status"], "kept")
 
 
+class KnownNames(unittest.TestCase):
+    def test_listed_first_names_are_blanked_whole_word_only(self):
+        self.assertEqual(fb.redact("Thanks Mark and Yuna!"), "Thanks [name] and [name]!")
+        self.assertEqual(fb.redact("Marks n spenser, marked down"), "Marks n spenser, marked down")
+
+
 if __name__ == "__main__":
     unittest.main()

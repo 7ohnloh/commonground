@@ -2650,3 +2650,7 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #awardsView .eradar .sp.on,#awardsView .eradar .sp.pin{stroke:rgba(201,154,30,.6)}
 #awardsView .eradar .rlg i.m,#awardsView .eradar .hd4 .n i,#awardsView .eradar .cl4.n i{background:#F5C64F}
 #awardsView .eradar .rlg2 i{border-top-color:#C99A1E}
+/* ==== Building page: real quotes with working source links ==== */
+#sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
+#sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
+#sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}

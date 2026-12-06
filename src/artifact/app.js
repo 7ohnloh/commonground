@@ -6,6 +6,7 @@ import ctxData from './data/context.json'
 import awardsData from './data/awards.json'
 import erasData from './data/eras.json'
 import photosData from './data/photos.json'
+import quotesData from './data/quotes.json'
 
 let started = false
 
@@ -240,7 +241,7 @@ export function initArtifact() {
     if (S.mode==='gap') { const g=gap(a.P,a.E,mP,mE); l1 = none ? 'No buildings tracked here yet' : thin ? 'Not enough evidence yet' : (Math.abs(g)<.15 ? 'Balanced attention' : (g>0?'Public-led':'Expert-led')); l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert across '+a.n+' building'+(a.n===1?'':'s'); }
     if (S.mode==='silence') { l1 = none ? 'No buildings tracked here yet' : thin ? 'Thin evidence: collect more data here' : 'Enough evidence to read'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert'; }
     if (S.mode==='value') {
-      if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; }
+      if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert (needs '+THIN+' public)'; }
       else if (!S.dims.length) l1 = 'Pick values to compare';
       else { const r = S.dims.map(i=>[i, ((a.pub[i]+a.exp[i])/(a.P+a.E))/dimMean[i]]).sort((x,y)=>y[1]-x[1]); l1 = 'Most vocal about '+DIMS[r[0][0]]; l2 = r.map(([i,v])=>DIMS[i]+' '+(v>=1?'+':'')+Math.round((v-1)*100)+'%').join(' · ')+' vs city average'; }
     }
@@ -297,7 +298,8 @@ export function initArtifact() {
         ${row('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
         ${row('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
       </div>
-      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence. Treat as inconclusive.</div>' : ''}
+      <div class="meta">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}</div>
+      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence (needs '+THIN+'+ public, 3+ expert). Treat as inconclusive.</div>' : ''}
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
     $('pop').hidden = false; placePop(); readout();
   }
@@ -438,6 +440,8 @@ export function initArtifact() {
    pub:[["Honestly one of the nicest-looking places around here.","The design is so photogenic, my friends always ask where this is."],["Easy to get around, everything you need is close by.","Lifts, shelters, ramps: it just works for my parents."],["I've been coming here since I was a kid, it feels like mine.","Whenever I'm back in town this is the first place I visit."],["We bump into neighbours here every weekend.","My kids made friends at the playground here."],["Reminds me of what this area used to be.","My grandparents talk about this place all the time."],["So much greenery, it's cooler than the street outside.","You can hear birds even though it's in the middle of town."],["The food and shops always bring a crowd.","Rent around here went up after it opened, ha."],["Still looks well kept after all these years.","You can tell it was built properly, nothing feels flimsy."],["My go-to place to unwind after work.","Walking here every evening really helps my stress."],["Fits the neighbourhood, doesn't feel out of place.","Connects nicely to the MRT and the park next door."]],
    exp:[["A composed, legible form with a restrained material palette.","The massing is confident without being showy."],["Circulation is clear and the plan adapts well to changing use.","A plan that anticipates how use will shift over decades."],["The place builds familiarity and belonging through repeated, everyday use.","Residents form a lasting bond with it over time."],["Shared spaces are generous and genuinely public.","It makes room for everyday encounters across generations."],["It reinterprets local typologies without pastiche.","Memory of place is carried into a contemporary language."],["Passive strategies and greenery are integral, not applied.","Climate response drives the architecture rather than decorating it."],["A robust model for long-term value and upkeep.","Demonstrates that public value and commercial viability can align."],["Detailing and construction are carried out with precision.","An inventive structural approach, carefully resolved."],["Comfort, daylight and air are treated as design priorities.","Restorative qualities are designed in, not left to chance."],["The project knits carefully into its surroundings.","It responds to the street, the skyline and the neighbours in equal measure."]]
   };
+  // Real public quote for value i (quotes.json "values", from tagged comments), or null.
+  const realQ = (b, i, n=0) => { const v = (((quotesData && quotesData.buildings) || {})[b.id] || {}).values; const q = v && v[DIMS[i]]; return q && q.length ? q[n % q.length] : null; };
   const pickV = (side, i, b, n=0) => { const pool = VOICE[side][i]; const h = [...(b.id+side)].reduce((s,c)=>s+c.charCodeAt(0),0); return pool[(h+n) % pool.length]; };
   const citation = b => { const top = DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1]).slice(0,2).map(x=>x[0]);
     return `“${pickV('exp',top[0],b)} ${pickV('exp',top[1],b,1)}”`; };
@@ -466,7 +470,7 @@ export function initArtifact() {
     RD.b = b;
     $('svName').textContent = b.name;
     const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ')+b.year : '';
-    $('svSub').textContent = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
+    $('svSub').textContent = [title(b.area), b.type, yr, fmt(b.P)+' public comments · '+fmt(b.E)+' expert sources'+(b.P < THIN || b.E < 3 ? ' (thin evidence)' : '')].filter(Boolean).join(' · ');
     const I = INFO[b.id] || ['—','—','—','—','—','—','—'];
     $('svStory').textContent = I[6]; $('svPhoto').innerHTML = photoHTML(b); $('svAwards').innerHTML = awardsHTML(b);
     const ph = s => `<span class="ph">[${s}]</span>`;
@@ -495,8 +499,8 @@ export function initArtifact() {
     $('svSum').innerHTML = `<div><div class="k">Summary</div></div>` +
       ['shared','pub','exp','thin'].map(k=>`<div class="grp"><span class="tag" style="--c:${CAT[k].c};--tc:${CAT[k].tc}">${CAT[k].tag}</span><div class="txt"><b>${esc(list(groups[k]))}</b> ${CAT[k].note}</div></div>`).join('') +
       `<div class="gap"><div class="k">Biggest gap</div><div class="big"><span>${esc(DIMS[best.i])}</span><span>${Math.abs(best.d)} points more from ${best.d>0?'the public':'experts'}</span></div>
-       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>“${esc(pickV('pub',best.i,b))}”<br><span style="color:#8C877D;font-size:12px">Google Maps review</span></span></div>
-       <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Award jury citation (SIA / PDA)' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
+       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+esc(q.source)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : '“'+esc(pickV('pub',best.i,b))+'”<br><span style="color:#8C877D;font-size:12px">Sample text, not a real review</span>')(realQ(b,best.i))}</span></div>
+       <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Sample text, not yet a real citation' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
     drawRadar(); renderResources('all');
   }
   const CTX = ctxData;
@@ -570,7 +574,7 @@ export function initArtifact() {
     const b = RD.b, k = classify(b,i), s = pct(b,i), C = CAT[k], d = FULL(DIMS[i]);
     const tp = themesFor(b,i,'pub'), te = themesFor(b,i,'exp');
     const side = (c, who, n, tot, th) => `<div style="--c:${c}"><div class="h">${who}: ${n} of ${tot} mention it</div>
-      ${n ? `<div class="th">Mostly about ${esc(th[0])} and ${esc(th[1])}</div><div class="qt">“${esc(pickV(who==='Public'?'pub':'exp', i, b))}”</div>` : `<div class="th">Not mentioned yet</div>`}</div>`;
+      ${n ? (who==='Public' && b.pubTagged ? (q => q ? `<div class="qt">“${esc(q.text)}”</div><div class="th">${esc(q.source)}</div>` : `<div class="th">No quote to show yet</div>`)(realQ(b,i)) : `<div class="th">Mostly about ${esc(th[0])} and ${esc(th[1])} (sample)</div><div class="qt">“${esc(pickV(who==='Public'?'pub':'exp', i, b))}”</div>`) : `<div class="th">Not mentioned yet</div>`}</div>`;
     const cmp = RD.cmp ? `<p>${esc(RD.cmp.name)}: ${Math.round(series.cmp[i])}% average mention.</p>` : '';
     $('rtip').innerHTML = `<div class="d">${esc(d)}</div>
       <span class="cat" style="--c:${k==='shared'||k==='quiet'||k==='thin'?'#5E5A52':C.c}">${C.tag}</span>
@@ -606,6 +610,31 @@ export function initArtifact() {
         <div class="tags">${r.dims.map(d=>`<span>${esc(d)}</span>`).join('')}</div></div>
       <span class="open" aria-disabled="true">Source link <span aria-hidden="true">↗</span></span></li>`).join('');
   }
+  // Real quotes with working source links, from pipeline/export_quotes.py (data/quotes.json).
+  // Buildings with no real quotes yet keep the sample list above and its "illustrative" footnote.
+  const QUOTES = (quotesData && quotesData.buildings) || {};
+  const _renderResources = renderResources;
+  renderResources = function(f){
+    const q = QUOTES[RD.b && RD.b.id];
+    const sampleNote = document.querySelector('#sentimentView .res > .note');
+    if (sampleNote) sampleNote.hidden = !!(q && q.items && q.items.length);
+    if (!q || !q.items || !q.items.length) {
+      _renderResources(f);
+      return;
+    }
+    const all = q.items, n = s => all.filter(r=>r.side===s).length;
+    const opts = [['all','All '+all.length],['pub','Public '+n('pub')],['exp','Expert '+n('exp')]];
+    $('resF').innerHTML = opts.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join('');
+    $('resF').querySelectorAll('button').forEach(x=>x.onclick=()=>renderResources(x.dataset.f));
+    const link = u => /^https?:\/\//.test(u||'') ? `<a class="open rq-link" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Source link <span aria-hidden="true">↗</span></a>` : '';
+    const rows = all.filter(r=>f==='all'||r.side===f).map(r=>`<li>
+      <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'}${r.date ? ' · '+esc(String(r.date).slice(0,4)) : ''}</div>
+      <div><div class="src">${esc(r.source||'')}</div><div class="q">“${esc(r.text)}”</div></div>
+      ${link(r.url)}</li>`).join('');
+    const empty = f==='exp' ? 'No expert writing found for this building.' : f==='pub' ? 'No public comments collected for this building.' : '';
+    $('resL').innerHTML = (rows || `<li class="rq-note"><p class="note">${empty}</p></li>`) +
+      `<li class="rq-note"><p class="note">Real excerpts: showing ${all.length} of ${q.public_total} public comments and ${q.expert_total} expert texts collected. Reviewer names are never stored; names inside comments are blanked. Quotes are not yet tagged by value.</p></li>`;
+  };
   
   // ---- Award trends ----
   const YEARS = Array.from({length:21},(_,i)=>2006+i);
