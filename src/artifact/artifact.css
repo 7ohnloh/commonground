@@ -2654,3 +2654,46 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
 #sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
 #sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}
+/* ==== Map: "Map limits" button beside the three map views ==== */
+#mapSec .modebar{display:flex;align-items:stretch;gap:16px}
+#mapSec .modebar .modes{flex:1 1 auto;grid-template-columns:repeat(3,minmax(0,1fr))}
+#mapSec .modebar .mode.lim{flex:0 0 220px;align-self:center;border:1px dashed #F05628!important;border-radius:12px;padding:10px 14px!important;background:transparent;color:var(--ink);gap:2px}
+#mapSec .modebar .mode.lim::after{display:none}
+#mapSec .modebar .mode.lim .t b{font-size:15px;font-weight:500}
+#mapSec .modebar .mode.lim .q{font-size:12.5px;color:var(--muted)}
+#mapSec .modebar .mode.lim:hover{background:#FDEDE5!important}
+#mapSec .modebar .mode.lim[aria-pressed=true]{background:#F05628!important;border-style:solid!important;color:#fff}
+#mapSec .modebar .mode.lim[aria-pressed=true] .q{color:#fff}
+@media (max-width:760px){#mapSec .modebar{flex-direction:column;gap:10px}#mapSec .modebar .modes{grid-template-columns:repeat(2,minmax(0,1fr))}#mapSec .modebar .modes .mode:nth-child(3){grid-column:1/-1}#mapSec .modebar .mode.lim{flex:0 0 auto;align-self:stretch}}
+
+/* ==== Header: orange hover on nav (Heat map, Award Trends, Our Framework) ==== */
+.mast nav a{transition:color .15s,border-color .15s}
+.mast nav a:is(:hover,:focus-visible),.mast nav a[aria-current=page]:is(:hover,:focus-visible){color:#F05628;border-bottom-color:#F05628}
+.mast .framework-link{transition:background .15s,border-color .15s,color .15s}
+.mast .framework-link:is(:hover,:focus-visible){background:#F05628;border-color:#F05628;color:#fff}
+
+/* ==== Map hero: "See it on the map" stays white on hover (no white box, no colour change) ==== */
+#hero3 .bod .go{transition:none}
+#hero3 .bod .go:is(:hover,:focus-visible){background-color:transparent;background-image:linear-gradient(#fff,#fff);background-repeat:no-repeat;background-position:0 85%;background-size:100% 1px;color:#fff;transform:none}
+
+/* ==== Map: building pop-up with photo, "Both value" featured, public/expert smaller at the bottom ==== */
+#mapSec #pop .pop-ph{position:relative;margin:-18px -18px 14px;aspect-ratio:16/9;overflow:hidden;border-radius:13px 13px 0 0;background:#E4DECF}
+#mapSec #pop .pop-ph img{display:block;width:100%;height:100%;object-fit:cover}
+#mapSec #pop .pop-ph .cr{position:absolute;right:8px;bottom:6px;font-size:10px;line-height:1.2;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+#mapSec #pop .pv-both{margin-top:14px;padding:12px 14px;border-radius:12px;background:#F4F2EE}
+#mapSec #pop .pv-both .h{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+#mapSec #pop .pv-both .v{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#mapSec #pop .pv-both .v span{font-size:16px;font-weight:600;line-height:1.2;padding:6px 12px;border-radius:999px;background:var(--ink);color:#fff}
+#mapSec #pop .pv-both em{font-size:13px;font-style:normal;color:var(--muted)}
+#mapSec #pop .pv-split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+#mapSec #pop .pv-side .h{display:flex;align-items:center;gap:6px;font-size:11px;line-height:1.25;color:var(--muted)}
+#mapSec #pop .pv-side .h::before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:var(--c)}
+#mapSec #pop .pv-side .v{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+#mapSec #pop .pv-side .v span{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--fg)}
+#mapSec #pop .pv-side em{font-size:11px;font-style:normal;color:#9A948A}
+#mapSec #pop .meta.src{margin-top:12px;font-size:11px}
+#mapSec #pop .pop-ph::after{content:'';position:absolute;inset:auto 0 0;height:36px;background:linear-gradient(transparent,rgba(0,0,0,.45));pointer-events:none}
+#mapSec #pop .pop-ph .cr{z-index:1}
+/* "Both value" tags: smaller, filled in each value's own colour (same as a selected chip in the Value attribute view) */
+#mapSec #pop .pv-both .v span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:4px 11px 4px 9px;background:var(--c,var(--ink));color:#fff}
+#mapSec #pop .pv-both .v span::before{content:'';width:7px;height:7px;border-radius:50%;background:#fff}
