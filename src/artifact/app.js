@@ -291,19 +291,21 @@ export function initArtifact() {
     DIMS.forEach((d,i)=>{ const s=pct(b,i), c=classify(b,i);
       if (c==='shared') both.push([d,s.p+s.e]); else if (c==='pub') pubM.push([d,s.p-s.e]); else if (c==='exp') expM.push([d,s.e-s.p]); });
     const top = a => a.sort((x,y)=>y[1]-x[1]).slice(0,3).map(x=>x[0]);
-    const row = (label, c, bg, fg, arr) => `<div class="r"><div class="h" style="--c:${c}">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--bg:${bg};--fg:${fg}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
     const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ') + b.year : '';
     const meta = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
-    $('pop').innerHTML = `<h3 id="popT">${esc(b.name)}</h3>
+    // Pop-up layout: photo (if any) → name/meta/award → "Both value" featured → public/expert side by side, smaller → source line → button
+    const ph = photosData[b.id];
+    const side = (label, c, bg, fg, arr) => `<div class="pv-side" style="--c:${c}"><div class="h">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--bg:${bg};--fg:${fg}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
+    $('pop').innerHTML = `${ph && ph.src ? `<div class="pop-ph"><img src="${esc(ph.src)}" alt="${esc(b.name)}">${ph.credit ? `<span class="cr">${esc(ph.credit)}</span>` : ''}</div>` : ''}
+      <h3 id="popT">${esc(b.name)}</h3>
       <div class="meta">${esc(meta)}</div>
       ${b.award ? `<span class="award">${esc(b.award)}</span>` : ''}
-      <div class="pv">
-        ${row('Both value','#17161A','#EEEAE2','#17161A',both)}
-        ${row('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
-        ${row('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
+      <div class="pv-both"><div class="h">Both value</div><div class="v">${both.length ? top(both).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>No shared value stands out</em>'}</div></div>
+      <div class="pv-split">
+        ${side('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
+        ${side('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
       </div>
-      <div class="meta">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}</div>
-      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence (needs '+THIN+'+ public, 3+ expert). Treat as inconclusive.</div>' : ''}
+      <div class="meta src">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}</div>
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
     $('pop').hidden = false; placePop(); readout();
   }
