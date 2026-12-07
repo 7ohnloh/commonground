@@ -2657,3 +2657,9 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #mapSec .modebar .mode.lim[aria-pressed=true]{background:#F05628!important;border-style:solid!important;color:#fff}
 #mapSec .modebar .mode.lim[aria-pressed=true] .q{color:#fff}
 @media (max-width:760px){#mapSec .modebar{flex-direction:column;gap:10px}#mapSec .modebar .modes{grid-template-columns:repeat(2,minmax(0,1fr))}#mapSec .modebar .modes .mode:nth-child(3){grid-column:1/-1}#mapSec .modebar .mode.lim{flex:0 0 auto;align-self:stretch}}
+
+/* ==== Header: orange hover on nav (Heat map, Award Trends, Our Framework) ==== */
+.mast nav a{transition:color .15s,border-color .15s}
+.mast nav a:is(:hover,:focus-visible),.mast nav a[aria-current=page]:is(:hover,:focus-visible){color:#F05628;border-bottom-color:#F05628}
+.mast .framework-link{transition:background .15s,border-color .15s,color .15s}
+.mast .framework-link:is(:hover,:focus-visible){background:#F05628;border-color:#F05628;color:#fff}
