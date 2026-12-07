@@ -2663,3 +2663,7 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 .mast nav a:is(:hover,:focus-visible),.mast nav a[aria-current=page]:is(:hover,:focus-visible){color:#F05628;border-bottom-color:#F05628}
 .mast .framework-link{transition:background .15s,border-color .15s,color .15s}
 .mast .framework-link:is(:hover,:focus-visible){background:#F05628;border-color:#F05628;color:#fff}
+
+/* ==== Map hero: "See it on the map" stays white on hover (no white box, no colour change) ==== */
+#hero3 .bod .go{transition:none}
+#hero3 .bod .go:is(:hover,:focus-visible){background-color:transparent;background-image:linear-gradient(#fff,#fff);background-repeat:no-repeat;background-position:0 85%;background-size:100% 1px;color:#fff;transform:none}
