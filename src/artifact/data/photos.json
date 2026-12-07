@@ -50,5 +50,14 @@
  "hive": {
   "src": "photos/hive.jpg",
   "credit": "Photo: NTU"
+ },
+ "mbs": {
+  "src": "photos/mbs.avif",
+  "credit": "Photo: Marina Bay Sands (marinabaysands.com)",
+  "gallery": [
+   { "src": "photos/mbs-flowers.jpg", "credit": "Photo: Marina Bay Sands (marinabaysands.com)", "cap": "The three towers seen from Gardens by the Bay" },
+   { "src": "photos/mbs-topview.avif", "credit": "Photo: Safdie Architects (safdiearchitects.com)", "cap": "Aerial view of the towers, SkyPark and podium" },
+   { "src": "photos/mbs-evening.jpg", "credit": "Photo: Wikipedia (simple.wikipedia.org)", "cap": "The towers, ArtScience Museum and Shoppes lit up at dusk, across the bay" }
+  ]
  }
 }

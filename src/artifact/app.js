@@ -505,8 +505,8 @@ export function initArtifact() {
     $('svSum').innerHTML = `<div><div class="k">Summary</div></div>` +
       ['shared','pub','exp','thin'].map(k=>`<div class="grp"><span class="tag" style="--c:${CAT[k].c};--tc:${CAT[k].tc}">${CAT[k].tag}</span><div class="txt"><b>${esc(list(groups[k]))}</b> ${CAT[k].note}</div></div>`).join('') +
       `<div class="gap"><div class="k">Biggest gap</div><div class="big"><span>${esc(DIMS[best.i])}</span><span>${Math.abs(best.d)} points more from ${best.d>0?'the public':'experts'}</span></div>
-       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+esc(q.source)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : '“'+esc(pickV('pub',best.i,b))+'”<br><span style="color:#8C877D;font-size:12px">Sample text, not a real review</span>')(realQ(b,best.i))}</span></div>
-       <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Sample text, not yet a real citation' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
+       <div class="ex"><i style="background:var(--pub,#E0482E);border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+esc(q.source)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : '“'+esc(pickV('pub',best.i,b))+'”<br><span style="color:#8C877D;font-size:12px">Sample text, not a real review</span>')(realQ(b,best.i))}</span></div>
+       <div class="ex"><i style="background:var(--exp,#2B3FE0);transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Sample text, not yet a real citation' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
     drawRadar(); renderResources('all');
   }
   const CTX = ctxData;
@@ -540,7 +540,7 @@ export function initArtifact() {
   
   function drawRadar(){
     const b = RD.b, svg = $('rd'); svg.innerHTML = '';
-    const R = 190, n = DIMS.length, MX = 70;
+    const R = 190, n = DIMS.length, MX = b.mbsCase ? 100 : 70; // MBS case study: edge = 100% so no share is cut off; other buildings keep 70%
     const ang = i => -Math.PI/2 + i*2*Math.PI/n;
     const P = (i,v) => [Math.cos(ang(i))*R*Math.min(1,v/MX), Math.sin(ang(i))*R*Math.min(1,v/MX)];
     [.25,.5,.75,1].forEach(f=>el('circle',{r:R*f,fill:'none',stroke:'#BDB3A0','stroke-dasharray':'3 5','stroke-width':1},svg));
@@ -549,17 +549,19 @@ export function initArtifact() {
       const tx=el('text',{x:lx,y:ly,'text-anchor':Math.abs(lx)<10?'middle':(lx>0?'start':'end'),'dominant-baseline':'middle',fill:'#33302B','font-size':13,'font-family':'Inter Tight, sans-serif'},svg); tx.textContent=d; });
     const peers = peersOf(b);
     const series = {
-      peer: DIMS.map((d,i)=>peers.reduce((s,x)=>s+(pct(x,i).p+pct(x,i).e)/2,0)/peers.length),
+      // MBS case study: the third line is the building's combined score (public and expert shares averaged, equal weight), not peers.
+      peer: b.mbsCase ? DIMS.map((d,i)=>(pct(b,i).p+pct(b,i).e)/2) : DIMS.map((d,i)=>peers.reduce((s,x)=>s+(pct(x,i).p+pct(x,i).e)/2,0)/peers.length),
       exp: DIMS.map((d,i)=>pct(b,i).e),
       pub: DIMS.map((d,i)=>pct(b,i).p),
       cmp: RD.cmp ? DIMS.map((d,i)=>(pct(RD.cmp,i).p+pct(RD.cmp,i).e)/2) : null
     };
     RD.series = series;
-    const style = { peer:['#8A8375','rgba(138,131,117,.15)'], exp:['#2B3FE0','rgba(43,63,224,.16)'], pub:['#E0482E','rgba(224,72,46,.2)'], cmp:['#3FA37A','rgba(63,163,122,.12)'] };
+    const cv = (n, d) => getComputedStyle(svg).getPropertyValue(n).trim() || d, cP = cv('--pub','#E0482E'), cE = cv('--exp','#2B3FE0');
+    const style = { peer:b.mbsCase ? ['#F05628','rgba(240,86,40,.14)'] : ['#8A8375','rgba(138,131,117,.15)'], exp:[cE,cE+'29'], pub:[cP,cP+'33'], cmp:['#3FA37A','rgba(63,163,122,.12)'] };
     const on = k => k==='cmp' ? !!RD.cmp : RD[k];
     ['cmp','peer','exp','pub'].forEach(k=>{ if (!on(k)) return;
       const pts = series[k].map((v,i)=>P(i,v));
-      el('polygon',{points:pts.map(p=>p.join(',')).join(' '),fill:style[k][1],stroke:style[k][0],'stroke-width':2,'stroke-linejoin':'round','stroke-dasharray':k==='peer'||k==='cmp'?'5 4':'none'},svg);
+      el('polygon',{points:pts.map(p=>p.join(',')).join(' '),fill:style[k][1],stroke:style[k][0],'stroke-width':2,'stroke-linejoin':'round','stroke-dasharray':(k==='peer'&&!b.mbsCase)||k==='cmp'?'5 4':'none'},svg);
     });
     ['cmp','peer','exp','pub'].forEach(k=>{ if (!on(k)) return;
       series[k].forEach((v,i)=>{ const [x,y]=P(i,v);
@@ -584,7 +586,7 @@ export function initArtifact() {
     const cmp = RD.cmp ? `<p>${esc(RD.cmp.name)}: ${Math.round(series.cmp[i])}% average mention.</p>` : '';
     $('rtip').innerHTML = `<div class="d">${esc(d)}</div>
       <span class="cat" style="--c:${k==='shared'||k==='quiet'||k==='thin'?'#5E5A52':C.c}">${C.tag}</span>
-      <div class="say">${side('#E0482E','Public', b.pub[i], b.P, tp)}${side('#2B3FE0','Expert', b.exp[i], b.E, te)}</div>${cmp}`;
+      <div class="say">${side('var(--pub,#E0482E)','Public', b.pub[i], b.P, tp)}${side('var(--exp,#2B3FE0)','Expert', b.exp[i], b.E, te)}</div>${cmp}`;
     const tip = $('rtip'); tip.hidden = false;
     const card = tip.parentElement.getBoundingClientRect(), r = node.getBoundingClientRect();
     let x = r.left - card.left + 16, y = r.top - card.top - tip.offsetHeight/2;
@@ -611,7 +613,7 @@ export function initArtifact() {
     $('resF').innerHTML = opts.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join('');
     $('resF').querySelectorAll('button').forEach(x=>x.onclick=()=>renderResources(x.dataset.f));
     $('resL').innerHTML = all.map((r,ix)=>({...r,ix})).filter(r=>f==='all'||r.side===f).map(r=>`<li>
-      <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'} · ${r.yr}</div>
+      <div class="who" style="--c:${r.side==='pub'?'var(--pub,var(--ora))':'var(--exp,var(--blue))'}">${r.side==='pub'?'Public':'Expert'} · ${r.yr}</div>
       <div><div class="src">${esc(r.src)}</div><div class="q">“${esc(pickV(r.side, DIMS.indexOf(r.dims[r.ix%r.dims.length]), b, r.ix))}”</div>
         <div class="tags">${r.dims.map(d=>`<span>${esc(d)}</span>`).join('')}</div></div>
       <span class="open" aria-disabled="true">Source link <span aria-hidden="true">↗</span></span></li>`).join('');
@@ -634,7 +636,7 @@ export function initArtifact() {
     $('resF').querySelectorAll('button').forEach(x=>x.onclick=()=>renderResources(x.dataset.f));
     const link = u => /^https?:\/\//.test(u||'') ? `<a class="open rq-link" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Source link <span aria-hidden="true">↗</span></a>` : '';
     const rows = all.filter(r=>f==='all'||r.side===f).map(r=>`<li>
-      <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'}${r.date ? ' · '+esc(String(r.date).slice(0,4)) : ''}</div>
+      <div class="who" style="--c:${r.side==='pub'?'var(--pub,var(--ora))':'var(--exp,var(--blue))'}">${r.side==='pub'?'Public':'Expert'}${r.date ? ' · '+esc(String(r.date).slice(0,4)) : ''}</div>
       <div><div class="src">${esc(r.source||'')}</div><div class="q">“${esc(r.text)}”</div></div>
       ${link(r.url)}</li>`).join('');
     const empty = f==='exp' ? 'No expert writing found for this building.' : f==='pub' ? 'No public comments collected for this building.' : '';
@@ -642,6 +644,674 @@ export function initArtifact() {
       `<li class="rq-note"><p class="note">Real excerpts: showing ${all.length} of ${q.public_total} public comments and ${q.expert_total} expert texts collected. Reviewer names are never stored; names inside comments are blanked. Quotes are not yet tagged by value.</p></li>`;
   };
   
+  // ---- Sentiment page: MBS case study (visual panel + building explorer) ----
+  // Only buildings listed in VIS get the visual panel (#svVis) and the building explorer (#mx).
+  // All case-study content (comments, tags, features, counts, findings) comes from data/mbs-case-study/*.json,
+  // written by pipeline/mbs_export_sheet.py. It is loaded only when the MBS page opens.
+  // Photos tab: the building's entry in data/photos.json, its main photo first, then any { src, credit, cap } in "gallery".
+  const VIS = { mbs: {} };
+  const MBS = { data:null, load:null };
+  const mbsData = () => MBS.load || (MBS.load = Promise.all([
+    import('./data/mbs-case-study/tags.json'), import('./data/mbs-case-study/features.json'),
+    import('./data/mbs-case-study/comments.json'), import('./data/mbs-case-study/meta.json'), import('./data/mbs-case-study/findings.json'),
+    import('./data/mbs-case-study/keyfindings.json')
+  ]).then(([t,f,c,m,x,kf]) => (MBS.data = { tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default })));
+  // Which features (and so which tags) belong to each part of the explorer drawing, the counts and the
+  // finding for each part all come from findings.json (EXPLORER_PARTS in pipeline/mbs_export_sheet.py).
+  const mbsFinding = id => MBS.data.findings.parts.find(p=>p.part===id);
+  const MBSCAT = { common_ground:'Common ground', contrasting:'Contrasting', public_mainly:'Mainly public', expert_mainly:'Mainly experts', thin:'Thin evidence', none:'No tagged comments',
+    // Current categories from pipeline/mbs_export_sheet.py (the sheet's Key findings rules); the ones above are kept as fallbacks.
+    mostly_public:'Mostly public', mostly_expert:'Mostly expert', public_only:'Public only', expert_only:'Expert only', agree_negative:'Agree (negative)', shared:'Shared', not_enough_data:'Not enough data' };
+  // Value findings from the sheet: labels, gaps and thin flags from findings.json "values", in the order and with the
+  // hand-written "What the data shows" text of keyfindings.json. Used by the Key findings box, the Summary and the chart tips.
+  const MBSVG = [
+    { k:'shared', tag:'Shared', cats:['shared'], c:'var(--mid)', tc:'#B8411C', note:'Both groups raise it, with no big gap between them.' },
+    { k:'pub', tag:'Mostly public', cats:['mostly_public','public_only'], c:'var(--pub)', tc:'var(--pub-d)', note:'The public raise it far more than experts (40+ points), or only the public do.' },
+    { k:'exp', tag:'Mostly expert', cats:['mostly_expert','expert_only'], c:'var(--exp)', tc:'var(--exp-d)', note:'Experts raise it far more than the public (40+ points), or only experts do.' },
+    { k:'contrast', tag:'Contrasting', cats:['contrasting'], c:'#141414', tc:'#141414', note:'Both raise it, but one side is positive overall and the other negative.' },
+    { k:'neg', tag:'Agree (negative)', cats:['agree_negative'], c:'#141414', tc:'#141414', note:'Both raise it, and both are negative overall.' },
+    { k:'none', tag:'Not enough data', cats:['not_enough_data'], c:'#8A8375', tc:'#5F5A50', note:'Too few comments on either side to compare.' }
+  ];
+  function mbsValues(){
+    const F = MBS.data.findings.values, kf = (MBS.data.keyfindings && MBS.data.keyfindings.values) || [];
+    const order = kf.map(o=>o.value).concat(F.map(o=>o.value)).filter((v,i,a)=>a.indexOf(v)===i);
+    return order.map(v=>{ const f = F.find(o=>o.value===v), t = kf.find(o=>o.value===v); return f && Object.assign({}, f, { text:t ? t.text : '' }); }).filter(Boolean);
+  }
+  const mbsGroup = f => MBSVG.find(g=>g.cats.includes(f.category)) || MBSVG[MBSVG.length-1];
+  // A value's name with the thin flag, e.g. "Technical (thin)". Public-only / expert-only values sit in the "Mostly" column
+  // without a qualifier; the chart tip still gives their exact label.
+  const mbsValName = f => f.value + (f.thin ? ' (thin)' : '');
+  // Biggest gap = the widest "mostly public / mostly expert" value, preferring ones that are not thin.
+  const mbsGap = vals => { const m = vals.filter(f=>f.category==='mostly_public' || f.category==='mostly_expert');
+    return (m.filter(f=>!f.thin).length ? m.filter(f=>!f.thin) : m).sort((a,b)=>b.gap-a.gap)[0] || null; };
+  // "Where they agree" / "Where they differ" for a finding: the public and expert share of each value as two bars,
+  // why a value differs, and under each list one tagged quote per side (looked up in tags.json, with comment ID and source).
+  function mbsAD(f){
+    if (!f) return '';
+    const names = (f.features||[]).map(x=>x.feature), ids = { Public:(f.public && f.public.ids) || [], Expert:(f.expert && f.expert.ids) || [] };
+    const bar = (cls, v) => `<span class="b ${cls}"><span class="tr"><i style="width:${Math.min(100, v)}%"></i></span><b>${v}%</b></span>`;
+    const quote = (rows, side) => { for (const o of rows){ const t = MBS.data.tags.find(x=>x.side===side && ids[side].includes(x.comment_id) && names.includes(x.feature) && x.values[o.value] && x.quote);
+      if (t) return `<li class="${side==='Public'?'p':'e'}">“${esc(t.quote)}”<span>${esc(t.comment_id)} · ${esc(mbsSrc(t.comment_id))} · ${esc(o.value)} ${esc(t.values[o.value])}</span></li>`; } return ''; };
+    const list = (h, rows, why) => `<div class="mx-adl"><h5>${h}</h5>${rows.length ? `<div class="mx-adk"><span></span><span>Public</span><span>Expert</span></div>` +
+      rows.map(o=>`<div class="mx-adr"><span class="v">${esc(o.value)}${why ? `<em>${esc(o.reason)}</em>` : ''}</span>${bar('p', o.public_share)}${bar('e', o.expert_share)}</div>`).join('') +
+      `<ul class="mx-adq">${quote(rows,'Public')}${quote(rows,'Expert')}</ul>` : `<p class="mx-adn">${why ? 'No value where the two groups clearly differ.' : 'No value both groups raise the same way.'}</p>`}</div>`;
+    const pn = f.public ? f.public.comments : 0, en = f.expert ? f.expert.comments : 0;
+    if (!f.agree_values.length && !f.differ_values.length && (pn < 3 || en < 1))
+      return `<div class="mx-ad"><p class="mx-adn">Where they agree or differ needs both groups (${esc(MBS.data.findings.rules.common_ground.split(',')[0])}). This part has ${pn} public and ${en} expert.</p></div>`;
+    return `<div class="mx-ad">${list('Where they agree', f.agree_values, false)}${list('Where they differ', f.differ_values, true)}</div>`;
+  }
+  const mbsSrc = id => { const c = MBS.data.comments.find(x=>x.id===id); return c ? String(c.source||'').replace(/\s*\(.*$/,'') : ''; };
+  // Counts and shares come from the finding's side profile (fs); quotes come from the part's tags.
+  function mbsSide(tags, side, fs){
+    const ts = tags.filter(t=>t.side===side), V = MBS.data.meta.values, vals = (fs && fs.values) || {};
+    const per = V.map(v=>{ const o = vals[v]; return { v, n:o ? o.comments : 0, pos:o ? o.positive : 0, neg:o ? o.negative : 0 }; });
+    const seen = new Set(), quotes = ts.filter(t=>t.quote && !seen.has(t.comment_id) && seen.add(t.comment_id)).map(t=>[t.quote, mbsSrc(t.comment_id)]);
+    return { n: fs ? fs.comments : 0, per, share: V.map(v=>vals[v] ? vals[v].share : 0), quotes, ranked: per.filter(o=>o.n).sort((a,b)=>b.n-a.n) };
+  }
+  const MXP = {};
+  function mxPart(id){
+    if (MXP[id]) return MXP[id];
+    const D = MBS.data, f = mbsFinding(id) || { part:id, category:'none', thin:false, public:null, expert:null, agree_values:[], differ_values:[], features:[] };
+    const names = f.features.map(x=>x.feature);
+    const tags = D.tags.filter(t=>names.includes(t.feature));
+    const feats = names.map(n=>D.features.find(x=>x.name===n)).filter(Boolean);
+    const pub = mbsSide(tags,'Public',f.public), exp = mbsSide(tags,'Expert',f.expert);
+    return (MXP[id] = { f, tags, feats, pub, exp, p:f.public ? f.public.share_of_all : 0, e:f.expert ? f.expert.share_of_all : 0 });
+  }
+  const mbsTop = (s, k=2) => s.ranked.slice(0,k).map(o=>o.v);
+  const mbsSay = (s, who) => { const u = who==='expert' ? ['text','texts'] : ['comment','comments']; return !s.n ? `No ${who} ${u[1]} are tagged to this part yet.` :
+    `${s.n} ${who} ${u[s.n===1?0:1]}, most often about ${mbsTop(s,2).join(' and ')}` + (s.ranked[0] ? ` (${s.ranked[0].pos} positive, ${s.ranked[0].neg} negative on ${s.ranked[0].v}).` : '.'); };
+  const clip = (s, n) => s.length > n ? s.slice(0, s.lastIndexOf(' ', n-1)).replace(/[,;:(\s]+$/,'')+'…' : s;
+  const firstSentence = s => { const m = String(s||'').match(/^.*?[.;](\s|$)/); return (m ? m[0] : String(s||'')).replace(/[;.]\s*$/,'.').trim(); };
+
+  // Value fingerprint: on these pages the radar and its hover tips use the case-study counts (meta.json by_value)
+  // and tagged quotes instead of the building's cg.json figures. RD.b becomes a copy with the case-study counts.
+  function mbsFingerprint(b){
+    const M = MBS.data.meta, bv = d => M.by_value[d] || { public:{comments:0}, expert:{comments:0} };
+    RD.b = Object.assign({}, b, { P:M.counts.public_comments, E:M.counts.expert_texts, pub:DIMS.map(d=>bv(d).public.comments), exp:DIMS.map(d=>bv(d).expert.comments), mbsCase:true });
+    // The line under the name uses the same case-study counts, so it matches the fingerprint and findings.
+    const P = RD.b.P, E = RD.b.E;
+    $('svSub').textContent = $('svSub').textContent.replace(/[\d,]+ public comments · [\d,]+ expert sources( \(thin evidence\))?/,
+      fmt(P)+' public comments · '+fmt(E)+' expert texts'+(P < THIN || E < 3 ? ' (thin evidence)' : ''));
+    const pb = document.querySelector('#rdToggles [data-k=peer]'); pb.textContent = 'Combined'; pb.style.setProperty('--c', '#F05628');
+    drawRadar(); mbsSummary(RD.b);
+  }
+  // Panel beside the fingerprint, all from the MBS sheet (findings.json values for labels and counts, keyfindings.json
+  // for the hand-written "What the data shows"). Two views:
+  //  - Overview (MBS.sel empty): what was collected, then every value ranked by how often it is mentioned, public vs expert.
+  //    Each row opens that value's detail.
+  //  - Detail (MBS.sel = a value): label, gap, counts, the sheet's text and one tagged quote per side; "All values" goes back.
+  // Clicking a value on the chart (point or name) also opens its detail. The groups live in Key findings.
+  // The value's splash from Our Framework (same seed and colour as the framework list), beside its name.
+  const mbsSplash = v => { const i = DIMS.indexOf(v); return i < 0 ? '' : splash(i+3, DCOL[i]); };
+  function mbsOverview(b){
+    const vals = mbsValues(), avg = f => (f.public.share + f.expert.share) / 2;
+    const ranked = vals.slice().sort((x,y)=>avg(y)-avg(x) || y.public.share-x.public.share);
+    const bar = (share, c) => `<span class="br" style="--c:${c}"><span class="tr"><i style="width:${share}%"></i></span></span>`;
+    $('svSum').innerHTML = `<div class="k">Value overview</div>
+      <div class="mvo-tot"><div style="--c:var(--pub)"><b>${b.P}</b><span>public comments</span></div><div style="--c:var(--exp)"><b>${b.E}</b><span>expert texts</span></div></div>
+      <p class="mvo-intro">Ranked by combined share: the average of the public % and expert % for each value.</p>
+      <ol class="mvo-list">${ranked.map((f,n)=>{ const g = mbsGroup(f);
+        return `<li><button type="button" class="mvo-row" data-v="${esc(f.value)}" aria-label="${esc(f.value)}: combined ${Math.round(avg(f))}%, public ${f.public.share}%, expert ${f.expert.share}%, ${esc(f.label)}. Open details">
+          ${mbsSplash(f.value)}<span class="nm">${esc(f.value)}<em style="--c:${g.c}">${esc(f.label)}${f.thin ? ' · thin' : ''}</em></span>
+          <span class="bs">${bar(f.public.share,'var(--pub)')}${bar(f.expert.share,'var(--exp)')}</span><span class="cb" title="Combined share: (public ${f.public.share}% + expert ${f.expert.share}%) ÷ 2">${Math.round(avg(f))}%</span><span class="go" aria-hidden="true">›</span></button></li>`; }).join('')}</ol>
+      <p class="mvd-foot">Click a value here or on the chart for its detail. Thin = fewer than 20 comments in all on that value. Only ${b.E} expert texts, so one text moves an expert share by about ${Math.round(100/(b.E||1))} points.</p>`;
+    $('svSum').querySelectorAll('.mvo-row').forEach(btn=>btn.addEventListener('click',()=>{ MBS.sel = btn.dataset.v; mbsSummary(b); }));
+    mbsMarkSel();
+  }
+  function mbsSummary(b){
+    const vals = mbsValues(), gap = mbsGap(vals);
+    if (!MBS.sel || !vals.some(f=>f.value===MBS.sel)){ MBS.sel = null; return mbsOverview(b); }
+    const f = vals.find(o=>o.value===MBS.sel);
+    const v = f.value, g = mbsGroup(f), small = t => `<br><span class="src">${esc(t)}</span>`;
+    // Up to 5 quotes per side, clickable with ‹ ›. One quote per comment; quotes matching the side's overall lean first;
+    // then taken in turn from different features (most-mentioned feature first), so the five cover different parts.
+    const QMAX = 5;
+    const qlist = (who, side) => { const lean = side.net < 0 ? '-' : '+', byC = new Map();
+      MBS.data.tags.filter(x=>x.side===who && x.values[v] && x.quote).forEach(x=>{ const o = byC.get(x.comment_id);
+        if (!o || (o.values[v]!==lean && x.values[v]===lean)) byC.set(x.comment_id, x); });
+      const spread = ts => { const g = new Map(); ts.forEach(x=>{ const k = x.feature||''; if (!g.has(k)) g.set(k, []); g.get(k).push(x); });
+        const lists = [...g.values()].sort((a,b)=>b.length-a.length), out = [];
+        for (let i = 0; out.length < ts.length; i++) lists.forEach(l=>{ if (l[i]) out.push(l[i]); });
+        return out; };
+      const ts = [...byC.values()];
+      return spread(ts.filter(x=>x.values[v]===lean)).concat(spread(ts.filter(x=>x.values[v]!==lean))).slice(0, QMAX); };
+    const Q = { Public: qlist('Public', f.public), Expert: qlist('Expert', f.expert) }, qi = { Public:0, Expert:0 };
+    const quote = who => { const L = Q[who], t = L[qi[who]];
+      if (!t) return `No ${who==='Public'?'public comment':'expert text'} mentions ${esc(v)}.`;
+      // Arrows sit above the quote so they stay put when the next quote is longer or shorter.
+      return (L.length > 1 ? `<span class="qnav">
+        <button type="button" data-w="${who}" data-d="-1" aria-label="Previous ${who.toLowerCase()} quote">‹</button><span>${qi[who]+1} of ${L.length}</span>
+        <button type="button" data-w="${who}" data-d="1" aria-label="Next ${who.toLowerCase()} quote">›</button></span>` : '') + '“'+esc(t.quote)+'”'+small(t.comment_id+' · '+mbsSrc(t.comment_id)); };
+    const row = (who, side, tot, unit, c) => `<div class="mvd-row" style="--c:${c}"><span class="w">${who}</span><span class="tr"><i style="width:${side.share}%"></i></span>
+      <b>${side.share}%</b><span class="n">${side.comments} of ${tot} ${unit} · +${side.positive} / −${side.negative}</span></div>`;
+    const gapLine = f.category==='mostly_public' || f.category==='mostly_expert' ? `${f.gap} points more from ${f.category==='mostly_public'?'the public':'experts'}`
+      : f.public.comments && f.expert.comments ? `${f.gap}-point gap` : '';
+    $('svSum').innerHTML = `<button type="button" class="mvd-back"><span aria-hidden="true">←</span> All values</button>
+      <div class="mvd-head">${mbsSplash(v)}<span class="nm">${esc(v)}</span><span class="tag" style="--c:${g.c};--tc:var(--ink)">${esc(f.label)}${f.thin ? ' · thin' : ''}</span></div>
+      ${gapLine ? `<p class="mvd-gap">${esc(gapLine)}${v===(gap&&gap.value) ? ' · the biggest gap on this building' : ''}</p>` : ''}
+      <div class="mvd-rows">${row('Public', f.public, b.P, 'comments', 'var(--pub)')}${row('Expert', f.expert, b.E, 'texts', 'var(--exp)')}</div>
+      ${f.text ? `<div class="mvd-sec"><div class="k">What the data shows</div><p>${esc(f.text)}</p></div>` : ''}
+      <div class="mvd-sec"><div class="k">In their words</div>
+        <div class="ex"><i style="background:var(--pub);border-radius:50%"></i><span data-q="Public" aria-live="polite">${quote('Public')}</span></div>
+        <div class="ex"><i style="background:var(--exp);transform:rotate(45deg)"></i><span data-q="Expert" aria-live="polite">${quote('Expert')}</span></div></div>
+      <p class="mvd-foot">Click any value on the chart to see it here. Thin = fewer than 20 comments in all on that value. Only ${b.E} expert texts, so one text moves an expert share by about ${Math.round(100/(b.E||1))} points.</p>`;
+    $('svSum').querySelector('.mvd-back').addEventListener('click',()=>{ MBS.sel = null; mbsSummary(b); });
+    $('svSum').querySelectorAll('[data-q]').forEach(el=>el.addEventListener('click', ev=>{ const bt = ev.target.closest('.qnav button'); if (!bt) return;
+      const w = bt.dataset.w, n = Q[w].length; qi[w] = (qi[w] + Number(bt.dataset.d) + n) % n;
+      el.innerHTML = quote(w); el.querySelector(`.qnav button[data-d="${bt.dataset.d}"]`).focus(); }));
+    mbsMarkSel();
+  }
+  // Selected value: its name on the chart is bold and orange (re-applied after every redraw).
+  function mbsMarkSel(){
+    document.querySelectorAll('#rd text').forEach(t=>t.classList.toggle('mvd-on', !!(RD.b && RD.b.mbsCase) && t.textContent===MBS.sel));
+  }
+  const _drawRadar = drawRadar;
+  const RHINT = document.querySelector('#sentimentView .rhint'), RHINT0 = RHINT ? RHINT.textContent : '';
+  drawRadar = function(){ _drawRadar(); const m = !!(RD.b && RD.b.mbsCase); if (m) mbsMarkSel();
+    if (RHINT) RHINT.textContent = m ? 'Hover a point for the shares; click a value for the detail beside the chart' : RHINT0; };
+  // Clicking a point (circles are drawn 10 per line, in DIMS order) or a value's name on the chart selects that value.
+  { const svg = $('rd');
+    if (!svg.dataset.mvd){ svg.dataset.mvd = '1';
+      svg.addEventListener('click', ev=>{ if (!RD.b || !RD.b.mbsCase || !MBS.data) return;
+        const t = ev.target, pts = [...svg.querySelectorAll('circle.pt')];
+        const i = t.matches('circle.pt') ? pts.indexOf(t) % DIMS.length : t.tagName==='text' ? DIMS.indexOf(t.textContent) : -1;
+        if (i < 0) return; MBS.sel = DIMS[i]; mbsSummary(RD.b); });
+      svg.addEventListener('keydown', ev=>{ if ((ev.key==='Enter' || ev.key===' ') && ev.target.matches('circle.pt')){ ev.preventDefault(); ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true})); } });
+    } }
+  const _radarTip = radarTip;
+  radarTip = function(i, node, series){
+    _radarTip(i, node, series);
+    const b = RD.b; if (!b || !b.mbsCase) return;
+    // Short tip: the two shares only; counts, the sheet's text and quotes are in the Value detail panel (click).
+    const v = DIMS[i], M = MBS.data.meta, o = M.by_value[v];
+    const side = (key, who, c, tot, unit) => { const n = o ? o[key].comments : 0;
+      return `<div style="--c:${c}"><div class="h">${who}: ${tot ? Math.round(n/tot*100) : 0}%</div><div class="th">${n} of ${tot} ${unit}</div></div>`; };
+    const say = $('rtip').querySelector('.say');
+    if (say) say.innerHTML = side('public','Public','var(--pub)', M.counts.public_comments, 'comments') + side('expert','Expert','var(--exp)', M.counts.expert_texts, 'texts');
+    const s = pct(b,i), oldC = $('rtip').querySelector('.comb'); if (oldC) oldC.remove();
+    if (say) say.insertAdjacentHTML('afterend', `<p class="comb" style="margin:10px 0 0;font-size:12px;color:#33302B"><b style="color:#F05628">Combined: ${Math.round((s.p+s.e)/2)}%</b> (public ${s.p}% and expert ${s.e}%, averaged)</p><p class="comb" style="margin:6px 0 0;font-size:12px;color:#8C877D">Click for the full detail beside the chart.</p>`);
+    // Category label = the sheet's finding for this value (findings.json values), e.g. "Mostly expert (thin)".
+    const fv = MBS.data.findings.values.find(o=>o.value===v), cat = $('rtip').querySelector('.cat');
+    if (cat && fv){ const g = mbsGroup(fv); cat.textContent = fv.label + (fv.thin ? ' (thin)' : ''); cat.style.setProperty('--c', g.c); } // dot in the Key findings card's colour, text stays dark
+    const tip = $('rtip'), card = tip.parentElement.getBoundingClientRect(), r = node.getBoundingClientRect();
+    let x = r.left - card.left + 16, y = r.top - card.top - tip.offsetHeight/2;
+    if (x + tip.offsetWidth > card.width - 10) x = r.left - card.left - tip.offsetWidth - 10;
+    tip.style.left = Math.max(10,x)+'px'; tip.style.top = Math.max(10, Math.min(y, card.height - tip.offsetHeight - 10))+'px';
+  };
+
+  // Closest and furthest match (PLACEHOLDER): below the spiderchart, the building with the most similar value shape and the one with
+  // the most different. The comparison comes from a teammate's page that is still being built. Until then mbsTwins()
+  // returns null and each card shows only this building's own shape plus "coming soon". No sample numbers are shown.
+  // To connect it, return e.g. { similar:{ name, shape:[10 numbers, 0–100] }, different:{ ... } } (shape in DIMS order).
+  function mbsTwins(b){ return null; }
+  function mbsTwinsDraw(){
+    const b = RD.b, m = !!(b && b.mbsCase), sec = document.querySelector('#sentimentView section.radar');
+    let box = $('rdTwin');
+    if (!m){ if (box) box.hidden = true; return; }
+    if (!box){ box = document.createElement('div'); box.id = 'rdTwin'; box.className = 'twin'; sec.querySelector('.rtip').before(box); }
+    box.hidden = false;
+    const own = DIMS.map((_,i)=>{ const s = pct(b,i); return (s.p+s.e)/2; }), tw = mbsTwins(b) || {};
+    const poly = (vals, R) => vals.map((v,i)=>{ const a = -Math.PI/2 + i*2*Math.PI/DIMS.length, r = R*Math.min(v,100)/100;
+      return (r*Math.cos(a)).toFixed(1)+','+(r*Math.sin(a)).toFixed(1); }).join(' ');
+    const ring = R => poly(DIMS.map(()=>100), R);
+    const card = (k, title, sub, t) => `<div class="tw-card" data-k="${k}">
+      <svg viewBox="-60 -60 120 120" aria-hidden="true"><polygon class="g" points="${ring(50)}"/><polygon class="g" points="${ring(25)}"/>
+        <polygon class="own" points="${poly(own,50)}"/>${t && t.shape ? `<polygon class="oth" points="${poly(t.shape,50)}"/>` : ''}</svg>
+      <div class="tx"><span class="k">${title}</span><span class="nm">${t && t.name ? esc(t.name) : 'Coming soon'}</span><span class="sub">${sub}</span></div></div>`;
+    box.innerHTML = `<div class="tw-hd"><span class="k">Closest and furthest match</span>${mbsTwins(b) ? '' : '<span class="ph">Placeholder</span>'}</div>
+      <div class="tw-row">${card('sim','Most similar', 'Closest spiderchart shape', tw.similar)}${card('dif','Most different', 'Furthest spiderchart shape', tw.different)}</div>
+      <p class="tw-note"><span class="tw-sw"></span>${esc(b.name || 'This building')} (combined public and expert)${mbsTwins(b) ? ' <span class="tw-sw tw-b"></span>The other building' : '. The comparison will come from the building comparison page, still in progress.'}</p>`;
+  }
+  { const _dr = drawRadar; drawRadar = function(){ _dr(); mbsTwinsDraw(); }; }
+
+  // Visual panel: photos only (the drawing is in the building explorer below).
+  (function(){
+    const vpEmpty = $('vpGrid').innerHTML; // placeholder slots, shown when a building has no photos yet
+
+    // ---- Top section (layout "C", chosen from the earlier A-E trials): small photo left; name, intro, Key findings and
+    // "More details" right. The CSS keys off #sentimentView[data-top=C], which is set for every building with a visual panel.
+    const sv = $('sentimentView');
+    sv.querySelectorAll('.top-opt,.top-keys,.top-more,.top-find,.top-ctx,.top-intro').forEach(e=>e.remove()); // init can run twice in dev
+    try { localStorage.removeItem('cgTopLayout'); } catch(e){} // left over from the layout trials
+    const moreBtn = document.createElement('button'); moreBtn.type = 'button'; moreBtn.className = 'top-more';
+    $('svStory').after(moreBtn);
+    const findBox = document.createElement('div'); findBox.className = 'top-find'; findBox.setAttribute('aria-label','Findings');
+    document.querySelector('#sentimentView .sv-head').after(findBox);
+    // Key findings from the same case-study counts as the fingerprint below (RD.b is the case-study copy once loaded).
+    function topFind(){
+      const b = RD.b;
+      if (!b || !b.mbsCase){ findBox.innerHTML = '<div class="k">Key findings</div><p class="lead">Loading the comparison…</p>'; return; }
+      // Groups, order and gap come from the MBS sheet (findings.json values, keyfindings.json order).
+      const vals = mbsValues(), inG = k => vals.filter(f=>mbsGroup(f).k===k), gap = mbsGap(vals);
+      const and = a => a.length < 2 ? a.join('') : a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+      const both = inG('shared').filter(f=>!f.thin).map(f=>f.value);
+      const lead = (both.length ? `Experts and the public both raise <b>${esc(and(both))}</b>.` : 'No value is clearly raised by both groups yet.') +
+        (gap ? ` The biggest gap is <b>${esc(gap.value)}</b>: ${gap.gap} points more from ${gap.category==='mostly_public'?'the public':'experts'}.` : '');
+      const col = g => `<div class="fc" style="--c:${g.c};--tc:${g.k==='exp'?'var(--exp-t)':g.c}"><span>${g.tag}</span><b>${inG(g.k).length ? esc(inG(g.k).map(mbsValName).join(', ')) : 'None'}</b></div>`;
+      findBox.innerHTML = `<div class="k">Key findings</div><p class="lead">${lead}</p>
+        <div class="fcols">${MBSVG.filter(g=>['shared','pub','exp'].includes(g.k) || inG(g.k).length).map(col).join('')}</div>`;
+    }
+    // "More details" as five columns (Why, What, Who, Where, When) from the case-study fact sheet; Where and the
+    // card's awards are read back from the fact sheet the page has just rendered. Buildings without one keep the old sheet.
+    const ctxBox = document.createElement('div'); ctxBox.className = 'grid top-ctx'; ctxBox.setAttribute('aria-label','Building details');
+    $('svCtx').after(ctxBox);
+    const intro = document.createElement('p'); intro.className = 'story top-intro'; $('svStory').after(intro); // plain two-line intro in place of the story
+    function topCtx(b){
+      ctxBox.innerHTML = ''; intro.textContent = ''; sv.classList.remove('has-ctx5');
+      if (b.id !== 'mbs') return;
+      const m = {}; document.querySelectorAll('#svCtx dt').forEach(dt=>{ m[dt.textContent.trim()] = dt.nextElementSibling ? dt.nextElementSibling.innerHTML : ''; });
+      import('./data/mbs-case-study/about.json').then(({default:A})=>{
+        if (!RD.b || RD.b.id !== b.id) return;
+        const rows = r => r.map(([k,v])=>[esc(k), esc(v)]);
+        // Awards from the building's real award record (cg.json "real"), not the full sheet's row, which reads the sample AWARDS list
+        const aw = (b.real||[]).map(o=>esc(String(o.level||'').split(' · ')[0] + ' ' + o.y)).concat(A.awards.map(esc));
+        const col = (h, r) => `<div><div class="mono" style="color:var(--ink)">${h}</div><dl>${r.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
+        const fromB = r => r.map(([k,v])=>[k, ['Size','Client','Designers'].includes(k) && m[k] ? m[k] : v]); // these rows use the full fact sheet's wording
+        ctxBox.innerHTML = col('Why', fromB(rows(A.why))) + col('What', fromB(rows(A.what))) + col('Who', rows(A.who)) +
+          col('Where', ['Area','MRT','Bus','Catchment'].filter(k=>m[k]).map(k=>[k, m[k]])) + // same rows as the full fact sheet
+          col('When', rows(A.when).concat([['Awards', aw.join(' · ')]])) +
+          `<p class="top-ctx-src">Sources: ${esc(A.sources)}.</p>`;
+        intro.textContent = A.intro || $('svStory').textContent;
+        sv.classList.add('has-ctx5');
+      });
+    }
+    function setTop(){
+      sv.dataset.top = 'C'; delete sv.dataset.topv;
+      sv.classList.remove('top-open'); moreBtn.textContent = moreLabel(false); moreBtn.setAttribute('aria-expanded','false');
+      dispatchEvent(new Event('resize'));
+    }
+    // The button names the building (short name where one is common, e.g. MBS)
+    const SHORT = { mbs:'MBS' };
+    function moreLabel(open){ const b = RD.b; return open ? 'Fewer details' : (b ? 'More details about '+(SHORT[b.id] || b.name) : 'More details'); }
+    moreBtn.onclick = ()=>{ const o = sv.classList.toggle('top-open'); moreBtn.textContent = moreLabel(o); moreBtn.setAttribute('aria-expanded', o); };
+    // A breadcrumb that remembers where the reader came from (page and scroll position, per building page, for the
+    // session), and a header that slides away on scroll down and back on scroll up or when the cursor reaches the top edge.
+    // Listeners are added once (init can run twice in dev); they only act while a building page with a visual panel is showing.
+    sv.querySelectorAll('.top-crumb').forEach(e=>e.remove());
+    const crumb = document.createElement('nav'); crumb.className = 'top-crumb'; crumb.setAttribute('aria-label','Breadcrumb');
+    sv.querySelector('.crumb').after(crumb);
+    const NAV = window.__cgNav || (window.__cgNav = { o: (()=>{ try { return JSON.parse(sessionStorage.getItem('cgOrigins')) || {}; } catch(e){ return {}; } })(), back: null });
+    const placeName = hash => { // called before the view switches, so the old page and its scroll position are still showing
+      const h = hash.replace(/^#/,''), m = h.match(/^sentiment-([\w-]+)$/);
+      if (m){ const x = CG.buildings.find(z=>z.id===m[1]); return x ? x.name : 'Building'; }
+      if (h === 'awards') return 'Award trends';
+      const r = $('mapSec').getBoundingClientRect();
+      if (h === 'mapSec' || (!$('homeView').hidden && r.top < innerHeight/2 && r.bottom > innerHeight/2)) return 'Heat map';
+      return 'Home';
+    };
+    if (!NAV.on){ NAV.on = true;
+      addEventListener('hashchange', e=>{
+        const to = location.hash, from = new URL(e.oldURL).hash;
+        if (NAV.back){ const y = NAV.back.y; NAV.back = null; setTimeout(()=>requestAnimationFrame(()=>scrollTo(0, y)), 0); return; }
+        if (/^#sentiment-/.test(to) && to !== from){ NAV.o[to] = { hash: from, y: scrollY, label: placeName(from) }; try { sessionStorage.setItem('cgOrigins', JSON.stringify(NAV.o)); } catch(e){} }
+      });
+      const hdr = document.querySelector('header.mast'); let lastY = scrollY;
+      const live = () => { const v = $('sentimentView'); return !v.hidden && v.classList.contains('has-vis') && v.dataset.top === 'C'; };
+      const show = on => document.body.classList.toggle('cg-hdr-hide', !on);
+      addEventListener('scroll', ()=>{ const y = scrollY, d = y - lastY; lastY = y; if (!live()) return;
+        const c = document.querySelector('#sentimentView .top-crumb'); if (c) c.classList.toggle('stuck', y > hdr.offsetHeight + 40);
+        if (y < hdr.offsetHeight) show(true); else if (d > 4) show(false); else if (d < -4) show(true); }, { passive:true });
+      addEventListener('mousemove', e=>{ if (e.clientY < 24 && live()) show(true); }, { passive:true });
+      new ResizeObserver(()=>document.documentElement.style.setProperty('--mastH', hdr.offsetHeight+'px')).observe(hdr);
+    }
+    function topCrumb(b){
+      const o = NAV.o[location.hash];
+      crumb.innerHTML = `<a href="${o ? esc(o.hash || '#') : '#mapSec'}"><span aria-hidden="true">←</span> ${esc(o ? o.label : 'Heat map')}</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">${esc(b.name)}</span>`;
+      if (o) crumb.querySelector('a').onclick = e=>{ e.preventDefault(); NAV.back = o; location.hash = o.hash || '#'; };
+      document.body.classList.remove('cg-hdr-hide'); crumb.classList.remove('stuck');
+    }
+    // One large photo; with two or more, a row of thumbnails below it with previous / next arrows (wrapping round).
+    function vpGallery(photos, b){
+      const g = $('vpGrid'), alt = p => esc(p.cap || b.name), many = photos.length > 1;
+      g.innerHTML = `<div class="vp-gal">
+        <div class="ph-img vp-main"><img src="${esc(photos[0].src)}" alt="${alt(photos[0])}"><span class="cr"></span></div>
+        ${many ? `<div class="vp-strip" role="group" aria-label="More photos">
+          <button type="button" class="vp-arr" data-d="-1" aria-label="Previous photo">‹</button>
+          <div class="vp-thumbs">${photos.map((p,i)=>`<button type="button" class="vp-th" data-i="${i}" aria-label="Photo ${i+1} of ${photos.length}"><img src="${esc(p.src)}" alt="" loading="lazy"></button>`).join('')}</div>
+          <button type="button" class="vp-arr" data-d="1" aria-label="Next photo">›</button>
+        </div>` : ''}</div>`;
+      const img = g.querySelector('.vp-main img'), cr = g.querySelector('.vp-main .cr'), th = [...g.querySelectorAll('.vp-th')];
+      let at = 0;
+      const show = i => {
+        at = (i + photos.length) % photos.length; const p = photos[at];
+        img.src = p.src; img.alt = p.cap || b.name; cr.textContent = p.credit || '';
+        th.forEach((t,k)=>{ if (k===at) t.setAttribute('aria-current','true'); else t.removeAttribute('aria-current'); });
+        const row = th[at] && th[at].parentNode; // keep the current thumbnail in view without scrolling the page
+        if (row) row.scrollTo({ left: th[at].offsetLeft - (row.clientWidth - th[at].offsetWidth)/2, top: th[at].offsetTop - (row.clientHeight - th[at].offsetHeight)/2, behavior:'smooth' });
+      };
+      g.querySelectorAll('.vp-arr').forEach(a=> a.onclick = ()=>show(at + +a.dataset.d));
+      th.forEach(t=> t.onclick = ()=>show(+t.dataset.i));
+      const strip = g.querySelector('.vp-strip');
+      if (strip) strip.onkeydown = e=>{ const d = /^Arrow(Right|Down)$/.test(e.key)?1:/^Arrow(Left|Up)$/.test(e.key)?-1:0; if (d){ e.preventDefault(); show(at+d); } };
+      cr.textContent = photos[0].credit || ''; if (th[0]) th[0].setAttribute('aria-current','true');
+    }
+    const base = renderSentiment;
+    renderSentiment = function(b){
+      const v = VIS[b.id];
+      $('sentimentView').classList.toggle('has-vis', !!v);
+      const pb = document.querySelector('#rdToggles [data-k=peer]'); pb.textContent = 'Peer average'; pb.style.setProperty('--c', '#8C877D'); // MBS relabels it "Combined" once its data loads
+      base(b);
+      $('svVis').hidden = !v;
+      $('mx').hidden = true;
+      if ($('rdSrc')) $('rdSrc').hidden = true;
+      if (!v) return;
+      const ph = photosData[b.id], photos = ph && ph.src ? [ph, ...(ph.gallery||[])].filter(p=>p && p.src) : [];
+      if (photos.length) vpGallery(photos, b); else $('vpGrid').innerHTML = vpEmpty;
+      topFind(); topCtx(b); topCrumb(b); setTop();
+      mbsData().then(()=>{ if (!RD.b || RD.b.id !== b.id) return; mbsFingerprint(b); topFind(); mxInit(); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error('MBS case-study data failed to load', err));
+    };
+  })();
+
+  // Building explorer: callouts per part, then hover, click card + leader, scroll explode.
+  const mxApi = { refresh(){} };
+  function mxInit(){
+    if (mxInit.done) return; mxInit.done = true;
+    const root = $('mx');
+    const svg = $('mxSvg'), stage = root.querySelector('.mx-stage'), track = root.querySelector('.mx-track');
+    const card = $('mxCard'), tip = root.querySelector('.mx-tip'), lines = root.querySelector('.mx-lines');
+    const lpath = lines.querySelector('path'), ldot = lines.querySelector('circle'), stepEl = root.querySelector('.mx-step');
+    const ORDER = ["ship", "towers", "shoppes", "museum", "crystal", "plaza"], BOX = {"towers": [-2.6, -161.5, 370.7, 181.0], "ship": [-30.3, -194.2, 290.1, -6.0], "shoppes": [-178.4, 79.5, 188.8, 271.0], "museum": [-215.7, 12.5, -140.3, 82.1], "plaza": [-45.0, 167.0, 161.1, 293.0], "crystal": [-91.8, 170.0, 13.0, 236.5]}, OFF = {"ship": -150, "towers": 0, "shoppes": 120, "museum": 390, "crystal": 315, "plaza": 485}, COL = {"ship": "#2F8FB0", "towers": "#D98E1E", "shoppes": "#3E9B6E", "museum": "#D9667F", "crystal": "#7A5BD0", "plaza": "#8C9A2B"}, ANCH = {"ship": [129.0, -107.5], "towers": [134.2, -22.5], "shoppes": [46.8, 185.0], "museum": [-180.1, 46.0], "crystal": [-33.8, 210.5], "plaza": [77.9, 252.0]};
+    // Part names follow the drawing's labels; everything else on the cards is read from the case-study data.
+    const NAME = { ship:['The ship · SkyPark','The ship'], towers:['The three hotel towers','Hotel towers'], shoppes:['Shoppes & Convention Centre','Shoppes & Convention'],
+      museum:['ArtScience Museum','ArtScience Museum'], crystal:['Crystal Pavilions','Crystal Pavilions'], plaza:['Event Plaza','Event Plaza'], site:['Whole site','Whole site'] };
+    // Scroll steps: the six drawn parts, then the whole site (findings part "site"), shown on the reassembled drawing.
+    const STEPS = [...ORDER, 'site'];
+    const D = {};
+    STEPS.forEach(id=>{ const x = mxPart(id), main = x.feats[0];
+      D[id] = { name:NAME[id][0], short:NAME[id][1], x,
+        kick:`${x.pub.n} public ${x.pub.n===1?'comment':'comments'} · ${x.exp.n} expert ${x.exp.n===1?'text':'texts'}`,
+        ctx: main ? main.description : 'No feature description in the case-study sheet yet.',
+        fn: x.feats.map(f=>f.name),
+        hp: x.pub.n ? `${x.pub.n} ${x.pub.n===1?'comment':'comments'} · mostly ${mbsTop(x.pub,2).join(', ')}` : 'No comments tagged yet',
+        he: x.exp.n ? `${x.exp.n} ${x.exp.n===1?'text':'texts'} · mostly ${mbsTop(x.exp,2).join(', ')}` : 'No expert texts tagged yet',
+        pub:[mbsSay(x.pub,'public'), x.pub.quotes.slice(0,3)],
+        exp:[mbsSay(x.exp,'expert'), x.exp.quotes.slice(0,3)] };
+    });
+    const G = {}; svg.querySelectorAll('.part').forEach(g=>{ const id=g.dataset.p; G[id]=g; g.style.setProperty('--pc', COL[id]); g.setAttribute('tabindex','0'); g.setAttribute('role','button'); g.setAttribute('aria-label', D[id].name); });
+    const gnd = svg.querySelector('.gnd');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+    const ALL = Object.values(BOX).reduce((a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.max(a[3],b[3])]);
+    const N = STEPS.length;
+    let target=0, cur=0, raf=0, step=-1, selected=null, hover=null, cardId=null;
+    let intro=0, introGoal=0;
+    const HOLD=.5, SOFF={ship:0, towers:0, shoppes:0, museum:0, crystal:0, plaza:0}, narrow=()=>matchMedia('(max-width:980px)').matches;
+    const expl=()=>ease(clamp(cur,0,1)) * (1 - ease(clamp(cur-(N-1),0,1))); // apart for the parts, back together for the whole site
+    const off=id=>{ const e=expl(); return SOFF[id]*intro*(1-e) + OFF[id]*e; };
+
+    const pbox = (id,e)=>{ const b=BOX[id], o=OFF[id]*e; return [b[0],b[1]+o,b[2],b[3]+o]; };
+    function fit(b, padf, minW, minH){
+      let [x0,y0,x1,y1]=b, w=x1-x0, h=y1-y0; const cx=(x0+x1)/2, cy=(y0+y1)/2;
+      w=Math.max(w*(1+padf),minW); h=Math.max(h*(1+padf),minH); return [cx-w/2,cy-h/2,cx+w/2,cy+h/2];
+    }
+    const splitBox = s => ORDER.map(id=>{ const b=BOX[id], o=SOFF[id]*s; return [b[0],b[1]+o,b[2],b[3]+o]; }).reduce((a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.max(a[3],b[3])]);
+    const boxFor = k => {
+      if (k>=N) return fit(ALL,.04,0,0);
+      if (k<=0 && !narrow()){
+        const u = splitBox(intro), cx=(u[0]+u[2])/2, cy=(u[1]+u[3])/2 + (u[3]-u[1])*.04, w=(u[2]-u[0])*(1.05+.6*intro), h=(u[3]-u[1])*1.22; // extra room below for the bottom labels
+        return [cx-w/2, cy-h/2, cx+w/2, cy+h/2];
+      }
+      if (k>0 && !narrow()){ const b = fit(pbox(ORDER[k-1],1),.25,240,200), w = b[2]-b[0]; return [b[0]-w*.05, b[1], b[2]+w*.95, b[3]]; }
+      return k<=0 ? fit(ALL,.04,0,0) : fit(pbox(ORDER[k-1],1),.25,240,200);
+    };
+    function progress(){ const r=track.getBoundingClientRect(), span=track.offsetHeight-innerHeight, H=HOLD; return span>0 ? Math.max(0, clamp(-r.top/span,0,1)*(N+H) - H) : 0; }
+
+    function frame(){
+      raf=0;
+      if (intro !== introGoal){ intro = reduce ? introGoal : intro + (introGoal-intro)*.09; if (Math.abs(introGoal-intro) < .003) intro = introGoal; }
+      cur = reduce ? target : cur + (target-cur)*.16;
+      if (Math.abs(target-cur) < .002) cur = target;
+      const e = expl();
+      for (const id of ORDER) G[id].firstChild.setAttribute('transform', `translate(0 ${off(id).toFixed(1)})`);
+      gnd.style.opacity = (1 - e*.9).toFixed(2);
+      const i = Math.min(Math.floor(cur), N-1), t = ease(cur-i);
+      const a = boxFor(i), b = boxFor(Math.min(i+1,N));
+      const vb = a.map((v,k)=>v+(b[k]-v)*t);
+      svg.setAttribute('viewBox', `${vb[0].toFixed(1)} ${vb[1].toFixed(1)} ${(vb[2]-vb[0]).toFixed(1)} ${(vb[3]-vb[1]).toFixed(1)}`);
+      const s = Math.round(cur);
+      if (s !== step) applyStep(s);
+      leader(); callouts();
+      if (cur !== target || intro !== introGoal) raf = requestAnimationFrame(frame);
+    }
+    const kick = ()=>{ if(!raf) raf = requestAnimationFrame(frame); };
+
+    function applyStep(s){
+      step = s; root.dataset.step = s;
+      const focus = s>0 ? STEPS[s-1] : selected, all = focus==='site';
+      for (const id of ORDER){ G[id].classList.toggle('dim', s>0 && !all && id!==focus); G[id].classList.toggle('on', id===focus); }
+      root.dataset.site = all ? '1' : '';
+      stepEl.innerHTML = s>0 ? `<b>${String(s).padStart(2,'0')}</b> / ${String(N).padStart(2,'0')} · ${esc(D[STEPS[s-1]].short)}` : '';
+      showCard(focus, s>0);
+    }
+
+    const NOTE = `From the MBS case-study sheet (exported ${esc(MBS.data.meta.exported)}): comments tagged to this part by feature. One comment can touch several parts and values.`;
+    const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)}${t.thin ? ' · thin evidence' : ''} · Public ${t.p}% • Expert ${t.e}%</span>`; };
+    const kk = id => id==='site' ? 'Whole site' : `Part ${String(STEPS.indexOf(id)+1).padStart(2,'0')} of ${String(ORDER.length).padStart(2,'0')}`;
+    const qli = (q, src) => `<li>“${esc(q)}”${src ? `<span>${esc(src)}</span>` : ''}</li>`;
+    function showCard(id, stepMode){
+      if (!id){ card.hidden = true; cardId = null; return; }
+      if (cardId === id && card.dataset.mode === String(stepMode)) return;
+      cardId = id; card.dataset.mode = String(stepMode);
+      cardB(id, stepMode);
+    }
+
+    // A hotspot (data-f) on the drawing can name several features (space-separated); light each one under the pointer.
+    function feat(id, f, on){
+      (f||'').split(' ').filter(Boolean).forEach(h=>{
+        (G[id] || svg).querySelectorAll(`[data-f="${h}"]`).forEach(el=>el.classList.toggle('fh', on));
+      });
+    }
+
+    function leader(){
+      if (card.hidden || !cardId || !ANCH[cardId] || matchMedia('(max-width:980px)').matches){ lines.classList.add('off'); return; }
+      const sr = stage.getBoundingClientRect(), cr = card.getBoundingClientRect();
+      const a = ANCH[cardId];
+      const pt = svg.createSVGPoint(); pt.x = a[0]; pt.y = a[1] + off(cardId);
+      const m = svg.getScreenCTM(); if (!m){ lines.classList.add('off'); return; }
+      const p = pt.matrixTransform(m), dr = svg.getBoundingClientRect();
+      if (p.x < dr.left || p.x > dr.right || p.y < dr.top-20 || p.y > dr.bottom+20){ lines.classList.add('off'); return; }
+      const ax = p.x - sr.left, ay = p.y - sr.top, cx = cr.left - sr.left, cy = cr.top - sr.top + 44;
+      lpath.setAttribute('d', `M${ax.toFixed(1)} ${ay.toFixed(1)} L${(cx-26).toFixed(1)} ${cy.toFixed(1)} L${cx.toFixed(1)} ${cy.toFixed(1)}`);
+      ldot.setAttribute('cx', ax.toFixed(1)); ldot.setAttribute('cy', ay.toFixed(1)); lines.style.setProperty('--lc', COL[cardId]);
+      lines.classList.remove('off');
+    }
+
+    function jump(k){
+      const H = HOLD, span = track.offsetHeight - innerHeight, top = track.getBoundingClientRect().top + scrollY + span * ((k ? k+H : 0)/(N+H)) + (k? 2 : 0);
+      scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+    }
+
+    // hover + click on parts
+    function tipFor(id){
+      const d = D[id];
+      tip.style.setProperty('--pc', COL[id]);
+      tip.innerHTML = `<div class="k"><i></i>${esc(d.kick)}</div><div class="t">${esc(d.name)}</div>
+        <div class="r" style="--c:var(--pub)"><b>Public</b><span>${esc(d.hp)}</span></div>
+        <div class="r" style="--c:var(--exp)"><b>Expert</b><span>${esc(d.he)}</span></div>
+        <div class="go">Click for detail</div>`;
+    }
+    function placeTip(ev){
+      const sr = stage.getBoundingClientRect(); let x = ev.clientX - sr.left + 16, y = ev.clientY - sr.top + 16;
+      if (x + 270 > sr.width) x = ev.clientX - sr.left - 276;
+      if (y + tip.offsetHeight > sr.height) y = sr.height - tip.offsetHeight - 8;
+      tip.style.left = x + 'px'; tip.style.top = y + 'px';
+    }
+    const clearFeat = () => svg.querySelectorAll('[data-f].fh').forEach(el=>el.classList.remove('fh'));
+    svg.addEventListener('pointerover', ev=>{
+      const g = ev.target.closest('.part'); if (!g) return;
+      const id = g.dataset.p;
+      if (hover !== id){ if (hover) G[hover].classList.remove('hov'); hover = id; g.classList.add('hov'); tipFor(id); tip.hidden = false; }
+      const fe = ev.target.closest('[data-f]');
+      clearFeat();
+      if (fe && cardId === id) feat(id, fe.dataset.f, true);
+    });
+    svg.addEventListener('pointermove', ev=>{ if (hover) placeTip(ev); });
+    svg.addEventListener('pointerout', ev=>{
+      const to = ev.relatedTarget && ev.relatedTarget.closest ? ev.relatedTarget.closest('.part') : null;
+      if (hover && (!to || to.dataset.p !== hover)){ G[hover].classList.remove('hov'); hover = null; tip.hidden = true; clearFeat(); }
+    });
+    function pick(id){
+      if (step > 0){ jump(ORDER.indexOf(id)+1); return; }
+      selected = selected === id ? null : id; applyStep(0);
+    }
+    svg.addEventListener('click', ev=>{
+      const g = ev.target.closest('.part');
+      if (g) pick(g.dataset.p); else if (step === 0 && selected){ selected = null; applyStep(0); }
+    });
+    svg.addEventListener('keydown', ev=>{ const g = ev.target.closest('.part'); if (g && (ev.key==='Enter'||ev.key===' ')){ ev.preventDefault(); pick(g.dataset.p); } });
+
+    addEventListener('scroll', ()=>{ if (root.hidden) return; target = progress(); kick(); }, { passive:true });
+    addEventListener('resize', ()=>{ if (!root.hidden){ target = progress(); kick(); } });
+    mxApi.refresh = ()=>{ intro=0; introGoal=0; target = progress(); cur = target; step = -1; cardId = null; kick(); checkIntro(); };
+
+    const foot = document.createElement('p'); foot.className = 'mx-foot';
+    foot.textContent = MBS.data.findings.rules.caveat;
+    root.appendChild(foot);
+
+    // ---- Version B: lands slightly pulled apart with a callout per part, then the same scroll explorer ----
+    const SVGNS = 'http://www.w3.org/2000/svg', draw = root.querySelector('.mx-draw');
+    const coSvg = document.createElementNS(SVGNS,'svg'); coSvg.setAttribute('class','mx-colines'); coSvg.setAttribute('aria-hidden','true'); draw.appendChild(coSvg);
+    const coFoot = document.createElement('div'); coFoot.className = 'mx-cofoot'; coFoot.textContent = 'MBS case-study data · schematic drawing, not to scale.'; draw.appendChild(coFoot);
+    const SIDE = {ship:'r', towers:'l', shoppes:'r', museum:'l', crystal:'l', plaza:'r'};
+    // Callout types = the part's category in findings.json (rules in findings.rules / pipeline/mbs_export_sheet.py).
+    // c = border / line colour, t = label text colour. Contrasting draws a pink and yellow striped border.
+    const TYPES = {
+      common:{label:MBSCAT.common_ground, c:'var(--mid)', t:'var(--mid)'},
+      public:{label:MBSCAT.public_mainly, c:'var(--pub)', t:'var(--pub-t)'},
+      experts:{label:MBSCAT.expert_mainly, c:'var(--exp)', t:'var(--exp-t)'},
+      contrast:{label:MBSCAT.contrasting, c:'var(--pub)', t:'#141414', split:true, line:'#141414'},
+      thin:{label:MBSCAT.thin, c:'#9A948A', t:'#5F5A50', dash:true},
+      none:{label:MBSCAT.none, c:'#A39D92', t:'#5F5A50', dash:true},
+      negative:{label:MBSCAT.agree_negative, c:'#141414', t:'#141414'}
+    };
+    const CATT = { common_ground:'common', contrasting:'contrast', public_mainly:'public', expert_mainly:'experts', thin:'thin', none:'none',
+      shared:'common', mostly_public:'public', public_only:'public', mostly_expert:'experts', expert_only:'experts', agree_negative:'negative', not_enough_data:'thin' };
+    // p / e = share of all public comments / expert texts on the building that are about this part
+    const T = {};
+    STEPS.forEach(id=>{ const x = D[id].x, tp = mbsTop(x.pub,3), te = mbsTop(x.exp,3), t = CATT[x.f.category] || 'none';
+      T[id] = { t, label:x.f.label || MBSCAT[x.f.category], thin:!!x.f.thin, p:x.p, e:x.e, pub:tp, exp:te, agree:x.f.agree_values.map(o=>o.value), differ:x.f.differ_values.map(o=>o.value),
+        vals: t==='experts' ? te : t==='common' ? x.f.agree_values.map(o=>o.value).slice(0,3) : tp };
+    });
+    const V = MBS.data.meta.values, vcol = v => DCOL[DIMS.indexOf(v)] || '#999';
+    function cardB(id, stepMode){
+      const d = D[id], x = d.x, k = STEPS.indexOf(id)+1, t = T[id], TY = TYPES[t.t];
+      const top2 = s => mbsTop(s,2).join(' & ') || 'nothing yet';
+      const lensOne = w => {
+        const pub = w==='pub', s = pub ? x.pub : x.exp, col = pub ? 'var(--pub)' : 'var(--exp)', colT = pub ? 'var(--pub-t)' : 'var(--exp-t)';
+        const ranked = s.ranked.slice(0,5);
+        if (!s.n) return `<div class="mxb-one" style="--bc:${col}"><p class="mxb-sum">${esc(d[w][0])}</p></div>`;
+        return `<div class="mxb-one" style="--bc:${col}">
+          <div class="mxb-n" style="--c:${colT}"><b>${s.n}</b>${pub ? 'public comments' : 'expert texts'} about this part</div>
+          <p class="mxb-sum">${esc(d[w][0])}</p>
+          <h5>What they value most</h5>
+          <div class="mxb-rank">${ranked.map(o=>`<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span><span class="tr"><i style="width:${Math.round(o.n/s.n*100)}%"></i></span><b>${o.n}</b><em>${Math.round(o.n/s.n*100)}%</em></div>`).join('')}</div>
+          <h5>Tone</h5>
+          <ul class="mxb-pts">${ranked.slice(0,3).map(o=>`<li>${esc(o.v)}: ${o.pos} positive, ${o.neg} negative</li>`).join('')}</ul>
+          <h5>In their words</h5>
+          <ul class="mxb-q" style="--c:${col}">${s.quotes.slice(0,4).map(q=>qli(q[0], q[1])).join('')}</ul>
+        </div>`;
+      };
+      const ins = {
+        common:`Both groups raise this part and see it the same way${t.agree.length ? ', agreeing on '+esc(t.agree.slice(0,3).join(', ')) : ''}.`,
+        public:`The public carry the conversation here, mostly about ${esc(top2(x.pub))}; experts say ${x.exp.n ? 'comparatively little' : 'nothing about it in the texts collected'}.`,
+        experts:`Experts carry the conversation here, mostly about ${esc(top2(x.exp))}; the public mention it ${x.pub.n ? 'far less' : 'nowhere in the comments collected'}.`,
+        contrast:`Both groups raise it but differ on ${esc(x.f.differ_values.slice(0,2).map(o=>o.value+' ('+o.reason+')').join(' and '))}.`,
+        thin:`Only ${x.pub.n} public ${x.pub.n===1?'comment':'comments'} and no expert texts: too little to read a pattern.`,
+        none:'No comments in the case-study sheet are tagged to this part yet.',
+        negative:`Both groups raise this part and both lean negative overall${t.agree.length ? ', on '+esc(t.agree.slice(0,3).join(', ')) : ''}.`
+      }[t.t];
+      const rows = V.map((v,i)=>({v, i, p:x.pub.per[i].n, e:x.exp.per[i].n})).filter(o=>o.p+o.e>0).sort((a,b)=>(x.pub.share[b.i]+x.exp.share[b.i])-(x.pub.share[a.i]+x.exp.share[a.i]));
+      const bar = (share, n, c) => `<span class="c" style="--c:${c}"><span class="tr"><i style="width:${Math.min(100, share)}%"></i></span><b>${n}</b></span>`;
+      const counts = `<div class="mxb-tot"><div style="--c:var(--pub)"><b>${x.pub.n}</b><span>public comments about this part</span></div><div style="--c:var(--exp)"><b>${x.exp.n}</b><span>expert texts about this part</span></div></div>
+        ${rows.length ? `<div class="mxb-tbl"><div class="h"><span>Value</span><span>Public</span><span>Expert</span></div>${rows.map(o=>`<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span>${bar(x.pub.share[o.i], o.p, 'var(--pub)')}${bar(x.exp.share[o.i], o.e, 'var(--exp)')}</div>`).join('')}</div>
+        <p class="mxb-cap2">Number of comments tagged with each value. One comment can carry more than one value, so the rows add up to more than the totals.</p>` : ''}`;
+      const lens = w => w==='both' ? `<p class="mxb-ins">${ins}</p>${mbsAD(x.f)}${counts}<p class="mxb-cap2">Switch to the Public or Expert lens to see what each group says and values in depth.</p>` : lensOne(w);
+      card.style.setProperty('--pc', COL[id] || '#141414');
+      card.innerHTML = `${stepMode?'':'<button class="mx-x" type="button" aria-label="Close">×</button>'}
+        <div class="mx-kk"><i></i>${kk(id)}</div>
+        <h3>${esc(d.name)}</h3><div class="mx-kick">${esc(d.kick)}</div>
+        ${pill(id)}
+        <div class="mxb-sec"><h4>About this part</h4><p>${esc(d.ctx)}</p><div class="mx-fn">${d.fn.map(v=>`<span>${esc(v)}</span>`).join('')}</div></div>
+        <div class="mxb-sec"><h4>Insight</h4><div class="mxb-tabs" role="tablist" aria-label="View"><button type="button" role="tab" aria-selected="true" data-w="both">Both views</button><button type="button" role="tab" aria-selected="false" data-w="pub">Public lens</button><button type="button" role="tab" aria-selected="false" data-w="exp">Expert lens</button></div><div class="mxb-lens">${lens('both')}</div></div>
+        ${stepMode?'':'<button type="button" class="mx-dive">Explore this part ↓</button>'}
+        <p class="mx-note">${NOTE}</p>`;
+      card.hidden = false; card.scrollTop = 0;
+      card.style.animation = 'none'; card.offsetHeight; card.style.animation = '';
+      const xb = card.querySelector('.mx-x'); if (xb) xb.onclick = ()=>{ selected=null; applyStep(step); };
+      const dv = card.querySelector('.mx-dive'); if (dv) dv.onclick = ()=> jump(k);
+      const tb = [...card.querySelectorAll('.mxb-tabs button')], lensEl = card.querySelector('.mxb-lens');
+      const setLens = (w, go) => {
+        tb.forEach(o=>o.setAttribute('aria-selected', o.dataset.w===w));
+        lensEl.innerHTML = lens(w);
+        if (go) card.scrollTo({ top: Math.max(0, lensEl.parentNode.offsetTop - 12), behavior: reduce ? 'auto' : 'smooth' });
+      };
+      tb.forEach(b=> b.onclick = ()=>setLens(b.dataset.w));
+      setLens('both');
+    }
+    const CO = {};
+    ORDER.forEach((id,k)=>{
+      const d = D[id], el = document.createElement('button');
+      el.type = 'button'; el.className = 'mx-co ' + SIDE[id]; el.style.setProperty('--pc', COL[id]); el.style.visibility = 'hidden';
+      el.innerHTML = `<span class="n"><i>${String(k+1).padStart(2,'0')}</i> ${esc(d.name)}</span><span class="kk">${esc(clip(firstSentence(d.ctx), 90))}</span>`;
+      el.onclick = ()=>jump(k+1);
+      el.onmouseenter = el.onfocus = ()=>G[id].classList.add('hov');
+      el.onmouseleave = el.onblur = ()=>G[id].classList.remove('hov');
+      draw.appendChild(el);
+      const p = document.createElementNS(SVGNS,'path'), c = document.createElementNS(SVGNS,'circle');
+      const lc = COL[id];
+      p.style.stroke = lc; c.setAttribute('r','2.6'); c.style.fill = lc; c.style.stroke = 'none';
+      coSvg.append(p, c);
+      CO[id] = {el, p, c};
+    });
+    function callouts(){
+      const op = !narrow() ? intro * (1 - clamp(cur/.35,0,1)) : 0;
+      root.style.setProperty('--coop', op.toFixed(3));
+      const vis = op > .01;
+      coSvg.style.display = vis ? '' : 'none';
+      for (const id of ORDER) CO[id].el.style.visibility = vis ? '' : 'hidden';
+      if (!vis) return;
+      const m = svg.getScreenCTM(); if (!m) return;
+      const dr = draw.getBoundingClientRect(), pt = svg.createSVGPoint(), cols = {l:[], r:[]};
+      for (const id of ORDER){ const a = ANCH[id]; pt.x = a[0]; pt.y = a[1] + off(id); const q = pt.matrixTransform(m); cols[SIDE[id]].push({id, x:q.x-dr.left, y:q.y-dr.top}); }
+      // labels sit a short gap from the building's outline, not at the edges of the drawing area
+      const GAP = 28, ex = x => { pt.x = x; pt.y = 0; return pt.matrixTransform(m).x - dr.left; }, bL = ex(ALL[0]), bR = ex(ALL[2]);
+      for (const s of ['l','r']){
+        const list = cols[s].sort((a,b)=>a.y-b.y), dh = dr.height - 36;
+        let last = -Infinity;
+        for (const o of list){ const el = CO[o.id].el; o.h = el.offsetHeight || 100; o.bxo = el.querySelector('.n').offsetTop + 9; o.top = Math.max(4, o.y - o.bxo, last + 10); last = o.top + o.h; }
+        let lim = dh;
+        for (let i = list.length-1; i >= 0; i--){ const o = list[i]; o.top = Math.max(4, Math.min(o.top, lim - o.h)); lim = o.top - 10; }
+        for (const o of list){
+          const el = CO[o.id].el, bxo = o.bxo, top = o.top;
+          el.style.top = top.toFixed(1) + 'px';
+          const w = el.offsetWidth; el.style.right = 'auto';
+          el.style.left = (s==='l' ? Math.max(0, bL - GAP - w) : Math.min(dr.width - w, bR + GAP)).toFixed(1) + 'px';
+          const bx = s==='l' ? el.offsetLeft + el.offsetWidth : el.offsetLeft, by = top + bxo;
+          CO[o.id].p.setAttribute('d', `M${bx.toFixed(1)} ${by.toFixed(1)} L${o.x.toFixed(1)} ${by.toFixed(1)} L${o.x.toFixed(1)} ${o.y.toFixed(1)}`);
+          CO[o.id].c.setAttribute('cx', o.x.toFixed(1)); CO[o.id].c.setAttribute('cy', o.y.toFixed(1));
+        }
+      }
+    }
+    function checkIntro(){
+      if (root.hidden) return;
+      if (introGoal !== 1){ introGoal = 1; kick(); }
+    }
+    addEventListener('scroll', checkIntro, { passive:true });
+    // soft snap: when scrolling stops between two parts, glide to the nearest one
+    let snapT = 0;
+    addEventListener('scroll', ()=>{
+      if (root.hidden) return;
+      clearTimeout(snapT);
+      snapT = setTimeout(()=>{
+        const r = track.getBoundingClientRect();
+        if (r.top > 0 || r.bottom < innerHeight) return;
+        const p = progress(), k = Math.round(p);
+        if (p > 0 && Math.abs(p - k) > .04) jump(k);
+      }, 160);
+    }, { passive:true });
+  }
+
   // ---- Award trends ----
   const YEARS = Array.from({length:21},(_,i)=>2006+i);
   const ACATS = DIMS; // the line chart follows the ten dimensions

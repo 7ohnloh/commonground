@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type RefObject } from 'react'
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from 'react'
 import { Canvas, useFrame, type ThreeEvent } from '@react-three/fiber'
 import { Edges, Html, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
@@ -241,15 +241,111 @@ function Scene({ site, model, labelLayer, hovered, selected, onHover, onSelect }
   )
 }
 
-function Panel({ site, part, onSelect }: { site: SiteData; part: SitePart | null; onSelect: (k: string | null) => void }) {
+// Tagged comments per site, from the case-study sheets. Only MBS has one so far
+// (src/artifact/data/mbs-case-study/, written by pipeline/mbs_export_sheet.py).
+// A tag belongs to a part when the part's key is in the tag's `parts` field.
+interface Tag { comment_id: string; side: string; feature: string; parts: string[]; values: Record<string, string>; quote: string }
+interface Voices { tags: Tag[]; source: Record<string, string>; exported: string }
+const VOICES: Record<string, () => Promise<Voices>> = {
+  mbs: () =>
+    Promise.all([
+      import('../artifact/data/mbs-case-study/tags.json'),
+      import('../artifact/data/mbs-case-study/comments.json'),
+      import('../artifact/data/mbs-case-study/meta.json'),
+    ]).then(([t, c, m]) => ({
+      tags: t.default as unknown as Tag[],
+      // Source name only, without the bracketed detail (which can name a person).
+      source: Object.fromEntries((c.default as { id: string; source: string }[]).map((x) => [x.id, String(x.source ?? '').replace(/\s*\(.*$/, '')])),
+      exported: m.default.exported,
+    })),
+}
+const cache: Record<string, Promise<Voices>> = {}
+
+function PartVoices({ siteId, part }: { siteId: string; part: string }) {
+  const [data, setData] = useState<Voices | null>(null)
+  const [failed, setFailed] = useState(false)
+  const [all, setAll] = useState<Record<string, boolean>>({})
+  useEffect(() => {
+    let live = true
+    cache[siteId] ??= VOICES[siteId]()
+    cache[siteId].then((v) => live && setData(v), () => live && setFailed(true))
+    return () => {
+      live = false
+    }
+  }, [siteId])
+
+  if (failed) return <div className="dd-slot"><div className="k">Public vs expert for this part</div><p>The comments could not be loaded.</p></div>
+  if (!data) return <div className="dd-slot"><div className="k">Public vs expert for this part</div><p>Loading comments…</p></div>
+
+  const tags = data.tags.filter((t) => t.parts.includes(part))
+  const sides = [
+    { key: 'Public', label: 'Public', unit: ['comment', 'comments'], c: 'var(--pub, var(--ora))' },
+    { key: 'Expert', label: 'Expert', unit: ['text', 'texts'], c: 'var(--exp, var(--blue))' },
+  ].map((s) => {
+    const own = tags.filter((t) => t.side === s.key)
+    const seen = new Set<string>()
+    const quotes = own.filter((t) => t.quote && !seen.has(t.comment_id) && seen.add(t.comment_id))
+    const count: Record<string, number> = {}
+    for (const t of own) for (const v of Object.keys(t.values)) count[v] = (count[v] ?? 0) + 1
+    const top = Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([v]) => v)
+    return { ...s, n: new Set(own.map((t) => t.comment_id)).size, quotes, top }
+  })
+  const max = Math.max(1, ...sides.map((s) => s.n))
+
+  return (
+    <div className="dd-slot dd-voices">
+      <div className="k">Public vs expert for this part</div>
+      <div className="dd-vbars">
+        {sides.map((s) => (
+          <div key={s.key} className="dd-vbar" style={{ '--c': s.c } as CSSProperties}>
+            <span>{s.label}</span>
+            <i><b style={{ width: `${(s.n / max) * 100}%` }} /></i>
+            <em>{s.n} {s.unit[s.n === 1 ? 0 : 1]}</em>
+          </div>
+        ))}
+      </div>
+      {sides.map((s) => {
+        const open = all[s.key]
+        const shown = open ? s.quotes : s.quotes.slice(0, 2)
+        return (
+          <div key={s.key} className="dd-vside" style={{ '--c': s.c } as CSSProperties}>
+            <div className="h">{s.label}{s.top.length > 0 && <span> · mostly {s.top.join(', ')}</span>}</div>
+            {shown.length ? (
+              <ul>
+                {shown.map((t) => (
+                  <li key={t.comment_id + t.feature}>“{t.quote}”<span>{data.source[t.comment_id]}{t.feature ? ` · ${t.feature}` : ''}</span></li>
+                ))}
+              </ul>
+            ) : (
+              <p>No {s.label.toLowerCase()} {s.unit[1]} tagged to this part yet.</p>
+            )}
+            {s.quotes.length > 2 && (
+              <button type="button" className="dd-more" onClick={() => setAll({ ...all, [s.key]: !open })}>
+                {open ? 'Show fewer' : `Show all ${s.quotes.length}`}
+              </button>
+            )}
+          </div>
+        )
+      })}
+      <p className="dd-vnote">From the case-study sheet (exported {data.exported}). Comments are matched to this part by their tagged feature.</p>
+    </div>
+  )
+}
+
+function Panel({ site, part, onSelect }:{ site: SiteData; part: SitePart | null; onSelect: (k: string | null) => void }) {
   const present = new Set(site.shapes.map((s) => s.part))
+  // MBS: no list of parts; pick them in the model instead.
+  const noList = !!VOICES[site.id]
   return (
     <aside className="dd-panel" aria-live="polite">
-      <div className="k">{part ? 'Selected part' : 'Parts of this site'}</div>
+      <div className="k">{part ? 'Selected part' : noList ? 'Select a part' : 'Parts of this site'}</div>
       {part ? (
         <>
           <h3>{part.label}</h3>
           <p className="desc">{part.description}</p>
+          {VOICES[site.id] ? (
+            <PartVoices key={part.key} siteId={site.id} part={part.key} />
+          ) : (
           <div className="dd-slot">
             <div className="k">Public vs expert for this part</div>
             <div className="bars" aria-hidden="true">
@@ -258,16 +354,17 @@ function Panel({ site, part, onSelect }: { site: SiteData; part: SitePart | null
             </div>
             <p>Real tagged comments will appear here: what the public and what experts say about this part, side by side.</p>
           </div>
-          <button type="button" className="dd-back" onClick={() => onSelect(null)}>← All parts</button>
+          )}
+          <button type="button" className="dd-back" onClick={() => onSelect(null)}>{noList ? '← Clear selection' : '← All parts'}</button>
         </>
       ) : (
         <>
-          <p className="desc">Pick a part in the model or from this list to see what is said about it.</p>
-          <ul className="dd-parts">
+          <p className="desc">{noList ? 'Pick a part in the model to see what is said about it.' : 'Pick a part in the model or from this list to see what is said about it.'}</p>
+          {!noList && <ul className="dd-parts">
             {site.parts.filter((p) => present.has(p.key)).map((p) => (
               <li key={p.key}><button type="button" onClick={() => onSelect(p.key)}>{p.label}<span aria-hidden="true">→</span></button></li>
             ))}
-          </ul>
+          </ul>}
         </>
       )}
     </aside>

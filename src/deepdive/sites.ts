@@ -1,7 +1,8 @@
 import type { SiteData } from './types'
 
 // The only buildings that get a 3D section on their deep-dive page.
-export const SITE_IDS = ['mbs', 'fortune-centre', 'touching-eden-house'] as const
+// Marina Bay Sands has no 3D model on its page; it uses the drawing and the explorer instead.
+export const SITE_IDS = ['fortune-centre', 'touching-eden-house'] as const
 
 // Site files written by pipeline/fetch_osm.py. Dropping <id>.json into
 // src/artifact/data/sites/ is all it takes for a site to appear.
