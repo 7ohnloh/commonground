@@ -3171,3 +3171,22 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 /* ==== Building page: MBS supporting labels in the same style as the "Key findings" label (mono, 11px, capitals) ==== */
 #sentimentView.has-vis #svSum > .k,
 #sentimentView .twin .tw-hd .k{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:400;text-transform:uppercase;letter-spacing:.06em;color:#55524C}
+
+/* ==== Building page: MBS spiderchart hover, same as the Award trends spiderchart (orange name and spoke) ==== */
+#sentimentView.has-vis #rd text.mv-on{fill:#F05628;font-weight:600}
+#sentimentView.has-vis #rd line.mv-on{stroke:rgba(240,86,40,.45);stroke-dasharray:none;stroke-width:1.25}
+
+/* ==== Building page: bigger numbers in the MBS spiderchart hover card ==== */
+#sentimentView.has-vis .rtip .mv-big{font-family:'Inter Tight',sans-serif;font-size:28px;font-weight:500;letter-spacing:-.02em;line-height:1.1;color:var(--ink);margin:2px 0 1px}
+#sentimentView.has-vis .rtip .say .h{font-size:12px}
+#sentimentView.has-vis .rtip .say .th{font-size:12px;color:var(--muted)}
+#sentimentView.has-vis .rtip .mv-comb{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--rule)}
+#sentimentView.has-vis .rtip .mv-comb .h{font-size:12px;color:#55524C}
+#sentimentView.has-vis .rtip .mv-comb .mv-big{color:#F05628;margin:0}
+#sentimentView.has-vis .rtip .mv-comb .th{font-size:12px;color:var(--muted)}
+/* Hover card toned down: 20px numbers, public and expert side by side */
+#sentimentView.has-vis .rtip .mv-big{font-size:20px;margin:1px 0 0}
+#sentimentView.has-vis .rtip .say{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#sentimentView.has-vis .rtip .say .th{font-size:11px}
+#sentimentView.has-vis .rtip .mv-comb{margin-top:10px;padding-top:8px;gap:6px}
+#sentimentView.has-vis .rtip .mv-comb .th{font-size:11px}

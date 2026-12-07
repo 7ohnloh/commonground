@@ -818,6 +818,17 @@ export function initArtifact() {
         const i = t.matches('circle.pt') ? pts.indexOf(t) % DIMS.length : t.tagName==='text' ? DIMS.indexOf(t.textContent) : -1;
         if (i < 0) return; MBS.sel = DIMS[i]; mbsSummary(RD.b); });
       svg.addEventListener('keydown', ev=>{ if ((ev.key==='Enter' || ev.key===' ') && ev.target.matches('circle.pt')){ ev.preventDefault(); ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true})); } });
+      // Hover (as on the Award trends spiderchart): the value's name turns orange and semibold, and its spoke turns solid orange.
+      // Spokes (line) and names (text) are drawn one per value in DIMS order.
+      const hi = i => { const m = !!(RD.b && RD.b.mbsCase);
+        svg.querySelectorAll('line').forEach((x,k)=>x.classList.toggle('mv-on', m && k===i));
+        svg.querySelectorAll('text').forEach(x=>x.classList.toggle('mv-on', m && DIMS.indexOf(x.textContent)===i)); };
+      const idx = t => { const pts = [...svg.querySelectorAll('circle.pt')];
+        return t.matches && t.matches('circle.pt') ? pts.indexOf(t) % DIMS.length : t.tagName==='text' ? DIMS.indexOf(t.textContent) : -1; };
+      svg.addEventListener('mouseover', ev=>hi(idx(ev.target)));
+      svg.addEventListener('mouseleave', ()=>hi(-1));
+      svg.addEventListener('focusin', ev=>hi(idx(ev.target)));
+      svg.addEventListener('focusout', ()=>hi(-1));
     } }
   const _radarTip = radarTip;
   radarTip = function(i, node, series){
@@ -826,11 +837,11 @@ export function initArtifact() {
     // Short tip: the two shares only; counts, the sheet's text and quotes are in the Value detail panel (click).
     const v = DIMS[i], M = MBS.data.meta, o = M.by_value[v];
     const side = (key, who, c, tot, unit) => { const n = o ? o[key].comments : 0;
-      return `<div style="--c:${c}"><div class="h">${who}: ${tot ? Math.round(n/tot*100) : 0}%</div><div class="th">${n} of ${tot} ${unit}</div></div>`; };
+      return `<div style="--c:${c}"><div class="h">${who}</div><div class="mv-big">${tot ? Math.round(n/tot*100) : 0}%</div><div class="th">${n} of ${tot} ${unit}</div></div>`; };
     const say = $('rtip').querySelector('.say');
     if (say) say.innerHTML = side('public','Public','var(--pub)', M.counts.public_comments, 'comments') + side('expert','Expert','var(--exp)', M.counts.expert_texts, 'texts');
     const s = pct(b,i), oldC = $('rtip').querySelector('.comb'); if (oldC) oldC.remove();
-    if (say) say.insertAdjacentHTML('afterend', `<p class="comb" style="margin:10px 0 0;font-size:12px;color:#33302B"><b style="color:#F05628">Combined: ${Math.round((s.p+s.e)/2)}%</b> (public ${s.p}% and expert ${s.e}%, averaged)</p><p class="comb" style="margin:6px 0 0;font-size:12px;color:#8C877D">Click for the full detail beside the chart.</p>`);
+    if (say) say.insertAdjacentHTML('afterend', `<div class="comb mv-comb"><span class="h">Combined</span><span class="mv-big">${Math.round((s.p+s.e)/2)}%</span><span class="th">public and expert averaged</span></div><p class="comb" style="margin:8px 0 0;font-size:12px;color:#8C877D">Click for the full detail beside the chart.</p>`);
     // Category label = the sheet's finding for this value (findings.json values), e.g. "Mostly expert (thin)".
     const fv = MBS.data.findings.values.find(o=>o.value===v), cat = $('rtip').querySelector('.cat');
     if (cat && fv){ const g = mbsGroup(fv); cat.textContent = fv.label + (fv.thin ? ' (thin)' : ''); cat.style.setProperty('--c', g.c); } // dot in the Key findings card's colour, text stays dark
