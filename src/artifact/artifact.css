@@ -2720,3 +2720,6 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 /* Selected value pills: light tint of the value colour, semi-bold text (was solid fill + white text) */
 #homeView #mapSec .chip[aria-pressed=true]{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-weight:600}
 #homeView #mapSec .chip[aria-pressed=true]:before{background:var(--c)}
+
+/* ==== Award trends: PDA on the winners bar in the site blue, the complement of the SIA yellow so the two stand apart ==== */
+#awardsView .erasum .wst i.p{background:#2B3FE0}
