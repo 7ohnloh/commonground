@@ -66,7 +66,13 @@
     "architect": "Grant Associates / WilkinsonEyre",
     "sources": {
       "google_place_id": "ChIJMxZ-kwQZ2jERdsqftXeWCWI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJT4lHCgMZ2jERloDE6WmkdMk",
+        "ChIJ4xJ1si0Z2jERKy0RcV2Wd8I",
+        "ChIJUbO-TQAZ2jERPEczb5E75Jo",
+        "ChIJh0XICQMZ2jERc-RPjdU9KKo"
+      ]
     }
   },
   {
@@ -85,7 +91,11 @@
     "architect": "Safdie Architects",
     "sources": {
       "google_place_id": "ChIJw3l-FL4X2jERw2pScvHQCbg",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJiyPzSU092jERyO9c-c91new",
+        "ChIJU2IUIgo92jER1AyAECzXyB0"
+      ]
     }
   },
   {
@@ -175,7 +185,13 @@
     "architect": "DP Architects & Michael Wilford",
     "sources": {
       "google_place_id": "ChIJSeUa7KcZ2jERNVg2CvmlVbk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJg3Da6ssZ2jERH-1dbXrgOAE",
+        "ChIJ3df086cZ2jERaV7-qaG4B34",
+        "ChIJWVitHwgZ2jERhowC8-Xkd7g",
+        "ChIJi4Or5gcZ2jERxqGWs2MnPfs"
+      ]
     }
   },
   {
@@ -241,7 +257,11 @@
     "architect": "WOHA",
     "sources": {
       "google_place_id": "ChIJGVNBcdMb2jERcnoNsRxSVK4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJz8lHcdMb2jER5xgr8Fej9lQ",
+        "ChIJbS-VL3kZ2jERoWvCxqc427c"
+      ]
     }
   },
   {
@@ -259,7 +279,10 @@
     "architect": "RSP Architects",
     "sources": {
       "google_place_id": "ChIJRbtK5bsZ2jERnDd0Le_s0A4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJTzu447sZ2jERd0vWRESiATI"
+      ]
     }
   },
   {
@@ -277,7 +300,10 @@
     "architect": "CPG Consultants with RMJM",
     "sources": {
       "google_place_id": "ChIJr2OabmwU2jERuUi-pxC2YWk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ0fkfqm4U2jER9cvTXXo-fXE"
+      ]
     }
   },
   {
@@ -419,7 +445,13 @@
     "architect": "Ramboll Studio Dreiseitl",
     "sources": {
       "google_place_id": "ChIJWQLwKP0P2jER-AOMrDbkIW8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ8czgV4oP2jERK3pc3oCnRm0",
+        "ChIJayzQex0P2jERJ55p-ET1Wpk",
+        "ChIJDzZ6g4sP2jEROUlI78hhhWk",
+        "ChIJv4TvO_4P2jERH6MA7Yi_WLA"
+      ]
     }
   },
   {
@@ -488,7 +520,13 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJvWDbfRwa2jERgNnTOpAU3-o",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJc-qInBwa2jERpyqg4OcodwA",
+        "ChIJT5AWLxka2jER_MYaj2znumw",
+        "ChIJHXRM6hsa2jERTWva5xCUhy4",
+        "ChIJjSaLXNQb2jER6Z02UBkDW0Q"
+      ]
     }
   },
   {
@@ -864,7 +902,11 @@
     "architect": "BIG with Carlo Ratti Associati",
     "sources": {
       "google_place_id": "ChIJT4srDj8Z2jER6QV8gCdaItE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJlU3yPoUZ2jERY0LQdNA4KPo",
+        "ChIJezxeH-QR2jERyKlu8LZiVWI"
+      ]
     }
   },
   {
@@ -937,7 +979,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ0QX_Brki2jER-pZKNdqk_a8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJa-w7QHYY2jERBpmvw73xGFs",
+        "ChIJ4ShJI3YY2jERzwtLMJ7hQMg"
+      ]
     }
   },
   {
@@ -1247,7 +1293,10 @@
     "architect": "Kisho Kurokawa",
     "sources": {
       "google_place_id": "ChIJcU10PEUa2jERETOYmt1zpiE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJfdOyV0Ua2jERLiowyd8iX7U"
+      ]
     }
   },
   {
