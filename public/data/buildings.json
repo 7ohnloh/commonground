@@ -31,7 +31,8 @@
     "architect": "WOHA",
     "sources": {
       "google_place_id": "ChIJvXpwCEkT2jERC75xam14_vs",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": []
     }
   },
   {
@@ -65,7 +66,13 @@
     "architect": "Grant Associates / WilkinsonEyre",
     "sources": {
       "google_place_id": "ChIJMxZ-kwQZ2jERdsqftXeWCWI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJT4lHCgMZ2jERloDE6WmkdMk",
+        "ChIJ4xJ1si0Z2jERKy0RcV2Wd8I",
+        "ChIJUbO-TQAZ2jERPEczb5E75Jo",
+        "ChIJh0XICQMZ2jERc-RPjdU9KKo"
+      ]
     }
   },
   {
@@ -84,7 +91,11 @@
     "architect": "Safdie Architects",
     "sources": {
       "google_place_id": "ChIJw3l-FL4X2jERw2pScvHQCbg",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJiyPzSU092jERyO9c-c91new",
+        "ChIJU2IUIgo92jER1AyAECzXyB0"
+      ]
     }
   },
   {
@@ -174,7 +185,13 @@
     "architect": "DP Architects & Michael Wilford",
     "sources": {
       "google_place_id": "ChIJSeUa7KcZ2jERNVg2CvmlVbk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJg3Da6ssZ2jERH-1dbXrgOAE",
+        "ChIJ3df086cZ2jERaV7-qaG4B34",
+        "ChIJWVitHwgZ2jERhowC8-Xkd7g",
+        "ChIJi4Or5gcZ2jERxqGWs2MnPfs"
+      ]
     }
   },
   {
@@ -192,7 +209,14 @@
     "architect": "DP Architects",
     "sources": {
       "google_place_id": "ChIJ2Y1DYBI92jERlFUKKSznJrY",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJrUlEWhI92jERvt94DySkZLg",
+        "ChIJz-uAfxI92jERZW0Qc-ylPPQ",
+        "ChIJgdA9gxI92jERDUu5M8J1tuc",
+        "ChIJ8V6JYQ492jERAjykK83B_KU",
+        "ChIJrUlEWhI92jERbOO9oCivdR8"
+      ]
     }
   },
   {
@@ -240,7 +264,11 @@
     "architect": "WOHA",
     "sources": {
       "google_place_id": "ChIJGVNBcdMb2jERcnoNsRxSVK4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJz8lHcdMb2jER5xgr8Fej9lQ",
+        "ChIJbS-VL3kZ2jERoWvCxqc427c"
+      ]
     }
   },
   {
@@ -258,7 +286,10 @@
     "architect": "RSP Architects",
     "sources": {
       "google_place_id": "ChIJRbtK5bsZ2jERnDd0Le_s0A4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJTzu447sZ2jERd0vWRESiATI"
+      ]
     }
   },
   {
@@ -276,7 +307,10 @@
     "architect": "CPG Consultants with RMJM",
     "sources": {
       "google_place_id": "ChIJr2OabmwU2jERuUi-pxC2YWk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ0fkfqm4U2jER9cvTXXo-fXE"
+      ]
     }
   },
   {
@@ -345,7 +379,13 @@
     "architect": "Arup with DP Architects",
     "sources": {
       "google_place_id": "ChIJS1VVRUkY2jERZrb4Xm1Yqhk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJzXv2ZkkY2jERVY85XZJtKS0",
+        "ChIJO9HYGkkY2jERF88ndZmK10o",
+        "ChIJXeRlM0oY2jER-vwZcI04k7k",
+        "ChIJjQcl90sY2jER0d9ui1pFp9s"
+      ]
     }
   },
   {
@@ -363,7 +403,14 @@
     "architect": "Safdie Architects",
     "sources": {
       "google_place_id": "ChIJA5LATO4Z2jER111V-v6abAI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJuzb5KOYZ2jERLUHxHfP7ApY",
+        "ChIJLVQTqQUZ2jERNSyXbiCto4E",
+        "ChIJTzCCaz0Z2jERx_S17pyhem8",
+        "ChIJGx8dGAAZ2jERlRBwBolK4jQ",
+        "ChIJJx8l4dkZ2jER4d43CclDwfs"
+      ]
     }
   },
   {
@@ -379,7 +426,13 @@
     "architect": "UNStudio with DP Architects",
     "sources": {
       "google_place_id": "ChIJy2Dymdg82jERGFUCbbzKvpk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJs6XD7d482jERSe1xuAHuVjY",
+        "ChIJO13aQVoa2jER6JhuYAXWVBA",
+        "ChIJk7-Qn9092jERyzxtciPCNWM",
+        "ChIJM6c6MN882jERSX5StXrTBHI"
+      ]
     }
   },
   {
@@ -411,7 +464,13 @@
     "architect": "Ramboll Studio Dreiseitl",
     "sources": {
       "google_place_id": "ChIJWQLwKP0P2jER-AOMrDbkIW8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ8czgV4oP2jERK3pc3oCnRm0",
+        "ChIJayzQex0P2jERJ55p-ET1Wpk",
+        "ChIJDzZ6g4sP2jEROUlI78hhhWk",
+        "ChIJv4TvO_4P2jERH6MA7Yi_WLA"
+      ]
     }
   },
   {
@@ -443,7 +502,10 @@
     "architect": "Arkitek Tenggara",
     "sources": {
       "google_place_id": "ChIJHzxWYVQZ2jERepGCzTAza78",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJiSjdY3QY2jERl_jWgSll1_o"
+      ]
     }
   },
   {
@@ -462,7 +524,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJb4enpoAX2jER-RuWaxr02kQ",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ3yUXvGYX2jERR500RLLrS60",
+        "ChIJ7avbBMEX2jERl-BLjstC8QQ"
+      ]
     }
   },
   {
@@ -480,7 +546,13 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJvWDbfRwa2jERgNnTOpAU3-o",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJc-qInBwa2jERpyqg4OcodwA",
+        "ChIJT5AWLxka2jER_MYaj2znumw",
+        "ChIJHXRM6hsa2jERTWva5xCUhy4",
+        "ChIJjSaLXNQb2jER6Z02UBkDW0Q"
+      ]
     }
   },
   {
@@ -496,7 +568,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJi090zPwS2jERiJCqFWoP8Z4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJTWtu5R4T2jERYmDI9tHauug",
+        "ChIJ29ynd_QT2jERXRJNmoqh1Q4"
+      ]
     }
   },
   {
@@ -512,7 +588,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ0ZnzsXUW2jER9IrUeleR7To",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJaeStARIX2jERu4x29lUTpvY"
+      ]
     }
   },
   {
@@ -528,7 +607,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJNTlhccg92jERBftThrByZK0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJtzbsSq492jERwEiWsPqAm9Q"
+      ]
     }
   },
   {
@@ -544,7 +626,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJPSZwE0gQ2jER6xm1qR0q1Xs",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJL4mnVtgR2jERJjHNUnOBBYU"
+      ]
     }
   },
   {
@@ -560,7 +645,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJr9wqENkT2jERkRs7pMj6FLQ",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJx4jJ8ZoT2jERqAD769VTcd4"
+      ]
     }
   },
   {
@@ -576,7 +664,12 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJJ9TgVLwU2jERIYaBgBL-vn0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJa05VFLwU2jERPsK_DVM0g-0",
+        "ChIJH7RuCYgV2jERvKeFkZyyRbs",
+        "ChIJITZzKj4V2jERgbJ6lHQt1pM"
+      ]
     }
   },
   {
@@ -592,7 +685,15 @@
     "architect": "Architects 61",
     "sources": {
       "google_place_id": "ChIJ50uIMa0Z2jER0cTt5fLaZt0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJUaiuK-MY2jERdA3DpNZiblI",
+        "ChIJZZ-2cs0Z2jERdCRKtLGUw10",
+        "ChIJW-BcXAAZ2jERzVL8YzCTW0M",
+        "ChIJwYnucocZ2jERH4yg3gzs4oM",
+        "ChIJ5xAmMaQZ2jERck4e64JnUJc",
+        "ChIJB2PyDL0Z2jERQ_ZqMja5qQ8"
+      ]
     }
   },
   {
@@ -658,7 +759,14 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJF__3dfUa2jERyEFGvbTUVhA",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJzcIrlvUa2jERyTCHvW8zI0I",
+        "ChIJzwpAuvUa2jERKLsMivdQL8Q",
+        "ChIJVVWV3fUa2jERwig9ZkkUNzU",
+        "ChIJ0U4Q6m4b2jERDEAseV3tNmM",
+        "ChIJvx4vCvUa2jERUUruNP5V6oo"
+      ]
     }
   },
   {
@@ -674,7 +782,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJT__1D68j2jERQo0PFI0Cr08",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ1xgTQ7Ui2jERqLDkdtiHQl8",
+        "ChIJp82Vu0w92jER70H7i4t8wfk"
+      ]
     }
   },
   {
@@ -690,7 +802,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJwUTKu6UZ2jERwt5ctkU4f2Q",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJr3wRuKUZ2jER6s2v4lk2y8o"
+      ]
     }
   },
   {
@@ -706,7 +821,10 @@
     "architect": "Kisho Kurokawa with DP Architects",
     "sources": {
       "google_place_id": "ChIJzVHFNqkZ2jERboLN2YrltH8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJWbePnPUZ2jERJmC2_fA6DNc"
+      ]
     }
   },
   {
@@ -722,7 +840,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJBTYg1g4Z2jERp_MBbu5erWY",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ29omWQgZ2jEROEz2yZFzQp8"
+      ]
     }
   },
   {
@@ -754,7 +875,10 @@
     "architect": "Richard Meier & Partners",
     "sources": {
       "google_place_id": "ChIJ4UnKpqYZ2jERhkj2F-wL-qI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJTcIPHqQZ2jERaAowwsw23m4"
+      ]
     }
   },
   {
@@ -772,7 +896,11 @@
     "architect": "I. M. Pei",
     "sources": {
       "google_place_id": "ChIJ5QaXI4kZ2jER6yB_aFocFMw",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJfyNkh6YZ2jERjHsd_P-iL_M",
+        "ChIJ-Uph06UZ2jERjKQsyQgfltg"
+      ]
     }
   },
   {
@@ -788,7 +916,11 @@
     "architect": "Tsao & McKown",
     "sources": {
       "google_place_id": "ChIJ20X__K4Z2jERRE8GRs-d8HE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ8yvdOK8Z2jERx1TP2rKMPtY",
+        "ChIJMVWhBq8Z2jERfXNX2sESxDk"
+      ]
     }
   },
   {
@@ -806,7 +938,10 @@
     "architect": "Benoy",
     "sources": {
       "google_place_id": "ChIJu6qq6Y0Z2jERZQZRLwnba5k",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJRW8Hwo0Z2jEREk5x5tk4JIg"
+      ]
     }
   },
   {
@@ -822,7 +957,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ_7pt85EZ2jERPfKpmuwrzys",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJg6KI8ZEZ2jER9W7OwvUXPRs"
+      ]
     }
   },
   {
@@ -840,7 +978,11 @@
     "architect": "Skidmore, Owings & Merrill",
     "sources": {
       "google_place_id": "ChIJo9z3GCQZ2jERjCoXDyMoQE4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJASzhLBMZ2jERe6NqaRmc-dI",
+        "ChIJHVm8JRMZ2jERK8ACFl8Gp04"
+      ]
     }
   },
   {
@@ -856,7 +998,11 @@
     "architect": "BIG with Carlo Ratti Associati",
     "sources": {
       "google_place_id": "ChIJT4srDj8Z2jER6QV8gCdaItE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJlU3yPoUZ2jERY0LQdNA4KPo",
+        "ChIJezxeH-QR2jERyKlu8LZiVWI"
+      ]
     }
   },
   {
@@ -872,7 +1018,12 @@
     "architect": "Ingenhoven Architects with Architects 61",
     "sources": {
       "google_place_id": "ChIJAfNHohEZ2jERTNigrUSCDcE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ3VlgVRAZ2jERg7TRPG_0N5M",
+        "ChIJdzo10ZUZ2jER5Q0oucnycXU",
+        "ChIJXaXsTQAZ2jERhhSiesJx_u4"
+      ]
     }
   },
   {
@@ -904,7 +1055,11 @@
     "architect": "Skidmore, Owings & Merrill with CPG",
     "sources": {
       "google_place_id": "ChIJtYqd_Yw82jERY_HXBtShKn0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJs91Di4w82jERasclvd3Rb18",
+        "ChIJkUm6XI082jERcXC62vfGHAQ"
+      ]
     }
   },
   {
@@ -920,7 +1075,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ0QX_Brki2jER-pZKNdqk_a8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJa-w7QHYY2jERBpmvw73xGFs",
+        "ChIJ4ShJI3YY2jERzwtLMJ7hQMg"
+      ]
     }
   },
   {
@@ -936,7 +1095,16 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJVSYjJKIZ2jERpRFinATD52s",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJdXkrRKIZ2jERL3OFhRYeSp4",
+        "ChIJudsERKIZ2jERDIBORawT2Jw",
+        "ChIJxxCWbKIZ2jERIKWEtMtWTBE",
+        "ChIJPV8Z1JwZ2jERKuFD4uIVgOM",
+        "ChIJSe6uTaIZ2jERGpG5s7stKdw",
+        "ChIJC-8_Y6sZ2jER7OK5YLUBF98",
+        "ChIJ_b6nTlIZ2jERk2yCZsyN0io"
+      ]
     }
   },
   {
@@ -1000,7 +1168,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ5Y6l4Q0Z2jERYL0KDIjT6v0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJcxFXaw8Z2jERMXh3inxmsdA"
+      ]
     }
   },
   {
@@ -1112,7 +1283,10 @@
     "architect": "Design Partnership (now DP Architects)",
     "sources": {
       "google_place_id": "ChIJ1wFOf7MZ2jERUikwfBlLIP4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJWT2qdHAZ2jERraGWKjNMXSo"
+      ]
     }
   },
   {
@@ -1128,7 +1302,10 @@
     "architect": "Design Partnership (now DP Architects)",
     "sources": {
       "google_place_id": "ChIJZaa1fHMZ2jERQq_rs02ZOQ4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJUbBZdnMZ2jERwGxmDy7DZg0"
+      ]
     }
   },
   {
@@ -1144,7 +1321,10 @@
     "architect": "Singapore Improvement Trust",
     "sources": {
       "google_place_id": "ChIJezQbxzoZ2jERNA96Pllttv8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJOU6y-HkZ2jERchOICIgjl0E"
+      ]
     }
   },
   {
@@ -1176,7 +1356,13 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJY618FAQQ2jERzo1f5IAj4Bg",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJWcpxFQQQ2jERpLIO6PcPP4U",
+        "ChIJIymCogQQ2jERSHr_YRVLD6s",
+        "ChIJ32AcXAQQ2jER0YbOjcBuezI",
+        "ChIJCX1Q1H4R2jER1n9-eq6hNeY"
+      ]
     }
   },
   {
@@ -1192,7 +1378,13 @@
     "architect": "Yamasaki Minoru",
     "sources": {
       "google_place_id": "ChIJuZ4kdB0Q2jERdp1SrojDF_I",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ41bodh0Q2jERfVll6ZPk3NI",
+        "ChIJx4B3XwAR2jERQhK_5n6JoQk",
+        "ChIJQVrkf-IP2jERmfXdmKL0hZ0",
+        "ChIJAzj-ZgAR2jERzFAkaGWJgOQ"
+      ]
     }
   },
   {
@@ -1224,7 +1416,10 @@
     "architect": "Kisho Kurokawa",
     "sources": {
       "google_place_id": "ChIJcU10PEUa2jERETOYmt1zpiE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJfdOyV0Ua2jERLiowyd8iX7U"
+      ]
     }
   },
   {
@@ -1322,7 +1517,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ9RT-5DYV2jERKbQXNwU4m6A",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJBacVCGMU2jERaAbVrqntPzU",
+        "ChIJz7xjD_0V2jERZ4a3JxtBf1k"
+      ]
     }
   },
   {
@@ -1516,7 +1715,13 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJO9cemPUQ2jERvlh8KtwhtAc",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJiU3YaPUQ2jERs9AB4NrOFOQ",
+        "ChIJq_5RjPUQ2jERQZR7bzih7tw",
+        "ChIJBchYmIsQ2jERj2ihIgIsHGA",
+        "ChIJA0ghPqcR2jERZNUyl_vqbNg"
+      ]
     }
   },
   {
@@ -1550,7 +1755,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ9ak4I6wb2jERO6x4oAUh_-g",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ3xSV5_ob2jERCnZyINDAtN4"
+      ]
     }
   },
   {
@@ -1598,7 +1806,12 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJoy3rj-sb2jERA_wMVazFAiI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJb3XKnuwb2jER6h31hRDvMRg",
+        "ChIJDdLZkusb2jERXYMzDYz6N2M",
+        "ChIJC0EUSgAb2jERVKQ5fT1efgs"
+      ]
     }
   },
   {
@@ -1614,7 +1827,12 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJRTbX4Rgb2jER8Zmg6qH2_Es",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJVanJyN8b2jER-s5D_7DTzHE",
+        "ChIJ41Uwyd8b2jERtv84vFbqFe0",
+        "ChIJk9_F4KEb2jERzuL65ZyciJI"
+      ]
     }
   },
   {
@@ -1717,15 +1935,15 @@
     "id": "tyne",
     "name": "House of Tan Yeok Nee",
     "aliases": [],
-    "lat": 1.2986,
-    "lng": 103.8433,
-    "coords": "site",
+    "lat": 1.29874,
+    "lng": 103.84337,
+    "coords": "google",
     "planning_area": "River Valley",
     "type": "Civic",
     "year_completed": 1885,
     "architect": "DP Architects In Collaboration With Dr. Yeo Kang Shua",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ1bJ6kpcZ2jERLD5vOrP5_4M",
       "tripadvisor_id": null
     }
   },
@@ -1733,15 +1951,15 @@
     "id": "mfsp",
     "name": "My First Skool, Pasir Ris Drive 6",
     "aliases": [],
-    "lat": 1.3709,
-    "lng": 103.9558,
-    "coords": "site",
+    "lat": 1.37084,
+    "lng": 103.95591,
+    "coords": "google",
     "planning_area": "Pasir Ris",
     "type": "Education",
     "year_completed": null,
     "architect": "LAUD Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJFQx2I5g92jER5DgethGhhDw",
       "tripadvisor_id": null
     }
   },
@@ -1749,47 +1967,55 @@
     "id": "pdd",
     "name": "Punggol Digital District",
     "aliases": [],
-    "lat": 1.4145,
-    "lng": 103.9082,
-    "coords": "site",
+    "lat": 1.41329,
+    "lng": 103.91139,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Mixed-use",
     "year_completed": 2024,
     "architect": "WOHA Architects",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJV07_1vAV2jERTuQG6_3D7RQ",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJNVXmAwAV2jERH3KntzCbxHA",
+        "ChIJJZH-fwAV2jERBuBUtVJ8tRQ"
+      ]
     }
   },
   {
     "id": "sitp",
     "name": "Singapore Institute of Technology (Campus Heart)",
     "aliases": [],
-    "lat": 1.4133,
-    "lng": 103.913,
-    "coords": "site",
+    "lat": 1.41414,
+    "lng": 103.91074,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Education",
     "year_completed": 2024,
     "architect": "WOHA Architects",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJ9U-FH6wV2jERykjDM7qAEGg",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ-xdCuqAZ2jER6dTmMxTJE1I",
+        "ChIJOaLYCwAV2jERtgvQfEyuokY"
+      ]
     }
   },
   {
     "id": "sjc",
     "name": "Surbana Jurong Campus",
     "aliases": [],
-    "lat": 1.3533,
-    "lng": 103.6916,
-    "coords": "site",
+    "lat": 1.3531,
+    "lng": 103.69144,
+    "coords": "google",
     "planning_area": "Western Water Catchment",
     "type": "Office",
     "year_completed": null,
     "architect": "SJ Group In Collaboration With Safdie Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ2Z43aNEb2jERn-FpKcOhyDc",
       "tripadvisor_id": null
     }
   },
@@ -1797,15 +2023,15 @@
     "id": "tmsk",
     "name": "Temasek Shophouse",
     "aliases": [],
-    "lat": 1.2991,
-    "lng": 103.8466,
-    "coords": "site",
+    "lat": 1.29899,
+    "lng": 103.84643,
+    "coords": "google",
     "planning_area": "Museum",
     "type": "Heritage shophouse",
     "year_completed": null,
     "architect": "SJ Group",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJA0oFwFsZ2jERPwP1gtALUsw",
       "tripadvisor_id": null
     }
   },
@@ -1813,9 +2039,9 @@
     "id": "cnpy",
     "name": "The Canopy, Science Park",
     "aliases": [],
-    "lat": 1.2919,
-    "lng": 103.7856,
-    "coords": "site",
+    "lat": 1.29221,
+    "lng": 103.78574,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Research",
     "year_completed": null,
@@ -1829,15 +2055,15 @@
     "id": "kscn",
     "name": "Keppel South Central",
     "aliases": [],
-    "lat": 1.2744,
-    "lng": 103.8422,
-    "coords": "site",
+    "lat": 1.27436,
+    "lng": 103.84251,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Office",
     "year_completed": null,
     "architect": "Architects 61 with NBBJ Architecture",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJjZo3p-gZ2jEROWb_o5EKfIM",
       "tripadvisor_id": null
     }
   },
@@ -1845,15 +2071,15 @@
     "id": "mrfh",
     "name": "Mandai Rainforest Hotel",
     "aliases": [],
-    "lat": 1.4072,
-    "lng": 103.7916,
-    "coords": "site",
+    "lat": 1.4071,
+    "lng": 103.79075,
+    "coords": "google",
     "planning_area": "Central Water Catchment",
     "type": "Hotel",
     "year_completed": null,
     "architect": "WOW Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJmdToVIoT2jERFcg421N7d68",
       "tripadvisor_id": null
     }
   },
@@ -1861,15 +2087,15 @@
     "id": "mcre",
     "name": "New Mandai Crematorium",
     "aliases": [],
-    "lat": 1.4137,
-    "lng": 103.8097,
-    "coords": "site",
+    "lat": 1.41503,
+    "lng": 103.81118,
+    "coords": "google",
     "planning_area": "Yishun",
     "type": "Civic",
     "year_completed": null,
     "architect": "CPG Consultants",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJh4mzIwAT2jERTEzsDtetkyc",
       "tripadvisor_id": null
     }
   },
@@ -1877,15 +2103,15 @@
     "id": "sjch",
     "name": "St. Joseph's Church",
     "aliases": [],
-    "lat": 1.3674,
-    "lng": 103.767,
-    "coords": "site",
+    "lat": 1.36819,
+    "lng": 103.7673,
+    "coords": "google",
     "planning_area": "Bukit Batok",
     "type": "Church",
     "year_completed": 1912,
     "architect": "ONG&ONG",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ_UnySKwR2jERGjqg_X8yokk",
       "tripadvisor_id": null
     }
   },
@@ -1893,15 +2119,15 @@
     "id": "c21",
     "name": "21 Carpenter",
     "aliases": [],
-    "lat": 1.2886,
+    "lat": 1.28852,
     "lng": 103.8474,
-    "coords": "site",
+    "coords": "google",
     "planning_area": "Singapore River",
     "type": "Hotel",
     "year_completed": null,
     "architect": "WOHA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJX9-YzQAZ2jERmNh0hXyb6Uc",
       "tripadvisor_id": null
     }
   },
@@ -1909,15 +2135,15 @@
     "id": "bpar",
     "name": "Bird Paradise",
     "aliases": [],
-    "lat": 1.4062,
-    "lng": 103.7797,
-    "coords": "site",
+    "lat": 1.40715,
+    "lng": 103.78127,
+    "coords": "google",
     "planning_area": "Central Water Catchment",
     "type": "Zoo",
     "year_completed": 2023,
     "architect": "Mandai Wildlife Group in collaboration with RSP Architects Planners & Engineers",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJkyCpkWcT2jER1Nsl0ZvOI4Q",
       "tripadvisor_id": null
     }
   },
@@ -1925,47 +2151,55 @@
     "id": "dlta",
     "name": "Delta Sport Centre",
     "aliases": [],
-    "lat": 1.2905,
-    "lng": 103.8206,
-    "coords": "site",
+    "lat": 1.28934,
+    "lng": 103.82026,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Sports",
     "year_completed": null,
     "architect": "Red Bean Architects",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJyWQnEYkb2jER6BxhOn5f-BA",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJy5EXsyoa2jERNfQ1b93bPI4",
+        "ChIJVQ8bzSoa2jERbYemdYtj8kM",
+        "ChIJG9pxkCoa2jERSyubgxNCy-k"
+      ]
     }
   },
   {
     "id": "btrs",
     "name": "Bukit Timah Railway Station",
     "aliases": [],
-    "lat": 1.3347,
-    "lng": 103.7815,
-    "coords": "site",
+    "lat": 1.33447,
+    "lng": 103.78114,
+    "coords": "google",
     "planning_area": "Bukit Timah",
     "type": "Heritage",
     "year_completed": 1932,
     "architect": "Kay Ngee Tan Architects",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJDxgV1oUQ2jER3jyxzs5AyZw",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJIcnG-UER2jER2xPQB2VVCQA"
+      ]
     }
   },
   {
     "id": "cbs",
     "name": "Church of the Blessed Sacrament",
     "aliases": [],
-    "lat": 1.2958,
-    "lng": 103.7988,
-    "coords": "site",
+    "lat": 1.29557,
+    "lng": 103.79893,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Church",
     "year_completed": 1965,
     "architect": "RDC Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ-VX28kca2jER5SFVCsQwvsw",
       "tripadvisor_id": null
     }
   },
@@ -1973,15 +2207,15 @@
     "id": "cnbvm",
     "name": "Church of the Nativity of the Blessed Virgin Mary",
     "aliases": [],
-    "lat": 1.3736,
-    "lng": 103.8983,
-    "coords": "site",
+    "lat": 1.37349,
+    "lng": 103.89842,
+    "coords": "google",
     "planning_area": "Hougang",
     "type": "Church",
     "year_completed": 1901,
     "architect": "RDC Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJR2mqDToW2jEREhXdB47Qi8k",
       "tripadvisor_id": null
     }
   },
@@ -1989,15 +2223,15 @@
     "id": "ppor",
     "name": "Pan Pacific Orchard",
     "aliases": [],
-    "lat": 1.3074,
-    "lng": 103.8299,
-    "coords": "site",
+    "lat": 1.30758,
+    "lng": 103.82987,
+    "coords": "google",
     "planning_area": "Orchard",
     "type": "Hotel",
     "year_completed": 2023,
     "architect": "WOHA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJCTrU0IwZ2jERf5mkDPp1VmM",
       "tripadvisor_id": null
     }
   },
@@ -2005,15 +2239,15 @@
     "id": "sccci",
     "name": "Singapore Chinese Chamber of Commerce and Industry",
     "aliases": [],
-    "lat": 1.2932,
-    "lng": 103.8504,
-    "coords": "site",
+    "lat": 1.29326,
+    "lng": 103.85029,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Civic",
     "year_completed": null,
     "architect": "SCDA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJA_uXUaEZ2jERSwSDEUw8Tdk",
       "tripadvisor_id": null
     }
   },
@@ -2021,15 +2255,15 @@
     "id": "jtc3",
     "name": "JTC CleanTech Three",
     "aliases": [],
-    "lat": 1.3536,
-    "lng": 103.694,
-    "coords": "site",
+    "lat": 1.35314,
+    "lng": 103.69428,
+    "coords": "google",
     "planning_area": "Western Water Catchment",
     "type": "Research",
     "year_completed": null,
     "architect": "Architects 61",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJvUYD7V8P2jER2gadg7Fd-nQ",
       "tripadvisor_id": null
     }
   },
@@ -2037,15 +2271,15 @@
     "id": "ntus",
     "name": "NTU Academic Building South",
     "aliases": [],
-    "lat": 1.3427,
-    "lng": 103.681,
-    "coords": "site",
+    "lat": 1.342,
+    "lng": 103.68333,
+    "coords": "google",
     "planning_area": "Western Water Catchment",
     "type": "Education",
     "year_completed": null,
     "architect": "RSP Architects Planners & Engineers",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJt2uAEZ4P2jER8d-JYsh3odg",
       "tripadvisor_id": null
     }
   },
@@ -2053,47 +2287,53 @@
     "id": "com3",
     "name": "NUS School of Computing COM3",
     "aliases": [],
-    "lat": 1.2946,
-    "lng": 103.7745,
-    "coords": "site",
+    "lat": 1.29473,
+    "lng": 103.77458,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Education",
     "year_completed": null,
     "architect": "LAUD Architects",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJDaepEXwb2jERkTGBc74buCE",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJv95Pj1kb2jERKGcbO40vYF0"
+      ]
     }
   },
   {
     "id": "sde13",
     "name": "NUS SDE 1 & 3",
     "aliases": [],
-    "lat": 1.2975,
-    "lng": 103.7709,
-    "coords": "site",
+    "lat": 1.29738,
+    "lng": 103.77071,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Education",
     "year_completed": null,
     "architect": "CPG Consultants",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJyass0Q8b2jERPpezVE85h2U",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ7-KKWHYb2jERkbNCPwQm8Qc"
+      ]
     }
   },
   {
     "id": "soka",
     "name": "Punggol Soka Centre",
     "aliases": [],
-    "lat": 1.411,
-    "lng": 103.8982,
-    "coords": "site",
+    "lat": 1.41099,
+    "lng": 103.89828,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Community",
     "year_completed": null,
     "architect": "Formwerkz Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJbYpTC2oV2jER_iUaDHrxUMY",
       "tripadvisor_id": null
     }
   },
@@ -2101,15 +2341,15 @@
     "id": "stct",
     "name": "State Courts Towers",
     "aliases": [],
-    "lat": 1.2861,
-    "lng": 103.8434,
-    "coords": "site",
+    "lat": 1.28631,
+    "lng": 103.84335,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Civic",
     "year_completed": 2019,
     "architect": "Serie + Multiply Consultants in collaboration with CPG Consultants",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ66orHHUZ2jERsytRwQhf1d8",
       "tripadvisor_id": null
     }
   },
@@ -2117,15 +2357,15 @@
     "id": "r61",
     "name": "61 Robinson",
     "aliases": [],
-    "lat": 1.2793,
+    "lat": 1.27931,
     "lng": 103.8493,
-    "coords": "site",
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Office",
     "year_completed": null,
     "architect": "Forum Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ8fDhcuYW2jERf7H1qiN0kGg",
       "tripadvisor_id": null
     }
   },
@@ -2133,15 +2373,15 @@
     "id": "sjps",
     "name": "St James Power Station",
     "aliases": [],
-    "lat": 1.2647,
-    "lng": 103.8249,
-    "coords": "site",
+    "lat": 1.26476,
+    "lng": 103.82454,
+    "coords": "google",
     "planning_area": "Bukit Merah",
     "type": "Heritage",
     "year_completed": 1927,
     "architect": "W Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ1VO7IVkZ2jERBm7au3IHB0I",
       "tripadvisor_id": null
     }
   },
@@ -2149,31 +2389,34 @@
     "id": "alkf",
     "name": "Alkaff CourtView & Alkaff LakeView",
     "aliases": [],
-    "lat": 1.3362,
-    "lng": 103.8718,
-    "coords": "site",
+    "lat": 1.33623,
+    "lng": 103.87122,
+    "coords": "google",
     "planning_area": "Toa Payoh",
     "type": "Public housing",
     "year_completed": null,
     "architect": "MKPL Architects",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJ-UWUIYMX2jER3sAtu7qPgRE",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJJS36hpwX2jER9Laja_uo8PM"
+      ]
     }
   },
   {
     "id": "nue7",
     "name": "NUS E7",
     "aliases": [],
-    "lat": 1.3007,
-    "lng": 103.7714,
-    "coords": "site",
+    "lat": 1.2986,
+    "lng": 103.77338,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Research",
     "year_completed": null,
     "architect": "architects 61",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJg1hhgTIb2jERYa7iZMpeO_0",
       "tripadvisor_id": null
     }
   },
@@ -2181,15 +2424,15 @@
     "id": "skpk",
     "name": "SkyParc @ Dawson",
     "aliases": [],
-    "lat": 1.2963,
-    "lng": 103.8112,
-    "coords": "site",
+    "lat": 1.29664,
+    "lng": 103.81223,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Public housing",
     "year_completed": null,
     "architect": "DESIGN LINK ARCHITECTS",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJnb5ysi8a2jER6zWC2XXGv-A",
       "tripadvisor_id": null
     }
   },
@@ -2197,15 +2440,15 @@
     "id": "sktr",
     "name": "SkyTerrace @ Dawson",
     "aliases": [],
-    "lat": 1.2951,
-    "lng": 103.8112,
-    "coords": "site",
+    "lat": 1.29516,
+    "lng": 103.81157,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Public housing",
     "year_completed": 2015,
     "architect": "SCDA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJS4OZQC4a2jERCzLu5AwqfNg",
       "tripadvisor_id": null
     }
   },
@@ -2213,15 +2456,15 @@
     "id": "sprk",
     "name": "Sparkletots Large Preschool at Punggol",
     "aliases": [],
-    "lat": 1.4033,
-    "lng": 103.9072,
-    "coords": "site",
+    "lat": 1.40187,
+    "lng": 103.91017,
+    "coords": "google",
     "planning_area": "Punggol",
     "type": "Education",
     "year_completed": null,
     "architect": "LAUD Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJO78qEf4V2jERe7MI33gK5Aw",
       "tripadvisor_id": null
     }
   },
@@ -2229,47 +2472,55 @@
     "id": "mdcp",
     "name": "Mediacorp Campus",
     "aliases": [],
-    "lat": 1.2956,
-    "lng": 103.7922,
-    "coords": "site",
+    "lat": 1.29498,
+    "lng": 103.79323,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Office",
     "year_completed": 2015,
     "architect": "Maki and Associates",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJxWXbSEka2jER894JnbZsPXg",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJMV2F2Rwb2jERCz20MHQ1dIE",
+        "ChIJAQDAzk4a2jERYypUd5yLNPU"
+      ]
     }
   },
   {
     "id": "t4",
     "name": "Changi Airport Terminal 4",
     "aliases": [],
-    "lat": 1.3381,
-    "lng": 103.9836,
-    "coords": "site",
+    "lat": 1.33845,
+    "lng": 103.98365,
+    "coords": "google",
     "planning_area": "Changi",
     "type": "Airport",
     "year_completed": 2017,
     "architect": "Changi Airport Group (S)",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJ3-YNfMc82jERcAyE-ne46ps",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ51uQXsc82jER-6zbmxrJ3Q0",
+        "ChIJ9aa5m8c82jERSrQclALCc1Q"
+      ]
     }
   },
   {
     "id": "whh",
     "name": "The Warehouse Hotel",
     "aliases": [],
-    "lat": 1.2892,
-    "lng": 103.8375,
-    "coords": "site",
+    "lat": 1.28918,
+    "lng": 103.83749,
+    "coords": "google",
     "planning_area": "Outram",
     "type": "Hotel",
     "year_completed": 2017,
     "architect": "Asylum Creative",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ3x3BIHYZ2jERaKVKVHoczD8",
       "tripadvisor_id": null
     }
   },
@@ -2277,15 +2528,15 @@
     "id": "ndc",
     "name": "National Design Centre",
     "aliases": [],
-    "lat": 1.2985,
-    "lng": 103.8535,
-    "coords": "site",
+    "lat": 1.29867,
+    "lng": 103.85336,
+    "coords": "google",
     "planning_area": "Downtown Core",
     "type": "Civic",
     "year_completed": 2014,
     "architect": "SCDA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJX3kq1roZ2jERA1959fq81us",
       "tripadvisor_id": null
     }
   },
@@ -2293,15 +2544,15 @@
     "id": "lorc",
     "name": "library@orchard",
     "aliases": [],
-    "lat": 1.3004,
-    "lng": 103.8394,
-    "coords": "site",
+    "lat": 1.30053,
+    "lng": 103.83966,
+    "coords": "google",
     "planning_area": "Orchard",
     "type": "Library",
     "year_completed": 2014,
     "architect": "Singapore Polytechnic in collaboration with DIA Brand Consultants, New Space Architects, National Library Board",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJay5CK5EZ2jERAPWDcZxzKyo",
       "tripadvisor_id": null
     }
   },
@@ -2309,15 +2560,15 @@
     "id": "jeg",
     "name": "Jurong Eco-Garden",
     "aliases": [],
-    "lat": 1.3528,
-    "lng": 103.6927,
-    "coords": "site",
+    "lat": 1.35232,
+    "lng": 103.69316,
+    "coords": "google",
     "planning_area": "Western Water Catchment",
     "type": "Park",
     "year_completed": null,
     "architect": "Atelier Dreiseitl Asia (Now known as Ramboll Studio Dreiseitl)",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJp167A6UP2jERUrVmCHG99mg",
       "tripadvisor_id": null
     }
   },
@@ -2325,31 +2576,34 @@
     "id": "sand",
     "name": "Sandcrawler",
     "aliases": [],
-    "lat": 1.2999,
-    "lng": 103.7894,
-    "coords": "site",
+    "lat": 1.29987,
+    "lng": 103.78934,
+    "coords": "google",
     "planning_area": "Queenstown",
     "type": "Office",
     "year_completed": 2014,
     "architect": "Aedas",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJgy-IdEUa2jERx2KH6nl9RlA",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJuWwOCFA82jERmzFO0bpsulg"
+      ]
     }
   },
   {
     "id": "satb",
     "name": "Satay by the Bay",
     "aliases": [],
-    "lat": 1.2822,
-    "lng": 103.8688,
-    "coords": "site",
+    "lat": 1.28213,
+    "lng": 103.86887,
+    "coords": "google",
     "planning_area": "Marina South",
     "type": "Hawker centre",
     "year_completed": 2013,
     "architect": "Linghao Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJp6HV3hwZ2jERvuwjdrUPNRg",
       "tripadvisor_id": null
     }
   },
@@ -2357,15 +2611,15 @@
     "id": "stmr",
     "name": "Stadium MRT Station",
     "aliases": [],
-    "lat": 1.3028,
-    "lng": 103.8753,
-    "coords": "site",
+    "lat": 1.30284,
+    "lng": 103.87535,
+    "coords": "google",
     "planning_area": "Kallang",
     "type": "Infrastructure",
     "year_completed": 2010,
     "architect": "WOHA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJ1--Qyk4Y2jERqHYnktErHrM",
       "tripadvisor_id": null
     }
   },
@@ -2373,31 +2627,35 @@
     "id": "rp",
     "name": "Republic Polytechnic",
     "aliases": [],
-    "lat": 1.445,
-    "lng": 103.7854,
-    "coords": "site",
+    "lat": 1.44283,
+    "lng": 103.78556,
+    "coords": "google",
     "planning_area": "Woodlands",
     "type": "Education",
     "year_completed": 2007,
     "architect": "Maki & Associates",
     "sources": {
-      "google_place_id": null,
-      "tripadvisor_id": null
+      "google_place_id": "ChIJ14hzqgUT2jER-IIzRuD1twI",
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ4Xn-JgYT2jERW7p-oXVJY2A",
+        "ChIJMZpVzkgb2jER9Q9XfcbZYEU"
+      ]
     }
   },
   {
     "id": "smota",
     "name": "Church of St Mary of the Angels",
     "aliases": [],
-    "lat": 1.3471,
-    "lng": 103.7594,
-    "coords": "site",
+    "lat": 1.34729,
+    "lng": 103.75938,
+    "coords": "google",
     "planning_area": "Bukit Batok",
     "type": "Church",
     "year_completed": 2003,
     "architect": "WOHA Architects",
     "sources": {
-      "google_place_id": null,
+      "google_place_id": "ChIJg7_EQ0IQ2jER_Q-CB82bi1Y",
       "tripadvisor_id": null
     }
   }

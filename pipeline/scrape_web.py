@@ -337,6 +337,10 @@ def main():
     ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to run (default: all in web_sources.json)")
     ap.add_argument("--refresh", action="store_true", help="download pages again instead of using saved copies")
     args = ap.parse_args()
+    # Windows prints in an old character set (cp1252) when output is piped, which crashes
+    # on listing names such as "号" or "Ō". Print UTF-8 everywhere instead.
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="replace")
 
     config = {k: v for k, v in json.loads(SOURCES_FILE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
     buildings = {b["id"]: b for b in json.loads(BUILDINGS.read_text(encoding="utf-8"))}
