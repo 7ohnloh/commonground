@@ -510,6 +510,8 @@ const CSS = `
 #fpView .fp-led2 + .fp-ohint{margin-top:10px}
 #fpView .fp-maphd .fp-maptitle,#fpView .fp-maptitle{font-family:'Inter Tight',system-ui,sans-serif;font-weight:300;font-size:30px;line-height:1.1;letter-spacing:-.04em;color:var(--ink)}
 
+/* shape map: bold axis words in the explainer */
+#fpView .fp-mapdesc b{font-weight:600;color:var(--ink)}
 `;
 
 const MARKUP = `
@@ -603,7 +605,9 @@ function pca(U) {
     }
     comp.push(v);
   }
-  return X.map(x => [cos(x, comp[0]), cos(x, comp[1])]);
+  // xy: each building's position; comp: the two directions; share: how much of the differences each direction shows
+  const tot = X.reduce((s, x) => s + cos(x, x), 0) || 1;
+  return {xy: X.map(x => [cos(x, comp[0]), cos(x, comp[1])]), comp, share: comp.map(v => X.reduce((s, x) => s + cos(x, v) ** 2, 0) / tot)};
 }
 
 // one building's spider chart; scaled to its own largest share so the shape reads
@@ -623,12 +627,12 @@ function radar(b, size, opts = {}) {
   return out.join('');
 }
 
-let L = [], U = [], KM = null, XY = null;
+let L = [], U = [], KM = null, XY = null, AX = null;
 function compute() {
   L = B.filter(has);
   U = L.map(b => unit(vec(b)));
   KM = L.length > 2 ? kmeans(U, Math.max(2, Math.min(8, Math.round(Math.sqrt(L.length / 2))))) : null;
-  XY = L.length > 2 ? pca(U) : null;
+  AX = L.length > 2 ? pca(U) : null; XY = AX && AX.xy;
   if (S.sel && !L.includes(S.sel)) S.sel = null;
 }
 const simTo = (a, b) => cos(U[L.indexOf(a)], U[L.indexOf(b)]);
@@ -665,18 +669,49 @@ function renderGrid() {
 }
 
 let ro = null;
+// Shape map helpers: what each map direction stands for, and the shape groups (same groups and names as "Group by Shape")
+const GCOL = ['#0072B2','#E69F00','#009E73','#CC79A7','#56B4E9','#D55E00','#8C7E00','#6E6E6E'];
+const axisEnds = v => {
+  const w = DIMS.map((_, d) => S.side === 'both' ? v[d] + v[N + d] : v[d]).map((x, d) => [x, d]).sort((p, q) => p[0] - q[0]);
+  const nm = arr => arr.length ? arr.map(x => DIMS[x[1]]).join(' & ') : 'other values';
+  return {lo: nm(w.slice(0, 2).filter(x => x[0] < 0)), hi: nm(w.slice(-2).reverse().filter(x => x[0] > 0))};
+};
+const kLive = () => KM ? KM.C.map((_, j) => j).filter(j => KM.lab.includes(j)).sort((p, q) => KM.lab.filter(x => x === q).length - KM.lab.filter(x => x === p).length) : [];
+const kName = j => { const key = c => topk(KM.C[c], 2).slice().sort().join(), dup = kLive().filter(c => key(c) === key(j)).length > 1; return 'Mostly ' + groupName(topk(KM.C[j], dup ? 3 : 2)); };
 function renderMap() {
   const tops = [...new Set(L.map(b => top2(vec(b))[0]))].sort((a, b) => a - b);
-  $('fpOut').innerHTML = `<div class="fp-maphd"><h3 class="fp-maptitle">Shape map view</h3><p class="fp-mapdesc">Buildings are placed by how alike their value shapes are. Clusters are buildings people describe in similar ways.</p></div><div class="fp-fig" id="fpFig"><svg id="fpMsvg"></svg><div class="fp-tip" id="fpTip" hidden></div></div><div class="fp-mapkey"><span class="lab">Most mentioned value</span>${tops.map(i => `<span><i style="background:${DCOL[i]}"></i>${DIMS[i]}</span>`).join('')}</div>`;
+  const live = kLive(), gcol = j => GCOL[live.indexOf(j) % GCOL.length], byGroup = !!KM; // dots are coloured by shape group (most-mentioned value only if there are too few buildings to group)
+  const ex = AX ? AX.comp.map(axisEnds) : null, pct = AX ? Math.round((AX.share[0] + AX.share[1]) * 100) : 0;
+  const desc = 'This map shows how alike buildings are in what people value about them. Each dot is a building, placed by its mix of values rather than its location, so buildings described in similar ways cluster together. Colours mark the shape groups.';
+  const legend = byGroup ? live.map(j => `<span><i style="background:${gcol(j)}"></i>${esc(kName(j))} (${KM.lab.filter(x => x === j).length})</span>`).join('') : tops.map(i => `<span><i style="background:${DCOL[i]}"></i>${DIMS[i]}</span>`).join('');
+  $('fpOut').innerHTML = `<div class="fp-maphd"><h3 class="fp-maptitle">Shape map view</h3><p class="fp-mapdesc">${desc}</p></div><div class="fp-mapkey"><span class="lab">${byGroup ? 'Shape groups' : 'Most mentioned value'}</span>${legend}</div><div class="fp-fig" id="fpFig"><svg id="fpMsvg"></svg><div class="fp-tip" id="fpTip" hidden></div></div>`;
   const svg = $('fpMsvg'), fig = $('fpFig');
   const draw = () => {
     if (!XY) { svg.innerHTML = ''; return; }
-    const W = fig.clientWidth, H = fig.clientHeight, m = 28;
+    const W = fig.clientWidth, H = fig.clientHeight, m = 44;
     const xs = XY.map(p => p[0]), ys = XY.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
     const X = x => m + (x - x0) / ((x1 - x0) || 1) * (W - 2 * m), Y = y => m + (y - y0) / ((y1 - y0) || 1) * (H - 2 * m);
     const near = S.sel ? L.filter(b => b !== S.sel).map(b => [b, simTo(S.sel, b)]).sort((a, b) => b[1] - a[1]).slice(0, 5).map(x => x[0]) : [];
-    svg.innerHTML = L.map((b, i) => { const sel = b === S.sel, nr = near.includes(b); return `<circle data-k="${i}" cx="${X(XY[i][0]).toFixed(1)}" cy="${Y(XY[i][1]).toFixed(1)}" r="${sel ? 9 : 6}" fill="${DCOL[top2(vec(b))[0]]}" fill-opacity="${hit(b) ? .9 : .1}" stroke="${sel ? '#f05628' : nr ? INK : '#fff'}" stroke-opacity="${hit(b) || sel ? 1 : .2}" stroke-width="${sel ? 3 : nr ? 2 : 1}" style="cursor:pointer"/>`; }).join('')
-      + (S.sel ? `<text x="${(X(XY[L.indexOf(S.sel)][0]) + 12).toFixed(1)}" y="${(Y(XY[L.indexOf(S.sel)][1]) + 4).toFixed(1)}" font-size="14" fill="${INK}" style="paint-order:stroke;stroke:#fff;stroke-width:4px">${esc(S.sel.n)}</text>` : '');
+    const halo = 'paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round';
+    // axes: dashed lines through the average building, labelled at the edges with the values that grow that way
+    const axes = !ex ? '' : `<g pointer-events="none" font-size="12.5" fill="#55524C"><line x1="${m / 2}" x2="${W - m / 2}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}" stroke="#d8d2c6" stroke-dasharray="4 4"/><line y1="${m / 2}" y2="${H - m / 2}" x1="${X(0).toFixed(1)}" x2="${X(0).toFixed(1)}" stroke="#d8d2c6" stroke-dasharray="4 4"/>`
+      + `<text x="${m}" y="${H - 14}">← More ${esc(ex[0].lo)}</text><text x="${W - m}" y="${H - 14}" text-anchor="end">More ${esc(ex[0].hi)} →</text>`
+      + `<text transform="translate(18 ${m}) rotate(-90)" text-anchor="end">More ${esc(ex[1].lo)} →</text><text transform="translate(18 ${H - m}) rotate(-90)">← More ${esc(ex[1].hi)}</text></g>`;
+    const dots = L.map((b, i) => { const sel = b === S.sel, nr = near.includes(b); return `<circle data-k="${i}" cx="${X(XY[i][0]).toFixed(1)}" cy="${Y(XY[i][1]).toFixed(1)}" r="${sel ? 9 : 6}" fill="${byGroup ? gcol(KM.lab[i]) : DCOL[top2(vec(b))[0]]}" fill-opacity="${hit(b) ? .9 : .1}" stroke="${sel ? '#f05628' : nr ? INK : '#fff'}" stroke-opacity="${hit(b) || sel ? 1 : .2}" stroke-width="${sel ? 3 : nr ? 2 : 1}" style="cursor:pointer"/>`; }).join('');
+    // group names at the middle of each group's dots (groups of 5+ only, so small groups don't crowd the map; the key lists them all)
+    const glabels = !byGroup || S.sel ? '' : live.map(j => { const ix = L.map((_, i) => i).filter(i => KM.lab[i] === j); if (ix.length < 5) return ''; const cx = ix.reduce((s, i) => s + X(XY[i][0]), 0) / ix.length, cy = ix.reduce((s, i) => s + Y(XY[i][1]), 0) / ix.length; return `<text class="fp-gl" x="${cx.toFixed(1)}" y="${(cy - 12).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="600" fill="${gcol(j)}" pointer-events="none" style="${halo}">${esc(kName(j).replace('Mostly ', ''))}</text>`; }).join('');
+    svg.innerHTML = axes + dots + glabels
+      + (S.sel ? `<text x="${(X(XY[L.indexOf(S.sel)][0]) + 12).toFixed(1)}" y="${(Y(XY[L.indexOf(S.sel)][1]) + 4).toFixed(1)}" font-size="14" fill="${INK}" style="${halo}">${esc(S.sel.n)}</text>` : '');
+    // keep group names from overlapping: biggest group keeps its spot, each next one moves up or down to the nearest free space
+    const placed = [], hits = (a, b) => a.x < b.x + b.w + 6 && b.x < a.x + a.w + 6 && a.y < b.y + b.h + 2 && b.y < a.y + a.h + 2;
+    svg.querySelectorAll('text.fp-gl').forEach(t => {
+      const bb = t.getBBox(), y0 = +t.getAttribute('y');
+      for (const dy of [0, ...Array.from({length: 24}, (_, k) => (k >> 1 ? (k >> 1) + 1 : 1) * 15 * (k % 2 ? 1 : -1))]) {
+        const box = {x: Math.max(4, Math.min(W - 4 - bb.width, bb.x)), y: bb.y + dy, w: bb.width, h: bb.height};
+        if (box.y < 4 || box.y + box.h > H - 4 || placed.some(p => hits(box, p))) continue;
+        t.setAttribute('y', (y0 + dy).toFixed(1)); t.setAttribute('x', (box.x + bb.width / 2).toFixed(1)); placed.push(box); break;
+      }
+    });
     svg.querySelectorAll('circle').forEach(c => {
       const b = L[+c.dataset.k];
       c.onmouseenter = () => { const t = $('fpTip'); t.innerHTML = `${radar(b, 130)}<div>${esc(b.n)}</div>`; t.hidden = false; const cx = +c.getAttribute('cx'), cy = +c.getAttribute('cy'); t.style.left = Math.min(W - 166, cx + 12) + 'px'; t.style.top = Math.max(4, Math.min(H - 196, cy - 90)) + 'px'; if (S.sel && b !== S.sel) { S.hov = b; renderPanel(); } };
@@ -696,7 +731,7 @@ function renderPanel() {
   const keyHTML = S.side === 'both' ? `<div class="fp-key"><span><i style="border-color:var(--fp-pub)"></i>Public</span><span><i style="border-color:var(--fp-exp)"></i>Expert</span></div>` : S.sel ? `<div class="fp-key"><span><i style="border-color:var(--fp-${S.side})"></i>${esc(S.sel.n)}</span><span><i style="border-color:${INK};border-top-style:dashed"></i>${S.hov ? esc(S.hov.n) : 'Closest match'}</span></div>` : '';
   if (S.view === 'map') {
     $('fpHowTag').textContent = 'Shape map'; $('fpHowTag').className = 'fp-vtag map';
-    $('fpHowCols').innerHTML = `<p>Each dot is a building. Dots that sit close together have similar value shapes, and dots far apart have very different ones.</p><p>A dot's colour shows the value mentioned most for that building. Hover a dot to preview its spider chart, or click it to see its closest matches.</p>`;
+    $('fpHowCols').innerHTML = `<p><b>Position.</b> Each dot is a building, placed by the share of its comments or award texts that mention each value. Dots close together have similar value shapes. The centre is the average building, and the edge labels show which values grow in each direction.</p><p><b>Colour.</b> Colours show shape groups, the same groups as Group by Shape in the grid.</p><p><b>Limits.</b> A flat map can't show every difference, so nearby dots aren't always alike. Hover a dot to preview its spider chart, or click it to see its closest matches and exact % match.</p>`;
   } else {
     $('fpHowTag').textContent = {both: 'Both views', pub: 'Public view', exp: 'Expert view'}[S.side];
     $('fpHowTag').className = 'fp-vtag ' + S.side;
