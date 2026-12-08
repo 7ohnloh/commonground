@@ -31,7 +31,10 @@
     "architect": "WOHA",
     "sources": {
       "google_place_id": "ChIJvXpwCEkT2jERC75xam14_vs",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "PLACE_ID"
+      ]
     }
   },
   {
@@ -363,7 +366,16 @@
     "architect": "Safdie Architects",
     "sources": {
       "google_place_id": "ChIJA5LATO4Z2jER111V-v6abAI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJuzb5KOYZ2jERLUHxHfP7ApY",
+        "ChIJLVQTqQUZ2jERNSyXbiCto4E",
+        "ChIJTzCCaz0Z2jERx_S17pyhem8",
+        "ChIJGx8dGAAZ2jERlRBwBolK4jQ",
+        "ChIJJx8l4dkZ2jER4d43CclDwfs",
+        "PLACE_ID",
+        "..."
+      ]
     }
   },
   {
