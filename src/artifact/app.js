@@ -7,6 +7,7 @@ import awardsData from './data/awards.json'
 import erasData from './data/eras.json'
 import photosData from './data/photos.json'
 import quotesData from './data/quotes.json'
+import './value-shapes.js' // Value shapes tab: adds its own nav link, section and #value-shapes route
 
 let started = false
 

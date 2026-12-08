@@ -2702,3 +2702,21 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 /* "Both value" tags: smaller, filled in each value's own colour (same as a selected chip in the Value attribute view) */
 #mapSec #pop .pv-both .v span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:4px 11px 4px 9px;background:var(--c,var(--ink));color:#fff}
 #mapSec #pop .pv-both .v span::before{content:'';width:7px;height:7px;border-radius:50%;background:#fff}
+
+/* ==== Value shapes tab support: map search box, pills and Heat map page margins (from the prototype) ==== */
+/* The Value shapes tab's own styles live in value-shapes.js, scoped to #fpView */
+/* Heat map search box: orange border at rest, light orange on hover, no glow */
+#mapSec .searchbar .box{background:#fff;border:2px solid #f05628;transition:background .15s}
+#mapSec .searchbar .box:hover{background:#fde4d9}
+#mapSec .searchbar .box:focus-within{box-shadow:none}
+#mapSec .searchbar:not(.open) .sbtn:hover{color:var(--ink);background:transparent}
+/* Heat map page: wider left margins, no line above About */
+#homeView #about.wrap{padding-left:clamp(20px,5vw,96px)}
+#homeView #about .abgrid{border-top:0}
+#homeView #coverage.wrap{padding-left:clamp(20px,5vw,96px)}
+/* Tools heading lines up with the text of the first tool card */
+#homeView #tools .sechd{padding-left:25px}
+@media (width<=720px){#homeView #tools .sechd{padding-left:0}}
+/* Selected value pills: light tint of the value colour, semi-bold text (was solid fill + white text) */
+#homeView #mapSec .chip[aria-pressed=true]{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-weight:600}
+#homeView #mapSec .chip[aria-pressed=true]:before{background:var(--c)}
