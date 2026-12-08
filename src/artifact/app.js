@@ -659,9 +659,12 @@ export function initArtifact() {
     import('./data/mbs-case-study/comments.json'), import('./data/mbs-case-study/meta.json'), import('./data/mbs-case-study/findings.json'),
     import('./data/mbs-case-study/keyfindings.json')
   ]).then(([t,f,c,m,x,kf]) => (MBS.data = { tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default })));
-  // Which features (and so which tags) belong to each part of the explorer drawing, the counts and the
-  // finding for each part all come from findings.json (EXPLORER_PARTS in pipeline/mbs_export_sheet.py).
-  const mbsFinding = id => MBS.data.findings.parts.find(p=>p.part===id);
+  // Each part of the explorer drawing is one of the features the case-study sheet's Key findings highlight
+  // (findings.json "features"); "site" is the whole complex, shown on the reassembled drawing.
+  // The drawing itself is made by pipeline/mbs_draw_explorer.py.
+  const MXF = { skypark:'SkyPark', towers:'Hotel towers', casino:'Casino', shoppes:'The Shoppes (mall)', access:'Location & access', site:'Whole complex (general)' };
+  const mbsFinding = id => { const n = MXF[id], f = n && MBS.data.findings.features.find(o=>o.feature===n);
+    return f && Object.assign({}, f, { part:id, features:[{ feature:n, category:f.category }] }); };
   const MBSCAT = { common_ground:'Common ground', contrasting:'Contrasting', public_mainly:'Mainly public', expert_mainly:'Mainly experts', thin:'Thin evidence', none:'No tagged comments',
     // Current categories from pipeline/mbs_export_sheet.py (the sheet's Key findings rules); the ones above are kept as fallbacks.
     mostly_public:'Mostly public', mostly_expert:'Mostly expert', public_only:'Public only', expert_only:'Expert only', agree_negative:'Agree (negative)', shared:'Shared', not_enough_data:'Not enough data' };
@@ -854,28 +857,40 @@ export function initArtifact() {
     tip.style.left = Math.max(10,x)+'px'; tip.style.top = Math.max(10, Math.min(y, card.height - tip.offsetHeight - 10))+'px';
   };
 
-  // Closest and furthest match (PLACEHOLDER): below the spiderchart, the building with the most similar value shape and the one with
-  // the most different. The comparison comes from a teammate's page that is still being built. Until then mbsTwins()
-  // returns null and each card shows only this building's own shape plus "coming soon". No sample numbers are shown.
-  // To connect it, return e.g. { similar:{ name, shape:[10 numbers, 0–100] }, different:{ ... } } (shape in DIMS order).
-  function mbsTwins(b){ return null; }
+  // Closest and furthest match: below the spiderchart, the building whose value shape is most like this one's and the one
+  // least like it. Same measure as the Value shapes page (value-shapes.js, "Both" view): each building's public shares and
+  // expert shares as one 20-number vector, compared by cosine similarity ("% shape match"); only buildings with both sides.
+  // Like that page it reads cg.json, so for MBS it uses cg.json's numbers, not the case-study sheet (to be aligned later).
+  // Returns { similar, different }, each { id, name, match (0–100), sample, shape: combined share per value, 0–100 }.
+  function mbsTwins(b){
+    const share = (x, k) => x[k].map(v => x[k==='pub'?'P':'E'] ? v / x[k==='pub'?'P':'E'] : 0);
+    const unit = v => { const n = Math.hypot(...v) || 1; return v.map(x => x / n); };
+    const vec = x => unit([...share(x,'pub'), ...share(x,'exp')]);
+    const L = CG.buildings.filter(x => x.P > 0 && x.E > 0), me = L.find(x => x.id === b.id);
+    if (!me || L.length < 3) return null;
+    const u = vec(me), ranked = L.filter(x => x !== me).map(x => { const w = vec(x); return [x, u.reduce((s,v,i)=>s+v*w[i],0)]; }).sort((a,c)=>c[1]-a[1]);
+    const out = ([x, sim]) => ({ id:x.id, name:x.name, match:Math.round(sim*100), sample:(x.P && !x.pubReal) || (x.E && !x.expReal),
+      shape: DIMS.map((_,i)=>((x.P?x.pub[i]/x.P:0)+(x.E?x.exp[i]/x.E:0))/2*100) });
+    return { similar: out(ranked[0]), different: out(ranked[ranked.length-1]), basis: me };
+  }
   function mbsTwinsDraw(){
     const b = RD.b, m = !!(b && b.mbsCase), sec = document.querySelector('#sentimentView section.radar');
     let box = $('rdTwin');
     if (!m){ if (box) box.hidden = true; return; }
     if (!box){ box = document.createElement('div'); box.id = 'rdTwin'; box.className = 'twin'; sec.querySelector('.rtip').before(box); }
     box.hidden = false;
-    const own = DIMS.map((_,i)=>{ const s = pct(b,i); return (s.p+s.e)/2; }), tw = mbsTwins(b) || {};
+    const tw = mbsTwins(b) || {}, fit = v => { const mx = Math.max(...v, .0001); return v.map(x => x/mx*100); }; // each shape scaled to its own largest value, as on Value shapes
+    const own = fit(DIMS.map((_,i)=>{ const s = pct(b,i); return (s.p+s.e)/2; }));
     const poly = (vals, R) => vals.map((v,i)=>{ const a = -Math.PI/2 + i*2*Math.PI/DIMS.length, r = R*Math.min(v,100)/100;
       return (r*Math.cos(a)).toFixed(1)+','+(r*Math.sin(a)).toFixed(1); }).join(' ');
     const ring = R => poly(DIMS.map(()=>100), R);
     const card = (k, title, sub, t) => `<div class="tw-card" data-k="${k}">
       <svg viewBox="-60 -60 120 120" aria-hidden="true"><polygon class="g" points="${ring(50)}"/><polygon class="g" points="${ring(25)}"/>
-        <polygon class="own" points="${poly(own,50)}"/>${t && t.shape ? `<polygon class="oth" points="${poly(t.shape,50)}"/>` : ''}</svg>
-      <div class="tx"><span class="k">${title}</span><span class="nm">${t && t.name ? esc(t.name) : 'Coming soon'}</span><span class="sub">${sub}</span></div></div>`;
+        <polygon class="own" points="${poly(own,50)}"/>${t && t.shape ? `<polygon class="oth" points="${poly(fit(t.shape),50)}"/>` : ''}</svg>
+      <div class="tx"><span class="k">${title}</span><span class="nm">${t && t.name ? `<a href="#sentiment-${esc(t.id)}">${esc(t.name)}</a>` : 'Coming soon'}</span><span class="sub">${t && t.name ? `${t.match}% shape match${t.sample ? ' (sample)' : ''}` : sub}</span></div></div>`;
     box.innerHTML = `<div class="tw-hd"><span class="k">Closest and furthest match</span>${mbsTwins(b) ? '' : '<span class="ph">Placeholder</span>'}</div>
       <div class="tw-row">${card('sim','Most similar', 'Closest spiderchart shape', tw.similar)}${card('dif','Most different', 'Furthest spiderchart shape', tw.different)}</div>
-      <p class="tw-note"><span class="tw-sw"></span>${esc(b.name || 'This building')} (combined public and expert)${mbsTwins(b) ? ' <span class="tw-sw tw-b"></span>The other building' : '. The comparison will come from the building comparison page, still in progress.'}</p>`;
+      <p class="tw-note"><span class="tw-sw"></span>${esc(b.name || 'This building')} (combined public and expert)${tw.basis ? ` <span class="tw-sw tw-b"></span>The other building. Matched as on the <a href="#value-shapes">Value shapes</a> page, which still uses ${esc(b.name)}'s earlier numbers (${tw.basis.P} public, ${tw.basis.E} expert).` : '. The comparison will come from the building comparison page, still in progress.'}</p>`;
   }
   { const _dr = drawRadar; drawRadar = function(){ _dr(); mbsTwinsDraw(); }; }
 
@@ -963,9 +978,11 @@ export function initArtifact() {
       const hdr = document.querySelector('header.mast'); let lastY = scrollY;
       const live = () => { const v = $('sentimentView'); return !v.hidden && v.classList.contains('has-vis') && v.dataset.top === 'C'; };
       const show = on => document.body.classList.toggle('cg-hdr-hide', !on);
+      // While the building explorer is pinned, keep the header tucked away: scrolling back a part (or the explorer's snap) should not bring it down.
+      const inMx = () => { const t = document.querySelector('#mx:not([hidden]) .mx-track'); if (!t) return false; const r = t.getBoundingClientRect(); return r.top <= 1 && r.bottom >= innerHeight - 1; };
       addEventListener('scroll', ()=>{ const y = scrollY, d = y - lastY; lastY = y; if (!live()) return;
         const c = document.querySelector('#sentimentView .top-crumb'); if (c) c.classList.toggle('stuck', y > hdr.offsetHeight + 40);
-        if (y < hdr.offsetHeight) show(true); else if (d > 4) show(false); else if (d < -4) show(true); }, { passive:true });
+        if (y < hdr.offsetHeight) show(true); else if (inMx() || d > 4) show(false); else if (d < -4) show(true); }, { passive:true });
       addEventListener('mousemove', e=>{ if (e.clientY < 24 && live()) show(true); }, { passive:true });
       new ResizeObserver(()=>document.documentElement.style.setProperty('--mastH', hdr.offsetHeight+'px')).observe(hdr);
     }
@@ -1025,12 +1042,13 @@ export function initArtifact() {
     const svg = $('mxSvg'), stage = root.querySelector('.mx-stage'), track = root.querySelector('.mx-track');
     const card = $('mxCard'), tip = root.querySelector('.mx-tip'), lines = root.querySelector('.mx-lines');
     const lpath = lines.querySelector('path'), ldot = lines.querySelector('circle'), stepEl = root.querySelector('.mx-step');
-    const ORDER = ["ship", "towers", "shoppes", "museum", "crystal", "plaza"], BOX = {"towers": [-2.6, -161.5, 370.7, 181.0], "ship": [-30.3, -194.2, 290.1, -6.0], "shoppes": [-178.4, 79.5, 188.8, 271.0], "museum": [-215.7, 12.5, -140.3, 82.1], "plaza": [-45.0, 167.0, 161.1, 293.0], "crystal": [-91.8, 170.0, 13.0, 236.5]}, OFF = {"ship": -150, "towers": 0, "shoppes": 120, "museum": 390, "crystal": 315, "plaza": 485}, COL = {"ship": "#2F8FB0", "towers": "#D98E1E", "shoppes": "#3E9B6E", "museum": "#D9667F", "crystal": "#7A5BD0", "plaza": "#8C9A2B"}, ANCH = {"ship": [129.0, -107.5], "towers": [134.2, -22.5], "shoppes": [46.8, 185.0], "museum": [-180.1, 46.0], "crystal": [-33.8, 210.5], "plaza": [77.9, 252.0]};
+    const ORDER = ["skypark", "towers", "casino", "shoppes", "access"], BOX = {"skypark": [3.7, -198.1, 321.2, -145.9], "towers": [58.5, -166.3, 308.2, 9.7], "casino": [127.4, -7.1, 240.5, 65.0], "shoppes": [25.6, -5.3, 473.2, 96.5], "access": [-87.8, -62.2, 477.5, 140.1]}, OFF = {"skypark": -110, "towers": -35, "casino": 15, "shoppes": 85, "access": 160}, COL = {"skypark": "#2F8FB0", "towers": "#D98E1E", "casino": "#D9667F", "shoppes": "#3E9B6E", "access": "#8C9A2B"}, ANCH = {"skypark": [152.2, -169.2], "towers": [95.6, -102.7], "casino": [191.6, 31.5], "shoppes": [400.7, 38.9], "access": [4.2, 120.1]};
     // Part names follow the drawing's labels; everything else on the cards is read from the case-study data.
-    const NAME = { ship:['The ship · SkyPark','The ship'], towers:['The three hotel towers','Hotel towers'], shoppes:['Shoppes & Convention Centre','Shoppes & Convention'],
-      museum:['ArtScience Museum','ArtScience Museum'], crystal:['Crystal Pavilions','Crystal Pavilions'], plaza:['Event Plaza','Event Plaza'], site:['Whole site','Whole site'] };
-    // Scroll steps: the six drawn parts, then the whole site (findings part "site"), shown on the reassembled drawing.
-    const STEPS = [...ORDER, 'site'];
+    const NAME = { skypark:['The SkyPark','SkyPark'], towers:['The three hotel towers','Hotel towers'], casino:['The casino','Casino'],
+      shoppes:['The Shoppes','The Shoppes'], access:['Location & access','Location & access'], site:['The whole complex','Whole complex'] };
+    // Scroll steps: first the whole complex (feature "Whole complex (general)", the one most comments are about) on the
+    // assembled drawing, then the five drawn parts, pulled apart.
+    const STEPS = ['site', ...ORDER];
     const D = {};
     STEPS.forEach(id=>{ const x = mxPart(id), main = x.feats[0];
       D[id] = { name:NAME[id][0], short:NAME[id][1], x,
@@ -1043,15 +1061,15 @@ export function initArtifact() {
         exp:[mbsSay(x.exp,'expert'), x.exp.quotes.slice(0,3)] };
     });
     const G = {}; svg.querySelectorAll('.part').forEach(g=>{ const id=g.dataset.p; G[id]=g; g.style.setProperty('--pc', COL[id]); g.setAttribute('tabindex','0'); g.setAttribute('role','button'); g.setAttribute('aria-label', D[id].name); });
-    const gnd = svg.querySelector('.gnd');
+    const gnd = svg.querySelectorAll('.gnd, .k-ctx'); // water and the context buildings fade as the parts come apart
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
     const ALL = Object.values(BOX).reduce((a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.max(a[3],b[3])]);
     const N = STEPS.length;
     let target=0, cur=0, raf=0, step=-1, selected=null, hover=null, cardId=null;
     let intro=0, introGoal=0;
-    const HOLD=.5, SOFF={ship:0, towers:0, shoppes:0, museum:0, crystal:0, plaza:0}, narrow=()=>matchMedia('(max-width:980px)').matches;
-    const expl=()=>ease(clamp(cur,0,1)) * (1 - ease(clamp(cur-(N-1),0,1))); // apart for the parts, back together for the whole site
+    const HOLD=.5, SOFF={skypark:0, towers:0, casino:0, shoppes:0, access:0}, narrow=()=>matchMedia('(max-width:980px)').matches;
+    const expl=()=>ease(clamp(cur-1,0,1)); // together for the whole complex (step 1), apart for the parts
     const off=id=>{ const e=expl(); return SOFF[id]*intro*(1-e) + OFF[id]*e; };
 
     const pbox = (id,e)=>{ const b=BOX[id], o=OFF[id]*e; return [b[0],b[1]+o,b[2],b[3]+o]; };
@@ -1061,13 +1079,13 @@ export function initArtifact() {
     }
     const splitBox = s => ORDER.map(id=>{ const b=BOX[id], o=SOFF[id]*s; return [b[0],b[1]+o,b[2],b[3]+o]; }).reduce((a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.max(a[3],b[3])]);
     const boxFor = k => {
-      if (k>=N) return fit(ALL,.04,0,0);
+      if (k>0 && STEPS[k-1]==='site'){ if (narrow()) return fit(ALL,.04,0,0); const b = fit(ALL,.06,0,0), w = b[2]-b[0]; return [b[0]-w*.05, b[1], b[2]+w*.95, b[3]]; } // whole complex: leave room for the card
       if (k<=0 && !narrow()){
-        const u = splitBox(intro), cx=(u[0]+u[2])/2, cy=(u[1]+u[3])/2 + (u[3]-u[1])*.04, w=(u[2]-u[0])*(1.05+.6*intro), h=(u[3]-u[1])*1.22; // extra room below for the bottom labels
+        const u = splitBox(intro), cx=(u[0]+u[2])/2, cy=(u[1]+u[3])/2 + (u[3]-u[1])*.04, w=(u[2]-u[0])*(1.05+1*intro), h=(u[3]-u[1])*1.22; // extra room below for the bottom labels
         return [cx-w/2, cy-h/2, cx+w/2, cy+h/2];
       }
-      if (k>0 && !narrow()){ const b = fit(pbox(ORDER[k-1],1),.25,240,200), w = b[2]-b[0]; return [b[0]-w*.05, b[1], b[2]+w*.95, b[3]]; }
-      return k<=0 ? fit(ALL,.04,0,0) : fit(pbox(ORDER[k-1],1),.25,240,200);
+      if (k>0 && !narrow()){ const b = fit(pbox(STEPS[k-1],1),.25,240,200), w = b[2]-b[0]; return [b[0]-w*.05, b[1], b[2]+w*.95, b[3]]; }
+      return k<=0 ? fit(ALL,.04,0,0) : fit(pbox(STEPS[k-1],1),.25,240,200);
     };
     function progress(){ const r=track.getBoundingClientRect(), span=track.offsetHeight-innerHeight, H=HOLD; return span>0 ? Math.max(0, clamp(-r.top/span,0,1)*(N+H) - H) : 0; }
 
@@ -1078,7 +1096,7 @@ export function initArtifact() {
       if (Math.abs(target-cur) < .002) cur = target;
       const e = expl();
       for (const id of ORDER) G[id].firstChild.setAttribute('transform', `translate(0 ${off(id).toFixed(1)})`);
-      gnd.style.opacity = (1 - e*.9).toFixed(2);
+      gnd.forEach(g=>g.style.opacity = (1 - e*.9).toFixed(2));
       const i = Math.min(Math.floor(cur), N-1), t = ease(cur-i);
       const a = boxFor(i), b = boxFor(Math.min(i+1,N));
       const vb = a.map((v,k)=>v+(b[k]-v)*t);
@@ -1093,7 +1111,7 @@ export function initArtifact() {
     function applyStep(s){
       step = s; root.dataset.step = s;
       const focus = s>0 ? STEPS[s-1] : selected, all = focus==='site';
-      for (const id of ORDER){ G[id].classList.toggle('dim', s>0 && !all && id!==focus); G[id].classList.toggle('on', id===focus); }
+      for (const id of ORDER){ G[id].classList.toggle('dim', s>0 && !all && id!==focus); G[id].classList.toggle('on', id===focus || all); }
       root.dataset.site = all ? '1' : '';
       stepEl.innerHTML = s>0 ? `<b>${String(s).padStart(2,'0')}</b> / ${String(N).padStart(2,'0')} · ${esc(D[STEPS[s-1]].short)}` : '';
       showCard(focus, s>0);
@@ -1101,7 +1119,7 @@ export function initArtifact() {
 
     const NOTE = `From the MBS case-study sheet (exported ${esc(MBS.data.meta.exported)}): comments tagged to this part by feature. One comment can touch several parts and values.`;
     const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)}${t.thin ? ' · thin evidence' : ''} · Public ${t.p}% • Expert ${t.e}%</span>`; };
-    const kk = id => id==='site' ? 'Whole site' : `Part ${String(STEPS.indexOf(id)+1).padStart(2,'0')} of ${String(ORDER.length).padStart(2,'0')}`;
+    const kk = id => `Part ${String(STEPS.indexOf(id)+1).padStart(2,'0')} of ${String(STEPS.length).padStart(2,'0')}`;
     const qli = (q, src) => `<li>“${esc(q)}”${src ? `<span>${esc(src)}</span>` : ''}</li>`;
     function showCard(id, stepMode){
       if (!id){ card.hidden = true; cardId = null; return; }
@@ -1166,7 +1184,7 @@ export function initArtifact() {
       if (hover && (!to || to.dataset.p !== hover)){ G[hover].classList.remove('hov'); hover = null; tip.hidden = true; clearFeat(); }
     });
     function pick(id){
-      if (step > 0){ jump(ORDER.indexOf(id)+1); return; }
+      if (step > 0){ jump(STEPS.indexOf(id)+1); return; }
       selected = selected === id ? null : id; applyStep(0);
     }
     svg.addEventListener('click', ev=>{
@@ -1186,8 +1204,8 @@ export function initArtifact() {
     // ---- Version B: lands slightly pulled apart with a callout per part, then the same scroll explorer ----
     const SVGNS = 'http://www.w3.org/2000/svg', draw = root.querySelector('.mx-draw');
     const coSvg = document.createElementNS(SVGNS,'svg'); coSvg.setAttribute('class','mx-colines'); coSvg.setAttribute('aria-hidden','true'); draw.appendChild(coSvg);
-    const coFoot = document.createElement('div'); coFoot.className = 'mx-cofoot'; coFoot.textContent = 'MBS case-study data · schematic drawing, not to scale.'; draw.appendChild(coFoot);
-    const SIDE = {ship:'r', towers:'l', shoppes:'r', museum:'l', crystal:'l', plaza:'r'};
+    const coFoot = document.createElement('div'); coFoot.className = 'mx-cofoot'; coFoot.textContent = 'MBS case-study data · drawing traced from photos, sizes approximate.'; draw.appendChild(coFoot);
+    const SIDE = {skypark:'r', towers:'l', casino:'l', shoppes:'r', access:'l'};
     // Callout types = the part's category in findings.json (rules in findings.rules / pipeline/mbs_export_sheet.py).
     // c = border / line colour, t = label text colour. Contrasting draws a pink and yellow striped border.
     const TYPES = {
@@ -1240,7 +1258,8 @@ export function initArtifact() {
       const counts = `<div class="mxb-tot"><div style="--c:var(--pub)"><b>${x.pub.n}</b><span>public comments about this part</span></div><div style="--c:var(--exp)"><b>${x.exp.n}</b><span>expert texts about this part</span></div></div>
         ${rows.length ? `<div class="mxb-tbl"><div class="h"><span>Value</span><span>Public</span><span>Expert</span></div>${rows.map(o=>`<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span>${bar(x.pub.share[o.i], o.p, 'var(--pub)')}${bar(x.exp.share[o.i], o.e, 'var(--exp)')}</div>`).join('')}</div>
         <p class="mxb-cap2">Number of comments tagged with each value. One comment can carry more than one value, so the rows add up to more than the totals.</p>` : ''}`;
-      const lens = w => w==='both' ? `<p class="mxb-ins">${ins}</p>${mbsAD(x.f)}${counts}<p class="mxb-cap2">Switch to the Public or Expert lens to see what each group says and values in depth.</p>` : lensOne(w);
+      const kf = ((MBS.data.keyfindings && MBS.data.keyfindings.features) || []).find(o=>o.feature===MXF[id]);
+      const lens = w => w==='both' ? `<p class="mxb-ins">${kf && kf.text ? esc(kf.text) : ins}</p>${mbsAD(x.f)}${counts}<p class="mxb-cap2">Switch to the Public or Expert lens to see what each group says and values in depth.</p>` : lensOne(w);
       card.style.setProperty('--pc', COL[id] || '#141414');
       card.innerHTML = `${stepMode?'':'<button class="mx-x" type="button" aria-label="Close">×</button>'}
         <div class="mx-kk"><i></i>${kk(id)}</div>
@@ -1264,8 +1283,8 @@ export function initArtifact() {
       setLens('both');
     }
     const CO = {};
-    ORDER.forEach((id,k)=>{
-      const d = D[id], el = document.createElement('button');
+    ORDER.forEach(id=>{
+      const d = D[id], el = document.createElement('button'), k = STEPS.indexOf(id);
       el.type = 'button'; el.className = 'mx-co ' + SIDE[id]; el.style.setProperty('--pc', COL[id]); el.style.visibility = 'hidden';
       el.innerHTML = `<span class="n"><i>${String(k+1).padStart(2,'0')}</i> ${esc(d.name)}</span><span class="kk">${esc(clip(firstSentence(d.ctx), 90))}</span>`;
       el.onclick = ()=>jump(k+1);
@@ -1278,11 +1297,21 @@ export function initArtifact() {
       coSvg.append(p, c);
       CO[id] = {el, p, c};
     });
+    // The whole complex has no single piece to point at: its callout sits above the drawing, without a leader,
+    // and hovering it lights every part.
+    const coAll = document.createElement('button'), dAll = D.site;
+    coAll.type = 'button'; coAll.className = 'mx-co mx-co-all'; coAll.style.visibility = 'hidden';
+    coAll.innerHTML = `<span class="n"><i>01</i> ${esc(dAll.name)}</span><span class="kk">${esc(dAll.kick)}. Most comments are about Marina Bay Sands as a whole, not one part.</span>`;
+    coAll.onclick = ()=>jump(1);
+    coAll.onmouseenter = coAll.onfocus = ()=>ORDER.forEach(id=>G[id].classList.add('hov'));
+    coAll.onmouseleave = coAll.onblur = ()=>ORDER.forEach(id=>G[id].classList.remove('hov'));
+    draw.appendChild(coAll);
     function callouts(){
       const op = !narrow() ? intro * (1 - clamp(cur/.35,0,1)) : 0;
       root.style.setProperty('--coop', op.toFixed(3));
       const vis = op > .01;
       coSvg.style.display = vis ? '' : 'none';
+      coAll.style.visibility = vis ? '' : 'hidden';
       for (const id of ORDER) CO[id].el.style.visibility = vis ? '' : 'hidden';
       if (!vis) return;
       const m = svg.getScreenCTM(); if (!m) return;

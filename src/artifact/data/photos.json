@@ -92,14 +92,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bishan_Library_MG_9559_for_wiki.jpg"
   },
   "mbs": {
-    "src": "photos/mbs.jpg",
-    "credit": "Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+    "src": "photos/mbs.avif",
+    "credit": "Photo: Marina Bay Sands (marinabaysands.com)",
     "gallery": [
       {
-        "src": "photos/mbs-flowers.jpg",
-        "credit": "Photo: Marina Bay Sands (marinabaysands.com)",
-        "cap": "The three towers seen from Gardens by the Bay"
+        "src": "photos/mbs.jpg",
+        "credit": "Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+        "cap": "The three towers and SkyPark seen across the bay"
       },
       {
         "src": "photos/mbs-topview.avif",
@@ -110,6 +110,11 @@
         "src": "photos/mbs-evening.jpg",
         "credit": "Photo: Wikipedia (simple.wikipedia.org)",
         "cap": "The towers, ArtScience Museum and Shoppes lit up at dusk, across the bay"
+      },
+      {
+        "src": "photos/mbs-flowers.jpg",
+        "credit": "Photo: Marina Bay Sands (marinabaysands.com)",
+        "cap": "The three towers seen from Gardens by the Bay"
       }
     ]
   },

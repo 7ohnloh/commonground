@@ -3213,3 +3213,41 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 /* Selected value pills: light tint of the value colour, semi-bold text (was solid fill + white text) */
 #homeView #mapSec .chip[aria-pressed=true]{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-weight:600}
 #homeView #mapSec .chip[aria-pressed=true]:before{background:var(--c)}
+
+/* ==== Building page: MBS closest/furthest match, linked names ==== */
+#sentimentView .twin .tw-card .tx .nm a{color:inherit;text-decoration:none}
+#sentimentView .twin .tw-card .tx .nm a:hover{color:#F05628;text-decoration:underline}
+#sentimentView .twin .tw-note a{color:inherit;text-decoration:underline}
+
+/* ==== Building page: MBS explorer drawing (pipeline/mbs_draw_explorer.py) ==== */
+#sentimentView .mxd .k-ws{fill:var(--paper);stroke:#141414;stroke-width:.35;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-gl{fill:#E9EEF0;stroke:#141414;stroke-width:.55;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-pool{fill:#CFE3EC;stroke:#141414;stroke-width:.5}
+#sentimentView .mxd .k-obs{fill:#EDE6D6}
+#sentimentView .mxd .k-tr{fill:#E3E6D3;stroke:#141414;stroke-width:.45}
+#sentimentView .mxd .k-tr.k-g2{fill:none;stroke-width:.4;opacity:.7}
+#sentimentView .mxd .k-pv{fill:#ECE5D5;stroke:#141414;stroke-width:.35}
+#sentimentView .mxd .k-rd{fill:#E2DBCB;stroke:#141414;stroke-width:.45}
+#sentimentView .mxd .k-cl{stroke:#141414;stroke-width:.45;stroke-dasharray:5 4}
+#sentimentView .mxd .k-hx{fill:none;stroke:#141414;stroke-width:.5}
+#sentimentView .mxd .k-sh{fill:none;stroke:#141414;stroke-width:.8}
+#sentimentView .mxd .k-pond{fill:#DCE9EE;stroke:#141414;stroke-width:.4}
+#sentimentView .mxd .k-lb{font:500 6.5px/1 'JetBrains Mono',ui-monospace,monospace;fill:var(--muted);letter-spacing:.02em}
+#sentimentView .mxd .k-mrtk circle{fill:#fff;stroke:#141414;stroke-width:.7}
+#sentimentView .mxd .k-mrtk > text:not(.k-lb){font:700 6px/1 'Inter Tight',system-ui,sans-serif;fill:#141414}
+#sentimentView .mxd .k-ctx{transition:opacity .2s}
+#sentimentView .mxd .part.hov .k-ws,#sentimentView .mxd .part.on .k-ws,#sentimentView .mxd .part.hov .k-gl,#sentimentView .mxd .part.on .k-gl{fill:color-mix(in srgb,var(--pc) 24%,var(--paper))}
+#sentimentView .mxd .part.hov .k-pv,#sentimentView .mxd .part.on .k-pv,#sentimentView .mxd .part.hov .k-rd,#sentimentView .mxd .part.on .k-rd{fill:color-mix(in srgb,var(--pc) 30%,var(--paper))}
+#sentimentView .mxd .part [data-f].fh .k-ws,#sentimentView .mxd .part [data-f].fh .k-gl{fill:color-mix(in srgb,var(--pc) 60%,var(--paper))}
+#sentimentView .mx[data-site="1"] .mxd .part .k-ws{stroke-width:.45}
+#sentimentView .mxd .k-lb{font:500 6.5px/1 'Inter Tight',system-ui,sans-serif;letter-spacing:0}
+#sentimentView .mxd .part[data-p="access"] .k-lb,#sentimentView .mxd .part[data-p="access"] .k-mrtk{opacity:0;transition:opacity .25s}
+#sentimentView .mxd .part[data-p="access"].on .k-lb,#sentimentView .mxd .part[data-p="access"].on .k-mrtk{opacity:1}
+#sentimentView .mxd .k-fp polygon{fill:none;stroke:#141414;stroke-width:.4;stroke-dasharray:3 2;opacity:.55}
+#sentimentView .mxd .k-fp polygon{fill:none;stroke:#141414;stroke-width:.4;stroke-dasharray:3 2;opacity:.55}
+#sentimentView .mxd .k-lb{font-size:11px;font-weight:500;fill:#141414}
+#sentimentView .mxd .k-mrtk > text:not(.k-lb){font-size:9px}
+#sentimentView .mxd .k-fp polygon{stroke-width:.6;opacity:.8}
+#sentimentView .mxd .k-oc{fill:#DCE9EE}
+/* whole-complex callout: above the drawing, no leader */
+#sentimentView .mx-co.mx-co-all{left:0;right:auto;top:6px;width:260px;--pc:#141414}
