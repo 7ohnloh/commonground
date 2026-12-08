@@ -102,6 +102,14 @@
       {
         "url": "https://forums.hardwarezone.com.sg/threads/meatless-meals.7216729/",
         "keep": "mentions"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/moon-chay-central-singapore-416668",
+        "keep": "all"
+      },
+      {
+        "url": "https://www.happycow.net/reviews/herbivore-central-singapore-27184",
+        "keep": "all"
       }
     ]
   },
