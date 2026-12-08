@@ -79,7 +79,8 @@ NAME_LIST = re.compile(rf"(\[name\](?:,\s*|\s+and\s+|\s*&\s*)){NOT_A_PERSON}{NAM
 KNOWN_NAMES = ["Mark", "Hima", "Shawn", "Marvin", "Weylin", "Nicole", "Sophia", "Charles", "Leslie", "Valen",
                "Fazail", "Hui Huat", "Pei Si", "Hemlata", "Ling Ling", "Jaeda Aaliyah", "Tom", "Misa", "Yuna",
                "Nurfirdaus", "Huang YunYa", "Austin", "Harrison Xu", "Christine", "Patrick", "Avina", "Sohee Kim",
-               "Ridzwan", "Choo Meng Foo", "Maya Vance", "Lim Siew Bee", "Syah", "Nick", "Hwee Li", "Izzy", "Bruce"]
+               "Ridzwan", "Choo Meng Foo", "Maya Vance", "Lim Siew Bee", "Syah", "Nick", "Hwee Li", "Izzy", "Bruce",
+               "Jason", "Joe", "carol"]
 KNOWN_NAME = re.compile(r"(?<![\w\[])(?:" + "|".join(sorted(map(re.escape, KNOWN_NAMES), key=len, reverse=True)) + r")(?![\w])")
 
 

@@ -209,7 +209,14 @@
     "architect": "DP Architects",
     "sources": {
       "google_place_id": "ChIJ2Y1DYBI92jERlFUKKSznJrY",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJrUlEWhI92jERvt94DySkZLg",
+        "ChIJz-uAfxI92jERZW0Qc-ylPPQ",
+        "ChIJgdA9gxI92jERDUu5M8J1tuc",
+        "ChIJ8V6JYQ492jERAjykK83B_KU",
+        "ChIJrUlEWhI92jERbOO9oCivdR8"
+      ]
     }
   },
   {
@@ -413,7 +420,13 @@
     "architect": "UNStudio with DP Architects",
     "sources": {
       "google_place_id": "ChIJy2Dymdg82jERGFUCbbzKvpk",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJs6XD7d482jERSe1xuAHuVjY",
+        "ChIJO13aQVoa2jER6JhuYAXWVBA",
+        "ChIJk7-Qn9092jERyzxtciPCNWM",
+        "ChIJM6c6MN882jERSX5StXrTBHI"
+      ]
     }
   },
   {
@@ -502,7 +515,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJb4enpoAX2jER-RuWaxr02kQ",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ3yUXvGYX2jERR500RLLrS60",
+        "ChIJ7avbBMEX2jERl-BLjstC8QQ"
+      ]
     }
   },
   {
@@ -542,7 +559,11 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJi090zPwS2jERiJCqFWoP8Z4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJTWtu5R4T2jERYmDI9tHauug",
+        "ChIJ29ynd_QT2jERXRJNmoqh1Q4"
+      ]
     }
   },
   {
@@ -558,7 +579,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ0ZnzsXUW2jER9IrUeleR7To",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJaeStARIX2jERu4x29lUTpvY"
+      ]
     }
   },
   {
@@ -574,7 +598,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJNTlhccg92jERBftThrByZK0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJtzbsSq492jERwEiWsPqAm9Q"
+      ]
     }
   },
   {
@@ -590,7 +617,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJPSZwE0gQ2jER6xm1qR0q1Xs",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJL4mnVtgR2jERJjHNUnOBBYU"
+      ]
     }
   },
   {
@@ -606,7 +636,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJr9wqENkT2jERkRs7pMj6FLQ",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJx4jJ8ZoT2jERqAD769VTcd4"
+      ]
     }
   },
   {
@@ -622,7 +655,12 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJJ9TgVLwU2jERIYaBgBL-vn0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJa05VFLwU2jERPsK_DVM0g-0",
+        "ChIJH7RuCYgV2jERvKeFkZyyRbs",
+        "ChIJITZzKj4V2jERgbJ6lHQt1pM"
+      ]
     }
   },
   {
@@ -638,7 +676,15 @@
     "architect": "Architects 61",
     "sources": {
       "google_place_id": "ChIJ50uIMa0Z2jER0cTt5fLaZt0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJUaiuK-MY2jERdA3DpNZiblI",
+        "ChIJZZ-2cs0Z2jERdCRKtLGUw10",
+        "ChIJW-BcXAAZ2jERzVL8YzCTW0M",
+        "ChIJwYnucocZ2jERH4yg3gzs4oM",
+        "ChIJ5xAmMaQZ2jERck4e64JnUJc",
+        "ChIJB2PyDL0Z2jERQ_ZqMja5qQ8"
+      ]
     }
   },
   {
@@ -704,7 +750,14 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJF__3dfUa2jERyEFGvbTUVhA",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJzcIrlvUa2jERyTCHvW8zI0I",
+        "ChIJzwpAuvUa2jERKLsMivdQL8Q",
+        "ChIJVVWV3fUa2jERwig9ZkkUNzU",
+        "ChIJ0U4Q6m4b2jERDEAseV3tNmM",
+        "ChIJvx4vCvUa2jERUUruNP5V6oo"
+      ]
     }
   },
   {
@@ -736,7 +789,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJwUTKu6UZ2jERwt5ctkU4f2Q",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJr3wRuKUZ2jER6s2v4lk2y8o"
+      ]
     }
   },
   {
@@ -800,7 +856,10 @@
     "architect": "Richard Meier & Partners",
     "sources": {
       "google_place_id": "ChIJ4UnKpqYZ2jERhkj2F-wL-qI",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJTcIPHqQZ2jERaAowwsw23m4"
+      ]
     }
   },
   {
@@ -818,7 +877,11 @@
     "architect": "I. M. Pei",
     "sources": {
       "google_place_id": "ChIJ5QaXI4kZ2jER6yB_aFocFMw",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJfyNkh6YZ2jERjHsd_P-iL_M",
+        "ChIJ-Uph06UZ2jERjKQsyQgfltg"
+      ]
     }
   },
   {
@@ -834,7 +897,11 @@
     "architect": "Tsao & McKown",
     "sources": {
       "google_place_id": "ChIJ20X__K4Z2jERRE8GRs-d8HE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ8yvdOK8Z2jERx1TP2rKMPtY",
+        "ChIJMVWhBq8Z2jERfXNX2sESxDk"
+      ]
     }
   },
   {
@@ -852,7 +919,10 @@
     "architect": "Benoy",
     "sources": {
       "google_place_id": "ChIJu6qq6Y0Z2jERZQZRLwnba5k",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJRW8Hwo0Z2jEREk5x5tk4JIg"
+      ]
     }
   },
   {
@@ -868,7 +938,10 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJ_7pt85EZ2jERPfKpmuwrzys",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJg6KI8ZEZ2jER9W7OwvUXPRs"
+      ]
     }
   },
   {
@@ -886,7 +959,11 @@
     "architect": "Skidmore, Owings & Merrill",
     "sources": {
       "google_place_id": "ChIJo9z3GCQZ2jERjCoXDyMoQE4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJASzhLBMZ2jERe6NqaRmc-dI",
+        "ChIJHVm8JRMZ2jERK8ACFl8Gp04"
+      ]
     }
   },
   {
@@ -999,7 +1076,16 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJVSYjJKIZ2jERpRFinATD52s",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJdXkrRKIZ2jERL3OFhRYeSp4",
+        "ChIJudsERKIZ2jERDIBORawT2Jw",
+        "ChIJxxCWbKIZ2jERIKWEtMtWTBE",
+        "ChIJPV8Z1JwZ2jERKuFD4uIVgOM",
+        "ChIJSe6uTaIZ2jERGpG5s7stKdw",
+        "ChIJC-8_Y6sZ2jER7OK5YLUBF98",
+        "ChIJ_b6nTlIZ2jERk2yCZsyN0io"
+      ]
     }
   },
   {
@@ -1213,7 +1299,10 @@
     "architect": "Singapore Improvement Trust",
     "sources": {
       "google_place_id": "ChIJezQbxzoZ2jERNA96Pllttv8",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJOU6y-HkZ2jERchOICIgjl0E"
+      ]
     }
   },
   {
@@ -1245,7 +1334,13 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJY618FAQQ2jERzo1f5IAj4Bg",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJWcpxFQQQ2jERpLIO6PcPP4U",
+        "ChIJIymCogQQ2jERSHr_YRVLD6s",
+        "ChIJ32AcXAQQ2jER0YbOjcBuezI",
+        "ChIJCX1Q1H4R2jER1n9-eq6hNeY"
+      ]
     }
   },
   {
@@ -1261,7 +1356,13 @@
     "architect": "Yamasaki Minoru",
     "sources": {
       "google_place_id": "ChIJuZ4kdB0Q2jERdp1SrojDF_I",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ41bodh0Q2jERfVll6ZPk3NI",
+        "ChIJx4B3XwAR2jERQhK_5n6JoQk",
+        "ChIJQVrkf-IP2jERmfXdmKL0hZ0",
+        "ChIJAzj-ZgAR2jERzFAkaGWJgOQ"
+      ]
     }
   },
   {
@@ -1588,7 +1689,13 @@
     "architect": null,
     "sources": {
       "google_place_id": "ChIJO9cemPUQ2jERvlh8KtwhtAc",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJiU3YaPUQ2jERs9AB4NrOFOQ",
+        "ChIJq_5RjPUQ2jERQZR7bzih7tw",
+        "ChIJBchYmIsQ2jERj2ihIgIsHGA",
+        "ChIJA0ghPqcR2jERZNUyl_vqbNg"
+      ]
     }
   },
   {
@@ -2014,7 +2121,12 @@
     "architect": "Red Bean Architects",
     "sources": {
       "google_place_id": "ChIJyWQnEYkb2jER6BxhOn5f-BA",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJy5EXsyoa2jERNfQ1b93bPI4",
+        "ChIJVQ8bzSoa2jERbYemdYtj8kM",
+        "ChIJG9pxkCoa2jERSyubgxNCy-k"
+      ]
     }
   },
   {
@@ -2030,7 +2142,10 @@
     "architect": "Kay Ngee Tan Architects",
     "sources": {
       "google_place_id": "ChIJDxgV1oUQ2jER3jyxzs5AyZw",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJIcnG-UER2jER2xPQB2VVCQA"
+      ]
     }
   },
   {
@@ -2142,7 +2257,10 @@
     "architect": "LAUD Architects",
     "sources": {
       "google_place_id": "ChIJDaepEXwb2jERkTGBc74buCE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJv95Pj1kb2jERKGcbO40vYF0"
+      ]
     }
   },
   {
@@ -2324,7 +2442,11 @@
     "architect": "Maki and Associates",
     "sources": {
       "google_place_id": "ChIJxWXbSEka2jER894JnbZsPXg",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJMV2F2Rwb2jERCz20MHQ1dIE",
+        "ChIJAQDAzk4a2jERYypUd5yLNPU"
+      ]
     }
   },
   {

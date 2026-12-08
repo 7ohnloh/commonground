@@ -480,6 +480,10 @@ def main():
     ap.add_argument("--only", nargs="+", metavar="ID", help="building ids to run (default: all)")
     ap.add_argument("--source", choices=list(SOURCES), action="append", help="default: all sources")
     args = ap.parse_args()
+    # Windows prints in an old character set (cp1252) when output is piped, which crashes
+    # on listing names such as "号" or "Ō". Print UTF-8 everywhere instead.
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="replace")
 
     load_env()
     RAW.mkdir(parents=True, exist_ok=True)
