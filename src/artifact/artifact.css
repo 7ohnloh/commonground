@@ -2654,6 +2654,11 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
 #sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
 #sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}
+
+/* ==== Building page: source name links next to each real quote ==== */
+#sentimentView a.rq-src{color:inherit;text-decoration:underline;text-underline-offset:2px}
+#sentimentView a.rq-src:hover,#sentimentView a.rq-src:focus-visible{color:var(--ink)}
+
 /* ==== Map: "Map limits" button beside the three map views ==== */
 #mapSec .modebar{display:flex;align-items:stretch;gap:16px}
 #mapSec .modebar .modes{flex:1 1 auto;grid-template-columns:repeat(3,minmax(0,1fr))}
