@@ -2654,6 +2654,11 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #sentimentView .res a.rq-link{color:var(--ink);border-color:var(--ink);text-decoration:none}
 #sentimentView .res a.rq-link:hover,#sentimentView .res a.rq-link:focus-visible{background:var(--ink);color:var(--paper)}
 #sentimentView .res li.rq-note{display:block;padding:8px 0;border-bottom:0}
+
+/* ==== Building page: source name links next to each real quote ==== */
+#sentimentView a.rq-src{color:inherit;text-decoration:underline;text-underline-offset:2px}
+#sentimentView a.rq-src:hover,#sentimentView a.rq-src:focus-visible{color:var(--ink)}
+
 /* ==== Map: "Map limits" button beside the three map views ==== */
 #mapSec .modebar{display:flex;align-items:stretch;gap:16px}
 #mapSec .modebar .modes{flex:1 1 auto;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -3190,3 +3195,21 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 #sentimentView.has-vis .rtip .say .th{font-size:11px}
 #sentimentView.has-vis .rtip .mv-comb{margin-top:10px;padding-top:8px;gap:6px}
 #sentimentView.has-vis .rtip .mv-comb .th{font-size:11px}
+
+/* ==== Value shapes tab support: map search box, pills and Heat map page margins (from the prototype) ==== */
+/* The Value shapes tab's own styles live in value-shapes.js, scoped to #fpView */
+/* Heat map search box: orange border at rest, light orange on hover, no glow */
+#mapSec .searchbar .box{background:#fff;border:2px solid #f05628;transition:background .15s}
+#mapSec .searchbar .box:hover{background:#fde4d9}
+#mapSec .searchbar .box:focus-within{box-shadow:none}
+#mapSec .searchbar:not(.open) .sbtn:hover{color:var(--ink);background:transparent}
+/* Heat map page: wider left margins, no line above About */
+#homeView #about.wrap{padding-left:clamp(20px,5vw,96px)}
+#homeView #about .abgrid{border-top:0}
+#homeView #coverage.wrap{padding-left:clamp(20px,5vw,96px)}
+/* Tools heading lines up with the text of the first tool card */
+#homeView #tools .sechd{padding-left:25px}
+@media (width<=720px){#homeView #tools .sechd{padding-left:0}}
+/* Selected value pills: light tint of the value colour, semi-bold text (was solid fill + white text) */
+#homeView #mapSec .chip[aria-pressed=true]{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-weight:600}
+#homeView #mapSec .chip[aria-pressed=true]:before{background:var(--c)}
