@@ -258,6 +258,12 @@ class ExtraListings(Workspace):
         self.run_cli("--remove-listings", "mbs", "A", "B", responder=lambda *a: {})
         self.assertNotIn("google_extra_place_ids", self.read_buildings()["mbs"]["sources"])
 
+    def test_add_listings_rejects_placeholders_from_the_help_text(self):
+        self.write_buildings([building("mbs", "Marina Bay Sands", (), place_id="MAIN")])
+        with self.assertRaises(SystemExit):
+            self.run_cli("--add-listings", "mbs", "ChIJgood", "PLACE_ID", "...", responder=lambda *a: {})
+        self.assertNotIn("google_extra_place_ids", self.read_buildings()["mbs"]["sources"])
+
     def test_add_listings_rejects_unknown_building(self):
         self.write_buildings([building()])
         with self.assertRaises(SystemExit):

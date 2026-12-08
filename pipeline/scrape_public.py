@@ -48,6 +48,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -420,6 +421,10 @@ def find_listings(building, radius_m, queries=()):
 def edit_listings(building, place_ids, add):
     src = building["sources"]
     extra = list(src.get("google_extra_place_ids") or [])
+    if add:
+        bad = [pid for pid in place_ids if pid == "PLACE_ID" or not re.fullmatch(r"[A-Za-z0-9_-]+", pid)]
+        if bad:  # e.g. "PLACE_ID" or "..." copied from the help text
+            sys.exit(f"not Google place ids: {', '.join(bad)}. Copy the ids (starting ChIJ) from the --find-listings list.")
     for pid in place_ids:
         if add and pid != src.get("google_place_id") and pid not in extra:
             extra.append(pid)
