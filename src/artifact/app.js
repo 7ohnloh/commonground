@@ -7,6 +7,7 @@ import awardsData from './data/awards.json'
 import erasData from './data/eras.json'
 import photosData from './data/photos.json'
 import quotesData from './data/quotes.json'
+import './value-shapes.js' // Value shapes tab: adds its own nav link, section and #value-shapes route
 
 let started = false
 
@@ -45,7 +46,7 @@ export function initArtifact() {
   
   const MODES = [
     { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Yellow = experts write more about a place. Pink = the public does. Darker = bigger gap; pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#C99A1E,#F5C64F 17%,#F5C64F 33%,#EFE8D6 50%,#D45A7A 67%,#D45A7A 83%,#A33C5A)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
-    { id:'value', num:'B', label:'Value attribute', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
+    { id:'value', num:'B', label:'Value dimensions', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
     { id:'silence', num:'', label:'Map limits', q:'Where we haven’t found evidence yet', drawn:'This view shows the limits of our search so far, not of the places. Darker orange = more public comments and award texts found. Pale or hatched = we haven’t found evidence here yet.', does:'See where our data runs out before drawing conclusions.', ramp:'linear-gradient(90deg,#EFE9DD,#F05628)', lo:'Not found yet', mid:'', hi:'Most found', hatch:true },
     { id:'recog', num:'C', label:'Recognition', q:'Do design awards go where people live?', drawn:'Yellow = where people live; darker = more residents. Black circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:`linear-gradient(90deg,${RES.join(',')})`, lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
   ];
