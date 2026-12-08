@@ -58,7 +58,7 @@
   },
   "gbtb": {
     "src": "photos/gbtb.jpg",
-    "credit": "Photo: Shiny Things., CC BY 2.0, via Wikimedia Commons",
+    "credit": "Photo: Shiny Things, CC BY 2.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg"
   },
   "jewl": {
@@ -83,7 +83,7 @@
   },
   "hend": {
     "src": "photos/hend.jpg",
-    "credit": "Photo: Kok Leng Yeo from Singapore., CC BY 2.0, via Wikimedia Commons",
+    "credit": "Photo: Kok Leng Yeo, CC BY 2.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:HendersonWaves-Singapore-externalview-20090220.jpg"
   },
   "blib": {
@@ -91,20 +91,10 @@
     "credit": "Photo: Someformofhuman, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Bishan_Library_MG_9559_for_wiki.jpg"
   },
-  "shub": {
-    "src": "photos/shub.jpg",
-    "credit": "Photo: Jnzl's Photos, CC BY 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Red_futsal_buildings_at_Jln_Benaan_Kapal_ship_building_road_warehouse_workshops_in_front_of_Geylang_River.jpg"
-  },
   "mbs": {
     "src": "photos/mbs.jpg",
-    "credit": "Photo: This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, via Wikimedia Commons",
+    "credit": "Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg"
-  },
-  "jlg": {
-    "src": "photos/jlg.jpg",
-    "credit": "Photo: Brhb25, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Chinese_Garden.JPG"
   },
   "mpcb": {
     "src": "photos/mpcb.jpg",
@@ -133,13 +123,8 @@
   },
   "prpk": {
     "src": "photos/prpk.jpg",
-    "credit": "Photo: Erwin Soo from Singapore, Singapore, CC BY 2.0, via Wikimedia Commons",
+    "credit": "Photo: Erwin Soo, CC BY 2.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Parkroyal_on_Pickering_(8579805153).crop.jpg"
-  },
-  "hbb": {
-    "src": "photos/hbb.jpg",
-    "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:North-eastern_shore_of_Bedok_Reservoir.jpg"
   },
   "raff": {
     "src": "photos/raff.jpg",
@@ -208,12 +193,12 @@
   },
   "smos": {
     "src": "photos/smos.jpg",
-    "credit": "Photo: Chainwit., CC BY-SA 4.0, via Wikimedia Commons",
+    "credit": "Photo: Chainwit, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_07.jpg"
   },
   "btrt": {
     "src": "photos/btrt.jpg",
-    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg"
   },
   "thk": {
@@ -248,7 +233,7 @@
   },
   "cath": {
     "src": "photos/cath.jpg",
-    "credit": "Photo: Img by Calvin Teo, CC BY-SA 3.0, via Wikimedia Commons",
+    "credit": "Photo: Calvin Teo, CC BY-SA 3.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:The_Cathay_Building.jpg"
   },
   "pmus": {
@@ -293,12 +278,12 @@
   },
   "drag": {
     "src": "photos/drag.jpg",
-    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Original_%22Toa_Payoh_Dragon_Playground%22,_Singapore_(2025)_-_img_09.jpg"
   },
   "amkh": {
     "src": "photos/amkh.jpg",
-    "credit": "Photo: Derekcsy (talk) (Uploads), Public domain, via Wikimedia Commons",
+    "credit": "Photo: Derekcsy, Public domain, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Amkhub1.jpg"
   },
   "bedr": {
@@ -333,17 +318,12 @@
   },
   "btnr": {
     "src": "photos/btnr.jpg",
-    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:A_hike_to_the_Bukit_Timah_Summit_(2025)_-_img_12.jpg"
-  },
-  "sbwr": {
-    "src": "photos/sbwr.jpg",
-    "credit": "Photo: Thaejas, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_Banner.JPG"
   },
   "hpv": {
     "src": "photos/hpv.jpg",
-    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_(2025)_-_img_15.jpg"
   },
   "bbc": {
@@ -403,7 +383,7 @@
   },
   "sccci": {
     "src": "photos/sccci.jpg",
-    "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Singapore_Chinese_Chamber_of_Commerce_and_Industry_(SCCC)_2023_img_02.jpg"
   },
   "sjps": {
@@ -433,7 +413,7 @@
   },
   "smota": {
     "src": "photos/smota.jpg",
-    "credit": "Photo: Snhaetnhlaonncg (Nathan Choe)., CC BY 3.0, via Wikimedia Commons",
+    "credit": "Photo: Nathan Choe, CC BY 3.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Mary_of_the_Angels,_Singapore_-_20100122-01.jpg"
   }
 }
