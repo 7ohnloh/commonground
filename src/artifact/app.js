@@ -33,6 +33,9 @@ export function initArtifact() {
   const rich = CG.areas.filter(a => a.P >= THIN);
   const mP = rich.reduce((s,a)=>s+a.P,0)/rich.length, mE = rich.reduce((s,a)=>s+a.E,0)/rich.length;
   const mBP = CG.buildings.reduce((s,b)=>s+b.P,0)/CG.buildings.length, mBE = CG.buildings.reduce((s,b)=>s+b.E,0)/CG.buildings.length;
+  // Gap blobs: only buildings with real numbers on both sides (pubReal from build_public_map_data.py, expReal from build_map_data.py)
+  const bothReal = b => b.pubReal && b.expReal, realBs = CG.buildings.filter(bothReal);
+  const mRP = realBs.reduce((s,b)=>s+b.P,0)/Math.max(1,realBs.length), mRE = realBs.reduce((s,b)=>s+b.E,0)/Math.max(1,realBs.length);
   const gap = (P,E,p0,e0) => { const p=P/p0, e=E/e0; return (p+e) ? (p-e)/(p+e) : 0; };
   const maxEv = Math.max(...CG.areas.map(a => Math.log(1+a.P+a.E*8)));
   const maxPop = Math.max(...CG.areas.map(a => a.pop));
@@ -43,8 +46,8 @@ export function initArtifact() {
   const MODES = [
     { id:'gap', num:'A', label:'Gap', q:'Where do experts and the public differ?', drawn:'Yellow = experts write more about a place. Pink = the public does. Darker = bigger gap; pale = balanced.', does:'Find buildings where expert and public views differ.', ramp:'linear-gradient(90deg,#C99A1E,#F5C64F 17%,#F5C64F 33%,#EFE8D6 50%,#D45A7A 67%,#D45A7A 83%,#A33C5A)', lo:'Experts more', mid:'Balanced', hi:'Public more', hatch:true },
     { id:'value', num:'B', label:'Value attribute', q:'Which places carry these values?', drawn:'Each value has its own colour. An area takes the colour of the value mentioned most, relative to the city average. Blended colours = values that co-occur. Stronger colour = more voices.', does:'Find precedents for a brief. See which values co-occur.', hatch:true },
-    { id:'silence', num:'C', label:'Coverage', q:'Where is evidence thin?', drawn:'Darker orange = more evidence collected. Pale or hatched = little or none.', does:'Decide where to collect more data. Avoid conclusions from thin evidence.', ramp:'linear-gradient(90deg,#EFE9DD,#F05628)', lo:'No data', mid:'', hi:'Well covered', hatch:true },
-    { id:'recog', num:'D', label:'Recognition', q:'Do design awards go where people live?', drawn:'Yellow = where people live; darker = more residents. Black circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:`linear-gradient(90deg,${RES.join(',')})`, lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
+    { id:'silence', num:'', label:'Map limits', q:'Where we haven’t found evidence yet', drawn:'This view shows the limits of our search so far, not of the places. Darker orange = more public comments and award texts found. Pale or hatched = we haven’t found evidence here yet.', does:'See where our data runs out before drawing conclusions.', ramp:'linear-gradient(90deg,#EFE9DD,#F05628)', lo:'Not found yet', mid:'', hi:'Most found', hatch:true },
+    { id:'recog', num:'C', label:'Recognition', q:'Do design awards go where people live?', drawn:'Yellow = where people live; darker = more residents. Black circles = design awards won in each area.', does:'Check whether design awards reach where people live.', ramp:`linear-gradient(90deg,${RES.join(',')})`, lo:'Few residents', mid:'', hi:'Many residents', hatch:false }
   ];
   const S = { mode:'gap', dims:[], hover:null, open:null, pinned:false };
   const $ = id => document.getElementById(id);
@@ -108,8 +111,8 @@ export function initArtifact() {
         });
         return;
       }
-      if (S.mode==='recog' || S.mode==='silence') return;
-      const fill = S.mode==='gap' ? ramp([C.blue,C.neu,C.ora],(gap(b.P,b.E,mBP,mBE)*1.4+1)/2) : '#5E5A52';
+      if (S.mode==='recog' || S.mode==='silence' || !bothReal(b)) return;
+      const fill = S.mode==='gap' ? ramp([C.blue,C.neu,C.ora],(gap(b.P,b.E,mRP,mRE)*1.4+1)/2) : '#5E5A52';
       el('circle',{cx:b.x,cy:b.y,r:base*.85,fill,filter:'url(#glow)',opacity:.4},G);
     });
   }
@@ -214,7 +217,8 @@ export function initArtifact() {
   MODES.forEach(m => {
     const b = document.createElement('button'); b.type='button'; b.className='mode'; b.dataset.id=m.id;
     b.innerHTML = `<span class="t"><b>${m.label}</b><i>${m.num}</i></span><span class="q">${m.q}</span>`;
-    b.onclick = () => { if (m.id==='value' && S.mode!=='value') S.dims=[]; S.mode=m.id; update(); }; $('modes').appendChild(b);
+    b.onclick = () => { if (m.id==='value' && S.mode!=='value') S.dims=[]; S.mode=m.id; update(); };
+    if (m.id==='silence') { b.classList.add('lim'); b.innerHTML = `<span class="t"><b>${m.label}</b></span><span class="q">${m.q}</span>`; $('modes').after(b); } else $('modes').appendChild(b);
   });
   DIMS.forEach((d,i) => {
     const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=d; b.style.setProperty('--c', DCOL[i]);
@@ -239,7 +243,7 @@ export function initArtifact() {
     if (!(h && h.k==='a') || dragging()) { $('tip').hidden = true; return; }
     const a = h.x, thin = a.P < THIN, none = a.P === 0; let l1 = '', l2 = '';
     if (S.mode==='gap') { const g=gap(a.P,a.E,mP,mE); l1 = none ? 'No buildings tracked here yet' : thin ? 'Not enough evidence yet' : (Math.abs(g)<.15 ? 'Balanced attention' : (g>0?'Public-led':'Expert-led')); l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert across '+a.n+' building'+(a.n===1?'':'s'); }
-    if (S.mode==='silence') { l1 = none ? 'No buildings tracked here yet' : thin ? 'Thin evidence: collect more data here' : 'Enough evidence to read'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert'; }
+    if (S.mode==='silence') { l1 = none ? 'We haven’t found evidence here yet' : thin ? 'Little found here so far' : 'Enough found to compare'; l2 = none ? '' : 'Found so far: '+fmt(a.P)+' public · '+fmt(a.E)+' expert'; }
     if (S.mode==='value') {
       if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert (needs '+THIN+' public)'; }
       else if (!S.dims.length) l1 = 'Pick values to compare';
@@ -287,19 +291,21 @@ export function initArtifact() {
     DIMS.forEach((d,i)=>{ const s=pct(b,i), c=classify(b,i);
       if (c==='shared') both.push([d,s.p+s.e]); else if (c==='pub') pubM.push([d,s.p-s.e]); else if (c==='exp') expM.push([d,s.e-s.p]); });
     const top = a => a.sort((x,y)=>y[1]-x[1]).slice(0,3).map(x=>x[0]);
-    const row = (label, c, bg, fg, arr) => `<div class="r"><div class="h" style="--c:${c}">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--bg:${bg};--fg:${fg}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
     const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ') + b.year : '';
     const meta = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
-    $('pop').innerHTML = `<h3 id="popT">${esc(b.name)}</h3>
+    // Pop-up layout: photo (if any) → name/meta/award → "Both value" featured → public/expert side by side, smaller → source line → button
+    const ph = photosData[b.id];
+    const side = (label, c, bg, fg, arr) => `<div class="pv-side" style="--c:${c}"><div class="h">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--bg:${bg};--fg:${fg}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
+    $('pop').innerHTML = `${ph && ph.src ? `<div class="pop-ph"><img src="${esc(ph.src)}" alt="${esc(b.name)}">${ph.credit ? `<span class="cr">${esc(ph.credit)}</span>` : ''}</div>` : ''}
+      <h3 id="popT">${esc(b.name)}</h3>
       <div class="meta">${esc(meta)}</div>
       ${b.award ? `<span class="award">${esc(b.award)}</span>` : ''}
-      <div class="pv">
-        ${row('Both value','#17161A','#EEEAE2','#17161A',both)}
-        ${row('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
-        ${row('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
+      <div class="pv-both"><div class="h">Both value</div><div class="v">${both.length ? top(both).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>No shared value stands out</em>'}</div></div>
+      <div class="pv-split">
+        ${side('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
+        ${side('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
       </div>
-      <div class="meta">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}</div>
-      ${b.P < THIN || b.E < 3 ? '<div class="thin">Thin evidence (needs '+THIN+'+ public, 3+ expert). Treat as inconclusive.</div>' : ''}
+      <div class="meta src">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}</div>
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
     $('pop').hidden = false; placePop(); readout();
   }
@@ -722,7 +728,7 @@ export function initArtifact() {
     return { ix, e, ws, n: ws.length, color: color || ERC[ix % ERC.length], has, v: has.map(h => ws.length ? Math.round(100*h.length/ws.length) : 0) }; };
   const RG = { W:460, H:420, cx:230, cy:210, R:140, n:DKEYS.length };
   const rpt = (i, v) => { const a = -Math.PI/2 + 2*Math.PI*i/RG.n, r = RG.R*v/100; return [RG.cx + r*Math.cos(a), RG.cy + r*Math.sin(a)]; };
-  const BLUE = '#F05628', ORA = '#8F887A';
+  const BLUE = '#F5C64F', ORA = '#8F887A';
   AW.cmpE = []; AW.cmpY = [];
   const CMC = [ORA, '#C9971C', '#16735A', '#7A4FA0', '#D45A7A', '#8A6D3B', '#4A5568', '#B83280'];   // colours for compared periods (the main one stays orange)
   const yStat = (y, color) => eraStat({a:y, b:y, years:String(y)}, -1, color);
@@ -750,14 +756,14 @@ export function initArtifact() {
       const showX = (q,j) => !yrMode || few || q.on || (far(q) && (q.key%5===1 || j===0 || j===pts.length-1)), showP = (q,j) => !yrMode ? true : (few || q.on || (far(q) && (j===0 || j===pts.length-1)));
       out.push(`<div class="ins"><div class="it">How it has changed</div>
         <svg class="trendsvg" viewBox="0 0 ${W} 118" data-pts="${esc(JSON.stringify(pts.map(q=>[+q.x.toFixed(1),+q.y.toFixed(1),q.label,q.p])))}" role="img" aria-label="${esc(name)}: share of winners by ${yrMode?'year':'era'}, ${tr.map(t=>t.label+' '+t.p+'%').join(', ')}">
-          <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F05628" stop-opacity=".28"/><stop offset="1" stop-color="#F05628" stop-opacity="0"/></linearGradient></defs>
+          <defs><linearGradient id="trG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C64F" stop-opacity=".28"/><stop offset="1" stop-color="#F5C64F" stop-opacity="0"/></linearGradient></defs>
           <line x1="${X0-14}" x2="${X1+14}" y1="${YB}" y2="${YB}" stroke="#E4DFD3"/>
           <path d="${area}" fill="url(#trG)"/>
-          <path d="${line}" fill="none" stroke="#F05628" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
-          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#F05628':'#fff'}" stroke="#F05628" stroke-width="${yrMode&&!on?1.5:2}"/>
+          <path d="${line}" fill="none" stroke="#C99A1E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+          ${pts.map((q,j) => { const on = q.on; return `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${on?5:(yrMode&&!few?2.5:3.5)}" fill="${on?'#F5C64F':'#fff'}" stroke="#C99A1E" stroke-width="${yrMode&&!on?1.5:2}"/>
             ${showP(q,j) ? `<text x="${q.x.toFixed(1)}" y="${(q.y-11).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="${on?700:500}" fill="${on?'#191817':'#5F5A50'}" font-family="Inter Tight, sans-serif">${q.p}%</text>` : ''}
             ${showX(q,j) ? `<text x="${q.x.toFixed(1)}" y="106" text-anchor="middle" font-size="10.5" fill="${on?'#191817':'#8C877D'}" font-weight="${on?600:400}" font-family="Inter Tight, sans-serif">${esc(q.label)}</text>` : ''}`; }).join('')}
-          ${yrMode ? `<g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#F05628" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F05628" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
+          ${yrMode ? `<g class="thov" pointer-events="none" opacity="0"><line y1="22" y2="${YB}" stroke="#C99A1E" stroke-opacity=".35" stroke-dasharray="3 3"/><circle r="5" fill="#F5C64F" stroke="#fff" stroke-width="2"/><rect rx="7" height="22" fill="#191817"/><text font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="Inter Tight, sans-serif"></text></g>
           <rect class="tov" x="0" y="0" width="${W}" height="118" fill="transparent"/>` : ''}
         </svg></div>`); }
     // 2. what it goes with: values that turn up alongside this one more (or less) often than they do in the other winners
@@ -877,25 +883,8 @@ export function initArtifact() {
       const dx = q.x-RG.cx, dy = q.y-RG.cy; if (Math.hypot(dx,dy) < 12) return -1;
       let ang = Math.atan2(dy,dx) + Math.PI/2; if (ang < 0) ang += 2*Math.PI;
       return Math.round(ang / (2*Math.PI/RG.n)) % RG.n; };
-    const show = i => {
-      const {cur, others} = AW.rd, all = [cur, ...others];
-      radarHi(i);
-      // each period: the share of its winners that mention this value (n of N as small print), then one line on what it means
-      const ord = n => ['','1st','2nd','3rd'][n] || n+'th', rk = st => 1 + st.v.filter(x => x > st.v[i]).length;
-      let note;
-      if (others.length) { const o = others[0], d = cur.v[i] - o.v[i];
-        note = Math.abs(d) < 3 ? `● About the same as in ${esc(o.e.years)}` : d > 0 ? `<span class="up">▲ More common than in ${esc(o.e.years)}</span>` : `<span class="dn">▼ Less common than in ${esc(o.e.years)}</span>`; }
-      else note = cur.n ? `Ranks <b>${ord(rk(cur))}</b> of ${RG.n} values in ${esc(cur.e.years)}` : '';
-      tip.innerHTML = `<b>${esc(DIMS[i])}</b>`
-        + all.map(st => `<div class="tr" style="--c:${st.color}"><i></i><span>${esc(st.e.years)}</span><u><strong>${st.v[i]}%</strong> <span class="sm">${st.has[i].length} of ${st.n}</span></u></div>`).join('')
-        + (note ? `<p class="ri">${note}</p>` : '');
-      tip.hidden = false;
-      const sr = svg.getBoundingClientRect(), wr = wrap.getBoundingClientRect(), [px,py] = rpt(i,100), k = sr.width/RG.W;
-      let x = sr.left - wr.left + px*k, y = sr.top - wr.top + (py-20)*k;
-      const w = tip.offsetWidth, h = tip.offsetHeight, top = py < RG.cy;
-      x = Math.max(0, Math.min(wr.width - w, x - w/2)); y = top ? y - h - 34 : y + 34;
-      tip.style.left = x + 'px'; tip.style.top = Math.max(0, Math.min(wr.height - h, y)) + 'px';
-    };
+    // hovering an axis only highlights it on the chart (no popup)
+    const show = i => radarHi(i);
     // hover readout on the "Over time" line graph: exact share for the nearest era / year
     root.querySelectorAll('.trendsvg').forEach(tsvg => {
       let pts = []; try { pts = JSON.parse(tsvg.dataset.pts || '[]'); } catch (e) {}
@@ -1433,20 +1422,20 @@ export function initArtifact() {
       const g = rich.map(a=>[a, gap(a.P,a.E,mP,mE)]);
       const ex = g.filter(x=>x[1]<-.15).sort((a,b)=>a[1]-b[1]).slice(0,3).map(x=>title(x[0].id));
       const pu = g.filter(x=>x[1]>.15).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>title(x[0].id));
-      const bg = CG.buildings.filter(b=>b.P>=THIN).map(b=>[b, gap(b.P,b.E,mBP,mBE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
+      const bg = realBs.map(b=>[b, gap(b.P,b.E,mRP,mRE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
       sub = 'Gap view';
       html = card('Expert-led areas', `Experts write most about <b>${nameList(ex)}</b>.`, 'Expert writing is concentrated in central areas.', 'Check whether the qualities experts cite are noticed by the people who use these places.')
            + card('Public-led areas', `The public talk most about <b>${nameList(pu)}</b>.`, 'Everyday places get more public attention than expert attention.', 'Possible design value that is not yet documented by the profession.')
-           + card('Largest gaps', 'Buildings where expert and public attention differ most.', '', 'Candidates for a case study or a talk.', bChips(bg));
+           + card('Largest gaps', 'Buildings where expert and public attention differ most.', `Only the ${realBs.length} buildings with real data on both sides.`, 'Candidates for a case study or a talk.', bChips(bg));
     }
     if (m==='silence') {
-      const none = CG.areas.filter(a=>a.P===0).length;
+      const none = CG.areas.filter(a=>a.P+a.E===0).length;
       const quiet = CG.areas.filter(a=>a.P<THIN && a.pop>=40).sort((a,b)=>b.pop-a.pop).slice(0,3);
       const thinB = CG.buildings.filter(b=>b.P<40 || b.E<4).slice(0,3);
-      sub = 'Coverage view';
-      html = card('Coverage', `<b>${none} of 55</b> planning areas have no building on record.`, 'No data does not mean low quality. It means no evidence has been collected.', 'Avoid conclusions about these areas until data is collected.')
-           + card('Populous, little evidence', quiet.length ? `<b>${nameList(quiet.map(a=>title(a.id)))}</b> have many residents and little evidence.` : 'Most populous areas already have some evidence.', quiet.length ? quiet.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · ') : '', 'Prioritise data collection here.')
-           + card('Thin evidence', 'These buildings have few public or expert mentions.', '', 'Treat as early signals, not findings.', bChips(thinB));
+      sub = 'Map limits';
+      html = card('Not found yet', `We haven’t found evidence in <b>${none} of 55</b> planning areas yet.`, 'This is a limit of our search so far, not a sign that these places lack value.', 'Hold off on conclusions here until we find more.')
+           + card('Where to look next', quiet.length ? `<b>${nameList(quiet.map(a=>title(a.id)))}</b> have many residents but little found so far.` : 'Most populous areas already have something found.', quiet.length ? quiet.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · ') : '', 'Look here first when collecting more comments.')
+           + card('Little found so far', 'We have found only a few public or expert mentions for these buildings.', '', 'Read them as early signals, not findings.', bChips(thinB));
     }
     if (m==='value') {
       if (!S.dims.length) { $('swGrid').innerHTML = card('No value selected', 'Select a value to see where it is mentioned.', '', 'Values can be combined.'); $('swSub').textContent=''; return; }
@@ -1596,7 +1585,8 @@ export function initArtifact() {
   
   const bById = id => CG.buildings.find(x=>x.id===id);
   const sumP = CG.buildings.reduce((s,b)=>s+b.P,0), sumE = CG.buildings.reduce((s,b)=>s+b.E,0);
-  const nWith = CG.areas.filter(a=>a.P>0).length, nSolid = CG.areas.filter(a=>a.P>=THIN).length;
+  const realP = CG.buildings.reduce((s,b)=>s+(b.pubReal?b.P:0),0), realE = CG.buildings.reduce((s,b)=>s+(b.expReal?b.E:0),0);
+  const nWith = CG.areas.filter(a=>a.n>0).length, nSolid = CG.areas.filter(a=>CG.buildings.reduce((s,b)=>s+(b.area===a.id&&b.pubReal?b.P:0),0)>=THIN).length;
   const nTier = k => CG.buildings.filter(b=>b.tier===k).length;
   
   function caseCard(id){
@@ -1612,13 +1602,13 @@ export function initArtifact() {
   
   const TYPEG = t => /Park|Nature|Zoo|Playground/.test(t) ? 'Parks and nature' : /Hawker|Market/.test(t) ? 'Food and markets' : /Museum|Mosque|Temple|Arts|Performing|Monument|Heritage/.test(t) ? 'Culture and heritage' : /housing|Civic|Community|Library/i.test(t) ? 'Housing, civic, community' : /Education|Research|Hospital/.test(t) ? 'Education, research, health' : /Hotel|Residential/.test(t) ? 'Hotels and residential' : /Retail|Mixed|Airport|Observation|Integrated|Sports|Bridge|Infrastructure/.test(t) ? 'Retail, mixed-use, transport' : 'Other';
   const cvRow = (label, n, max) => `<div class="cvr"><span>${esc(label)}</span><i style="width:${Math.max(4,n/max*100)}%"></i><b>${n}</b></div>`;
-  $('cvStats').innerHTML = [[CG.buildings.length,'buildings listed'],[fmt(sumP),'public voices (modelled)'],[fmt(sumE),'expert write-ups (modelled)'],[nWith+' of 55','planning areas with a building'],[nSolid+' of 55','areas with 30+ public voices']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  $('cvStats').innerHTML = [[CG.buildings.length,'buildings listed'],[fmt(realP),'public comments, real (+'+fmt(sumP-realP)+' sample)'],[fmt(realE),'expert write-ups, real (+'+fmt(sumE-realE)+' sample)'],[nWith+' of 55','planning areas with a building'],[nSolid+' of 55','areas with 30+ real public comments']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
   const tl = {icon:'Landmarks',known:'Well known',everyday:'Everyday places'};
   $('cvTier').innerHTML = ['icon','known','everyday'].map(k=>cvRow(tl[k], nTier(k), CG.buildings.length)).join('');
   const tc = {}; CG.buildings.forEach(b=>{ const g = TYPEG(b.type); tc[g] = (tc[g]||0)+1; });
   const tcs = Object.entries(tc).sort((a,b)=>b[1]-a[1]);
   $('cvType').innerHTML = tcs.map(([k,n])=>cvRow(k,n,tcs[0][1])).join('');
-  $('cvNote').textContent = 'Landmarks are the best-known buildings in the city. Everyday places are neighbourhood buildings with little public profile. The target is 100+ buildings with at least a third in the everyday group. Positions are approximate. Award records are scraped from the SIA and PDA sites. Voice counts are modelled placeholders, not scraped data.';
+  $('cvNote').textContent = 'Landmarks are the best-known buildings in the city. Everyday places are neighbourhood buildings with little public profile. The target is 100+ buildings with at least a third in the everyday group. Positions are approximate. Award records are scraped from the SIA and PDA sites. Real public comments cover '+CG.buildings.filter(b=>b.pubReal).length+' buildings and real award texts cover '+CG.buildings.filter(b=>b.expReal).length+'. Other buildings still use sample numbers, marked as sample.';
   
   applyVB(); update(); route();
 }
