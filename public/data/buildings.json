@@ -32,9 +32,7 @@
     "sources": {
       "google_place_id": "ChIJvXpwCEkT2jERC75xam14_vs",
       "tripadvisor_id": null,
-      "google_extra_place_ids": [
-        "PLACE_ID"
-      ]
+      "google_extra_place_ids": []
     }
   },
   {
@@ -372,9 +370,7 @@
         "ChIJLVQTqQUZ2jERNSyXbiCto4E",
         "ChIJTzCCaz0Z2jERx_S17pyhem8",
         "ChIJGx8dGAAZ2jERlRBwBolK4jQ",
-        "ChIJJx8l4dkZ2jER4d43CclDwfs",
-        "PLACE_ID",
-        "..."
+        "ChIJJx8l4dkZ2jER4d43CclDwfs"
       ]
     }
   },
@@ -1786,7 +1782,11 @@
     "architect": "WOHA Architects",
     "sources": {
       "google_place_id": "ChIJ9U-FH6wV2jERykjDM7qAEGg",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ-xdCuqAZ2jER6dTmMxTJE1I",
+        "ChIJOaLYCwAV2jERtgvQfEyuokY"
+      ]
     }
   },
   {
@@ -1833,7 +1833,7 @@
     "year_completed": null,
     "architect": "SJ Group In Collaboration With Serie + Multiply",
     "sources": {
-      "google_place_id": "ChIJfb8qBEsb2jERxSe2V2BCskw",
+      "google_place_id": null,
       "tripadvisor_id": null
     }
   },
@@ -2090,7 +2090,10 @@
     "architect": "CPG Consultants",
     "sources": {
       "google_place_id": "ChIJyass0Q8b2jERPpezVE85h2U",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ7-KKWHYb2jERkbNCPwQm8Qc"
+      ]
     }
   },
   {
@@ -2170,7 +2173,10 @@
     "architect": "MKPL Architects",
     "sources": {
       "google_place_id": "ChIJ-UWUIYMX2jER3sAtu7qPgRE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJJS36hpwX2jER9Laja_uo8PM"
+      ]
     }
   },
   {
