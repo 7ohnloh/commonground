@@ -880,7 +880,12 @@
     "architect": "Ingenhoven Architects with Architects 61",
     "sources": {
       "google_place_id": "ChIJAfNHohEZ2jERTNigrUSCDcE",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ3VlgVRAZ2jERg7TRPG_0N5M",
+        "ChIJdzo10ZUZ2jER5Q0oucnycXU",
+        "ChIJXaXsTQAZ2jERhhSiesJx_u4"
+      ]
     }
   },
   {
@@ -912,7 +917,11 @@
     "architect": "Skidmore, Owings & Merrill with CPG",
     "sources": {
       "google_place_id": "ChIJtYqd_Yw82jERY_HXBtShKn0",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJs91Di4w82jERasclvd3Rb18",
+        "ChIJkUm6XI082jERcXC62vfGHAQ"
+      ]
     }
   },
   {
@@ -1120,7 +1129,10 @@
     "architect": "Design Partnership (now DP Architects)",
     "sources": {
       "google_place_id": "ChIJ1wFOf7MZ2jERUikwfBlLIP4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJWT2qdHAZ2jERraGWKjNMXSo"
+      ]
     }
   },
   {
@@ -1136,7 +1148,10 @@
     "architect": "Design Partnership (now DP Architects)",
     "sources": {
       "google_place_id": "ChIJZaa1fHMZ2jERQq_rs02ZOQ4",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJUbBZdnMZ2jERwGxmDy7DZg0"
+      ]
     }
   },
   {
@@ -1766,7 +1781,11 @@
     "architect": "WOHA Architects",
     "sources": {
       "google_place_id": "ChIJV07_1vAV2jERTuQG6_3D7RQ",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJNVXmAwAV2jERH3KntzCbxHA",
+        "ChIJJZH-fwAV2jERBuBUtVJ8tRQ"
+      ]
     }
   },
   {
@@ -2272,7 +2291,11 @@
     "architect": "Changi Airport Group (S)",
     "sources": {
       "google_place_id": "ChIJ3-YNfMc82jERcAyE-ne46ps",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJ51uQXsc82jER-6zbmxrJ3Q0",
+        "ChIJ9aa5m8c82jERSrQclALCc1Q"
+      ]
     }
   },
   {
@@ -2352,7 +2375,10 @@
     "architect": "Aedas",
     "sources": {
       "google_place_id": "ChIJgy-IdEUa2jERx2KH6nl9RlA",
-      "tripadvisor_id": null
+      "tripadvisor_id": null,
+      "google_extra_place_ids": [
+        "ChIJuWwOCFA82jERmzFO0bpsulg"
+      ]
     }
   },
   {
