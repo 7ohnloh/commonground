@@ -4392,9 +4392,23 @@
    }
   },
   "flyr": {
-   "public_total": 5,
+   "public_total": 12,
    "expert_total": 0,
    "items": [
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-22",
+     "text": "Visiting Singapore flyer and it's Observatory experince and enjoyed the costal line and Singapore horizon from 165 mts height was a delight for eyes with clear sky",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4TFduQkNhMlZOVlRodFN6bGFVRTB0VkdGWldFRRAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-09-10",
+     "text": "Had a wonderful experience at the Singapore Flyer, and a special shoutout to [name] and the entire team, especially our waiter [name]! [name] was incredibly attentive, friendly, and professional throughout the experience.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toUVdVdFJMVEpPZVVjdFYxZ3daREV0YUZOVGRXYxAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+    },
     {
      "side": "pub",
      "source": "Google Reviews",
@@ -4405,39 +4419,100 @@
     {
      "side": "pub",
      "source": "Google Reviews",
+     "date": "2026-02-26",
+     "text": "Had a lovely dinner on Singapore flyer for my anniversary. Food was fantastic and we are being served by [name]. She is equally fantastic, friendly and smiley. Had an amazing time!",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CMGFWVjVSVUl5TW5wMU1FUTFOR0pRZURWQ1dHYxAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-02-26",
+     "text": "I had the sky dining experience by Singapore Flyer, and was served [name]. The food was surprisingly beyond my expectations, and [name] attentive and friendly.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SMlVUQTBOblZDY201TFpUaHJTSGh1WkZoamJWRRAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-03-26",
+     "text": "Dining on the Singapore Flyer was a romantic experience I will remember forever. [name] our host was amazing in every sense of the word. Food was outstanding and views were fantastic. Would highly recommend!",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUR3bm9uN2FBEAE!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-28",
+     "text": "Visited the Singapore Flyer around 5:30 PM on a weekend, and it turned out to be the absolute best decision!",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KQk1WazFjM05hZEhkMWFtdGpUVzFCY2xobldsRRAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
      "date": "2026-11-09",
      "text": "If you want to také great scenery photos, go here. AT first we were flabbergasted, as the entrance guide us into some maze with special effects and some history, but in the end we were able to get into the flyer.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GUE5ITmtlVE4zVmpFeE1qRlBSa2hqWmpkd2VXYxAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-11-09",
-     "text": "My 15 month old loved the lights and the whole experience was wonderful. Recommend for all ages. But don’t go during the day as Singapore is SO HOT",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CUFl6UjZMVkkyV0dRME1GTkNaVzVZUVRZNVMwRRAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-11-07",
-     "text": "A wonderful 30 min ride experience, its lovely to see the ariel view of the area. The formula one track, the gardens by thr bay, the merlion. Very informative, 30 mins are too less i felt.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OdWRWVjZaMDl4VjNJMFYyTm1VMUpGY1ZFMVNIYxAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-07-30",
-     "text": "One of my favourite experiences of our time in Singapore.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sdUxXcG9TVWRUTVVWeFNYZ3lSM3BaWlVsd00yYxAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
     }
    ],
    "values": {
+    "Aesthetic": [
+     {
+      "text": "Having been on the London Eye before, I was really impressed by how much larger and more spacious the capsules are here—and the panoramic views of the Singapore skyline and Marina Bay at dusk are simply magnificent.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KQk1WazFjM05hZEhkMWFtdGpUVzFCY2xobldsRRAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
+     },
+     {
+      "text": "Visiting Singapore flyer and it's Observatory experince and enjoyed the costal line and Singapore horizon from 165 mts height was a delight for eyes with clear sky",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4TFduQkNhMlZOVlRodFN6bGFVRTB0VkdGWldFRRAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
+     },
+     {
+      "text": "it was an amazing experience, even as a local, seeing Singapore's skyline during sunset and after sun down when the city lights up against the clear sky.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SMlVUQTBOblZDY201TFpUaHJTSGh1WkZoamJWRRAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+     }
+    ],
     "Functional": [
+     {
+      "text": "Having been on the London Eye before, I was really impressed by how much larger and more spacious the capsules are here—and the panoramic views of the Singapore skyline and Marina Bay at dusk are simply magnificent.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KQk1WazFjM05hZEhkMWFtdGpUVzFCY2xobldsRRAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
+     },
      {
       "text": "AT first we were flabbergasted, as the entrance guide us into some maze with special effects and some history, but in the end we were able to get into the flyer.",
       "polarity": "-",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GUE5ITmtlVE4zVmpFeE1qRlBSa2hqWmpkd2VXYxAB!2m1!1s0x31da19a936c551cd:0x7fb4e58ad9cd826e"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "Dining on the Singapore Flyer was a romantic experience I will remember forever.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUR3bm9uN2FBEAE!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+     },
+     {
+      "text": "Thanks to his kindness and excellent service, it became one of the most unforgettable and special days of my life.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKQlRUbExkMUZmTkZoNFV6ZHNjMHR4UTJsZmVIYxAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+     }
+    ],
+    "Social": [
+     {
+      "text": "Would highly recommend for anyone who wish to celebrate an occasion with a special someone!",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CMGFWVjVSVUl5TW5wMU1FUTFOR0pRZURWQ1dHYxAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
+     },
+     {
+      "text": "We also really appreciated the birthday surprise that was arranged.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toUVdVdFJMVEpPZVVjdFYxZ3daREV0YUZOVGRXYxAB!2m1!1s0x31da19f59c8fb759:0xd70c3af0fdb66026"
      }
     ],
     "Technical": [
@@ -5351,9 +5426,16 @@
    }
   },
   "hbb": {
-   "public_total": 4,
+   "public_total": 15,
    "expert_total": 0,
    "items": [
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-07-03",
+     "text": "Love this lib. Looks so new and design so contemporary. As with all the new libraries, the design is thoughtful with good reading areas, working areas, charging points. These days I love going to the library because it is such an enjoyment experience.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoUE0yeFNkMnRaWW5NdFRFODFUVVE1TWxWd2FrRRAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+    },
     {
      "side": "pub",
      "source": "Google Reviews",
@@ -5364,32 +5446,65 @@
     {
      "side": "pub",
      "source": "Google Reviews",
+     "date": "2026-12-01",
+     "text": "Problems of “No nap”. I don’t know why the staffs don’t allow people having a nap while reading or seating. It’s a natural thing. I went to other library that no staffs come to remind me.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5RmRFZG9UMHRJYjJ4d01EbHlTRE5TTW10aWVXYxAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-27",
+     "text": "Heartbeat @ Bedok is a great community hub. It’s clean, modern, and well-connected to Bedok Mall and MRT. There’s a good mix of facilities — sports hall, swimming pool, library, childcare, and lots of community activities. Staff are friendly and helpful.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkeVNsaE1MV042VGxoVVRtNTRZbnBxZDNObFdYYxAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-18",
+     "text": "Great atmosphere, lighting and study tables that you need to book. But can we have better soundproofing of the place, and kick out people who talk and children who scream?",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWU1UyeHVUSGRyTkd0SlZ6bHZabUpsZUY5SFExRRAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-09-28",
+     "text": "Always had a pleasant time in this library and today was especially pleasant. It was late at night as I was searching for books and one of the librarian staff, [name], went out of his way to guide me through the perfect aisle!",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tSWmFqWnRhVE5PTlRWcU0xWkRhVEEwVmpaVmVGRRAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-09-02",
+     "text": "This is a good oasis of calm for reading & reflection until you have characters like this one talking incessantly on the phone. You would think a young educated person (he was speaking good English) would be socially aware of library etiquette.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWWFNEVjBRbWxRVERoa1FXWkZRMFpTTTNsNU1YYxAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
      "date": "2026-08-27",
      "text": "Heartbeat Bedok is a really convenient and welcoming community space, especially for the elderly. There’s a great variety of food options, grocery stores, NTUC and coffee shops around the area. The two-storey library is comfortable, quiet and offers plenty of privacy.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOak5rRTRlVmRTWkdzMlpITkJVM1p4VDFaRU9GRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2025-07-14",
-     "text": "A well laid out community club with social facilities like medical , food , library and recreation needs for the Bedok residences. Events are organised on the ground floor podium where is visible and arouse public interest.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kdlIyMWlWWEJxZEVwRVJVVm1RM0ZXYW5CdllWRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-10-25",
-     "text": "My family and I are badminton lovers, and we really enjoy playing at Bedok Heartbeat. The court is affordable and convenient, and we appreciate having a place like this in the community. However, recently the court has felt quite dirty and uncomfortable to use.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205QlNEUjRPRWxhUTJWamRsZ3hZekZXTkc5dWJGRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
     }
    ],
    "values": {
     "Aesthetic": [
      {
+      "text": "Looks so new and design so contemporary.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoUE0yeFNkMnRaWW5NdFRFODFUVVE1TWxWd2FrRRAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+     },
+     {
       "text": "Heartbeat@Bedok is more than just a building; it’s a beautifully designed, integrated lifestyle hub that truly feels like the pulse of the neighborhood.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsak1GRnVla1Z4Wm1GMmIyeHJVM1ZRU0VSUlIwRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
+     },
+     {
+      "text": "Love the design of the place, very lively and green!",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kTlkwSmxYMWRoTkdoSlJVRTRlRGxXUkhReVlVRRAB!2m1!1s0x31da22b5431318d7:0x5f4287d876e4b0a8"
      }
     ],
     "Functional": [
@@ -5400,16 +5515,16 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsak1GRnVla1Z4Wm1GMmIyeHJVM1ZRU0VSUlIwRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
      },
      {
+      "text": "You could even swim when there is lightning alert.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GNlRsVTRWREZHVG01T2FsazFSbHAzY25aVmJsRRAB!2m1!1s0x31da22b5431318d7:0x5f4287d876e4b0a8"
+     },
+     {
       "text": "A well laid out community club with social facilities like medical , food , library and recreation needs for the Bedok residences.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kdlIyMWlWWEJxZEVwRVJVVm1RM0ZXYW5CdllWRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
-     },
-     {
-      "text": "There’s a great variety of food options, grocery stores, NTUC and coffee shops around the area.",
-      "polarity": "+",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOak5rRTRlVmRTWkdzMlpITkJVM1p4VDFaRU9GRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
      }
     ],
     "Social": [
@@ -5420,16 +5535,16 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsak1GRnVla1Z4Wm1GMmIyeHJVM1ZRU0VSUlIwRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
      },
      {
-      "text": "Heartbeat Bedok is a really convenient and welcoming community space, especially for the elderly.",
+      "text": "A very comfortable place to chill and hang around in the mature estate of Bedok.",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOak5rRTRlVmRTWkdzMlpITkJVM1p4VDFaRU9GRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNVcUoycl93RRAB!2m1!1s0x31da22b5431318d7:0x5f4287d876e4b0a8"
      },
      {
-      "text": "Events are organised on the ground floor podium where is visible and arouse public interest.",
+      "text": "Has a lot of activities happening as well related to community activities...🏊🤽🩱🌿🍃",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kdlIyMWlWWEJxZEVwRVJVVm1RM0ZXYW5CdllWRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kTlkwSmxYMWRoTkdoSlJVRTRlRGxXUkhReVlVRRAB!2m1!1s0x31da22b5431318d7:0x5f4287d876e4b0a8"
      }
     ],
     "Environmental": [
@@ -5454,6 +5569,14 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205QlNEUjRPRWxhUTJWamRsZ3hZekZXTkc5dWJGRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
      }
     ],
+    "Technical": [
+     {
+      "text": "But can we have better soundproofing of the place, and kick out people who talk and children who scream?",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWU1UyeHVUSGRyTkd0SlZ6bHZabUpsZUY5SFExRRAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+     }
+    ],
     "Wellbeing": [
      {
       "text": "With the senior care center and polyclinic located on-site, the environment is very senior-friendly (ramps, elevators, and large-print books in the library).",
@@ -5462,16 +5585,16 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsak1GRnVla1Z4Wm1GMmIyeHJVM1ZRU0VSUlIwRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
      },
      {
+      "text": "This is a good oasis of calm for reading & reflection until you have characters like this one talking incessantly on the phone.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWWFNEVjBRbWxRVERoa1FXWkZRMFpTTTNsNU1YYxAB!2m1!1s0x31da3d4cbb95cda7:0xf9c17c8b8bfb41ef"
+     },
+     {
       "text": "The two-storey library is comfortable, quiet and offers plenty of privacy.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOak5rRTRlVmRTWkdzMlpITkJVM1p4VDFaRU9GRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
-     },
-     {
-      "text": "However, recently the court has felt quite dirty and uncomfortable to use.",
-      "polarity": "-",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205QlNEUjRPRWxhUTJWamRsZ3hZekZXTkc5dWJGRRAB!2m1!1s0x31da23af0ff5ff4f:0x4faf028d140f8d42"
      }
     ]
    }
@@ -5852,15 +5975,29 @@
    }
   },
   "hpv": {
-   "public_total": 5,
+   "public_total": 12,
    "expert_total": 0,
    "items": [
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-17",
+     "text": "went to Haw Par Villa for the first time in more than two decades, for halloween nights. the scares and set up are good and creative!",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaeVVFOVVTRzkwVEdOQlpqZFVTbmhzTW1WYVkyYxAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+    },
     {
      "side": "pub",
      "source": "Google Reviews",
      "date": "2026-10-30",
      "text": "Located along Pasir Panjang Road, Haw Par Villa is one of Singapore's most eccentric and culturally fascinating attractions. Built in 1937 by the creators of Tiger Balm, this unique theme park is a vibrant outdoor gallery dedicated to Chinese folklore, legends, and traditional moral values.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210VVNURlVkV2d4TkZwNlJGOXNXR0pXYlVFM1ZrRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-08-30",
+     "text": "We had a guided tour which was very informative. Learned a lot about the different religion’s belief of death and what happens after. I also enjoyed the history of Haw Par Villa which really added value to this place imo.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5aWVsbHJWMTlYUW14MFNWSmllVlZrVmpFemFVRRAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
     },
     {
      "side": "pub",
@@ -5872,23 +6009,30 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-06-06",
-     "text": "Understand it’s historic, but kinda run down and out dated. Built 1937 and it shows. Neat from a cultural perspective, but wouldn’t expect many tourist to make their way out here.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKdmNubDNla1ZLY1V0a2VWazBRakZEY1hsWFkwRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+     "date": "2026-11-29",
+     "text": "The museum is interesting and gets you thinking about religion in some unique ways. It certainly feels a bit dated, hence the four stars, and could use renovation, but I enjoyed it. The best part, however, is the staff.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oNGF6WlBjV1JrT0RKV1RVbHFXV0ZpYUMxbWJtYxAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
     },
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-02-13",
-     "text": "For a truly spiritual and cultural experience, this quiet and yet unassuming museum explains hell from multiple religions and beliefs.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxd1ZYRTRWbU50VkVONk9GUTFPRTFMTm1ORVVsRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+     "date": "2026-11-28",
+     "text": "what a fantastic place last went in the late 60s when I lived in Singapore. .a childhood memory 😢 ♥️",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1TVUwbHBUbGd3ZVVoNVNFaG9Ubk0zTFc1TWFWRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
     },
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-01-27",
-     "text": "I'm giving them a 4 star review because 90%of the area is closed and it had no timetable for when it will re-open. This makes me angry because I enjoyed my time here and was left wanting to see everything else.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOamNVdFFWWGRNUWpkUGNHUnFYMjAxYUcxdlEyYxAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+     "date": "2026-08-09",
+     "text": "Our teenagers *loved* this place when we visited during our vacation. It's honestly the first museum where I think they read everything. They found it fascinating.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KMFdVMVFNVFIyVXpsZlNXUTVjWEEzWWxsdlZsRRAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-08-08",
+     "text": "Even though the park is closed, this museum is very good. We got a tour and really enjoyed it. It taught us a lot about the different cultures in Singapore and the logistics of burial. There is also AC in the important places.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205bk1uZHBjM1UyWm01Rk5rWnVVRFZuVm5oVlRtYxAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
     }
    ],
    "values": {
@@ -5902,6 +6046,12 @@
     ],
     "Functional": [
      {
+      "text": "The venue is also very easy to get to as it’s located just outside the Haw Par Villa MRT station.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5aWVsbHJWMTlYUW14MFNWSmllVlZrVmpFemFVRRAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
+     },
+     {
       "text": "It was sad that Haw Par villa was closed for extensive renovations as from what we could see - I imagine it to be fantastical.",
       "polarity": "-",
       "source": "Google Reviews",
@@ -5914,24 +6064,32 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOamNVdFFWWGRNUWpkUGNHUnFYMjAxYUcxdlEyYxAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
      }
     ],
+    "Place attachment": [
+     {
+      "text": ".a childhood memory 😢 ♥️",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1TVUwbHBUbGd3ZVVoNVNFaG9Ubk0zTFc1TWFWRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+     }
+    ],
     "Cultural": [
+     {
+      "text": "I also enjoyed the history of Haw Par Villa which really added value to this place imo.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5aWVsbHJWMTlYUW14MFNWSmllVlZrVmpFemFVRRAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
+     },
+     {
+      "text": "the scares and set up are good and creative!",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaeVVFOVVTRzkwVEdOQlpqZFVTbmhzTW1WYVkyYxAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+     },
      {
       "text": "Built in 1937 by the creators of Tiger Balm, this unique theme park is a vibrant outdoor gallery dedicated to Chinese folklore, legends, and traditional moral values.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210VVNURlVkV2d4TkZwNlJGOXNXR0pXYlVFM1ZrRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
-     },
-     {
-      "text": "[name] is very passionate about the history and culture/religions and it comes across in her manner in which she conducts the tour!",
-      "polarity": "+",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GR2RYSnBiVlJKTlRsQ2JFTldVRlEwVkZOU1lrRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
-     },
-     {
-      "text": "For a truly spiritual and cultural experience, this quiet and yet unassuming museum explains hell from multiple religions and beliefs.",
-      "polarity": "+",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxd1ZYRTRWbU50VkVONk9GUTFPRTFMTm1ORVVsRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
      }
     ],
     "Economic": [
@@ -5940,6 +6098,14 @@
       "polarity": "-",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKdmNubDNla1ZLY1V0a2VWazBRakZEY1hsWFkwRRAB!2m1!1s0x31da1bac2338a9f5:0xe8ff2105a078ac3b"
+     }
+    ],
+    "Technical": [
+     {
+      "text": "It certainly feels a bit dated, hence the four stars, and could use renovation, but I enjoyed it.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oNGF6WlBjV1JrT0RKV1RVbHFXV0ZpYUMxbWJtYxAB!2m1!1s0x31da1bfae79514df:0xdeb4c0d02072760a"
      }
     ]
    }
@@ -7479,7 +7645,7 @@
    }
   },
   "labp": {
-   "public_total": 5,
+   "public_total": 21,
    "expert_total": 0,
    "items": [
     {
@@ -7488,6 +7654,41 @@
      "date": "2026-06-02",
      "text": "Labrador Park is an awesome place for a holiday stroll. The quiet boardwalk and the cool sea breeze make the walk truly worthwhile.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOWVpsQndhMHhOYzFaVGJ6aHhjSFowYTJnMldGRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-04-22",
+     "text": "Disappointed with the new additions.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUR3Ni1PcVhREAE!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-02-15",
+     "text": "Explored Gun Emplacement IV at Labrador Park today, a powerful reminder of Singapore’s wartime history. Once a coastal defense post guarding the entrance to Keppel Harbour, this site played a crucial role during WWII.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNna3FmX1F3EAE!2m1!1s0x31da1beb92d9d20d:0x6337fa8c0d33835d"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-02-15",
+     "text": "Today, I ventured along the Keppel Coastal Trail at Labrador Park, and it was an unforgettable experience! This scenic trail meanders along the coastline, offering breathtaking views of the sea, lush greenery, and a refreshing sea breeze.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNna3Vfd3JnRRAB!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-02-01",
+     "text": "Extension to Labrador Park & Nature Reserves. A short 90m-long elevated boardwalk along the coastal walk.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNBNFpUNmJnEAE!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2021-03-09",
+     "text": "This is a nice spot to take sunset photos with backdrop of the sea, ships and cranes from the ports. From the jetty, you can also see the view of the cliffs/forests/rocky beaches of labrador park.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUR5X3JPb2N3EAE!2m1!1s0x31da1bec9eca756f:0x1831ef1085f51dea"
     },
     {
      "side": "pub",
@@ -7502,24 +7703,22 @@
      "date": "2026-09-20",
      "text": "A wonderful walk rich in nature and World War II history! We entered from Labrador Villa Road and took an easy 30-minute stroll along the main path. Taking the first right brought us to scenic viewing spots overlooking Labrador Jetty and the war memorial plaque.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GYWJUa3diVWRmYlhsM1ozTk5ObFo2ZUdSRVNVRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-08-15",
-     "text": "Alone or with family or small kids, this is a very nice place to be with beautiful sea and sunset view.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wUVZHbEVSSGRPTW1aMWNGUXhkVXRJZW1JeFZFRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-05-19",
-     "text": "“Had a wonderful family day out at Labrador Nature Reserve. The scenery here is absolutely beautiful, with peaceful sea views, fresh air, and plenty of greenery all around. It’s a great place to slow down, relax, and spend quality time with family and loved ones.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSdmJEQmpOMHhuVm5keVVUaDNObk5hVTFOb2FtYxAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
     }
    ],
    "values": {
     "Functional": [
+     {
+      "text": "It feels immersive without being difficult, and the paths are well-maintained and easy to follow.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psbmVUWnZWMUZoVkhWak0wWnljME5SVWxWT2FGRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
+     },
+     {
+      "text": "Instead, they just built a short, raised walkway at the centre of the park itself and joined it to the existing network of paths Labrador has always had.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUR3Ni1PcVhREAE!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+     },
      {
       "text": "Currently the Nature walk to Labrador MRT is under repair/Make-over.",
       "polarity": "-",
@@ -7527,12 +7726,66 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wU01sZGZaamQ1U1d4aGRITkZlalpFWmpSVFNIYxAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
      }
     ],
-    "Cultural": [
+    "Place attachment": [
      {
-      "text": "A wonderful walk rich in nature and World War II history!",
+      "text": "We live nearby and come to Labrador Park and do the walk to Harbourfront regularly, and we were excited when we heard about the \"boardwalk\", hoping it would link Labrador park to Pasir Panjang via the wild rocky coastline (see photo).",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GYWJUa3diVWRmYlhsM1ozTk5ObFo2ZUdSRVNVRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUR3Ni1PcVhREAE!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+     }
+    ],
+    "Social": [
+     {
+      "text": "A stroll along the jetty will show you how popular this place is as a fishing spot.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUR5X3JPb2N3EAE!2m1!1s0x31da1bec9eca756f:0x1831ef1085f51dea"
+     },
+     {
+      "text": "It added a nice, communal vibe to the space without feeling too crowded.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1RmVYcDJSRUpoZURGVVExQjJhRTFwVmxoQlRXYxAB!2m1!1s0x31da1bec9eca756f:0x1831ef1085f51dea"
+     }
+    ],
+    "Cultural": [
+     {
+      "text": "Explored Gun Emplacement IV at Labrador Park today, a powerful reminder of Singapore’s wartime history.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNna3FmX1F3EAE!2m1!1s0x31da1beb92d9d20d:0x6337fa8c0d33835d"
+     },
+     {
+      "text": "This is the only gun emplacement site with a remaining gun.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21odGNrNW1WbHBOVG01V1J6bFBWbVI1UVZGWFNXYxAB!2m1!1s0x31da1beb92d9d20d:0x6337fa8c0d33835d"
+     },
+     {
+      "text": "This commemorative installation offers a vivid window into Singapore’s wartime coastal defence history, marking the role of artillery units stationed along the southern shoreline during World War II.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25obFRtZFViVTk2V2xjeE56ZG5kRVpMZEVKSlQxRRAB!2m1!1s0x31da1beb92d9d20d:0x6337fa8c0d33835d"
+     }
+    ],
+    "Environmental": [
+     {
+      "text": "The trail beautifully combines coastal serenity with rich biodiversity, making it a perfect escape from the city’s hustle and bustle.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNna3Vfd3JnRRAB!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+     },
+     {
+      "text": "Newly planted trees and shrubs could be seen along the trail in effort to revive the native coastal species that increase sources of food and places for animals to seek shelter.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNBNFpUNmJnEAE!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+     },
+     {
+      "text": "…most underrated green escapes in Singapore — and walking through it feels like stepping into a quiet, layered blend of rainforest, coastline, and history The trails are a highlight: shaded boardwalks and paved paths wind through dense greenery, with towering trees and thick foliage on…",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psbmVUWnZWMUZoVkhWak0wWnljME5SVWxWT2FGRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
      }
     ],
     "Economic": [
@@ -7543,6 +7796,14 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSdmJEQmpOMHhuVm5keVVUaDNObk5hVTFOb2FtYxAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
      }
     ],
+    "Technical": [
+     {
+      "text": "Some mannequins of the gun crews, as well as artillery shells, are also in display, although the maintenance could've been better (someone broke one of the gun crew's limbs).",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNReklmdDh3RRAB!2m1!1s0x31da1beb92d9d20d:0x6337fa8c0d33835d"
+     }
+    ],
     "Wellbeing": [
      {
       "text": "The quiet boardwalk and the cool sea breeze make the walk truly worthwhile.",
@@ -7551,36 +7812,36 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOWVpsQndhMHhOYzFaVGJ6aHhjSFowYTJnMldGRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
      },
      {
-      "text": "Windy most of the time and with lots of shades area hiding people from the strong sunshine, a near perfect place for a walk by the sea.",
+      "text": "We brought the kids to Labrador Jetty one evening and it turned out to be a beautiful, peaceful escape from the bustle of the city.",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wUVZHbEVSSGRPTW1aMWNGUXhkVXRJZW1JeFZFRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1RmVYcDJSRUpoZURGVVExQjJhRTFwVmxoQlRXYxAB!2m1!1s0x31da1bec9eca756f:0x1831ef1085f51dea"
      },
      {
-      "text": "Highly recommend visiting during the day and leaving before 7pm, as it gets pitch dark and a bit creepy after sunset!",
-      "polarity": "-",
+      "text": "Great place to escape the city and enjoy nature.",
+      "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GYWJUa3diVWRmYlhsM1ozTk5ObFo2ZUdSRVNVRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sWGFGTnNZMkpGTFY5TGRtcHNkVnAzY2xGalJFRRAB!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
      }
     ],
     "Contextual": [
+     {
+      "text": "On the right of it are Pasir Panjang PSA hence the open sea 🌊 will have multiple of vessels 🚢 waiting to enter or exit the port.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJbWJxb2lVOFAyeVBREAE!2m1!1s0x31da1bec9eca756f:0x1831ef1085f51dea"
+     },
+     {
+      "text": "This coastal walkway reflects Singapore’s ongoing transformation of its southern shoreline from industrial and military use into accessible public space.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWU1dERTRTSFJOU1VOWlpreERjR1EzYjBwSFgxRRAB!2m1!1s0x31da1b004a14410b:0xb7e5e3d7d39a454"
+     },
      {
       "text": "It is also link by a bridge to Caribbean at Keppel Bay where you can see alot of yachts parked there.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wU01sZGZaamQ1U1d4aGRITkZlalpFWmpSVFNIYxAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
-     },
-     {
-      "text": "Alone or with family or small kids, this is a very nice place to be with beautiful sea and sunset view.",
-      "polarity": "+",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wUVZHbEVSSGRPTW1aMWNGUXhkVXRJZW1JeFZFRRAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
-     },
-     {
-      "text": "The scenery here is absolutely beautiful, with peaceful sea views, fresh air, and plenty of greenery all around.",
-      "polarity": "+",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSdmJEQmpOMHhuVm5keVVUaDNObk5hVTFOb2FtYxAB!2m1!1s0x31da1beb8feb2da3:0x2202c5ac550cfc03"
      }
     ]
    }
@@ -8089,7 +8350,7 @@
    }
   },
   "lps": {
-   "public_total": 5,
+   "public_total": 10,
    "expert_total": 0,
    "items": [
     {
@@ -8098,6 +8359,20 @@
      "date": "2026-11-01",
      "text": "Lau Pa Sat is an absolute must-visit in Singapore! 🇸🇬✨ The satay skewers were delicious, and despite the place being incredibly busy, our food arrived surprisingly quickly. But the real highlight is the atmosphere!",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25aeFFUWkNOa1EzVmpkZmRHVlNWMFUzWHpaU09WRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-17",
+     "text": "Loud, chaotic, and full of color, Lau Pa Sat offers a lively visit. You can enjoy browsing the diverse menus displayed across a seemingly endless range of bright food stalls.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOdVh6TmlSV2hCU2taQmMyZEpjWGR5UW5RM0xVRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-25",
+     "text": "What great food! There is really a variety to choose from and everything looked delicious. All the stalls were clean and their service was friendly.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xNemMycHRVMUJyT0hSMmRtNUVORnBCYVhJM1ZsRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
     },
     {
      "side": "pub",
@@ -8123,12 +8398,27 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-10-11",
-     "text": "There are so many varieties and choices here. I wish I didn't come about 11am plus, near to working professionals' lunch break. Queues were insane especially in chai fan stalls or those seems highly rated. Seats were also full. Crowds after crowds after crowds.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOVVdGVnNNMXB5VkVkVlFVUlVVRVZXUW5OUk1WRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     "date": "2026-10-06",
+     "text": "Busy place to visit. We did the satay stall 7 & 8. Was well set up to order and grab your food. It was good is it the best on personal experience no not the best I’ve had.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGV09EWkdXbU5VWVRkc1pWQktlalpxVFVkbGVGRRAB!2m1!1s0x31da190f6b571173:0xd0b1667c8a777831"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-09-13",
+     "text": "Great spectacle and atmosphere. Very much worth a visit. I thought the chicken satay was comfortably the best. Not such a fan of the beef and the prawn.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tSelQwVnFPWHBUUmtwSFNtZzRTM2RzUTB0ek4wRRAB!2m1!1s0x31da190f6b571173:0xd0b1667c8a777831"
     }
    ],
    "values": {
+    "Aesthetic": [
+     {
+      "text": "To finish off, the cozy aesthetic, interior and architecture is a great way to feast alone, with friends or with loved ones.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOdVh6TmlSV2hCU2taQmMyZEpjWGR5UW5RM0xVRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     }
+    ],
     "Functional": [
      {
       "text": "Signage is not the best.",
@@ -8139,10 +8429,22 @@
     ],
     "Social": [
      {
+      "text": "To finish off, the cozy aesthetic, interior and architecture is a great way to feast alone, with friends or with loved ones.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOdVh6TmlSV2hCU2taQmMyZEpjWGR5UW5RM0xVRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     },
+     {
       "text": "😍 Imagine enjoying amazing street food surrounded by towering skyscrapers and modern office buildings, with lively outdoor dining tables filling the streets in the evening.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25aeFFUWkNOa1EzVmpkZmRHVlNWMFUzWHpaU09WRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     },
+     {
+      "text": "You will find both tourists and locals eating here and the prices are better than most restaurants with the same quality.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xNemMycHRVMUJyT0hSMmRtNUVORnBCYVhJM1ZsRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
      }
     ],
     "Cultural": [
@@ -8165,14 +8467,32 @@
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOVVdGVnNNMXB5VkVkVlFVUlVVRVZXUW5OUk1WRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     },
+     {
+      "text": "It was super hot outside and smoky from the cooking.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGV09EWkdXbU5VWVRkc1pWQktlalpxVFVkbGVGRRAB!2m1!1s0x31da190f6b571173:0xd0b1667c8a777831"
      }
     ],
     "Economic": [
+     {
+      "text": "You will find both tourists and locals eating here and the prices are better than most restaurants with the same quality.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xNemMycHRVMUJyT0hSMmRtNUVORnBCYVhJM1ZsRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     },
      {
       "text": "Reasonable prices for a variety of ethnic foods.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WMVFVbzVZMUYwWDA1emNtUjBSVVExZG5KaFdVRRAB!2m1!1s0x31da190de1a58ee5:0xfdead3880c0abd60"
+     },
+     {
+      "text": "Even though it’s little expensive, i think it’s a must for tourist!",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wSlZXWjZiMGgzUjIxMmJWUjBlamxQYjFGZlpuYxAB!2m1!1s0x31da190f6b571173:0xd0b1667c8a777831"
      }
     ],
     "Wellbeing": [
@@ -9227,9 +9547,16 @@
    }
   },
   "merl": {
-   "public_total": 5,
+   "public_total": 13,
    "expert_total": 0,
    "items": [
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-26",
+     "text": "Iconic Landmark with Amazing Views and Wonderful Vibes Merlion Park is a must-visit destination in Singapore. The ambience is fantastic, with vibrant yet relaxing vibes and breathtaking views of Marina Bay and the iconic Marina Bay Sands. The surroundings are clean, well-maintained and easily accessible.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psalVXcDZXSGhQVW0xd2FISkJOVkZoU0RkVWNGRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+    },
     {
      "side": "pub",
      "source": "Google Reviews",
@@ -9261,18 +9588,64 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-10-04",
-     "text": "An iconic spot with beautiful views of Marina Bay and great photo opportunities with the Merlion. A lovely place for a stroll, especially in the evening. It can get crowded, so a little patience helps when taking photos.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaMFVWWlpWRzFOU3pVMlFsbFlSbDlVYmpVNFYxRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+     "date": "2026-11-21",
+     "text": "Visiting the iconic Merlion statue in Singapore is an unforgettable experience that easily earns five stars. From the moment you arrive at Merlion Park, the sheer beauty of the monument captures your attention.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOVmMzWmpYeTFsWjJWc2JpMDFYek16T1hsd1ZsRRAB!2m1!1s0x31da19085926dadb:0x9f427391c9f64c38"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-28",
+     "text": "Must stop by if you are in Singapore! You’ll get an amazing view everywhere you look at. You am an enjoy the Merlion fountain sitting by the steps right next to it. I highly recommend visiting at night.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psb09YQkxNVU0yUmsxTFpGZFZNa2w0WWpKQlRWRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-21",
+     "text": "It was an awesome experience being there! The place was just within walking distance from our hotel, which made it so convenient. We loved the beautiful views and had such a great time taking pictures and capturing wonderful memories. Definitely worth the visit! ❤️📸",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWdVdVMTZhMkU0Y0dadWRreGFjVmxQV0ZScWFGRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
     }
    ],
    "values": {
     "Aesthetic": [
      {
+      "text": "From the moment you arrive at Merlion Park, the sheer beauty of the monument captures your attention.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOVmMzWmpYeTFsWjJWc2JpMDFYek16T1hsd1ZsRRAB!2m1!1s0x31da19085926dadb:0x9f427391c9f64c38"
+     },
+     {
       "text": "Singapore is hot but really beautiful and worth a look.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psQ1NEbGtlRGhwUjBNeWFXaFZibWhUZWpZMmVFRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+     },
+     {
+      "text": "You’ll get an amazing view everywhere you look at.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psb09YQkxNVU0yUmsxTFpGZFZNa2w0WWpKQlRWRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+     }
+    ],
+    "Functional": [
+     {
+      "text": "The surroundings are clean, well-maintained and easily accessible.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psalVXcDZXSGhQVW0xd2FISkJOVkZoU0RkVWNGRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+     },
+     {
+      "text": "The place was just within walking distance from our hotel, which made it so convenient.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWdVdVMTZhMkU0Y0dadWRreGFjVmxQV0ZScWFGRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+     },
+     {
+      "text": "Very crowded though, but worth it 🥰 Da Nang, Vietnam, also has one that's located off of the Han River called, Dragon Carp Statue or The Merlion of Da Nang.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ONExWRjVSRjlaU2sxV2JrcHdablJsVjNrM0xYYxAB!2m1!1s0x31da19085926dadb:0x9f427391c9f64c38"
      }
     ],
     "Cultural": [
@@ -9283,10 +9656,16 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tORldXcEZlRlJxWjB0elMzSktXa3REYkZFeVQwRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
      },
      {
-      "text": "An iconic spot with beautiful views of Marina Bay and great photo opportunities with the Merlion.",
+      "text": "Iconic Landmark with Amazing Views and Wonderful Vibes Merlion Park is a must-visit destination in Singapore.",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaMFVWWlpWRzFOU3pVMlFsbFlSbDlVYmpVNFYxRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psalVXcDZXSGhQVW0xd2FISkJOVkZoU0RkVWNGRRAB!2m1!1s0x31da190ed6203605:0x66ad5eee6e01f3a7"
+     },
+     {
+      "text": "Your trip to Singapore isn't complete until the visit to Merlion then finish the day on Boat Quay/Clarke Quay for awesome Riverwalk and food.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCMU1XMWpORTh5Y2tWc01tbzJOWFJXUWxWWWNsRRAB!2m1!1s0x31da19085926dadb:0x9f427391c9f64c38"
      }
     ],
     "Wellbeing": [
@@ -9332,7 +9711,7 @@
    }
   },
   "mfp": {
-   "public_total": 5,
+   "public_total": 20,
    "expert_total": 0,
    "items": [
     {
@@ -9352,6 +9731,13 @@
     {
      "side": "pub",
      "source": "Google Reviews",
+     "date": "2025-02-26",
+     "text": "The Bukit Merah Merlion at Mount Faber, also known as the “baby Merlion,” is a charming and lesser-known landmark worth visiting.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURnN2ZtYjZnRRAB!2m1!1s0x31da1ba1e0c5df93:0x92889c9ce5fae2ce"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
      "date": "2024-08-15",
      "text": "On our way to Mount Faber Peak (where we’re gonna take the cable car to Sentosa Island.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM3MXIySDNRRRAB!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
@@ -9359,19 +9745,53 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-03-27",
-     "text": "Lovely park over looking Singapore. Merlion started at the top not too far from the cable car. Worth a visit.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2poMmFreGFUVVZyUW1GTFdXUlRWM3B4YW5Wd09YYxAB!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
+     "date": "2026-11-24",
+     "text": "We visited Mount Faber Peak yesterday with family and really enjoyed the hilltop atmosphere and panoramic views across the harbour and Sentosa.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKTk5Xc3RXVmR6WWxOMU1EWlJZelJNU0dJNGJXYxAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
     },
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2024-11-26",
-     "text": "Too bad when I went there I didn't have plan to review this place, therefore I only took a few pictures. Went for a walk with a friend on Saturday morning from Harbor Front MRT we walked up while chatting and catching up.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNQaFpDaFJREAE!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
+     "date": "2026-11-18",
+     "text": "I fractured both feet this week and was attending a 50th birthday celebration for a private book out of Angsana Glasshouse. Didn’t want to trouble the birthday couple , called the venue in advance to understand arrive info for handicapped.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wcFZrWk1XWGhzWVZRM1dsUmxkMUJCVjJwUWNsRRAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-26",
+     "text": "We chose Mount Faber Peak for our intimate wedding ceremony and solemnisation, and we couldn’t have asked for a better experience! Everything was wonderful, from the beautiful glasshouse setting and stunning views to the delicious food, which was well prepared and enjoyed by our guests.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205NU9YaFdOa0pKWjNwdFIzTkpaRkJ3TVhOQk0wRRAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-05",
+     "text": "Best to use the Faber Trail for healthier option. If you’re with elders or kids better use the cable car I believe there is a station from Palawan beach",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGRlYyMUxRVE15TWpoVE4yeEpla1pCTTBJdGEyYxAB!2m1!1s0x31da1bdfc93055e3:0xed15ea56bc38ffb6"
     }
    ],
    "values": {
+    "Aesthetic": [
+     {
+      "text": "Everything was wonderful, from the beautiful glasshouse setting and stunning views to the delicious food, which was well prepared and enjoyed by our guests.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205NU9YaFdOa0pKWjNwdFIzTkpaRkJ3TVhOQk0wRRAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
+     },
+     {
+      "text": "The colorful rainbow Happy Steps are gorgeous and make for lovely photos, but the gate is locked.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOeU1YZzRaRjgxTFhCTE1tOVBjVlZhWm1SWk5GRRAB!2m1!1s0x31da1bdfc93055e3:0xed15ea56bc38ffb6"
+     },
+     {
+      "text": "Make sure to stop by their washroom to freshen up after the walk, it's super clean, unique, and perfect for taking aesthetic, Instagram-worthy photos and videos!",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WNU9UbFNYMUpKZVdWaU5HTmpWVUZqUlVsbFUzYxAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
+     }
+    ],
     "Functional": [
      {
       "text": "You can choose to walk, cycle, or even drive up depending on your preference, which makes it accessible for everyone.",
@@ -9384,6 +9804,34 @@
       "polarity": "-",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNQaFpDaFJREAE!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
+     },
+     {
+      "text": "A calm, breezy escape with lush surroundings, of you plan to walk from down below to the top it is quite a hike.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25ZMVpXOUdObWhaYTJ3eVRFZHpSa2gyTFc0ekxVRRAB!2m1!1s0x31da1ba1e0c5df93:0x92889c9ce5fae2ce"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "We chose Mount Faber Peak for our intimate wedding ceremony and solemnisation, and we couldn’t have asked for a better experience!",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205NU9YaFdOa0pKWjNwdFIzTkpaRkJ3TVhOQk0wRRAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
+     }
+    ],
+    "Social": [
+     {
+      "text": "Didn’t want to trouble the birthday couple , called the venue in advance to understand arrive info for handicapped.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wcFZrWk1XWGhzWVZRM1dsUmxkMUJCVjJwUWNsRRAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
+     },
+     {
+      "text": "Surrounded by lush greenery, it is a clean, breezy, and family-friendly spot with great photo opportunities, convenient dining, and direct access to the cable car.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKTk5Xc3RXVmR6WWxOMU1EWlJZelJNU0dJNGJXYxAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
      }
     ],
     "Cultural": [
@@ -9392,6 +9840,26 @@
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM3MXIySDNRRRAB!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
+     },
+     {
+      "text": "The Bukit Merah Merlion at Mount Faber, also known as the “baby Merlion,” is a charming and lesser-known landmark worth visiting.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURnN2ZtYjZnRRAB!2m1!1s0x31da1ba1e0c5df93:0x92889c9ce5fae2ce"
+     },
+     {
+      "text": "Ring the Poland’s bells of happiness for peace and harmony at Mount Faber peak.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNKbDdqSWxBRRAB!2m1!1s0x31da1bdfc93055e3:0xed15ea56bc38ffb6"
+     }
+    ],
+    "Environmental": [
+     {
+      "text": "Surrounded by lush greenery, it is a clean, breezy, and family-friendly spot with great photo opportunities, convenient dining, and direct access to the cable car.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKTk5Xc3RXVmR6WWxOMU1EWlJZelJNU0dJNGJXYxAB!2m1!1s0x31da1bdfc8c9a955:0x71ccd3b0ff43cefa"
      }
     ],
     "Wellbeing": [
@@ -9402,16 +9870,16 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214M1lVdDNWVW90UzBGUWNHRllja1prV1Y5amVYYxAB!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
      },
      {
+      "text": "Best to use the Faber Trail for healthier option.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGRlYyMUxRVE15TWpoVE4yeEpla1pCTTBJdGEyYxAB!2m1!1s0x31da1bdfc93055e3:0xed15ea56bc38ffb6"
+     },
+     {
       "text": "Most of the tracks have shades (from the sun, not rain) which can be helpful in Singapore weather.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNQaFpDaFJREAE!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
-     },
-     {
-      "text": "At night, the place is nicely lit, adding to the atmosphere, but do be prepared for some insects.",
-      "polarity": "-",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xZeE5qZHhTRGx3ZDJsRWVrdE5ha3BJWDBoWGEyYxAB!2m1!1s0x31da1b18e1d73645:0x4bfcf6a1eaa099f1"
      }
     ],
     "Contextual": [
@@ -9524,7 +9992,7 @@
    }
   },
   "mpcb": {
-   "public_total": 4,
+   "public_total": 9,
    "expert_total": 0,
    "items": [
     {
@@ -9537,9 +10005,30 @@
     {
      "side": "pub",
      "source": "Google Reviews",
+     "date": "2022-05-11",
+     "text": "Update 7/5: Marine Parade Library will be closed for renovation from 9 May Monday. They are having a closing event with game booths from 11am to 5pm and have programs such as Scratch coding on 8 May Sun.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNXaUlyUHp3RRAB!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2022-03-02",
+     "text": "Great place to study. 3 levels - for adults, kids and young adults. You can study/do your work at level 3 as there are computers provided and charging ports for your devices.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNXdVlEWVZ3EAE!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
      "date": "2022-01-18",
      "text": "A nice, quiet public library. They need to have more European Literature books. Everyman's library classics would be nice to borrow!",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURtdUlxeUFnEAE!2m1!1s0x31da195461563c1f:0xbf6b3330cd82917a"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2021-03-25",
+     "text": "I like the cafe downstairs although the coffee is not that good, at least it provides some salvation. The arrangement is rather bizarre, and it’s dimly lighted. Staff are friendly and helpful, but location is a bit hard as it’s not anywhere near to mrt.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNLc0lIS3pnRRAB!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
     },
     {
      "side": "pub",
@@ -9551,12 +10040,27 @@
     {
      "side": "pub",
      "source": "Google Reviews",
+     "date": "2021-01-16",
+     "text": "very quiet and cozy. the cafe is a bit pricey and limited, and the food is just mediocre microwave food-as expected for a library. usually not crowded, and there are many places to sit and study/read!",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN5MEppVGVREAE!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
      "date": "2020-11-21",
      "text": "Very nice and spacious library. It has a cafe in level 1 if you need a cuppa or just hungry for some snacks. The study area are at level 3, overlooking a clear view of the Marine Parade.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURpNElTTmRnEAE!2m1!1s0x31da195461563c1f:0xbf6b3330cd82917a"
     }
    ],
    "values": {
+    "Aesthetic": [
+     {
+      "text": "The arrangement is rather bizarre, and it’s dimly lighted.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNLc0lIS3pnRRAB!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+     }
+    ],
     "Functional": [
      {
       "text": "Very nice and spacious library.",
@@ -9577,7 +10081,29 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toVE5XWnVhakpXTkdRdE1td3lSRjlpYmpsTlVrRRAB!2m1!1s0x31da195461563c1f:0xbf6b3330cd82917a"
      }
     ],
+    "Place attachment": [
+     {
+      "text": "So drop by before our beloved library closes.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNXaUlyUHp3RRAB!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+     }
+    ],
+    "Cultural": [
+     {
+      "text": "There are sections covering the main streams of languages - English, Mandarin, Malay (I don't recall if there's a Tamil section though).",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUM0M2RDMGF3EAE!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+     }
+    ],
     "Economic": [
+     {
+      "text": "the cafe is a bit pricey and limited, and the food is just mediocre microwave food-as expected for a library.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN5MEppVGVREAE!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
+     },
      {
       "text": "Needs sprucing as the building facade seems neglected like the aging population in the estate, up but facilities are alright for a small community centre with a library, mini theatre and gym.",
       "polarity": "-",
@@ -9591,6 +10117,12 @@
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURtdUlxeUFnEAE!2m1!1s0x31da195461563c1f:0xbf6b3330cd82917a"
+     },
+     {
+      "text": "very quiet and cozy.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN5MEppVGVREAE!2m1!1s0x31da187463dd2889:0xfad7652981d6f897"
      }
     ],
     "Contextual": [
@@ -10416,7 +10948,7 @@
    }
   },
   "npc": {
-   "public_total": 5,
+   "public_total": 17,
    "expert_total": 0,
    "items": [
     {
@@ -10429,9 +10961,37 @@
     {
      "side": "pub",
      "source": "Google Reviews",
+     "date": "2026-09-02",
+     "text": "Went there to check out the Isetan Summer Festival. The Japanese 🇯🇵 croquettes were delicious 🤤. Many shoppers feel that Northpoint City🏬 layout makes many shoppers get lost within it but I find it 🆗.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURNb3N1YTh3RRAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-05-13",
+     "text": "Yishun library is located at the 4th level of Yishun Northpoint City (North wing). A modern designed and cosy place, but is smaller size as compared to the other libraries being single level.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSMVRtRnNjamRaZUdwM1dXRTFPV2QyU1d0c1ltYxAB!2m1!1s0x31da14630815a705:0x353feda9aed50668"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
      "date": "2026-08-17",
      "text": "Northpoint City, Singapore Northpoint City is a major shopping and lifestyle destination in the heart of Yishun, northern Singapore. Located next to Yishun MRT station, it is one of the largest suburban malls in the area and serves as an important gathering place for residents.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SbVJUSlpSRkZRVkhGYVRGaHlZVXBuTVhSb1IyYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-22",
+     "text": "Was having dinner with my family and needed to wash my baby's bottle. Went to the nursing room without my baby and was hoping I could wash and refill using the water dispenser.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWNVEwWnlWR0ZaUTJWM1ExUlJiRTVZWWpnMlYyYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-09",
+     "text": "THE WORST EXPERIENCE FROM THE PASSENGER OFFICE. I went to top up my kid's ezlink card which had a transport voucher. I didn't know how it works so I went to the counter.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25FM2VrWjVhak5QWkdkRFIyb3diemxqUWxSTUxXYxAB!2m1!1s0x31da15fd0f63bccf:0x597f411b27b78667"
     },
     {
      "side": "pub",
@@ -10443,20 +11003,33 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-05-07",
-     "text": "My first visit to this authentic korean BBQ resturant to celebrate Mother's Day on 02 May 2026 in advance.The ambience is cozy and the Manager Mdm [name] is approachable and patient to explain the recommendation and she assist to grill for us promptly to expertise…",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Nd1lta3llRk5wV0VwcWNXdzFNWEV4YkZocmVXYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2026-04-09",
-     "text": "A very beautiful mall in the west side.mall is within mrt station.many foods to eat:fast foods,snacks, kopitiam food court, shopping here is also good.there r many shops here such as clothing shops, jewellery,bags,home essentials.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psclFUQkdlalo2VkdWb1FqVm5iMFZ6Y1MxbWVtYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+     "date": "2026-07-22",
+     "text": "What is the point of having digital display with bus arrival times when buses are frequently 2 or 3 minutes earlier and then left when I was rushing and making my way to take the bus thinking I can make it.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25ReE1rOHphVVZPTlVGNE1sbGpiakl0WWtZM1lXYxAB!2m1!1s0x31da15fd0f63bccf:0x597f411b27b78667"
     }
    ],
    "values": {
+    "Aesthetic": [
+     {
+      "text": "A modern designed and cosy place, but is smaller size as compared to the other libraries being single level.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSMVRtRnNjamRaZUdwM1dXRTFPV2QyU1d0c1ltYxAB!2m1!1s0x31da14630815a705:0x353feda9aed50668"
+     },
+     {
+      "text": "Love the place and the small reading nooks.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tjM1RHNWxURGxEZFZsak1XOXZUWFEzTVRCVmJrRRAB!2m1!1s0x31da14630815a705:0x353feda9aed50668"
+     }
+    ],
     "Functional": [
+     {
+      "text": "I love that it’s conveniently located and connected to Yishun MRT Station 🚉 and has a wide variety of stores and restaurants.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURNb3N1YTh3RRAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+     },
      {
       "text": "Located next to Yishun MRT station, it is one of the largest suburban malls in the area and serves as an important gathering place for residents.",
       "polarity": "+",
@@ -10464,10 +11037,18 @@
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SbVJUSlpSRkZRVkhGYVRGaHlZVXBuTVhSb1IyYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
      },
      {
-      "text": "A very beautiful mall in the west side.mall is within mrt station.many foods to eat:fast foods,snacks, kopitiam food court, shopping here is also good.there r many shops here such as clothing shops, jewellery,bags,home essentials.",
+      "text": "Comfortable interchange with many buses to all over singapore .",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psclFUQkdlalo2VkdWb1FqVm5iMFZ6Y1MxbWVtYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUQ1d3BiYURREAE!2m1!1s0x31da15fd0f63bccf:0x597f411b27b78667"
+     }
+    ],
+    "Place attachment": [
+     {
+      "text": "Been coming here a lot.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tjM1RHNWxURGxEZFZsak1XOXZUWFEzTVRCVmJrRRAB!2m1!1s0x31da14630815a705:0x353feda9aed50668"
      }
     ],
     "Social": [
@@ -10476,6 +11057,12 @@
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SbVJUSlpSRkZRVkhGYVRGaHlZVXBuTVhSb1IyYxAB!2m1!1s0x31da1536e4fe14f5:0xa09b38053717b429"
+     },
+     {
+      "text": "This library is open for public, even tourist can access this place.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WV2RtRTFNbTlPWDFwNVFWSndPSHBhYjJ0alQwRRAB!2m1!1s0x31da14630815a705:0x353feda9aed50668"
      },
      {
       "text": "My first visit to this authentic korean BBQ resturant to celebrate Mother's Day on 02 May 2026 in advance.The ambience is cozy and the Manager Mdm [name] is approachable and patient to explain the recommendation and she assist to grill for us promptly to expertise…",
@@ -10501,6 +11088,12 @@
      }
     ],
     "Wellbeing": [
+     {
+      "text": "Been here multiple times, it’s clean and very cosy to be.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsQmRqTmtRazF3V0dwTFdHc3hhM1JSWTBsek1GRRAB!2m1!1s0x31da14630815a705:0x353feda9aed50668"
+     },
      {
       "text": "It is like an oven.",
       "polarity": "-",
@@ -12547,15 +13140,43 @@
    }
   },
   "rp": {
-   "public_total": 4,
+   "public_total": 12,
    "expert_total": 0,
    "items": [
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-08",
+     "text": "Great experience here. Watched RAF 2026 Within, amazing show and production. 10/10 very good, very nice.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWVFExWjFSV3Q2TjNveFRrdFZSVmxEZUd4d1YwRRAB!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-18",
+     "text": "The structure is quite grand and beautiful, I came here to attend my daughter’s graduation ceremony",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214SlRHSkdaazVuUVZOYVJGOVhXblZSZFVVM01YYxAB!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
+    },
     {
      "side": "pub",
      "source": "Google Reviews",
      "date": "2026-10-11",
      "text": "Nice campus to study in. Facilities are relatively new. Note that when driving in, carpark driveway and main admin building is not connected. Thus need to be careful which entrance to take.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Wak1WQlpUVEJpWWxCMmJ6VjJielZJTWs5MlZsRRAB!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-07-24",
+     "text": "Overall good variety of food, but wait time could be improved. However, one experience there rlly urked me. I saw a cockroach at the western stall and hygiene could be way better improved.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21Ob2JuTkhlVTgzVXpabWNqaFJVMnRQV25KSUxYYxAB!2m1!1s0x31da1b48ce559a31:0x4560d9c67d570ff5"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-07-04",
+     "text": "Built in 2007, it has 1,111 seats (level 1 with 838 seats, level 2 with 273 seats. Small pond beside it, and South Food Court is nearby.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201blQyRjRhVlpSU2w4eWEzSnVhak5HWWkxUVIzYxAB!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
     },
     {
      "side": "pub",
@@ -12567,37 +13188,67 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2019-01-26",
-     "text": "Spacious & very conducive place to study! One of the alternative to get there is take a train to Woodlands MRT station & change to bus 169.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURJdDZQeUlnEAE!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
+     "date": "2025-03-17",
+     "text": "The Republic Cultural Centre is an absolutely fantastic space, and I had a wonderful experience there! The stage is beautifully designed, providing a grand and immersive setting for any performance.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUN3ekxDMEpnEAE!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
     },
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-06-04",
-     "text": "Amazing campus, aircon at most areas. Well maintained landscapes.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKdldHZHdhRTEzUkVwMWJFdDZibEJDVG5OUGJYYxAB!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
+     "date": "2024-10-06",
+     "text": "The environment is very comfortable from large-scale events to small gathering meet-ups at a cafeteria. Location is very noticeable and accessible from the bus stop. Love the view from thw inside too.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURuM3RlZkt3EAE!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
     }
    ],
    "values": {
+    "Aesthetic": [
+     {
+      "text": "The structure is quite grand and beautiful, I came here to attend my daughter’s graduation ceremony",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214SlRHSkdaazVuUVZOYVJGOVhXblZSZFVVM01YYxAB!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
+     },
+     {
+      "text": "The stage is beautifully designed, providing a grand and immersive setting for any performance.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUN3ekxDMEpnEAE!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
+     }
+    ],
     "Functional": [
+     {
+      "text": "Location is very noticeable and accessible from the bus stop.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURuM3RlZkt3EAE!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
+     },
+     {
+      "text": "Food court closes slightly later so it is a convenient place for those with night classes.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN4bjZQNkN3EAE!2m1!1s0x31da1b48ce559a31:0x4560d9c67d570ff5"
+     },
      {
       "text": "Spacious & very conducive place to study!",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURJdDZQeUlnEAE!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
-     },
+     }
+    ],
+    "Place attachment": [
      {
-      "text": "Facilities are relatively new.",
+      "text": "The structure is quite grand and beautiful, I came here to attend my daughter’s graduation ceremony",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Wak1WQlpUVEJpWWxCMmJ6VjJielZJTWs5MlZsRRAB!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
-     },
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214SlRHSkdaazVuUVZOYVJGOVhXblZSZFVVM01YYxAB!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
+     }
+    ],
+    "Cultural": [
      {
-      "text": "It is spacious.",
+      "text": "Watched RAF 2026 Within, amazing show and production.",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkcVZ6SnVXRW94TTI0M01uRjBabWRrUkVvelYzYxAB!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWVFExWjFSV3Q2TjNveFRrdFZSVmxEZUd4d1YwRRAB!2m1!1s0x31da130626fe79e1:0x60634975a17eba5b"
      }
     ],
     "Environmental": [
@@ -12606,6 +13257,20 @@
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKdldHZHdhRTEzUkVwMWJFdDZibEJDVG5OUGJYYxAB!2m1!1s0x31da1305aa7388d7:0x2b7f5e0463382f8"
+     }
+    ],
+    "Economic": [
+     {
+      "text": "Generally prices are very reasonable.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN4bjZQNkN3EAE!2m1!1s0x31da1b48ce559a31:0x4560d9c67d570ff5"
+     },
+     {
+      "text": "After SG’s 2020 Circuit Breaker during COVID-19, many food stalls closed down.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURLMnJMWHhnRRAB!2m1!1s0x31da1b48ce559a31:0x4560d9c67d570ff5"
      }
     ],
     "Wellbeing": [
@@ -13974,15 +14639,50 @@
    }
   },
   "shub": {
-   "public_total": 5,
+   "public_total": 26,
    "expert_total": 0,
    "items": [
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-10-03",
+     "text": "First time in the national stadium for The Weeknd. Great venue and experience, production and setup is spectacular. Would love to try a sports event next",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwcVRWWnVjV3B4YUY5RFRtNXpSalZwTFVoNFZGRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-07-21",
+     "text": "The National Stadium is an outstanding world-class venue that has become the heart of many unforgettable moments in Singapore. Whether you’re attending a concert, sporting event or community celebration, the stadium offers excellent facilities, comfortable seating and an electrifying atmosphere.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ZNE5uaDVUVFZCWkZsd1ZuUlZPRXRqVEhweFRIYxAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-02-02",
+     "text": "Had an amazing time at the National Stadium for the HSBC SVNS Singapore men’s and women’s matches. Entry was seamless with efficient security checks and quick ticket scanning, even with the crowd.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2poRWFXUTVlVlZQYUdGUVRFRjBlRlZTWkRSMVNrRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+    },
     {
      "side": "pub",
      "source": "Google Reviews",
      "date": "2025-04-24",
      "text": "I visited the sports hub for a 3x3 basketball match. The Asia 3x3 matches were amazing! I had dinner with my family in the nearby Kallang Wave Mall. Got outside and saw an amazingly beautiful view.",
      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURvcHBPTzh3RRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2025-06-04",
+     "text": "I went to Singapore National Stadium for the Lady Gaga concert, and wow—what an unforgettable experience! The venue itself is massive, modern, and well-organized. Even with tens of thousands of people, getting in and out was surprisingly smooth.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VOYVVzdTZSdW83QjdnRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+    },
+    {
+     "side": "pub",
+     "source": "Google Reviews",
+     "date": "2026-11-24",
+     "text": "Very well maintained place. Has multiple courts for the different sports. Courts require booking which can be done online or in person at the counter (subject to availability).",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwd00wNU9aVkppZVRaM05UbGhaRGhaVmtWc05rRRAB!2m1!1s0x31da18491ad8d13b:0x4ad78a997527cf17"
     },
     {
      "side": "pub",
@@ -13994,23 +14694,9 @@
     {
      "side": "pub",
      "source": "Google Reviews",
-     "date": "2026-01-06",
-     "text": "Awesome running track with canopy! You can go easy or treshold, anything you like to go that day! No worry of raining. The colorful track also boost the feeling. Although a lil bit “effort” to go here, but it is worth it!",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xacWRVSlNRbk5rVG5kR1ZrczBTRXh2VkhaU1VVRRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2025-08-26",
-     "text": "Vibrant and sporty experience. Follow or check the Sportshub for ongoing events or activities. Check out the Sports museum, interesting history since 1950s. Photos for World Aquatic Championship event held in Jul. Eateries abit expensive.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRmEyTm1ibWxDWVV0b05HbG1hVWRvTTJ4S1NrRRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
-    },
-    {
-     "side": "pub",
-     "source": "Google Reviews",
-     "date": "2025-08-25",
-     "text": "We attend the Monster Jam 2025, Epic trucks, but Pit Party value gap — no freebies for kids. We paid extra for Pit Party access and walked into… a merch zone. No free keepsakes at all—just items for sale and a small colouring table.",
-     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOUlQybHRSMkpVYWxvNVYyaHdUVWxrTjBSM2FIYxAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
+     "date": "2026-10-11",
+     "text": "Quite on weekday, more people on weekend. the sport shop on the ground offer discounted price. many shops closed down, including H&M.",
+     "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21zeFNuVmZZMUl3UW5JeWNEQlZYMFZ1WWsxVGMxRRAB!2m1!1s0x31da184bf725078d:0xdba7455a8b6edfd1"
     }
    ],
    "values": {
@@ -14024,22 +14710,56 @@
     ],
     "Functional": [
      {
+      "text": "Clear signage, smooth crowd flow, and easy MRT access made the entire experience stress-free — truly a world-class venue!",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2poRWFXUTVlVlZQYUdGUVRFRjBlRlZTWkRSMVNrRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+     },
+     {
+      "text": "Even with tens of thousands of people, getting in and out was surprisingly smooth.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VOYVVzdTZSdW83QjdnRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+     },
+     {
       "text": "There is also a running track, maybe any runners can run there.",
       "polarity": "+",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURvcHBPTzh3RRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
-     },
+     }
+    ],
+    "Place attachment": [
      {
-      "text": "Direct transit to Stadium mrt station.",
+      "text": "The National Stadium is an outstanding world-class venue that has become the heart of many unforgettable moments in Singapore.",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRmEyTm1ibWxDWVV0b05HbG1hVWRvTTJ4S1NrRRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ZNE5uaDVUVFZCWkZsd1ZuUlZPRXRqVEhweFRIYxAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
      },
      {
-      "text": "Awesome running track with canopy!",
+      "text": "As soon as I got home, I cried because I felt that it would be difficult for them to perform together again)😭",
       "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xacWRVSlNRbk5rVG5kR1ZrczBTRXh2VkhaU1VVRRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25ZM1RWbHVNMVpqZHpoWVp6bGtZVUkyWlZGdmIxRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+     }
+    ],
+    "Social": [
+     {
+      "text": "Nice place, was there to see the OCBC GE pickleball open",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwWVYyRnBja0YyVjJwV00zVkdaREp0TWpFM1ZrRRAB!2m1!1s0x31da18491ad8d13b:0x4ad78a997527cf17"
+     },
+     {
+      "text": "The ticketing staff were polite and courteous, and one of the lifeguards was particularly helpful in explaining the swimming lanes, lockers, showers and general procedures.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCemEwMXlXWEZIUjJOalZ6TXdlVWxDUlZWbE0xRRAB!2m1!1s0x31da184a3365e45d:0xb993388d7019fcfa"
+     },
+     {
+      "text": "Also happy Also talking with friend Also social with beat friend Come to KALLANG WAVE This is very helping out need",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pZelVtWnlabHB3VUZBd2VrVm5NazFpV1UxSlNIYxAB!2m1!1s0x31da184bf725078d:0xdba7455a8b6edfd1"
      }
     ],
     "Cultural": [
@@ -14052,6 +14772,18 @@
     ],
     "Economic": [
      {
+      "text": "However, navigating through crowds during peak times can be challenging, and concessions might be pricey.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUREMGJYbnNRRRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
+     },
+     {
+      "text": "many shops closed down, including H&M.",
+      "polarity": "-",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21zeFNuVmZZMUl3UW5JeWNEQlZYMFZ1WWsxVGMxRRAB!2m1!1s0x31da184bf725078d:0xdba7455a8b6edfd1"
+     },
+     {
       "text": "Eateries abit expensive.",
       "polarity": "-",
       "source": "Google Reviews",
@@ -14060,13 +14792,31 @@
     ],
     "Technical": [
      {
-      "text": "Audio: the PA was muddy and unintelligible for interviews/commentary—in the pit, at our seats, and around the concourse.",
-      "polarity": "-",
+      "text": "The dome-style design also meant great sound and visibility, even from farther seats.",
+      "polarity": "+",
       "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOUlQybHRSMkpVYWxvNVYyaHdUVWxrTjBSM2FIYxAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VOYVVzdTZSdW83QjdnRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+     },
+     {
+      "text": "The retractable roof and modern design also make it a comfortable experience regardless of the weather.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ZNE5uaDVUVFZCWkZsd1ZuUlZPRXRqVEhweFRIYxAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
+     },
+     {
+      "text": "Great venue and experience, production and setup is spectacular.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwcVRWWnVjV3B4YUY5RFRtNXpSalZwTFVoNFZGRRAB!2m1!1s0x31da184966f67bcd:0x2d296d925d398f55"
      }
     ],
     "Wellbeing": [
+     {
+      "text": "I spent some time swimming in the pool—50 meters of peace and quiet.",
+      "polarity": "+",
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNBNnFHUmp3RRAB!2m1!1s0x31da184a3365e45d:0xb993388d7019fcfa"
+     },
      {
       "text": "No worry of raining.",
       "polarity": "+",
@@ -14078,12 +14828,6 @@
       "polarity": "-",
       "source": "Google Reviews",
       "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOUlQybHRSMkpVYWxvNVYyaHdUVWxrTjBSM2FIYxAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
-     },
-     {
-      "text": "Very hot during this period Jun to Aug.",
-      "polarity": "-",
-      "source": "Google Reviews",
-      "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRmEyTm1ibWxDWVV0b05HbG1hVWRvTTJ4S1NrRRAB!2m1!1s0x31da18494555554b:0x19aa586d5ef8b666"
      }
     ],
     "Contextual": [
