@@ -1,0 +1,6016 @@
+[
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "Marina Bay Sands skilfully weaves together the complex range of uses, from hotel, shops and exhibition convention to entertainment, into a stunning building for the new downtown.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The iconic architecture, luxurious atmosphere, and stunning views of the Singapore skyline made the visit truly memorable.",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "The location is excellent, with easy access to Gardens by the Bay, the waterfront, shopping, dining, and other major attractions.",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Economic": "+"
+    },
+    "quote": "Every time I visit, I’m still amazed by how elegant, luxurious and well maintained the entire place is.",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It’s definitely one of those places that represents the modern and luxurious side of Singapore perfectly.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Economic": "+"
+    },
+    "quote": "The shopping mall is especially beautiful, with an incredible selection of luxury brands such as Chanel, Dior, Louis Vuitton, Hermès, Gucci, Prada, Bottega Veneta, Cartier and many more.",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Despite being such a large and busy place with so many visitors every day, it is always extremely clean and there is a lovely fresh scent throughout the mall.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The combination of modern architecture, waterfront scenery, and colourful lighting makes the area especially attractive for photography and sightseeing.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "Located near Gardens by the Bay, the attraction is easily accessible by MRT and bus, making it convenient for tourists.",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The SkyPark Observation Deck, situated atop the iconic three-tower Marina Bay Sands building, offers an excellent panoramic view of Singapore’s skyline.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "Now like hand Kenna chop off one finger",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "this integrated resort concept pales in comparison to genting RWS",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I said the building design copy Singapore's MBS because we built in first.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "yeah , 1 more place to hang out",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Sound good but on a negative note, it will bring in more scam, crime, prostitution Sinkie doesn't like to work in hospitality, shift work and having to face customer and guest Thus is better to have more option",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Yes is 1 more casino to lose.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Marina Bay Sands Hotel: Its structure is said to resemble a ship carrying wealth and the Chinese character for \"river\" [06:33].",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Mbs won’t fail, too big to fail lah",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Properties near Kallang, Suntec area will huat with more expats and tourists with MBS expansion",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "Mbs is strategically located better than RWS as it is serve by bayfront mrt.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "You are right, their MBS hotel has become an icon in Singapore well known around the world....",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the hotel take up rate very high...",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "-"
+    },
+    "quote": "always get the feeling of the aura there not good.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "they were looking for an architecture that was so strong and memorable that it would represent Singapore",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-04",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Mr Safdie also humanised and made legible, such a mega-scale project",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I wanted to create a mixing bowl between Singapore and the world, a place that Singaporeans and tourists alike would enjoy and be inspired by.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "an architectural success story that is also a commercial success story",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Mr Safdie created the hotel as three 55-storey towers instead of just one, so as to open up views between the city’s downtown and its harbour",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "he placed the SkyPark, which celebrates the notion of the Garden City as a key feature of Singapore’s urban design strategy",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-04",
+    "side": "Expert",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "The MBS is organised around such major urban spines, the centre of public, civic, cultural and commercial activities.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Podium",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "I felt the best scheme would be for all these low-rise programmes to be near the water, and the high-rise would be pushed far back to the other side",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Podium",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It makes it a much more humane place, not having the shadows of towers above you.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-04",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "As a whole, Mr Safdie’s design has led the MBS to become one of Singapore’s architectural icons.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-04",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "These design approaches have helped to make the MBS a popular destination in the city",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-04",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the high-rise hotel towers and SkyPark made MBS an iconic architecture",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-04",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the high-rise hotel towers and SkyPark made MBS an iconic architecture",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "integrate multiple uses and diverse requirements of access, daylight and space into a single complex so that the whole is greater than the parts, but each part maintains its identity and utility and is not compromised",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "urban design strategies that incorporate a wholesome public realm pay off in terms of appreciation and acceptance by the public",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Ingenious planning is required.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It’s like the Sydney Opera House, everybody says Australia when they see it.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It was not a project requirement, but he decided to set the high-rise buildings back and away from the waterfront.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Not only tourists come, but also Singaporeans, notes Mr Safdie.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "he sees the MBS as an urban centre for Singaporeans as much as it is for tourists",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Integrated resorts have been in towns with not much going there. In Las Vegas, everybody is a tourist, same in Macau, but that’s not true in Singapore",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The mall is big and beautiful.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The gondola ride was cute and fun.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The outside views were spectacular.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "If MBS falls, it will tank the entire Singapore financial system",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Only under current administration we allow such nonsense",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Marina Bay Sands’ urban design approach is organised around two principal axes, and places a strong emphasis on connectivity and the flow of people throughout its premises.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "To accommodate the intensive needs of the hotel, three towers were built instead of a typical singular structure.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "This has resulted in creating a new icon for Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Sited prominently along the Marina Bay, these majestic towers provide a unique frame to breathtaking views from the city and the sea.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The SkyPark has also become a new urban space, with stunning views of Singapore’s skyline.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "Marina Bay Sands is fast becoming an internationally recognised landmark of Singapore and serves as a new gateway to the Central Business District.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "the 929,000 square meter urban district anchors the Singapore waterfront, creates a gateway to Singapore, and provides a dynamic setting for a vibrant public life.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "The project was delivered in less than five years from the inception of design to completion, a record-breaking and very aggressive implementation schedule",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "working in collaboration with more than 1000 consultants across the globe to produce more than one million drawings for this project.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Safdie designed an urban structure that weaves together the components of a complex program into a dynamic urban crossroads and public meeting place.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Marina Bay Sands is organized around two principal axes that traverse the district and give it a sense of orientation, placing emphasis on the pedestrian street as the focus of civic life.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Combining indoor and outdoor spaces and providing a platform for a wide array of activities, this vibrant, 21st-century cardo maximus, or grand arcade, also connects to the subway and other transportation.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the iconic ArtScience Museum on the promontory",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Gardens & landscape",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "A series of layered gardens provide ample green space throughout Marina Bay Sands, extending the tropical garden landscape from Marina City Park towards the Bayfront.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Gardens & landscape",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "The landscape network reinforces urban connections with the resort’s surroundings and every level of the district has green space that is accessible to the public.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Generous pedestrian streets open to tropical plantings and water views.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Gardens & landscape",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Half of the roofs of the hotel, convention center, shopping mall, and casino complex are planted with trees and gardens.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "An engineering marvel 200 meters (656 feet) above the sea, the SkyPark spans from tower to tower and cantilevers 65 meters (213 feet) beyond.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "offers sweeping panoramic views, a formidable resource in a dense city like Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Shielded from the winds, and lavishly planted with hundreds of trees, the SkyPark celebrates the notion of the Garden City that has been the underpinning of Singapore’s urban design strategy.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-03",
+    "side": "Expert",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "The artists worked closely with Safdie to ensure that the site-specific commissions complement the architecture and energize the public spaces.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "Marina Bay Sands is really more than a building project, it is a microcosm of a city rooted in Singapore’s culture, climate, and contemporary life",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Our challenge was to create a vital public place at the district-urban scale, in other words, to address the issue of megascale and invent an urban landscape that would work at the human scale.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The view from the top is impressive",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Gardens by the Bay, the Flower Dome",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the view of the Spectre light show was also somewhat limited",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Reduce MBS power",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Reduce MBS power",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the design language is quite different from MBS lah",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Spoil our MBS power",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "shaped like 3 incense sticks",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "Why I feel like the building shaped like 3 incense sticks planted there..",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "more people get bankrupted",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "Big jam",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "inflation for locals",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "-Defend the rich (NS Square)",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "15k seats concert arena + 55 storey hotel = Big jam",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "3rd year onwards all profit",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "breaking the positive fengshui",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "very satki new extension",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "confirm huat",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Lose $$$ in one",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "full confidence in SG tourism industry",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "looks the same...boring",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "must have been making good profits",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-33",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Their hotel room is the most expensive in SG",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "washing machine become bigger",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Sinkieland washing machine become bigger n bigger.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Big washing machine for the mafia",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Big washing machine for the mafia, chinese scam syndicates and triads to dump their money with LVS.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Sands making a lot of money in Sg",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Only the gamblers losing. Cos the Casino, always wins.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The property is beautifully maintained, and the overall ambience feels premium and world-class.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Overall, Marina Bay Sands is more than just a hotel—it is an iconic Singapore experience that I would highly recommend to anyone visiting the city.",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "The admission fee of SGD 39 per person is quite expensive",
+    "tagged_by": "Team (Claude)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "In good times, gamblers got loads of money to contribute mbs profit.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "In bad times, mbs suck load of money fr desperate gamblers.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-05",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Marina Bay Sands is often cited for its technical merits, for its innovation",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-05",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "it might be known as the most recognized and celebrated building of its type",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-05",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Technical": "+",
+      "Contextual": "+"
+    },
+    "quote": "the creation of the Skypark (the bridge) was groundbreaking in the way it was constructed, designed, engineered, and invented from the architectural and urban design perspective",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "a flower-like structure made of 10 petals, generated by the geometry of spheroids of varying radii that seemingly floats above the landscaped pond base",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "each crowned by a skylight which draws in daylight penetrating the base and illuminating the galleries within",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The overall form has been compared to a lotus flower",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The dish-like roof form collects rainwater and drains it through an oculus, creating a waterfall through the center of the museum that feeds an interior pond.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "The result in an efficient resolution of the structural forces for the building, giving it a seemingly weightless quality as it hovers above the ground.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "The unprecedented use of FRP has made possible the joint-less, continuous skin for each of the sail-like surfaces achieving a sense of lightness with their gleaming petals.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-06",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "As elsewhere in Marina Bay Sands, the building aims and achieves the highest levels of sustainability.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "Most iconic building in Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Great room, location, and service.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Great room, location, and service.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Economic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Worth every penny if you are looking for comfort and luxury.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Infinity pool view and experience is priceless.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The design of the buildign is very interesting.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Hotel lobby atrium",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Hotel lobby looks beautiful",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the rooms are even better!!!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the rooms were clean and comfortable",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Highly recommended place for you to bond with your family",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "enjoy singapores beautiful scenery!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Contextual": "-"
+    },
+    "quote": "Its located in town of singapore…. So it is always jammed",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the impressive Marina Bay Sands light and laser show at 8:00 PM",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The SkyPark and panoramic views are definitely among the highlights and offer an unforgettable perspective of Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Even if you are not planning to shop, it is such a nice place to walk around, browse the stores, have a coffee or enjoy a meal.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "of course the architecture and views around Marina Bay make the whole experience even more special.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "An absolutely beautiful place with stunning architecture and breathtaking views!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "everything was well-organized",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Economic": "+"
+    },
+    "quote": "There are plenty of shops, restaurants, and beautiful spots to explore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "it’s simply too expensive for what you actually get.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The rooms are modern, spacious, and very well presented",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "If your priority is being connected to luxury shopping, the MRT, the casino, Gardens by the Bay, and many of Singapore’s major attractions, it’s incredibly convenient.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the hotel is absolutely enormous, and with that comes a few compromises. It lacks the personal touch and attentive atmosphere you often get at other luxury hotels. You can feel more like one of thousands of guests rather than a valued visitor.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The facilities are good, but they’re spread across such a very large property that getting from one place to another often involves a fair bit of walking.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Even the gym was too small for a hotel of this size and wasn’t particularly convenient to reach.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Marina Bay Sands is stunning!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The infinity pool with the city skyline is unbeatable",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "rooms are spacious and clean",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Great shopping and food downstairs too.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Worth every cent!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The light show was amazing.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The water front view is so beautiful.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-42",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "Marina Bay Sands is truly one of Singapore’s iconic landmarks.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-42",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The architecture, beautiful city views, luxury atmosphere, and amazing location make it an unforgettable experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-42",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The architecture, beautiful city views, luxury atmosphere, and amazing location make it an unforgettable experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-42",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Perfect for enjoying the skyline, taking beautiful photos, shopping, dining, or simply soaking in the vibrant atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-43",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "high end shops and great food court and café etc.. at reasonable to cheap price.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-43",
+    "side": "Public",
+    "feature": "Digital Light Canvas",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "At the center in the food court there is a huge play with lighting area for children.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-43",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Plenty of shops not just the high end.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-44",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The city skyline looks breathtaking all lit up",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-44",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the vibe around the waterfront is fantastic",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-45",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "We had a room on the 14th floor with a view of the Gardens By the Bay supertrees.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-45",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "perfect location for walking to see the supertree light show and gardens",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-46",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The place is beautiful, the views are stunning",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-46",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the whole atmosphere feels so vibrant and lively",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-47",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "An iconic Singapore landmark",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-47",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The architecture is spectacular, the views across Marina Bay are incredible",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-47",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The shopping, restaurants and surrounding waterfront make it easy to spend several hours here.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "The magnificent three-tower structure, crowned by the iconic SkyPark and its world-famous infinity pool, is an absolute masterpiece of modern engineering, creativity, and luxury.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "The magnificent three-tower structure, crowned by the iconic SkyPark and its world-famous infinity pool, is an absolute masterpiece of modern engineering, creativity, and luxury.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The panoramic views overlooking Marina Bay, Singapore’s magnificent skyline, the waterfront, Gardens by the Bay, and surrounding architectural landmarks are truly unforgettable.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "Everything about this destination reflects sophistication, elegance, and extraordinary attention to detail.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "Singapore has created a remarkable architectural icon that has become internationally recognized as a symbol of the country’s innovation, beauty, and sophistication.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-49",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Beautiful spectra show.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-49",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "it was such a beauty to watch from the front row in the middle.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-50",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The Sky park observatory here is a great spot for the aerial view of Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-50",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Stroller friendly place and has wheelchair access too.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-50",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the open deck could feel very hot.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-51",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "Marina Bay Sands is truly iconic, especially when lit up at night.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-51",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Stunning architecture",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-51",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "incredible views",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-51",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "an unforgettable atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Marina Bay Sands mall is absolutely stunning, with its beautiful architecture, luxurious atmosphere",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "a great variety of high-end brands.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Walking through the mall was an experience in itself.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "it's definitely worth visiting just to admire the design and enjoy the vibrant surroundings.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-53",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Best way to experience the world luxuries hotel and their amazing facilities",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-53",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "Which connecting to the Shops at Marina Bay was so much luxury brand name including retailers of goods and electronics high-end.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-53",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "While eating essentially famous around the world setting up here to be found",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "three towers with spaceship looking pool on top of them",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "three towers with spaceship looking pool on top of them",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "nothing can top up this grandeur hotel",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the only hotel that doesnt need photoshop,looks same in reality",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the greatest trademark of singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "from gardens of the bay,looks like you are in heaven",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-55",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "a room on the 37th floor with a view of Gardens by the Bay.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-55",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The room was spacious, and every detail was thoughtfully designed.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-55",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "High-quality toiletries, a huge comfortable bed, sophisticated timeless interior finishes, and premium-quality towels and bedding.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-55",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Access to the rooftop swimming pool is available exclusively for guests, and it offers an unforgettable experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-55",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Worth every single penny.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "We had a beautiful room with a balcony overlooking the gardens, which gave us the perfect view of the nightly light show.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "we did find the rooftop bar experience a little over the top. Even as hotel guests, we needed a wrist stamp, wristband, and had to hand over our credit card for the duration of our visit.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The infinity pool really is as amazing as it looks online.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "there are no umbrellas, and the cabanas are both difficult to secure and surprisingly hot due to the lack of airflow.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "The hotel is attached to a casino, and it definitely carries that atmosphere throughout parts of the property.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "the location is exceptional. It's directly connected to a high-end shopping mall, a great food court, and with easy access to the gardens and surrounding attractions.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-07",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "stunning mega-projects such as Marina Bay Sands and Gardens by the Bay",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-07",
+    "side": "Expert",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Contextual": "-"
+    },
+    "quote": "the intensive developments here will generate enormous volumes of people needing to converge here from the North, East and West.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-07",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Contextual": "-"
+    },
+    "quote": "it appears that the New Downtown will be a uniform compilation of tall blocks with podiums.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-07",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "-",
+      "Economic": "-"
+    },
+    "quote": "These smaller buildings and land-owners can add a more intimate scale to the city, otherwise dominated by the big-capital developers.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-07",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "-",
+      "Social": "-"
+    },
+    "quote": "The new skyline must be, to the common man, more than just the pretty backdrop to future National Day Parades, viewed from afar.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "Though it is tempting to interpret the new architecture as yet another way to obscure what is essentially an inflated casino",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "has become a spectacle of national pride and global ambition within the larger context of Marina Bay",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "shadows of Venetian gondolas (now in the form of a modern water feature on which plies a Chinese sampan)",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "point to an older developmental model which lingers on uncomfortably, a remnant that somehow was not eradicated.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "it looked nothing like a typical Las Vegas Sands project, both in its architectural form and spatial organization.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "By hiding the casino and blending into the aesthetic order of Marina Bay",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "its celebrated sky-park",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-08",
+    "side": "Expert",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "iconic Art and Science museum",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-09",
+    "side": "Expert",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "it was completely blown away by the decision to put this vast casino concept there!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-10",
+    "side": "Expert",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "-",
+      "Cultural": "+"
+    },
+    "quote": "The 55-story towers and dramatically cantilevered rooftop park work as an iconic, though somewhat cartoonish, addition",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-10",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "-",
+      "Cultural": "+"
+    },
+    "quote": "The 55-story towers and dramatically cantilevered rooftop park work as an iconic, though somewhat cartoonish, addition",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-10",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "killer views",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-10",
+    "side": "Expert",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "an attractive waterfront promenade",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-10",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Technical": "-"
+    },
+    "quote": "neither of the projects delivers architecture that says \"cool\" or \"cutting edge.\"",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-11",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "I was delighted to see a real Skypark on the Marina Bay Sands Hotel.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-11",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Contextual": "+"
+    },
+    "quote": "It is a brilliant project by Las Vegas Sands and, I hope, a signpost to the future of urban form.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-11",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "the garden/landscape design looks 'OK but dull'.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-11",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "-",
+      "Contextual": "-"
+    },
+    "quote": "the Tropical Island shape of the SkyPark sits unhappily on its three towers.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-11",
+    "side": "Expert",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "Looking up, one wonders if a Tsunami left a cruiseliner or a surfboard perched on the roofs of its three towers.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "E-11",
+    "side": "Expert",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "The resort hotel may appear more sensitive to its context when more of Singapore's buildings have SkyParks",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "An architectural masterpiece and undoubtedly one of Singapore's most iconic landmarks!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The stunning architecture, elegant interiors, spacious walkways and breathtaking waterfront views create an exceptional atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "The Shoppes offers an impressive selection of international luxury brands, beautiful boutiques and a fantastic variety of dining options",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The ArtScience Museum, Digital Light Canvas, indoor Sampan boat rides and spectacular complimentary Spectra light and water show offer plenty of entertainment for both children and adults.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Digital Light Canvas",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The ArtScience Museum, Digital Light Canvas, indoor Sampan boat rides and spectacular complimentary Spectra light and water show offer plenty of entertainment for both children and adults.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The ArtScience Museum, Digital Light Canvas, indoor Sampan boat rides and spectacular complimentary Spectra light and water show offer plenty of entertainment for both children and adults.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "The ArtScience Museum, Digital Light Canvas, indoor Sampan boat rides and spectacular complimentary Spectra light and water show offer plenty of entertainment for both children and adults.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The waterfront promenade is particularly beautiful in the evening, with the illuminated Singapore skyline creating a magical atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It is an excellent place for a leisurely stroll, photography or simply spending quality time with loved ones.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "direct connectivity to Bayfront MRT and convenient access to Gardens by the Bay and the Helix Bridge.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "you don't necessarily have to spend a fortune to enjoy its beautiful surroundings, impressive architecture and complimentary attractions.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "A destination that Singapore should be incredibly proud of.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-58",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "Tbh the building kinda ugly for me like a hospital",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-58",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the room is so nice, good quality",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-58",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "The pool is feel like you’re in the zoo and somebody watching us swimming. No private at all.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-58",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Gym has to go the the shopping mall werido",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-59",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "This place not only has amazing views and atmosphere",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-59",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "when he found out there was a birthday and marriage anniversary celebration, he gave us cake on the house. Thank you for making it a memorable night for our first time there.",
+    "tagged_by": "Me"
+  },
+  {
+    "comment_id": "P-60",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "I was upgraded to a premium suite, and oh my, what a room!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-60",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The facilities alone will make you want to stay longer, and everything else is within easy reach.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-60",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Marina Bay Sands will definitely be my first choice when I return to Singapore!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Every time I visit, I’m still amazed by how elegant, luxurious and well maintained the entire place is.",
+    "tagged_by": "Team + Claude (chat)"
+  },
+  {
+    "comment_id": "P-61",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "it truly stands out as one of the best‑looking buildings I’ve ever seen. The architecture is stunning from every angle",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-61",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the interior is exceptionally clean and well maintained.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-61",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "breathtaking views of the Singapore skyline,  and a relaxing time enjoying food at the restaurant.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-61",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "I also managed to capture some amazing photos of the building from Gardens by the Bay and even from the Merlion area.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-62",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "as well as all the other magnificent  attractions this stands out near the top",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-62",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "easy access via MRT subway which is cheap and fast",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-62",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Take the time to look around and go around again it is worth the second look, truly remarkable.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-63",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "While the property itself is breathtaking and completely above reproach",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-63",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "This was our second stay",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-63",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We are already looking forward to our third visit!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-64",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Completely worth it.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-64",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "visiting the top is imo a must do while in Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-65",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "the views from up there were awesome.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-66",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "If I ever come to Singapore again, I would definitely like to stay at the MBA again.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-67",
+    "side": "Public",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Place attachment": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "A special anniversary meal at Lavo restaurant and magical views that have created a very special memory.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-68",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The rooms are nicely decorated with lots of details.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-68",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Pool and restaurants - outstanding with stunning views!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-69",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Luxurious suite room",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-69",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "definitely an icon of Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-69",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Always enjoyed my stay here.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-70",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A very good places to chill.\nI visit here in the middle of meeting for refreshing.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-70",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "You can take a walk or running here, many people do that.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-70",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The view was amazing, and also the weather.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-70",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "Inside the mall we can find anything. A luxury Brand store, restaurants, Coffee, theater also foodcourt with many various of food and beverages.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-71",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "the room was beautiful, spacious and extremely comfortable, with amazing views and great attention to detail.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-71",
+    "side": "Public",
+    "feature": "SkyPark",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The restaurant on the top floor was a highlight as well – great atmosphere, incredible views over Singapore",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-71",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "While the infinity pool is obviously iconic and the views are spectacular",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-71",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "there is very little shade available. With the Singapore sun being so strong, it’s quite difficult to relax on a sunbed for long without some cover.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The mall at Marina Bay Sands is very impressive and feels quite luxurious.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Economic": "+"
+    },
+    "quote": "You’ll find a wide range of high-end brands, well-designed interiors, and a very modern atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Walking through the mall itself already feels like an experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The layout is spacious and clean, and everything is well-organized.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It’s also connected to other attractions, so it’s easy to combine shopping with sightseeing.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "most of the shops are on the higher-end side, so it may not be the best place if you’re looking for budget shopping.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "enjoy the architecture, and experience a more upscale side of Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-73",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "in a corner room with a huge bathroom, huge balcony, and view of Gardens by the Bay. So overwhelmed by the comfort and amenities provided.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-73",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Infinity pool was a bit too crowded for my liking.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-73",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It’s located conveniently at Bayfront mrt, which connects to major shopping malls in the town area.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-74",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it's very nice place to walk about",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-74",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "one of the good place to shop for fancy / luxury items",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-74",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "if u are driving, pls take note of the price",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Luxurious 5 star hotel in Singapore with super breathtaking views like the Gardens By The Bay",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the amazing infinity pool",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Lots of famous celebrities stays at MBs for vacation or tour. Especially during f1 period, MBs is known to be the hotel for Ferrari F1 drivers.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Security here is also tight which ensures safety for guests.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "One of the nicest shopping mall outside Singapore's shopping belt Orchard Road.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "You get to visit most of the luxury brands here like RM, Rolex, LV, Dior, Chanel, Hublot etc etc.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "even their food court costs more than the average found in other malls.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Parking is expensive",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "A must visit place for tourists, locals or PRs to experience what kinda standard Singapore has.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "No entrance fee unless you are visiting the casino.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "There is a bridge that connects to Flower Dome if you are interested.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-77",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The rooms were spacious, spotless, and offered breathtaking views of Singapore’s skyline.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-77",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "+",
+      "Cultural": "+"
+    },
+    "quote": "The facilities are world-class, especially the iconic infinity pool",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-77",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Everything was well organised and ran seamlessly.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Theatres",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "Went to Sands Theatre this time to watch Kumar got balls. Have a great laugh and a great show",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Theatres",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "very well organised before event so not chaotic happening. Helpful attendanee stationed all around to help.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Theatres",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "If do not want to pay use the SGCulture 100 you will not regret",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "MBS itself is also a fav place for me to visit occasionally. Used to stay at the hotel and hope  soon i will go for a staycation again.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Theatres",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the ladies' washroom as it is very crowded due to the show",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Theatres",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "will need the cleaner to watch out the wet floor and dry it as i nearly slip",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-79",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Marina Bay Sands has a stunning view",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-79",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "sits right in the city center, and it’s super convenient to get anywhere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-79",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "At night, everything lights up beautifully.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-79",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "there’s a water and light show (the Spectra Light and Water Show)—it’s really fun to watch.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-79",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The mall inside has basically every brand you can think of, so shopping is a dream.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The museum itself is a beautifully designed architectural gem!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Access to all of them costs around $77 per adult",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "if you're on a budget, there is still plenty to see and do for free.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "my child happily spent two hours there enjoying all the interactive activities!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "be sure to head up to the 4th floor to catch the free science documentaries playing in the cinema.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-81",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "The stunning lotus-shaped architecture is iconic",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-81",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the exhibitions perfectly blend art, science, and technology in creative, immersive ways.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-81",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Every room offers something different, making the experience fun, interactive, and inspiring.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-81",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Whether you're traveling solo, with friends, or with family, this place is definitely worth adding to your Singapore itinerary.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-82",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "what a marvelous structure!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-82",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Looks small in front of the Marina Bay Sands but when you are near it, it is a huge structure!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-82",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "Peculiar design than none other, it is one in line with Sidney Opera House or New Delhi 's Lotus temple.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-82",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Laser projections on this structure looks awesome.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "its iconic lotus-inspired architecture. From the outside, the structure is stunning and visually striking it truly stands out in Singapore’s skyline.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Unfortunately, the experience inside did not quite live up to that impressive exterior.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "The exhibitions felt limited in scope and somewhat repetitive.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The interactive sections, though appealing in concept, were overcrowded and required long waiting times, which reduced the overall enjoyment.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "Some displays seemed more designed for social media photos rather than substantive engagement.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "making the ticket price seem disproportionate to the experience offered.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-84",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "It is a stunning architectural icon shaped like a lotus",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-84",
+    "side": "Public",
+    "feature": "ArtScience Museum",
+    "parts": [
+      "artscience-museum"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It beautifully blends art, science, and technology through immersive and interactive exhibits. The Future World exhibition is a highlight, offering a surreal digital experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-85",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Economic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It has a wide range of international designer and luxury brands, alongside restaurants, cafés and plenty of places to relax.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-85",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The mall itself is modern, spacious and beautifully designed",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-85",
+    "side": "Public",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "with convenient access to the MRT and other Marina Bay attractions.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-85",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s a great place to browse, shop, eat and escape the heat while sightseeing in the area.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Marina Bay Sands is truly an iconic landmark in Singapore",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The architecture is stunning, especially at night when the skyline lights up beautifully — it’s one of the most recognizable views in the city.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The SkyPark observation deck offers breathtaking panoramic views",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Infinity pool",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the infinity pool (for hotel guests) is simply unforgettable.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The entire property feels luxurious, spacious, and very well maintained.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It’s a great place for business meals, celebrations, or romantic dinners.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "a wide selection of luxury brands",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-87",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The entire mall feels premium the moment you step in.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-87",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "The mix of luxury boutiques, flagship stores and unique dining options makes it one of the best places to shop and explore in Singapore.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-87",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The walkways are spacious, the architecture is beautiful and everything is always clean and well-maintained.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The architecture itself is stunning, with wide open spaces, beautiful lighting",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "the iconic indoor canal that adds a unique charm to the entire experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "You can find almost every premium and international brand here",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "You can take a gondola ride, click amazing pictures",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "or just relax by the waterfront.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Even if you don’t plan to buy much, it’s still worth visiting for the experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The lavish design immediately stands out",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "especially the iconic indoor canal that runs through the mall, giving the entire space a grand and memorable feel.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "It’s packed with every famous and well-known brand you can think of",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "you can also find more affordable dining options scattered throughout the mall, making it welcoming for all types of visitors.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The entrance is free, so even window shopping and soaking in the atmosphere feels worthwhile.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the nightly light show at the bay adds to the already spectacular ambiance and is a highlight on its own.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-90",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "luxury brands everywhere and prices that will humble you real quick lol.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-90",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "But honestly, even just walking around is already fun.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-90",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The interiors are beautiful",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-90",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "there’s even a canal with boats inside the mall",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I really enjoy visiting The Shoppes at Marina Bay Sands",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "I was impressed by the stunning architecture, spacious layout, and elegant atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The indoor canal adds a unique charm, making the entire shopping experience feel more relaxing and visually appealing.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "This luxury mall offers an excellent selection of high-end international brands",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Even though most of the stores are premium, I still enjoy walking around, exploring the latest collections, and simply soaking in the upscale environment.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The mall is well-maintained, clean, and organized, which makes it comfortable even during busy hours.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "It can get a bit crowded, especially in the evenings and weekends",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The architecture is futuristic and flooded with natural light.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "It features every top luxury brand you can think of",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The massive Rain Oculus whirlpool is also a sight to behold.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It connects seamlessly to the MBS Hotel, Bayfront MRT, and Gardens by the Bay.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "A must-visit destination, even if you are just window shopping and taking photos!",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The entire complex is beautifully designed and seamlessly connected to a luxurious 5-star resort, an upscale shopping mall filled with high-end brands, a variety of restaurants and bars, and even a casino — making it a true all-in-one destination.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "spotlessly clean, well-organized, and offering something for everyone.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The architecture is striking, with its spacious design and modern details that make every corner worth exploring.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the sky-high escalators — definitely not for the faint of heart, but they add to the grand experience of the place.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "it remains Singapore’s premier cathedral of commerce—a sprawling, glass-and-steel cavern anchored by the world-famous hotel that defines the city's skyline.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "a walk down its expansive promenades reveals a destination resting heavily on past laurels.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The mall boasts a formidable line-up of ultra-luxury duplexes and global fashion houses.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-",
+      "Economic": "-"
+    },
+    "quote": "Because the price points are so astronomical, the main promenades of this massive complex actually remain remarkably quiet and uncongested",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "-"
+    },
+    "quote": "offering a spacious—if somewhat sterile—walkway.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "the infrastructure itself is beginning to feel dated. The decor lacks the cutting-edge, immersive energy expected of a world-renowned landmark.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "What was once heralded as a whimsical centerpiece now feels like a missed opportunity. It is literally just there—a passive water feature doing very little to create actual excitement",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Social": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The mall's biggest design flaw, however, is its severe lack of public seating.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "This creates a massive bottleneck at the basement-level food court.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "navigating it is an exercise in frustration.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Technical": "-"
+    },
+    "quote": "the mall needs a comprehensive structural and conceptual modernization. It desperately needs to inject fresh energy, re-evaluate its layout",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Shoppes at Marina Bay Sands is easily one of the most beautiful malls I’ve ever visited.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "From luxury brands like Chanel and Louis Vuitton to trendy boutiques and great restaurants",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The architecture is stunning, with natural light flooding through the glass ceilings",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "even an indoor canal where you can take a short boat ride — it feels straight out of a movie.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The atmosphere is calm and upscale, but still welcoming even if you’re just window shopping or grabbing a coffee.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "it’s connected to Marina Bay Sands Hotel and has easy access to the MRT and Gardens by the Bay, so it’s super convenient to visit.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "offering a wide selection of luxury and premium brands",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "in a striking waterfront setting.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "With huge retail space, this mall is one stop for luxury shopping.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "Grand Arcade (urban spine)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Architecturally, it’s noteworthy with a glass-roofed passage",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "an indoor canal with sampan rides",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "Location & access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "Location is very convenient, connected to Bayfront MRT station and tightly linked with the Marina Bay Sands complex",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Expect premium pricing. Many stores feature high-end luxury brands, and dining/food options tend to be expensive.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "It can get busy. Being a large mall in a key tourist area means crowds",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Social": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "there is a shortage of comfortable resting spots",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-96",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "wayfinding isn’t always obvious.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "this lovely complex is connected to a 5 star resort, shopping mall with high-end luxury goods, restaurants/bars and a casino.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "Whole complex (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "love that they open the whole venue to anyone who wants to visit.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The Shops in the mall are nice, clean and well laid out",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the interior is architecturally impressive",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the sky high escalators are not for the faint of heart though",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Lots of restaurants and retail stores if you're into luxury shopping.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Stunning architecture with lots of natural lighting.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The place is packed with visitors.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Its a beautiful place to explore and walk around",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "after a few hours it does get repetitious.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "Finding a coffee shop where you can get a table and sit is actually challenging around here especially during the weekend.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "go outdoors for some fresh air and check out the promenade which has a wide walking path",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "a killer skyline sunset view.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "It’s a striking example of modern architectural elegance.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The sleek glass façades, open corridors, and generous use of natural light create a refined and inviting atmosphere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The design blends aesthetics with function",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "Canal & sampan ride",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The indoor canal with sampan rides",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the iconic Louis Vuitton “Island Maison” in the Crystal Pavilion add unique character and charm.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the mall is clearly positioned as a premium retail destination",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "The Shoppes (mall)",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The space is well organized and easy to navigate, making for a comfortable and enjoyable visit.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-100",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The futuristic glass-and-steel structure looks like it is floating right on the water, making it an impressive architectural sight",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-100",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Walking in through the underwater tunnel from The Shoppes",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-100",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "stepping out into the airy, open interior",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-100",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "With panoramic views across Marina Bay right through the curved glass dome",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Amazed to see the structure as it is conceived as a pair of transparent islands floating on water.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It is also the further attraction to the marina bay water front.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It can be accessed by crossing the bridge or either direct from the mall.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-102",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The Louis Vuitton shop window floating on the bay is so beautiful",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-102",
+    "side": "Public",
+    "feature": "Crystal Pavilions",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the pier is a romantic and wonderful space and building.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-103",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The panoramic views of the city skyline are breathtaking, offering spectacular sights of Marina Bay, the Gardens by the Bay, the Singapore Flyer, and the impressive cityscape stretching to the horizon.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-103",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "one of the best places to appreciate Singapore's remarkable architecture and urban planning.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-103",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The observation deck is spacious, well maintained, and easy to access, with plenty of room to enjoy the views without feeling rushed.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-104",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The breathtaking panoramic views from the top were absolutely worth it — seeing the city skyline, Gardens by the Bay, Marina Bay, the Singapore Flyer, and the glittering waterfront all at once felt surreal.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-104",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The atmosphere at the deck was calm and well-organized, making it easy to walk around",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-104",
+    "side": "Public",
+    "feature": "Spectra light & water show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Watching the light and water shows from above added a magical touch to the experience.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-104",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the place was clean and spacious, and the overall vibe felt premium yet relaxing.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-105",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Economic": "+"
+    },
+    "quote": "The panoramic views of the city from the 56th floor were phenomenal and worth every minute and penny.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-105",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "I got to see Gardens by the Bay, the Merlion, the bayfront skyline and even the water and light shows from above—views that are hard to replicate elsewhere.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-105",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The deck felt spacious and relaxed, with plenty of room to move around",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-106",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "interesting design. The water forms a whirl on the top, then pour down, forming a waterfall below.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-106",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Watching the water falls is quite satisfying",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-106",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the only downside I have is that it is really quite noisy.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-107",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Free sight and sound of the rain oculus at Marina Bay Sands.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-107",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "Can get quite crowded during the day time.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-107",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "If you like the sound of water in an air-conditioned building, this can be a good place to be in.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-107",
+    "side": "Public",
+    "feature": "Public art",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Interesting water feature in an indoor shopping mall.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-108",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "The average Singaporean does not care for irresponsible use of our money. We don't gamble.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-108",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "I was one of the many Singaporeans who despised and disliked the idea of attracting visitors to our country through vice.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-108",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "With casinos will come potential dodgy characters such as money launderers, cheats and sex workers.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-108",
+    "side": "Public",
+    "feature": "Casino",
+    "parts": [
+      "podium"
+    ],
+    "values": {
+      "Social": "-",
+      "Cultural": "-"
+    },
+    "quote": "I have never been to the casino at MBS and sorry mate, I have no intention of visiting that shitehole.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "due to heavy rain and strong winds, entry was delayed",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The city skyline at night looks stunning from this height, with skyscrapers glowing against the dark sky and reflections shimmering across Marina Bay.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The panoramic view gives you a real sense of how beautifully planned and futuristic Singapore is.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The cool winds, moving clouds, and glowing city below made the experience dramatic and memorable in its own way.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "SkyPark Observation Deck",
+    "parts": [
+      "skypark"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s one of those places where you can just stand still, take it all in, and forget everything else for a while.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-110",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Marina Bay Sands towers are truly an architectural marvel.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-110",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "the three soaring towers topped by the iconic SkyPark create one of the most recognizable skylines in the world.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-110",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Whether viewed by day against the blue Singapore sky or lit up spectacularly at night, the structure is nothing short of breathtaking.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-110",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Technical": "+"
+    },
+    "quote": "The modern design reflects elegance and ambition, standing as a symbol of luxury and innovation.",
+    "tagged_by": "Claude (chat)"
+  },
+  {
+    "comment_id": "P-110",
+    "side": "Public",
+    "feature": "Hotel towers",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Even without entering the hotel, just observing it from the bay or nearby gardens is an experience in itself.",
+    "tagged_by": "Claude (chat)"
+  }
+]

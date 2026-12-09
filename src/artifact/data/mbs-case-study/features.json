@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Whole complex (general)",
+    "description": "Comments about MBS as a whole, not one part",
+    "sources": "General",
+    "parts": []
+  },
+  {
+    "name": "Hotel towers",
+    "description": "Three 55-storey hotel towers; each is two splayed slabs that meet at level 23. Three towers instead of one, to open up views between downtown and the harbour; set back from the waterfront by choice.",
+    "sources": "Team 3D model (mbs.json); PDA 2011 write-up",
+    "parts": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ]
+  },
+  {
+    "name": "SkyPark",
+    "description": "Roof deck bridging all three towers about 200 m up; about 1.2 ha per Wikipedia, Dezeen and Safdie's CTBUH paper (the nominator says 1 ha); cantilevers 65 m beyond the last tower. Holds a public observatory, gardens with hundreds of trees, the infinity pool, restaurants, nightclubs and jogging paths; shielded from wind. Meant to celebrate the Garden City idea.",
+    "sources": "Team 3D model (mbs.json); PDA 2011 write-up; nominator's citation; Wikipedia",
+    "parts": [
+      "skypark"
+    ]
+  },
+  {
+    "name": "SkyPark Observation Deck",
+    "description": "Public, ticketed viewing deck on the SkyPark",
+    "sources": "context.json (seen in comments)",
+    "parts": [
+      "skypark"
+    ]
+  },
+  {
+    "name": "Infinity pool",
+    "description": "Rooftop pool on the SkyPark, hotel guests only; about 146 m vanishing edge about 191 m above ground per Wikipedia (the nominator gives a 151 m pool)",
+    "sources": "context.json; nominator's citation; Wikipedia",
+    "parts": [
+      "skypark"
+    ]
+  },
+  {
+    "name": "Podium",
+    "description": "Low waterfront base under the finned roofs: atrium, mall, convention centre, casino, theatres. Low-rise programmes placed by the water, towers pushed back.",
+    "sources": "Team 3D model (mbs.json); PDA 2011 write-up",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "The Shoppes (mall)",
+    "description": "74,000 m² retail arcade in the podium with 270+ stores and food outlets; part of the Grand Arcade spine",
+    "sources": "context.json; PDA 2011 write-up; Wikipedia",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "Canal & sampan ride",
+    "description": "Canal running through The Shoppes with sampan boat rides",
+    "sources": "Wikipedia; seen in comments",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "Casino",
+    "description": "Casino in the podium: about 15,000 m² of gaming space around a four-storey central atrium",
+    "sources": "context.json; Wikipedia",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "Sands Expo & Convention Centre",
+    "description": "Meetings and convention facility of about 110,000–120,000 m², for up to 45,000 people (the PDA texts' 9,000 m² is likely one hall)",
+    "sources": "context.json; PDA 2011 texts; Wikipedia",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "Theatres",
+    "description": "Two theatres with 4,000 seats in total; the Sands Theatre seats 2,183",
+    "sources": "context.json; PDA 2011 texts; Wikipedia",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "ArtScience Museum",
+    "description": "Lotus-shaped museum on the promontory at the north end: a base set in a lily pond and 10 'petals' up to 60 m high, each topped by a skylight; the dish-like roof drains rainwater through an oculus into an indoor waterfall and pond; FRP and stainless-steel skin; steel lattice on ten columns with a central diagrid (Arup). About 19,000 m²; three gallery levels (6,000 m² of galleries); opened 19 Feb 2011. Part of the Grand Arcade spine.",
+    "sources": "Team 3D model (mbs.json); PDA 2011 write-up; Wikipedia; Chicago Athenaeum 2016",
+    "parts": [
+      "artscience-museum"
+    ]
+  },
+  {
+    "name": "Location & access",
+    "description": "Bayfront MRT, buses, links to Gardens by the Bay and the waterfront",
+    "sources": "context.json (seen in comments)",
+    "parts": []
+  },
+  {
+    "name": "Grand Arcade (urban spine)",
+    "description": "Main public spine through the podium, organised around two principal axes, modelled on a Roman cardo maximus: links the retail arcade, ArtScience Museum and waterfront promenade, with public paths to the theatres, casino, convention centre and piazza; connects to the MRT and other transport",
+    "sources": "PDA 2011 write-up; jury citation; nominator's citation",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "Waterfront promenade",
+    "description": "Public promenade along the bay, a tender requirement; joins the Bayfront promenades",
+    "sources": "PDA 2011 write-up",
+    "parts": []
+  },
+  {
+    "name": "Event piazza",
+    "description": "Hydraulically adjustable public event piazza, 5,000 m², on the Waterfront Promenade; also called the Event Plaza, where the Spectra show is staged",
+    "sources": "PDA 2011 write-up; nominator's citation; Wikipedia",
+    "parts": []
+  },
+  {
+    "name": "Gardens & landscape",
+    "description": "Layered gardens across the site, extending the tropical landscape from Marina City Park to the Bayfront; public green space on every level; half the roofs planted",
+    "sources": "Nominator's citation",
+    "parts": []
+  },
+  {
+    "name": "Public art",
+    "description": "The Art Path: eight monumental site-specific installations by five artists chosen by Safdie (James Carpenter, Antony Gormley, Ned Kahn, Sol LeWitt, ChongBin Zheng)",
+    "sources": "Nominator's citation; Wikipedia",
+    "parts": []
+  },
+  {
+    "name": "Crystal Pavilions",
+    "description": "Two glass-and-steel pavilions on the water off the Waterfront Promenade: one is the Louis Vuitton Island Maison (about 1,900 m², linked to The Shoppes by an underwater tunnel); the other, a former nightclub, became Apple Marina Bay Sands in 2020",
+    "sources": "Wikipedia; STRUCTURE magazine",
+    "parts": []
+  },
+  {
+    "name": "Hotel lobby atrium",
+    "description": "Continuous lobby linking the bases of the three hotel towers",
+    "sources": "Wikipedia; PDA photo captions",
+    "parts": [
+      "podium"
+    ]
+  },
+  {
+    "name": "Spectra light & water show",
+    "description": "15-minute nightly light and water show at the Event Plaza since 2017 (replaced the Wonder Full show)",
+    "sources": "Wikipedia",
+    "parts": []
+  },
+  {
+    "name": "Digital Light Canvas",
+    "description": "Interactive teamLab art installation in The Shoppes (2017), on the site of the former ice rink",
+    "sources": "Wikipedia",
+    "parts": [
+      "podium"
+    ]
+  }
+]

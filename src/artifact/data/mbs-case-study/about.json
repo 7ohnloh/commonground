@@ -1,0 +1,24 @@
+{
+  "_note": "Short fact sheet for the 'More details' columns in layout C: two or three rows per column. Every value comes from facts.json (checked there) or the building's context card; the longer versions stay in facts.json. Where is read from the context card.",
+  "intro": "Marina Bay Sands (MBS) is an integrated resort featuring a hotel, casino, shopping mall, convention centre and museum. It is known for its three hotel towers connected by the rooftop SkyPark, which features an infinity pool and gardens.",
+  "why": [
+    ["Commissioned by", "Singapore Government, 2006 integrated-resort tender"],
+    ["Client", "Las Vegas Sands"],
+    ["Designers", "Moshe Safdie, with Aedas"],
+    ["Brief", "Boost tourism and the economy, with a waterfront promenade and open views. Las Vegas Sands won the tender, judged on tourism appeal, architecture and investment"]
+  ],
+  "what": [
+    ["Type", "Integrated resort"],
+    ["Size", "Three 55-storey towers joined by a 200 m-high SkyPark"],
+    ["Features","Hotel, SkyPark, mall, casino, convention centre, theatres, museum"]
+  ],
+  "who": [
+    ["Main users", "Tourists, hotel guests, convention visitors, shoppers and locals"],
+    ["Access", "Mostly public; SkyPark pool for hotel guests only"]
+  ],
+  "when": [
+    ["Opened", "2010 (officially February 2011)"]
+  ],
+  "awards": ["CTBUH 10 Year Award (2021)", "Chicago Athenaeum (2016)"],
+  "sources": "PDA 2011, Aedas, Safdie Architects, Wikipedia, STB; planning area from URA; MRT and bus distances are straight-line from OpenStreetMap (walk time = distance × 1.3 ÷ 80 m/min)"
+}

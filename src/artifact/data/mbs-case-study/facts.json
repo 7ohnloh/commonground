@@ -1,0 +1,387 @@
+[
+  {
+    "fact": "Mixed-use integrated resort in Singapore's Central Business District",
+    "section": "Where",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Consistent (card: Downtown Core, URA)"
+  },
+  {
+    "fact": "Programme: hotel, convention centre, shopping and dining, two theatres, a museum and a casino",
+    "section": "What",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Consistent with card's programme"
+  },
+  {
+    "fact": "Hotel had 2,560 rooms at opening",
+    "section": "What",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Card says 1,850 rooms: that's after the 2025 renovation. Show both with years"
+  },
+  {
+    "fact": "Las Vegas Sands Corporation approached Safdie Architects for a design to help win the bid for Singapore's first integrated resort",
+    "section": "Who / Story",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Consistent with card's story"
+  },
+  {
+    "fact": "The tender required a promenade, view corridors and transport connections",
+    "section": "Story",
+    "said_by": "Safdie (paraphrased)",
+    "source": "PDA 2011 write-up",
+    "check": "New: not on the card"
+  },
+  {
+    "fact": "Design and the developer's capability were major factors in winning the tender",
+    "section": "Story",
+    "said_by": "Safdie (paraphrased)",
+    "source": "PDA 2011 write-up",
+    "check": "Consistent (card: judged on tourism appeal, architecture and investment)"
+  },
+  {
+    "fact": "Lead designer Moshe Safdie (Safdie Architects); Aedas was the executive architect",
+    "section": "Who",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Differs: card says Aedas did 'design coordination'; PDA says executive architect"
+  },
+  {
+    "fact": "Hotel is three 55-storey towers instead of one, to open up views between downtown and the harbour",
+    "section": "Feature: Hotel towers",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Card has the towers; the reason is new"
+  },
+  {
+    "fact": "The SkyPark sits on top of the three towers and celebrates the Garden City idea",
+    "section": "Feature: SkyPark",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "New"
+  },
+  {
+    "fact": "Towers were set back from the waterfront by choice (not a tender requirement); low-rise programmes placed by the water",
+    "section": "Story / Feature: Podium",
+    "said_by": "PDA narrator + Safdie",
+    "source": "PDA 2011 write-up",
+    "check": "New"
+  },
+  {
+    "fact": "Site planned around major urban spines, inspired by the Roman cardo maximus and decumanus",
+    "section": "Story / Feature: Grand Arcade",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "New"
+  },
+  {
+    "fact": "Retail arcade is 74,000 m², part of the 'Grand Arcade' with the ArtScience Museum and waterfront promenade",
+    "section": "Feature: The Shoppes, Grand Arcade",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "New"
+  },
+  {
+    "fact": "Two theatres with 4,000 seats in total",
+    "section": "Feature: Theatres",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "New"
+  },
+  {
+    "fact": "Convention and exhibition centre of 9,000 m²",
+    "section": "Feature: Sands Expo",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Differs: Wikipedia gives the Sands Expo and Convention Centre as 120,000 m². 9,000 m² may be one hall; don't use without checking"
+  },
+  {
+    "fact": "Public event piazza of 5,000 m², hydraulically adjustable",
+    "section": "Feature: Event piazza",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "New"
+  },
+  {
+    "fact": "Officially opened in early 2011",
+    "section": "When",
+    "said_by": "PDA narrator",
+    "source": "PDA 2011 write-up",
+    "check": "Card says 2010 official opening; Wikipedia gives the opening as 17 Feb 2011 (MBS itself says it opened in 2010, the soft opening). Use: opened 2010, officially opened Feb 2011"
+  },
+  {
+    "fact": "Visited by Singaporeans as well as tourists",
+    "section": "Story",
+    "said_by": "Safdie (claim)",
+    "source": "PDA 2011 write-up",
+    "check": "A claim, not a measured fact: the public comments can test it"
+  },
+  {
+    "fact": "Urban design is organised around two principal axes, emphasising connectivity and the flow of people",
+    "section": "Feature: Grand Arcade",
+    "said_by": "PDA jury",
+    "source": "PDA 2011 jury citation",
+    "check": "New; matches Safdie's 'urban spines'"
+  },
+  {
+    "fact": "Three towers were built instead of one to accommodate the hotel's intensive needs",
+    "section": "Feature: Hotel towers",
+    "said_by": "PDA jury",
+    "source": "PDA 2011 jury citation",
+    "check": "A second reason for three towers; Safdie gives views as the reason"
+  },
+  {
+    "fact": "Towers are sited prominently along Marina Bay and frame views from the city and the sea",
+    "section": "Where / Feature: Hotel towers",
+    "said_by": "PDA jury",
+    "source": "PDA 2011 jury citation",
+    "check": "New"
+  },
+  {
+    "fact": "The SkyPark has become a new urban space with views of the skyline",
+    "section": "Feature: SkyPark",
+    "said_by": "PDA jury",
+    "source": "PDA 2011 jury citation",
+    "check": "New"
+  },
+  {
+    "fact": "MBS serves as a new gateway to the Central Business District",
+    "section": "Where / Story",
+    "said_by": "PDA jury",
+    "source": "PDA 2011 jury citation",
+    "check": "New"
+  },
+  {
+    "fact": "Cost: US$5 billion (as stated; currency not given)",
+    "section": "What",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Close: MBS's own 2024 press release gives a development cost of US$5.6 billion; the STB fact sheet says 'more than $5 billion' including land. Use US$5.6 billion (MBS, 2024)"
+  },
+  {
+    "fact": "The district is 929,000 m²",
+    "section": "What / Size",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Differs: the STB fact sheet gives total GFA of 570,000 m². Don't use 929,000 m² without another source"
+  },
+  {
+    "fact": "Located across the water from the CBD",
+    "section": "Where",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Differs from PDA write-up ('across Singapore's Central Business District')"
+  },
+  {
+    "fact": "Aedas was Lead Consultant / Executive Architect; Safdie is Boston-based",
+    "section": "Who",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Agrees with PDA write-up (executive architect); card says 'design coordination'"
+  },
+  {
+    "fact": "Delivered in under five years from design to completion, with 1,000+ consultants and 1 million+ drawings",
+    "section": "When / Story",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "New"
+  },
+  {
+    "fact": "The grand arcade connects to the MRT and other transport",
+    "section": "Where / Feature: Grand Arcade",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Consistent with card (Bayfront MRT, ~1 min)"
+  },
+  {
+    "fact": "Layered gardens extend the tropical landscape from Marina City Park to the Bayfront; public green space on every level; half the roofs of hotel, convention centre, mall and casino are planted",
+    "section": "Feature: Gardens & landscape",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "New"
+  },
+  {
+    "fact": "SkyPark: about 1 ha, 200 m above the sea, cantilevers 65 m; public observatory, gardens, 151 m pool, restaurants, jogging paths; hundreds of trees; shielded from wind",
+    "section": "Feature: SkyPark",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Consistent with card (~200 m); rest is new"
+  },
+  {
+    "fact": "Eight public art installations by five artists chosen by Safdie: James Carpenter, Antony Gormley, Ned Kahn, Sol LeWitt, ChongBin Zheng",
+    "section": "Feature: Public art",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "New"
+  },
+  {
+    "fact": "Same figures as the PDA write-up: 2,560 rooms, 74,000 m² retail, two theatres with 4,000 seats, 9,000 m² convention centre, 5,000 m² piazza",
+    "section": "What",
+    "said_by": "Nominator (Aedas)",
+    "source": "Nominator's citation",
+    "check": "Same source family as the write-up, so not independent confirmation. The 9,000 m² convention figure conflicts with Wikipedia's 120,000 m²"
+  },
+  {
+    "fact": "Received the CTBUH 10 Year Award of Excellence (2021), which recognises proven value and performance over a decade",
+    "section": "When / Awards",
+    "said_by": "Safdie Architects",
+    "source": "Safdie Architects news page (20 May 2021)",
+    "check": "New: add to the card's Awards"
+  },
+  {
+    "fact": "SkyPark is about 1.2 ha",
+    "section": "Feature: SkyPark",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia (also Dezeen 2014, Safdie's CTBUH paper)",
+    "check": "Differs from the nominator's 1 ha. Use about 1.2 ha"
+  },
+  {
+    "fact": "Infinity pool has a vanishing edge of about 146 m, about 191 m above ground",
+    "section": "Feature: Infinity pool",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "Nominator says a 151 m pool; may measure length rather than edge"
+  },
+  {
+    "fact": "Casino has about 15,000 m² of gaming space around a four-storey atrium",
+    "section": "Feature: Casino",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "New"
+  },
+  {
+    "fact": "Sands Expo & Convention Centre is about 110,000–120,000 m² and holds up to 45,000 people",
+    "section": "Feature: Sands Expo",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "Confirms the PDA texts' 9,000 m² isn't the whole centre"
+  },
+  {
+    "fact": "ArtScience Museum is about 19,000 m² with 21 galleries and a retractable roof; opened 19 Feb 2011",
+    "section": "Feature: ArtScience Museum",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "New"
+  },
+  {
+    "fact": "Sands Theatre seats 2,183",
+    "section": "Feature: Theatres",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "Fits the PDA texts' 4,000 seats across two theatres"
+  },
+  {
+    "fact": "The Shoppes has 270+ stores and food outlets",
+    "section": "Feature: The Shoppes",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "New"
+  },
+  {
+    "fact": "Two Crystal Pavilions on the water: Louis Vuitton Island Maison (about 1,900 m²) and Apple Marina Bay Sands (2020)",
+    "section": "Feature: Crystal Pavilions",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "New"
+  },
+  {
+    "fact": "Spectra light & water show runs nightly at the Event Plaza (since 2017)",
+    "section": "Feature: Spectra show",
+    "said_by": "Wikipedia",
+    "source": "Wikipedia",
+    "check": "New"
+  },
+  {
+    "fact": "ArtScience Museum: 10 petals rising up to 60 m, each crowned by a skylight; base set in a lily pond",
+    "section": "Feature: ArtScience Museum",
+    "said_by": "Safdie Architects (project text)",
+    "source": "Chicago Athenaeum, International Architecture Awards 2016",
+    "check": "New"
+  },
+  {
+    "fact": "ArtScience Museum: three gallery levels totalling 6,000 m²; entered through a free-standing glass pavilion",
+    "section": "Feature: ArtScience Museum",
+    "said_by": "Safdie Architects (project text)",
+    "source": "Chicago Athenaeum, International Architecture Awards 2016",
+    "check": "Wikipedia says 21 galleries of about 5,000 m²; check which to use"
+  },
+  {
+    "fact": "ArtScience Museum roof collects rainwater and drains it through an oculus into an indoor waterfall and pond",
+    "section": "Feature: ArtScience Museum",
+    "said_by": "Safdie Architects (project text)",
+    "source": "Chicago Athenaeum, International Architecture Awards 2016",
+    "check": "Matches Wikipedia"
+  },
+  {
+    "fact": "ArtScience Museum structure by Arup: steel lattice on ten columns, tied down by a central diagrid; skin of fibre-reinforced polymer and bead-blasted stainless steel",
+    "section": "Feature: ArtScience Museum",
+    "said_by": "Safdie Architects (project text)",
+    "source": "Chicago Athenaeum, International Architecture Awards 2016",
+    "check": "New"
+  },
+  {
+    "fact": "ArtScience Museum won an International Architecture Award (Chicago Athenaeum), 2016",
+    "section": "Awards",
+    "said_by": "Chicago Athenaeum",
+    "source": "Chicago Athenaeum, International Architecture Awards 2016",
+    "check": "New: add to the card's Awards"
+  },
+  {
+    "fact": "Sheldon Adelson (LVS chairman) dubbed the museum 'The welcoming hand of Singapore'",
+    "section": "Story / Feature: ArtScience Museum",
+    "said_by": "Sheldon Adelson (client)",
+    "source": "Chicago Athenaeum, International Architecture Awards 2016",
+    "check": "Client's nickname, not an expert view"
+  },
+  {
+    "fact": "Las Vegas Sands' first concept (2005) was by casino architect Paul Steelman: leaf-shaped buildings around a single hotel tower, with the casino the first thing you met from the drop-off or the promenade. Moshe Safdie replaced Steelman for the formal bid",
+    "section": "Story",
+    "said_by": "Lee Kah-Wee (academic)",
+    "source": "Lee, ARI Working Paper 242 (2015), pp. 2, 7–8, 13",
+    "check": "New"
+  },
+  {
+    "fact": "Tender bids were scored on tourism appeal (40%), architectural concept and design (30%), development investment (20%) and operator track record (10%); the land price was fixed at $1.2 billion",
+    "section": "Story",
+    "said_by": "Lee Kah-Wee (academic)",
+    "source": "Lee, ARI Working Paper 242 (2015), p. 10",
+    "check": "Consistent with the card (judged on tourism appeal, architecture and investment); adds the weights"
+  },
+  {
+    "fact": "Planners pushed a 'principle of zero visibility' for the casino",
+    "section": "Story / Feature: Casino",
+    "said_by": "Lee Kah-Wee, quoting an unnamed planner",
+    "source": "Lee, ARI Working Paper 242 (2015), p. 9",
+    "check": "New"
+  },
+  {
+    "fact": "In Las Vegas Sands' 2005 concept (not the built design), the casino was 3% of floor area but was projected to bring 81% of revenue",
+    "section": "Feature: Casino",
+    "said_by": "Lee Kah-Wee, citing Las Vegas Sands' 2005 report",
+    "source": "Lee, ARI Working Paper 242 (2015), pp. 8–9",
+    "check": "New. These are figures for the early proposal, not the built MBS"
+  },
+  {
+    "fact": "During the competition, Sheldon Adelson told the jurors the SkyPark wasn't necessary; the jurors sided with Safdie and insisted on keeping it",
+    "section": "Story / Feature: SkyPark",
+    "said_by": "Lee Kah-Wee (from interviews)",
+    "source": "Lee, ARI Working Paper 242 (2015), p. 13",
+    "check": "New"
+  },
+  {
+    "fact": "The water pavilions and the SkyPark echo incentives planners had offered at Marina Bay for 'sky-connectors' and water pavilions; Safdie read them as activating the waterfront for spectatorship and public life",
+    "section": "Feature: Crystal Pavilions, SkyPark",
+    "said_by": "Lee Kah-Wee (academic)",
+    "source": "Lee, ARI Working Paper 242 (2015), p. 13",
+    "check": "New"
+  },
+  {
+    "fact": "Marina Bay Sands is the only Las Vegas Sands casino where the brand name 'Sands' comes after the location name",
+    "section": "Story",
+    "said_by": "Lee Kah-Wee (academic)",
+    "source": "Lee, ARI Working Paper 242 (2015), p. 15",
+    "check": "New"
+  }
+]

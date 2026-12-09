@@ -65,6 +65,11 @@ EXTRA_MATCHES = {
     "PDA 2018 Singapore Changi Airport Terminal 4": "t4",
 }
 
+# Buildings whose P, E, pub and exp come from a hand-checked case-study sheet
+# (src/artifact/data/<id>-case-study/meta.json). Both this script and
+# build_public_map_data.py leave those numbers alone; aw is still updated here.
+CASE_STUDY = {"mbs"}
+
 # cg.json "dims" holds labels; the codebook and awards.json use keys.
 # Every label except Technical is the codebook label.
 LABEL_FIX = {"technical": "Technical"}
@@ -131,6 +136,10 @@ def main():
     print(f"Linked {sum(len(v) for v in linked.values())} winners to {len(linked)} buildings:\n")
     for bid in sorted(linked, key=lambda i: buildings[i]["name"].lower()):
         b, rs = buildings[bid], linked[bid]
+        if bid in CASE_STUDY:
+            print(f"  {b['name']}  ({bid}): case study, E and exp kept as they are")
+            b["aw"] = len(rs)
+            continue
         texts = [r for r, _ in rs if r.get("cite") or r.get("values")]
         E = len(texts)
         exp = [sum(k in r["values"] for r in texts) for k in order]

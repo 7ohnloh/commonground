@@ -1,0 +1,196 @@
+{
+  "exported": "2026-12-08",
+  "source_file": "mbs-sheet.xlsx",
+  "values": [
+    "Aesthetic",
+    "Functional",
+    "Place attachment",
+    "Social",
+    "Cultural",
+    "Environmental",
+    "Economic",
+    "Technical",
+    "Wellbeing",
+    "Contextual"
+  ],
+  "counts": {
+    "public_comments": 110,
+    "expert_texts": 11,
+    "tag_rows": 469
+  },
+  "by_value": {
+    "Aesthetic": {
+      "public": {
+        "comments": 67,
+        "positive": 63,
+        "negative": 6
+      },
+      "expert": {
+        "comments": 9,
+        "positive": 9,
+        "negative": 3
+      }
+    },
+    "Functional": {
+      "public": {
+        "comments": 48,
+        "positive": 41,
+        "negative": 14
+      },
+      "expert": {
+        "comments": 5,
+        "positive": 4,
+        "negative": 1
+      }
+    },
+    "Place attachment": {
+      "public": {
+        "comments": 14,
+        "positive": 13,
+        "negative": 1
+      },
+      "expert": {
+        "comments": 2,
+        "positive": 1,
+        "negative": 1
+      }
+    },
+    "Social": {
+      "public": {
+        "comments": 30,
+        "positive": 17,
+        "negative": 13
+      },
+      "expert": {
+        "comments": 5,
+        "positive": 4,
+        "negative": 1
+      }
+    },
+    "Cultural": {
+      "public": {
+        "comments": 34,
+        "positive": 31,
+        "negative": 4
+      },
+      "expert": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 1
+      }
+    },
+    "Environmental": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 3,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    "Economic": {
+      "public": {
+        "comments": 52,
+        "positive": 45,
+        "negative": 14
+      },
+      "expert": {
+        "comments": 3,
+        "positive": 2,
+        "negative": 1
+      }
+    },
+    "Technical": {
+      "public": {
+        "comments": 3,
+        "positive": 2,
+        "negative": 1
+      },
+      "expert": {
+        "comments": 5,
+        "positive": 4,
+        "negative": 1
+      }
+    },
+    "Wellbeing": {
+      "public": {
+        "comments": 64,
+        "positive": 58,
+        "negative": 16
+      },
+      "expert": {
+        "comments": 6,
+        "positive": 6,
+        "negative": 0
+      }
+    },
+    "Contextual": {
+      "public": {
+        "comments": 50,
+        "positive": 48,
+        "negative": 2
+      },
+      "expert": {
+        "comments": 9,
+        "positive": 7,
+        "negative": 4
+      }
+    }
+  },
+  "rules": {
+    "count": "Each comment counts at most once per value.",
+    "polarity": "'+' positive, '-' negative; a comment can have both on one value.",
+    "common_ground": "public >= 3 and expert >= 1",
+    "thin": "fewer than 10 public comments on a value",
+    "experts": "Architects and architecture/design award juries (incl. nominator and award-body editorial)."
+  },
+  "feature_parts": {
+    "Hotel towers": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "SkyPark": [
+      "skypark"
+    ],
+    "SkyPark Observation Deck": [
+      "skypark"
+    ],
+    "Infinity pool": [
+      "skypark"
+    ],
+    "Podium": [
+      "podium"
+    ],
+    "Hotel lobby atrium": [
+      "podium"
+    ],
+    "The Shoppes (mall)": [
+      "podium"
+    ],
+    "Canal & sampan ride": [
+      "podium"
+    ],
+    "Casino": [
+      "podium"
+    ],
+    "Sands Expo & Convention Centre": [
+      "podium"
+    ],
+    "Theatres": [
+      "podium"
+    ],
+    "Grand Arcade (urban spine)": [
+      "podium"
+    ],
+    "Digital Light Canvas": [
+      "podium"
+    ],
+    "ArtScience Museum": [
+      "artscience-museum"
+    ]
+  }
+}

@@ -33,3 +33,20 @@
 .dd-empty{margin-top:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:220px;padding:24px;text-align:center;background:var(--card);border:1px dashed var(--rule);border-radius:16px;color:var(--muted);font-size:15px}
 .dd-empty b{font-family:'Inter Tight',system-ui,sans-serif;font-weight:500;font-size:22px;letter-spacing:-.02em;color:var(--ink)}
 .dd-label:focus-visible,.dd-parts button:focus-visible,.dd-back:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+/* Public vs expert quotes for the selected part (sites with a case-study sheet, see VOICES in SiteViewer.tsx) */
+.dd-voices{gap:12px}
+.dd-vbars{display:flex;flex-direction:column;gap:6px}
+.dd-vbar{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;font-size:13px;color:var(--ink)}
+.dd-vbar i{display:block;height:8px;border-radius:4px;background:#E7E2D8;overflow:hidden}
+.dd-vbar i b{display:block;height:100%;border-radius:4px;background:var(--c)}
+.dd-vbar em{font-style:normal;font-family:'Inter Tight',system-ui,sans-serif;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.dd-vside{display:flex;flex-direction:column;gap:6px;padding-left:10px;border-left:3px solid var(--c)}
+.dd-vside .h{font-size:13px;font-weight:600;color:var(--ink)}
+.dd-vside .h span{font-weight:400;color:var(--muted)}
+.dd-vside ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.dd-vside li{font-size:14px;line-height:1.45;color:var(--ink)}
+.dd-vside li span{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
+.dd-more{align-self:flex-start;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--rule);background:#fff;color:var(--muted);font-size:13px}
+.dd-more:hover{color:var(--ink);border-color:var(--ink)}
+.dd-more:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.dd-voices .dd-vnote{font-size:12px}
