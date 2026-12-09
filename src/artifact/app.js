@@ -309,12 +309,12 @@ export function initArtifact() {
       <h3 id="popT">${esc(b.name)}</h3>
       <div class="meta">${esc(meta)}</div>
       ${b.award ? `<span class="award">${esc(b.award)}</span>` : ''}
-      ${PUBLIC_ONLY.has(b.id) ? `<div class="pv-both pv-only"><div class="h">Public mentions most</div><div class="v">${DIMS.map((d,i)=>[d,b.pub[i]]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).slice(0,3).map(([d])=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') || '<em>Nothing stands out</em>'}</div><p class="po-note">Everyday place: public comments only. Experts rarely write about places like this, so there is no expert comparison.</p></div>` : `<div class="pv-both"><div class="h">Both value</div><div class="v">${both.length ? top(both).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>No shared value stands out</em>'}</div></div>
+      ${PUBLIC_ONLY.has(b.id) || !b.E ? `<div class="pv-both pv-only"><div class="h">Public mentions most</div><div class="v">${DIMS.map((d,i)=>[d,b.pub[i]]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).slice(0,3).map(([d])=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') || '<em>Nothing stands out</em>'}</div><p class="po-note">${PUBLIC_ONLY.has(b.id) ? 'Everyday place: public comments only. Experts rarely write about places like this, so there is no expert comparison.' : 'No expert write-up collected for this building yet, so there is no expert comparison.'}</p></div>` : `<div class="pv-both"><div class="h">Both value</div><div class="v">${both.length ? top(both).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>No shared value stands out</em>'}</div></div>
       <div class="pv-split">
         ${side('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
         ${side('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
       </div>`}
-      <div class="meta src">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} ${PUBLIC_ONLY.has(b.id) ? '' : ` · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}`}</div>
+      <div class="meta src">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} ${PUBLIC_ONLY.has(b.id) || !b.E ? '' : ` · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}`}</div>
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
     $('pop').hidden = false; placePop(); readout();
   }
@@ -406,62 +406,15 @@ export function initArtifact() {
     <p class="lv"><span class="lab">Across the city</span>${esc(DVAL[i][1])}</p></li>`).join('');
   
   
-  // ---- Illustrative building details (prototype; approximate, verify before use) ----
-  // id: [mrt, walk, programme, size, client, access, story]
-  const INFO = {
-   bamk:['Bishan','15 min','Riverside park, playgrounds, cafés, river plains','~62 ha','PUB & NParks (public)','Open 24 hours, free','A concrete canal turned back into a meandering river, with the park doubling as its floodplain.'],
-   kadm:['Admiralty','3 min','Senior flats, medical centre, hawker centre, childcare, rooftop park','~0.9 ha site','HDB (public)','Public levels open daily; flats for residents','Stacks housing, care and community into one block so older residents can age in place.'],
-   intl:['Labrador Park','15 min','1,040 apartments in stacked blocks around courtyards','~8 ha','CapitaLand (private)','Residents and guests only','Tips the tower on its side, stacking blocks into a hexagonal village of shared courtyards.'],
-   gbtb:['Bayfront','5 min','Gardens, cooled conservatories, Supertree Grove','~101 ha','NParks (public)','Gardens free 5am–2am; conservatories ticketed','Turns reclaimed land into a garden city showcase, with conservatories cooled by recovered energy.'],
-   jewl:['Changi Airport','Linked','Retail, dining, indoor forest, Rain Vortex, hotel','~135,700 m² GFA','Jewel Changi Airport Trust (private)','Public areas open 24 hours','Gives the airport a public heart, with a forest valley under a glass dome and the world’s tallest indoor waterfall.'],
-   pinn:['Outram Park','5 min','1,848 flats in seven 50-storey towers, skybridges','~2.5 ha','HDB (public)','Residents; 50th-storey skybridge open to ticketed visitors','Rebuilds high-density public housing on the site of Singapore’s first HDB blocks, linked by sky gardens.'],
-   skyv:['Queenstown','10 min','960 flats grouped into sky villages, shared gardens','~2.6 ha','HDB (public)','Residents only','Breaks a large estate into small sky villages so neighbours share gardens every few floors.'],
-   oasi:['Tanjong Pagar','3 min','Hotel, offices, sky gardens wrapped in a planted façade','~19,000 m² GFA','Far East Organization (private)','Hotel guests; lobby public','Wraps a CBD tower in a living red façade to bring greenery up into the skyline.'],
-   ngal:['City Hall','5 min','Art museum in the former Supreme Court and City Hall','~64,000 m²','National Gallery Singapore (public)','Daily 10am–7pm; ticketed galleries','Joins two national monuments under one canopy to hold the world’s largest public collection of Southeast Asian art.'],
-   espl:['Esplanade','3 min','Concert hall, theatre, studios, outdoor stage','~6 ha','Esplanade Co. (public)','Public spaces open daily; ticketed shows','Gives the bay a performing arts centre whose shaded shells became a city landmark.'],
-   otah:['Tampines','8 min','Sports, library, hawker centre, community and civic services','~5.3 ha','People’s Association (public)','Daily 6am–11pm','Puts two dozen community and government services under one roof for the town.'],
-   pwt:['Punggol Point LRT','3 min','Waterfront flats along the Punggol Waterway','~4 ha','HDB (public)','Residents; waterway promenade public','Lets public housing face onto a new waterway, with terraced gardens stepping down to the water.'],
-   sde4:['Kent Ridge','12 min','Design studios, workshops, café','~8,500 m² GFA','NUS (public)','Students and staff; some events public','Shows a tropical net-zero energy building can be open, porous and comfortable.'],
-   enab:['Redhill','5 min','Inclusive community hub, training, retail, gardens','~3 ha','SG Enable (public)','Open daily','Reworks a former school into a place where people with disabilities train, work and mix with the public.'],
-   lasl:['Rochor','5 min','Arts college studios, galleries, theatres','~2 ha','LASALLE (non-profit)','Students; galleries open to the public','Wraps studios around a canyon-like court that works as the campus’s public room.'],
-   ktph:['Yishun','5 min','590-bed hospital, gardens, pond','~3.4 ha','Alexandra Health (public)','Open 24 hours','Designs a hospital as a healing garden, with greenery on every floor and a pond shared with the town.'],
-   hend:['Telok Blangah','15 min','Pedestrian bridge on the Southern Ridges','274 m long, 36 m high','NParks (public)','Open 24 hours','Links two hill parks with a timber wave that doubles as seating with a view.'],
-   nlib:['Bras Basah','5 min','National and public libraries, drama centre','~58,000 m²','National Library Board (public)','Daily 10am–9pm','Shades a tall civic building with sunscreens and sky courts to cut cooling loads.'],
-   blib:['Bishan','3 min','Public library with reading pods','~4,000 m²','National Library Board (public)','Daily 10am–9pm','Gives readers tree-house-like pods that cantilever out over the street.'],
-   shub:['Stadium','2 min','National Stadium, aquatic centre, arena, mall','~35 ha','Sport Singapore (public–private)','Events and public spaces daily','Rebuilds the national stadium with a retractable dome to make sport possible in the tropics.'],
-   mbs:['Bayfront','1 min','Hotel, casino, mall, convention centre, SkyPark','~15.5 ha','Las Vegas Sands (private)','Mall public; SkyPark ticketed','Anchors Marina Bay with three towers capped by a ship-like park in the sky.'],
-   sutd:['Upper Changi','5 min','University teaching, research and housing','~7.7 ha','SUTD (public)','Students; some public spaces','Builds a campus around a long spine that encourages chance meetings across disciplines.'],
-   hive:['Boon Lay + bus','20 min','56 tutorial rooms around a central atrium','~13,000 m²','NTU (public)','Students and staff','Rethinks the lecture theatre as clusters of corner-less rooms for collaborative learning.'],
-   jlg:['Lakeside','10 min','Gardens, play areas, wetlands, Chinese and Japanese gardens','~90 ha','NParks (public)','Open 24 hours','Remakes the lake edge as a naturalistic garden for the growing west.'],
-   gsm:['Paya Lebar','5 min','Wet market, food centre, shops','~1.4 ha','NEA (public)','Daily','Rebuilds the Malay community’s market with a roof drawn from traditional forms.'],
-   mpcb:['Marine Parade','3 min','Community centre, library, offices','~1 ha','People’s Association (public)','Daily','Brings community facilities together under a single sheltering roof for the estate.'],
-   tphub:['Toa Payoh','1 min','HDB offices, mall, bus interchange','~4 ha','HDB (public)','Daily','Makes the town centre a transport and civic hub at the heart of one of Singapore’s first new towns.'],
-   sbg:['Botanic Gardens','1 min','Gardens, orchid garden, research, heritage buildings','~82 ha','NParks (public)','Daily 5am–midnight','Singapore’s first UNESCO World Heritage Site, a 19th-century garden still central to city life.'],
-   wwp:['Woodlands + bus','15 min','Waterfront park with 400 m jetty, play areas','~11 ha','NParks (public)','Open 24 hours','Opens the northern coast to residents with a long jetty looking across to Johor.'],
-   srp:['Farmway LRT','5 min','Park with constructed wetland, fruit trees','~21 ha','NParks (public)','Open 24 hours','Uses a constructed wetland to clean water and bring wildlife back to a new town.'],
-   prp:['Pasir Ris','10 min','Coastal park, mangrove boardwalk, beach','~70 ha','NParks (public)','Open 24 hours','Keeps a stretch of mangrove alive beside a busy beach park.'],
-   lgl:['Bukit Batok','10 min','Granite quarry lake, trails','~42 ha','NParks (public)','Open 24 hours','Turns a disused granite quarry into a lake landscape for the neighbourhood.'],
-   zoo:['Khatib + shuttle','15 min','Open-concept zoo, animal exhibits','~26 ha','Mandai Wildlife Group (private)','Daily, ticketed','Pioneered open, barrier-free animal exhibits set in rainforest.'],
-   sbp:['Sembawang + bus','15 min','Seaside park, beach, heritage trees','~15 ha','NParks (public)','Open 24 hours','Keeps one of the last natural beaches and former naval estates open to the public.'],
-   mbar:['Gardens by the Bay','10 min','Dam, reservoir, green roof, gallery','~1.4 ha','PUB (public)','Green roof open 24 hours','Turns a dam into a public roof garden while creating a freshwater reservoir in the city.'],
-   nmus:['Bras Basah','5 min','Museum, galleries, glass rotunda extension','~18,400 m²','National Heritage Board (public)','Daily 10am–7pm','Extends the colonial museum with a glass rotunda that lets old and new sit side by side.'],
-   prpk:['Chinatown','5 min','Hotel with 15,000 m² of sky gardens','~29,000 m² GFA','UOL (private)','Hotel guests; lobby public','Doubles the site’s greenery as sky gardens facing Hong Lim Park.'],
-   nex:['Serangoon','1 min','Regional mall, library, bus interchange, rooftop park','~93,000 m² NLA','Mercatus (private)','Daily 10am–10pm','Builds a regional mall over an MRT and bus interchange for the northeast.'],
-   utown:['Kent Ridge + bus','10 min','Residential colleges, learning commons, sports','~19 ha','NUS (public)','Students; public areas open','Creates a residential learning town linked to the main campus by a bridge.'],
-   hbb:['Bedok','5 min','Community, sports, library, polyclinic','~2.5 ha','People’s Association (public)','Daily 7am–10pm','Brings sports, health and community services into one hub for Bedok.'],
-  };
-  // Example voices per dimension (illustrative, not real quotes)
-  const VOICE = {
-   pub:[["Honestly one of the nicest-looking places around here.","The design is so photogenic, my friends always ask where this is."],["Easy to get around, everything you need is close by.","Lifts, shelters, ramps: it just works for my parents."],["I've been coming here since I was a kid, it feels like mine.","Whenever I'm back in town this is the first place I visit."],["We bump into neighbours here every weekend.","My kids made friends at the playground here."],["Reminds me of what this area used to be.","My grandparents talk about this place all the time."],["So much greenery, it's cooler than the street outside.","You can hear birds even though it's in the middle of town."],["The food and shops always bring a crowd.","Rent around here went up after it opened, ha."],["Still looks well kept after all these years.","You can tell it was built properly, nothing feels flimsy."],["My go-to place to unwind after work.","Walking here every evening really helps my stress."],["Fits the neighbourhood, doesn't feel out of place.","Connects nicely to the MRT and the park next door."]],
-   exp:[["A composed, legible form with a restrained material palette.","The massing is confident without being showy."],["Circulation is clear and the plan adapts well to changing use.","A plan that anticipates how use will shift over decades."],["The place builds familiarity and belonging through repeated, everyday use.","Residents form a lasting bond with it over time."],["Shared spaces are generous and genuinely public.","It makes room for everyday encounters across generations."],["It reinterprets local typologies without pastiche.","Memory of place is carried into a contemporary language."],["Passive strategies and greenery are integral, not applied.","Climate response drives the architecture rather than decorating it."],["A robust model for long-term value and upkeep.","Demonstrates that public value and commercial viability can align."],["Detailing and construction are carried out with precision.","An inventive structural approach, carefully resolved."],["Comfort, daylight and air are treated as design priorities.","Restorative qualities are designed in, not left to chance."],["The project knits carefully into its surroundings.","It responds to the street, the skyline and the neighbours in equal measure."]]
-  };
+  // Building details come from data/context.json (see the renderSentiment override below). The old illustrative
+  // details were removed on 9 Dec; INFO stays empty so older code that reads it still works.
+  const INFO = {};
+
+
   // Real public quote for value i (quotes.json "values", from tagged comments), or null.
   // Source name, linked to the original post when there is a link.
   const srcLink = q => /^https?:\/\//.test(q.url||'') ? `<a class="rq-src" href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.source)} <span aria-hidden="true">↗</span></a>` : esc(q.source);
   const realQ = (b, i, n=0) => { const v = (((quotesData && quotesData.buildings) || {})[b.id] || {}).values; const q = v && v[DIMS[i]]; return q && q.length ? q[n % q.length] : null; };
-  const pickV = (side, i, b, n=0) => { const pool = VOICE[side][i]; const h = [...(b.id+side)].reduce((s,c)=>s+c.charCodeAt(0),0); return pool[(h+n) % pool.length]; };
-  const citation = b => { const top = DIMS.map((d,k)=>[k,b.exp[k]]).sort((p,q)=>q[1]-p[1]).slice(0,2).map(x=>x[0]);
-    return `“${pickV('exp',top[0],b)} ${pickV('exp',top[1],b,1)}”`; };
   
   // ---- Shared classification ----
   const CAT = {
@@ -489,7 +442,7 @@ export function initArtifact() {
     const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ')+b.year : '';
     $('svSub').textContent = [title(b.area), b.type, yr, fmt(b.P)+' public comments · '+fmt(b.E)+' expert sources'+(b.P < THIN || b.E < 3 ? ' (thin evidence)' : '')].filter(Boolean).join(' · ');
     const I = INFO[b.id] || ['—','—','—','—','—','—','—'];
-    $('svStory').textContent = I[6]; $('svPhoto').innerHTML = photoHTML(b); $('svAwards').innerHTML = awardsHTML(b);
+    $('svStory').textContent = I[6] || ''; $('svPhoto').innerHTML = photoHTML(b); $('svAwards').innerHTML = awardsHTML(b);
     const ph = s => `<span class="ph">[${s}]</span>`;
     const age = b.year ? (2026 - +b.year)+' years' : '—';
     const col = (h, rows) => `<div><div class="mono" style="color:var(--ink)">${h}</div><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
@@ -497,7 +450,7 @@ export function initArtifact() {
       col('Where', [['Area', esc(title(b.area))], ['MRT', esc(I[0])+' · '+esc(I[1])+(I[1]==='Linked'?'':' walk')], ['Bus', 'Stop within 3 min walk'], ['Catchment', '~'+(8+(b.P%9))+'k residents in 10 min']]) +
       col('What', [['Type', esc(b.type)], ['Programme', esc(I[2])], ['Size', esc(I[3])]]) +
       col('Who it serves', [['Client', esc(I[4])], ['Designers', b.arch ? esc(b.arch) : 'Public agency in-house team'], ['Access', esc(I[5])]]) +
-      col('When', [['Year', b.year ? esc(yr) : '—'], ['Age', age], ['Awards', b.award ? esc(b.award) : (b.aw ? (AWARDS.filter(o=>o.b===b).slice(0,3).map(o=>(o.src==='pda'?'PDA ':'SIA ')+o.y).join(' · ') || 'SIA / PDA award') : 'None recorded')]]);
+      col('When', [['Year', b.year ? esc(yr) : '—'], ['Age', age], ['Awards', [...new Set((b.real||[]).map(o=>o.level+' '+o.y))].slice(0,3).concat(b.award ? [b.award] : []).map(esc).join(' · ') || 'None recorded']]);
     RD.cmp = null; $('rdCmp').hidden = true;
     $('svPeers').innerHTML = peersOf(b).map(x=>`<button type="button" data-id="${x.id}" aria-pressed="false">${esc(x.name)}</button>`).join('');
     $('svPeers').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
@@ -516,8 +469,8 @@ export function initArtifact() {
     $('svSum').innerHTML = `<div><div class="k">Summary</div></div>` +
       ['shared','pub','exp','thin'].map(k=>`<div class="grp"><span class="tag" style="--c:${CAT[k].c};--tc:${CAT[k].tc}">${CAT[k].tag}</span><div class="txt"><b>${esc(list(groups[k]))}</b> ${CAT[k].note}</div></div>`).join('') +
       `<div class="gap"><div class="k">Biggest gap</div><div class="big"><span>${esc(DIMS[best.i])}</span><span>${Math.abs(best.d)} points more from ${best.d>0?'the public':'experts'}</span></div>
-       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+srcLink(q)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : '“'+esc(pickV('pub',best.i,b))+'”<br><span style="color:#8C877D;font-size:12px">Sample text, not a real review</span>')(realQ(b,best.i))}</span></div>
-       <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${b.exp[best.i] ? '“'+esc(pickV('exp',best.i,b))+'”' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${b.exp[best.i] ? 'Sample text, not yet a real citation' : 'Across '+b.E+' expert sources'}</span></span></div></div>`;
+       <div class="ex"><i style="background:#E0482E;border-radius:50%"></i><span>${(q => q ? '“'+esc(q.text)+'”<br><span style="color:#8C877D;font-size:12px">'+srcLink(q)+'</span>' : !b.P ? 'No public comments'+(b.private ? ' (private home).' : ' yet.')+'<br><span style="color:#8C877D;font-size:12px">Public side not collected</span>' : b.pubTagged ? 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>' : 'No public quote for this value yet.<br><span style="color:#8C877D;font-size:12px">Across '+b.P+' public comments</span>')(realQ(b,best.i))}</span></div>
+       <div class="ex"><i style="background:#2B3FE0;transform:rotate(45deg)"></i><span>${!b.E ? 'No expert write-up collected yet.' : b.exp[best.i] ? 'Mentioned in '+b.exp[best.i]+' of '+b.E+' expert source'+(b.E===1?'':'s')+'.' : 'Not mentioned in expert write-ups.'}<br><span style="color:#8C877D;font-size:12px">${!b.E ? 'Expert side not collected' : 'Citation text is in the award record'}</span></span></div></div>`;
     drawRadar(); renderResources('all');
   }
   const CTX = ctxData;
@@ -591,7 +544,7 @@ export function initArtifact() {
     const b = RD.b, k = classify(b,i), s = pct(b,i), C = CAT[k], d = FULL(DIMS[i]);
     const tp = themesFor(b,i,'pub'), te = themesFor(b,i,'exp');
     const side = (c, who, n, tot, th) => `<div style="--c:${c}"><div class="h">${who}: ${n} of ${tot} mention it</div>
-      ${n ? (who==='Public' && b.pubTagged ? (q => q ? `<div class="qt">“${esc(q.text)}”</div><div class="th">${srcLink(q)}</div>` : `<div class="th">No quote to show yet</div>`)(realQ(b,i)) : `<div class="th">Mostly about ${esc(th[0])} and ${esc(th[1])} (sample)</div><div class="qt">“${esc(pickV(who==='Public'?'pub':'exp', i, b))}”</div>`) : `<div class="th">Not mentioned yet</div>`}</div>`;
+      ${n ? (who==='Public' && b.pubTagged ? (q => q ? `<div class="qt">“${esc(q.text)}”</div><div class="th">${srcLink(q)}</div>` : `<div class="th">No quote to show yet</div>`)(realQ(b,i)) : `<div class="th">No quote to show yet</div>`) : `<div class="th">Not mentioned yet</div>`}</div>`;
     const cmp = RD.cmp ? `<p>${esc(RD.cmp.name)}: ${Math.round(series.cmp[i])}% average mention.</p>` : '';
     $('rtip').innerHTML = `<div class="d">${esc(d)}</div>
       <span class="cat" style="--c:${k==='shared'||k==='quiet'||k==='thin'?'#5E5A52':C.c}">${C.tag}</span>
@@ -604,37 +557,19 @@ export function initArtifact() {
   }
   document.querySelectorAll('#rdToggles button').forEach(btn=>btn.addEventListener('click',()=>{ const k=btn.dataset.k; RD[k]=!RD[k]; btn.setAttribute('aria-pressed',RD[k]); drawRadar(); }));
   
-  const SRC_PUB = ['Google Maps review','Reddit · r/singapore','Instagram post','HardwareZone forum','Facebook community group','Personal blog'];
-  const SRC_EXP = ['SIA Architectural Design Awards citation','President’s Design Award citation','ArchDaily project page','Architect’s project statement','Singapore Architect journal','Dezeen feature','URA heritage record'];
-  function resourcesFor(b){
-    let seed = [...b.id].reduce((s,c)=>s+c.charCodeAt(0),0);
-    const rnd = () => (seed = (seed*9301+49297)%233280)/233280;
-    const top = side => DIMS.map((d,i)=>[d, side==='pub'?b.pub[i]:b.exp[i]]).sort((x,y)=>y[1]-x[1]).map(x=>x[0]);
-    const out = [];
-    const nP = b.P ? Math.min(6, 3+Math.round(b.P/120)) : 0, nE = b.E ? Math.min(5, 1+Math.round(b.E/8)) : 0;
-    for (let k=0;k<nP;k++){ const tp=top('pub'); out.push({side:'pub', src:SRC_PUB[k%SRC_PUB.length], dims:[tp[k%3], tp[(k+3)%5]].filter((v,i,a)=>a.indexOf(v)===i), yr:2019+Math.floor(rnd()*7)}); }
-    for (let k=0;k<nE;k++){ const te=top('exp'); out.push({side:'exp', src:SRC_EXP[k%SRC_EXP.length], dims:[te[k%3], te[(k+2)%5]].filter((v,i,a)=>a.indexOf(v)===i), yr:+(b.year||2015)+Math.floor(rnd()*4)}); }
-    return out.sort((x,y)=>y.yr-x.yr);
-  }
+  // No real quotes yet for this building: say so (the invented sample sources were removed on 9 Dec).
   function renderResources(f){
-    const b = RD.b, all = resourcesFor(b);
-    const opts = [['all','All '+all.length],['pub','Public '+all.filter(r=>r.side==='pub').length],['exp','Expert '+all.filter(r=>r.side==='exp').length]];
-    $('resF').innerHTML = opts.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join('');
-    $('resF').querySelectorAll('button').forEach(x=>x.onclick=()=>renderResources(x.dataset.f));
-    $('resL').innerHTML = all.map((r,ix)=>({...r,ix})).filter(r=>f==='all'||r.side===f).map(r=>`<li>
-      <div class="who" style="--c:${r.side==='pub'?'var(--ora)':'var(--blue)'}">${r.side==='pub'?'Public':'Expert'} · ${r.yr}</div>
-      <div><div class="src">${esc(r.src)}</div><div class="q">“${esc(pickV(r.side, DIMS.indexOf(r.dims[r.ix%r.dims.length]), b, r.ix))}”</div>
-        <div class="tags">${r.dims.map(d=>`<span>${esc(d)}</span>`).join('')}</div></div>
-      <span class="open" aria-disabled="true">Source link <span aria-hidden="true">↗</span></span></li>`).join('');
+    $('resF').innerHTML = '';
+    $('resL').innerHTML = `<li class="rq-note"><p class="note">No public or expert excerpts collected for this building yet.</p></li>`;
   }
   // Real quotes with working source links, from pipeline/export_quotes.py (data/quotes.json).
-  // Buildings with no real quotes yet keep the sample list above and its "illustrative" footnote.
+  // Buildings with no real quotes yet show the empty note above.
   const QUOTES = (quotesData && quotesData.buildings) || {};
   const _renderResources = renderResources;
   renderResources = function(f){
     const q = QUOTES[RD.b && RD.b.id];
     const sampleNote = document.querySelector('#sentimentView .res > .note');
-    if (sampleNote) sampleNote.hidden = !!(q && q.items && q.items.length);
+    if (sampleNote) sampleNote.hidden = true;
     if (!q || !q.items || !q.items.length) {
       _renderResources(f);
       return;
@@ -1221,27 +1156,6 @@ export function initArtifact() {
     dirSync();
     if (AW.mode==='year') renderYear();
   }
-  const AWARDS = (() => {
-    const out = [];
-    CG.buildings.forEach(b => {
-      if (!b.year || b.ext) return;
-      const y0 = +b.year, n = Math.max(1, b.aw), h = [...b.id].reduce((s,c)=>s+c.charCodeAt(0),0);
-      for (let k=0;k<n;k++){
-        const y = y0 >= 2009 ? y0+1+k*3 : 2013 + (h + k*4) % 13;   // older places: heritage / landscape recognition later on
-        if (y>=2010 && y<=2025 && !out.some(o=>o.b===b && o.y===y)) out.push({b, y, src: (h+k)%4===1 ? 'pda' : 'sia'});
-      }
-    });
-    // every year shows at least 4 winners: top up with earlier-completed sample buildings
-    YEARS.forEach(y => {
-      const pool = CG.buildings.filter(b=>!b.ext && b.year && +b.year < y && !out.some(o=>o.b===b && o.y===y))
-        .sort((p,q)=>(q.aw - p.aw) || (Math.abs(y-q.year) - Math.abs(y-p.year)));
-      let i = (y*7) % Math.max(1,pool.length);
-      while (out.filter(o=>o.y===y).length < 4 && pool.length) { out.push({b: pool.splice(i % pool.length,1)[0], y, src: (y+i)%3===0 ? 'pda' : 'sia'}); i += 3; }
-      const yr = out.filter(o=>o.y===y); if (yr.length > 1 && !yr.some(o=>o.src==='pda')) yr[yr.length-1].src = 'pda';
-      if (yr.length > 1 && !yr.some(o=>o.src==='sia')) yr[0].src = 'sia';
-    });
-    return out;
-  })();
   const REAL = awardsData;
   // ---- Winner directory: filter by dimension, era and year. It starts out matching the chart and keeps following it
   // until the user changes one of its own filters ("Reset to match chart" re-syncs).
@@ -1505,7 +1419,7 @@ export function initArtifact() {
            + card('Populous, no awards', missing.length ? `<b>${nameList(missing.map(a=>title(a.id)))}</b> have no awarded projects.` : 'Every populous area has at least one award.', missing.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · '), 'Heartland projects could be entered and studied.')
            + card('Most awarded', 'Buildings with the most awards.', '', 'Check public sentiment before citing them as proof of value.', bChips(most));
     }
-    $('swSub').textContent = sub + ' · prototype data';
+    $('swSub').textContent = sub;
     $('swGrid').innerHTML = html;
     $('swGrid').querySelectorAll('[data-b]').forEach(btn=>btn.onclick=()=>{ const b = CG.buildings.find(x=>x.id===btn.dataset.b); $('mapSec').scrollIntoView({behavior:'smooth', block:'start'}); setTimeout(()=>openBuilding(b,true),300); });
   }
@@ -1523,7 +1437,6 @@ export function initArtifact() {
   window.addEventListener('hashchange', route);
   
   // ---- additions: register, tiers, photos, case studies, coverage ----
-  Object.assign(INFO, {"raff": ["City Hall", "4 min", "Hotel, restaurants, shops", "—", "—", "—", "Colonial-era luxury hotel opened in 1887 and gazetted a national monument."], "flyr": ["Promenade", "8 min", "Observation wheel, terminal building", "—", "—", "—", "Observation wheel on Marina Bay, opened in 2008."], "merl": ["Raffles Place", "8 min", "Waterfront park, Merlion statue", "—", "—", "—", "Waterfront park centred on the Merlion statue, a tourist symbol of the city."], "full": ["Raffles Place", "8 min", "Hotel, restaurants", "—", "—", "—", "Former Fullerton Building, converted to a hotel in 2001."], "capi": ["City Hall", "3 min", "Theatre, hotel, residences, retail", "—", "—", "—", "Restored Capitol Theatre and Building, reopened as a mixed-use development in 2015."], "rcty": ["City Hall", "1 min", "Retail, hotels, offices, convention", "—", "—", "—", "Mixed-use complex designed by I. M. Pei, opened in 1986."], "sunt": ["Promenade", "4 min", "Convention centre, retail, offices", "—", "—", "—", "Convention, retail and office complex opened in 1997."], "ion": ["Orchard", "1 min", "Retail, residences", "—", "—", "—", "Retail mall with a residential tower on Orchard Road, opened in 2009."], "ngac": ["Orchard", "3 min", "Retail, offices", "—", "—", "—", "Large retail and office complex on Orchard Road."], "tpc": ["Tanjong Pagar", "1 min", "Offices, residences, retail, park", "—", "—", "—", "Tall mixed-use tower with offices, residences and a public park."], "cspr": ["Raffles Place", "2 min", "Offices, hawker centre, serviced residence, urban farm", "—", "—", "—", "Vertical mixed-use tower combining offices, a hawker centre and planted terraces."], "mar1": ["Marina Bay", "4 min", "Offices, residences, retail, garden court", "—", "—", "—", "Mixed-use development around a planted central court."], "refl": ["Telok Blangah", "12 min", "Waterfront residential towers", "—", "—", "—", "Waterfront residential towers by Daniel Libeskind."], "t3": ["Changi Airport", "Linked", "Airport terminal, retail, dining", "—", "—", "—", "Airport terminal with a daylit, planted concourse, opened in 2008."], "ecp": ["—", "—", "Beach park, cycling, dining, camping", "—", "—", "—", "Long seaside park on reclaimed land, opened in the 1970s."], "fcp": ["Fort Canning", "2 min", "Hill park, heritage sites, arts venues", "—", "—", "—", "Hill park with historic sites, gardens and arts venues in the civic district."], "smos": ["Bugis", "7 min", "Mosque, prayer halls", "—", "—", "—", "Mosque in Kampong Glam, completed in 1932 and a national monument."], "btrt": ["Chinatown", "2 min", "Temple, museum", "—", "—", "—", "Buddhist temple and museum in Chinatown, completed in 2007."], "thk": ["Telok Ayer", "2 min", "Temple", "—", "—", "—", "One of the oldest Hokkien temples in Singapore, built in the 1840s."], "lps": ["Telok Ayer", "2 min", "Hawker centre", "—", "—", "—", "Victorian cast-iron market building used as a hawker centre."], "acm": ["Raffles Place", "8 min", "Museum of Asian cultures", "—", "—", "—", "Museum in the Empress Place Building, a 19th-century colonial building."], "vtc": ["Raffles Place", "8 min", "Theatre, concert hall", "—", "—", "—", "Performing arts venue, reopened in 2014 after restoration."], "arth": ["Raffles Place", "8 min", "Arts venue, galleries, dining", "—", "—", "—", "Arts venue in the Old Parliament House, one of the oldest surviving buildings in Singapore."], "chij": ["City Hall", "4 min", "Dining, events, chapel", "—", "—", "—", "Former convent complex with a chapel, reused for dining and events."], "cath": ["Dhoby Ghaut", "2 min", "Cinema, retail", "—", "—", "—", "Art Deco cinema building from 1939, conserved and joined to a mall."], "pmus": ["Bras Basah", "—", "Museum of Peranakan culture", "—", "—", "—", "Museum of Peranakan culture in a former school building on Armenian Street."], "gmc": ["Nicoll Highway", "5 min", "Retail, offices, residences", "—", "—", "—", "Terraced mixed-use building from 1973, a landmark of 1970s Singapore architecture."], "ppc": ["Chinatown", "2 min", "Retail, offices, residences", "—", "—", "—", "Early mixed-use complex in Chinatown, completed in 1973."], "tbe": ["Tiong Bahru", "3 min", "Housing, market, shops", "—", "—", "—", "Pre-war public housing estate with Art Deco blocks."], "sota": ["Dhoby Ghaut", "5 min", "Arts secondary school", "—", "—", "—", "Arts secondary school designed by WOHA, completed in 2010."], "scs": ["Jurong East", "—", "Science museum, exhibition halls", "—", "—", "—", "Science museum in Jurong, opened in 1977."], "cgdn": ["Chinese Garden", "5 min", "Garden, pagoda, pavilions", "—", "—", "—", "Chinese-style garden in Jurong, opened in 1975."], "jth": ["—", "—", "Offices", "—", "—", "—", "Headquarters of JTC, completed in the 1970s."], "fusi": ["one-north", "3 min", "Offices, labs, retail", "—", "—", "—", "Research and business campus in one-north."], "dxp": ["Outram Park", "6 min", "Linear park, playgrounds", "—", "—", "—", "Linear park beside the Duxton public housing estates."], "krp": ["Kent Ridge", "—", "Hill park, trails, canopy walk", "—", "—", "—", "Hill park with trails and war-history sites near NUS."], "demp": ["—", "—", "Dining, retail, galleries", "—", "—", "—", "Former military barracks reused for dining and retail."], "tek": ["Little India", "3 min", "Hawker centre, wet market", "—", "—", "—", "Hawker centre and wet market in Little India."], "ccx": ["Chinatown", "2 min", "Hawker centre, wet market", "—", "—", "—", "Large hawker centre and market in Chinatown."], "npc": ["Yishun", "1 min", "Retail, bus interchange, community farm", "—", "—", "—", "Shopping centre in Yishun with a bus interchange and a community farm."], "shab": ["Bishan", "8 min", "Residential towers linked by sky bridges", "—", "—", "—", "Residential towers in Bishan linked by sky bridges."], "drag": ["Toa Payoh", "8 min", "Sand playground", "—", "—", "—", "Dragon-shaped sand playground in Toa Payoh, built in the 1970s."], "amkh": ["Ang Mo Kio", "2 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre and bus interchange in Ang Mo Kio."], "bedr": ["Bedok Reservoir", "5 min", "Reservoir, running track, water sports", "—", "—", "—", "Reservoir park with a running track and water sports."], "admp": ["Admiralty", "10 min", "Park, playgrounds, trails", "—", "—", "—", "Large park in the north with playgrounds and trails."], "wcc": ["Woodlands", "3 min", "Civic services", "—", "—", "—", "Civic complex in Woodlands Town Centre."], "wrl": ["Woodlands", "4 min", "Public library", "—", "—", "—", "Regional public library in Woodlands."], "wayp": ["Punggol", "3 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre beside the Punggol Waterway."], "pwp": ["Punggol", "8 min", "Waterfront park, promenades", "—", "—", "—", "Park along the Punggol Waterway."], "newt": ["Newton", "2 min", "Hawker centre", "—", "—", "—", "Hawker centre popular with visitors."], "maxw": ["Tanjong Pagar", "4 min", "Hawker centre", "—", "—", "—", "Hawker centre at the edge of the central business district."], "btnr": ["—", "—", "Rainforest trails", "—", "—", "—", "Primary rainforest reserve around Singapore’s highest hill."], "sbwr": ["—", "—", "Wetland, bird watching", "—", "—", "—", "Wetland reserve and bird habitat in the northwest."], "hpv": ["Haw Par Villa", "1 min", "Folklore dioramas, garden", "—", "—", "—", "Chinese folklore dioramas in a garden park, opened in 1937."], "lia": ["Little India", "3 min", "Craft and food shops", "—", "—", "—", "Heritage shophouses reused as craft and food shops."], "bbc": ["Bras Basah", "2 min", "Bookshops, offices, housing", "—", "—", "—", "Mixed-use complex known for its bookshops."], "labp": ["Labrador Park", "3 min", "Coastal park, war relics", "—", "—", "—", "Coastal park with war relics and a boardwalk."], "mfp": ["—", "—", "Hill park, cable car", "—", "—", "—", "Hill park with views and a cable car station."], "hort": ["—", "—", "Gardening hub, gardens", "—", "—", "—", "Gardening hub on the Southern Ridges."], "jun8": ["Bishan", "1 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre beside Bishan MRT."], "tmal": ["Tampines", "2 min", "Retail", "—", "—", "—", "Shopping centre in Tampines Regional Centre."], "clem": ["Clementi", "1 min", "Retail, bus interchange", "—", "—", "—", "Shopping centre linked to Clementi MRT and bus interchange."], "jung": ["Telok Ayer", "4 min", "Bar and grill in a shophouse", "—", "—", "—", "Shophouse bar and grill on Ann Siang Hill, Chinatown."]});
   // Photos: add { id: { src, credit } } here. Use a licensed image URL or a data URI.
   const PHOTOS = photosData;
   
@@ -1611,7 +1524,7 @@ export function initArtifact() {
   
   const TYPEG = t => /Park|Nature|Zoo|Playground/.test(t) ? 'Parks and nature' : /Hawker|Market/.test(t) ? 'Food and markets' : /Museum|Mosque|Temple|Arts|Performing|Monument|Heritage/.test(t) ? 'Culture and heritage' : /housing|Civic|Community|Library/i.test(t) ? 'Housing, civic, community' : /Education|Research|Hospital/.test(t) ? 'Education, research, health' : /Hotel|Residential/.test(t) ? 'Hotels and residential' : /Retail|Mixed|Airport|Observation|Integrated|Sports|Bridge|Infrastructure/.test(t) ? 'Retail, mixed-use, transport' : 'Other';
   const cvRow = (label, n, max) => `<div class="cvr"><span>${esc(label)}</span><i style="width:${Math.max(4,n/max*100)}%"></i><b>${n}</b></div>`;
-  $('cvStats').innerHTML = [[CG.buildings.length,'buildings listed'],[fmt(realP),'public comments, real (+'+fmt(sumP-realP)+' sample)'],[fmt(realE),'expert write-ups, real (+'+fmt(sumE-realE)+' sample)'],[nWith+' of 55','planning areas with a building'],[nSolid+' of 55','areas with 30+ real public comments']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  $('cvStats').innerHTML = [[CG.buildings.length,'buildings listed'],[fmt(realP),'public comments, real'+(sumP>realP ? ' (+'+fmt(sumP-realP)+' sample)' : '')],[fmt(realE),'expert write-ups, real'+(sumE>realE ? ' (+'+fmt(sumE-realE)+' sample)' : '')],[nWith+' of 55','planning areas with a building'],[nSolid+' of 55','areas with 30+ real public comments']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
   const tl = {icon:'Landmarks',known:'Well known',everyday:'Everyday places'};
   $('cvTier').innerHTML = ['icon','known','everyday'].map(k=>cvRow(tl[k], nTier(k), CG.buildings.length)).join('');
   const tc = {}; CG.buildings.forEach(b=>{ const g = TYPEG(b.type); tc[g] = (tc[g]||0)+1; });
