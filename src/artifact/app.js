@@ -304,7 +304,7 @@ export function initArtifact() {
     const meta = [title(b.area), b.type, yr].filter(Boolean).join(' · ');
     // Pop-up layout: photo (if any) → name/meta/award → "Both value" featured → public/expert side by side, smaller → source line → button
     const ph = photosData[b.id];
-    const side = (label, c, bg, fg, arr) => `<div class="pv-side" style="--c:${c}"><div class="h">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--bg:${bg};--fg:${fg}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
+    const side = (label, c, bg, fg, arr) => `<div class="pv-side" style="--c:${c}"><div class="h">${label}</div><div class="v">${arr.length ? top(arr).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>Nothing stands out</em>'}</div></div>`;
     $('pop').innerHTML = `${ph && ph.src ? `<div class="pop-ph"><img src="${esc(ph.src)}" alt="${esc(b.name)}">${ph.credit ? `<span class="cr">${esc(ph.credit)}</span>` : ''}</div>` : ''}
       <h3 id="popT">${esc(b.name)}</h3>
       <div class="meta">${esc(meta)}</div>
