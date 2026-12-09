@@ -2723,3 +2723,15 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 
 /* ==== Award trends: PDA on the winners bar in the site blue, the complement of the SIA yellow so the two stand apart ==== */
 #awardsView .erasum .wst i.p{background:#2B3FE0}
+
+/* ==== Map hero: big title colours, "Common" orange and "Ground" beige ==== */
+#hero3 h1 .cw{color:#F05628}
+#hero3 h1 .co{color:#F4EDE0}
+
+/* ==== Map hero: "See it on the map" hover animation (arrow glides right, a thicker white line sweeps in under the text) ==== */
+#hero3 .bod .go{position:relative;gap:6px}
+#hero3 .bod .go .ar{display:inline-block;transition:transform .35s cubic-bezier(.3,.7,.2,1)}
+#hero3 .bod .go::after{content:'';position:absolute;left:0;right:0;top:calc(85% - 1px);height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.3,.7,.2,1)}
+#hero3 .bod .go:is(:hover,:focus-visible) .ar{transform:translateX(6px)}
+#hero3 .bod .go:is(:hover,:focus-visible)::after{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){#hero3 .bod .go .ar,#hero3 .bod .go::after{transition:none}}
