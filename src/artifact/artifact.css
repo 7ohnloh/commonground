@@ -3276,3 +3276,8 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 #sentimentView .mxd .k-oc{fill:#DCE9EE}
 /* whole-complex callout: above the drawing, no leader */
 #sentimentView .mx-co.mx-co-all{left:0;right:auto;top:6px;width:260px;--pc:#141414}
+
+/* ==== Landing page + Award trends: header stays on top, slides away on scroll down, back on scroll up (same as building pages; JS in app.js live()) ==== */
+body:has(#homeView:not([hidden])) header.mast,body:has(#awardsView:not([hidden])) header.mast{position:sticky;top:0;z-index:41;background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax);transition:transform .25s ease}
+body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#awardsView:not([hidden])) header.mast{transform:translateY(-100%)}
+@media (prefers-reduced-motion:reduce){body:has(#homeView:not([hidden])) header.mast,body:has(#awardsView:not([hidden])) header.mast{transition:none}}

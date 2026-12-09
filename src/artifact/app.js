@@ -919,7 +919,7 @@ export function initArtifact() {
         if (/^#sentiment-/.test(to) && to !== from){ NAV.o[to] = { hash: from, y: scrollY, label: placeName(from) }; try { sessionStorage.setItem('cgOrigins', JSON.stringify(NAV.o)); } catch(e){} }
       });
       const hdr = document.querySelector('header.mast'); let lastY = scrollY;
-      const live = () => { const v = $('sentimentView'); return !v.hidden && v.classList.contains('has-vis') && v.dataset.top === 'C'; };
+      const live = () => { const v = $('sentimentView'); return (!v.hidden && v.classList.contains('has-vis') && v.dataset.top === 'C') || !$('homeView').hidden || !$('awardsView').hidden; }; // landing page and Award trends hide the header on scroll too
       const show = on => document.body.classList.toggle('cg-hdr-hide', !on);
       // While the building explorer is pinned, keep the header tucked away: scrolling back a part (or the explorer's snap) should not bring it down.
       const inMx = () => { const t = document.querySelector('#mx:not([hidden]) .mx-track'); if (!t) return false; const r = t.getBoundingClientRect(); return r.top <= 1 && r.bottom >= innerHeight - 1; };
