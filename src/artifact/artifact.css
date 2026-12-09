@@ -2738,3 +2738,6 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #hero3 .bod .go:is(:hover,:focus-visible) .ar{transform:translateX(6px)}
 #hero3 .bod .go:is(:hover,:focus-visible)::after{transform:scaleX(1)}
 @media (prefers-reduced-motion:reduce){#hero3 .bod .go .ar,#hero3 .bod .go::after{transition:none}}
+
+/* ==== Map: "Map limits" button, white text when selected ==== */
+#mapSec .modebar .mode.lim[aria-pressed="true"],#mapSec .modebar .mode.lim[aria-pressed="true"] :is(.t,.t b,.q){color:#fff}
