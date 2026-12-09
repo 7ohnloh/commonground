@@ -415,5 +415,288 @@
     "src": "photos/smota.jpg",
     "credit": "Photo: Nathan Choe, CC BY 3.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Mary_of_the_Angels,_Singapore_-_20100122-01.jpg"
+  },
+  "cgdn": {
+    "src": "photos/cgdn.jpg",
+    "credit": "Photo: Roisingeorginabrown21, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chinese_Garden,_Singapore_-_20151026.jpg"
+  },
+  "demp": {
+    "src": "photos/demp.jpg",
+    "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Highwood,_Tanglin_Village.JPG"
+  },
+  "jlg": {
+    "src": "photos/jlg.jpg",
+    "credit": "Photo: Stefan Fussan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jurong_Lake_Gardens_Stoneboat_0005.jpg"
+  },
+  "lasl": {
+    "src": "photos/lasl.jpg",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:LASALLE_College_of_the_Arts_City_Campus_(2025)_-_img_02.jpg"
+  },
+  "mdcp": {
+    "src": "photos/mdcp.jpg",
+    "credit": "Photo: Froming1132, CC0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:224_Mediacorp_Campus_Building.jpg"
+  },
+  "mfp": {
+    "src": "photos/mfp.jpg",
+    "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_Walk_Telok_Blangah_Hill_Park.jpg"
+  },
+  "newt": {
+    "src": "photos/newt.jpg",
+    "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre-temp.JPG"
+  },
+  "ppor": {
+    "src": "photos/ppor.jpg",
+    "credit": "Photo: Uzoma Ozurumba, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_skyscrapers_2.jpg"
+  },
+  "refl": {
+    "src": "photos/refl.jpg",
+    "credit": "Photo: Stankn, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Reflections_at_Keppel_Bay_(dawn).jpg"
+  },
+  "rp": {
+    "src": "photos/rp.jpg",
+    "credit": "Photo: Republic Polytechnic, public domain, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:RepublicPolytechnic-reflectingpool-20061129.jpg"
+  },
+  "sutd": {
+    "src": "photos/sutd.jpg",
+    "credit": "Photo: Smuconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_University_of_Technology_and_Design_-_20150602-04.jpg"
+  },
+  "sand": {
+    "src": "photos/sand.jpg",
+    "credit": "Photo: Aedas, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sandcrawler_CX2-1_Singapore,_2_(cropped).jpg"
+  },
+  "satb": {
+    "src": "photos/satb.jpg",
+    "credit": "Photo: Kbseah, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Satay_by_the_Bay_(94410).jpg"
+  },
+  "sitp": {
+    "src": "photos/sitp.jpg",
+    "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Institute_of_Technology_Punggol_Campus_07-08-2025(2).jpg"
+  },
+  "shub": {
+    "src": "photos/shub.jpg",
+    "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg"
+  },
+  "sjch": {
+    "src": "photos/sjch.jpg",
+    "credit": "Photo: Gnoeee, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Joseph%27s_Church_Victoria_street_Singapore.jpg"
+  },
+  "stct": {
+    "src": "photos/stct.jpg",
+    "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:State_Court_Tower,_Singapore_-_2022-07-26.jpg"
+  },
+  "tpc": {
+    "src": "photos/tpc.jpg",
+    "credit": "Photo: Jussun, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanjong_Pagar_Centre.jpg"
+  },
+  "tek": {
+    "src": "photos/tek.jpg",
+    "credit": "Photo: Kari.Shouur, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tekka_Centre_Wet_Market.jpg"
+  },
+  "cbs": {
+    "src": "photos/cbs.jpg",
+    "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Blessed_Sacrament_Church,_Singapore_(Commonwealth)_(2025)_-_img_03.jpg"
+  },
+  "cnbvm": {
+    "src": "photos/cnbvm.jpg",
+    "credit": "Photo: Alveolate, public domain, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_of_the_Blessed_Virgin_Mary,_Dec_07.jpg"
+  },
+  "enab": {
+    "src": "photos/enab.jpg",
+    "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Block_B,_Enabling_Village,_Singapore.jpg"
+  },
+  "lia": {
+    "src": "photos/lia.jpg",
+    "credit": "Photo: alex.ch, CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Singapore_-_20070108.jpg"
+  },
+  "nex": {
+    "src": "photos/nex.jpg",
+    "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nex_4.jpg"
+  },
+  "sde13": {
+    "src": "photos/sde13.jpg",
+    "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_E_of_the_National_University_of_Singapore_20210426_165548.jpg"
+  },
+  "sde4": {
+    "src": "photos/sde4.jpg",
+    "credit": "Photo: Joshua Rommel Hayag Vargas, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:NUS_SDE4,_February_2020.jpg"
+  },
+  "mcre": {
+    "src": "photos/mcre.jpg",
+    "credit": "Photo: Jnzl, CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandai_Crematorium_and_Columbarium_Complex_Overview_5,_2015.jpg"
+  },
+  "otah": {
+    "src": "photos/otah.jpg",
+    "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Our_Tampines_Hub_Singapore_April_2026.jpg"
+  },
+  "prp": {
+    "src": "photos/prp.jpg",
+    "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Field_ringed_by_trees_at_Pasir_Ris_Park,_with_sea_in_the_distance.jpg"
+  },
+  "ppc": {
+    "src": "photos/ppc.jpg",
+    "credit": "Photo: W. Bulach, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:.00_3556_People%27s_Park_Complex_in_Singapore.jpg"
+  },
+  "pwt": {
+    "src": "photos/pwt.jpg",
+    "credit": "Photo: Aatu Dorochenko, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Waterway_Terrace_I_HDB_flats_photographed_from_the_rooftop_of_Waterway_Terrace_II.jpg"
+  },
+  "sbp": {
+    "src": "photos/sbp.jpg",
+    "credit": "Photo: MapStaringEnthusiast, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sembawang_Hot_Spring_02.jpg"
+  },
+  "sprk": {
+    "src": "photos/sprk.jpg",
+    "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:SparkleTots_at_Punggol_20261010_164205.jpg"
+  },
+  "sbwr": {
+    "src": "photos/sbwr.jpg",
+    "credit": "Photo: FN-082, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_202408_9.jpg"
+  },
+  "tmal": {
+    "src": "photos/tmal.jpg",
+    "credit": "Photo: cattan2011, CC BY 2.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tampines_Mall,_Singapore.jpg"
+  },
+  "wcc": {
+    "src": "photos/wcc.jpg",
+    "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Civic_Centre_15-05-2024(2).jpg"
+  },
+  "wwp": {
+    "src": "photos/wwp.jpg",
+    "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Waterfront_Park_15-05-2024(31).jpg"
+  },
+  "kscn": {
+    "src": "photos/kscn.jpg",
+    "credit": "Photo via The Straits Times, used for non-commercial academic purposes",
+    "source": "https://www.straitstimes.com/singapore/award-winning-keppel-south-central-obayashi-singapore-cbd-building"
+  },
+  "mrfh": {
+    "src": "photos/mrfh.jpg",
+    "credit": "Photo via Sassy Mama, used for non-commercial academic purposes",
+    "source": "https://www.sassymamasg.com/travel-mandai-rainforest-resort-banyan-tree-singapore/"
+  },
+  "sjc": {
+    "src": "photos/sjc.jpg",
+    "credit": "Photo via ArchDaily, used for non-commercial academic purposes",
+    "source": "https://www.archdaily.com/1014551/surbana-jurong-campus-safdie-architects"
+  },
+  "r61": {
+    "src": "photos/r61.jpg",
+    "credit": "Photo via Easy Offices, used for non-commercial academic purposes",
+    "source": "https://www.easyoffices.com/sg/available-office-space/singapore/-61-robinson-road-6324"
+  },
+  "alkf": {
+    "src": "photos/alkf.jpg",
+    "credit": "Photo via Singapore Architect, used for non-commercial academic purposes",
+    "source": "https://singaporearchitect.sg/awards/projects/alkaff-courtview--alkaff-lakeview"
+  },
+  "jtc3": {
+    "src": "photos/jtc3.jpg",
+    "credit": "Photo via Singapore Architect, used for non-commercial academic purposes",
+    "source": "https://singaporearchitect.sg/awards/projects/jtc-cleantech-three"
+  },
+  "mfsp": {
+    "src": "photos/mfsp.jpg",
+    "credit": "Photo via My First Skool, used for non-commercial academic purposes",
+    "source": "https://www.myfirstskool.com/our-centres/3-pasir-ris-drive/"
+  },
+  "ntus": {
+    "src": "photos/ntus.jpg",
+    "credit": "Photo: Kevin Siyuan, via Squiremech, used for non-commercial academic purposes",
+    "source": "https://www.squiremech.com/projects/ntu-academic-building-south"
+  },
+  "nue7": {
+    "src": "photos/nue7.jpg",
+    "credit": "Photo via Architects 61, used for non-commercial academic purposes",
+    "source": "https://a61.com.sg/projects/nus-e7"
+  },
+  "com3": {
+    "src": "photos/com3.jpg",
+    "credit": "Photo via Modern Building Materials, used for non-commercial academic purposes"
+  },
+  "soka": {
+    "src": "photos/soka.jpg",
+    "credit": "Photo via ArchDaily, used for non-commercial academic purposes",
+    "source": "https://www.archdaily.com/1014584/punggol-soka-centre-formwerkz-architects"
+  },
+  "skpk": {
+    "src": "photos/skpk.jpg",
+    "credit": "Photo via Stacked Homes, used for non-commercial academic purposes",
+    "source": "https://stackedhomes.com/skyparc-dawson-review/#sh.dcrdbf"
+  },
+  "nlib": {
+    "src": "photos/nlib.jpg",
+    "credit": "Photo via NLB, used for non-commercial academic purposes",
+    "source": "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations"
+  },
+  "nmus": {
+    "src": "photos/nmus.jpg",
+    "credit": "Photo via Ocula, used for non-commercial academic purposes",
+    "source": "https://ocula.com/institutions/national-museum-of-singapore/"
+  },
+  "hbb": {
+    "src": "photos/hbb.jpg",
+    "credit": "Photo via ArchDaily, used for non-commercial academic purposes",
+    "source": "https://www.archdaily.com/897347/heartbeat-at-bedok-ong-and-ong-pte-ltd/5b368adaf197cc616c00003c-heartbeat-at-bedok-ong-and-ong-pte-ltd-image"
+  },
+  "jeg": {
+    "src": "photos/jeg.jpg",
+    "credit": "Photo via Henning Larsen, used for non-commercial academic purposes"
+  },
+  "utown": {
+    "src": "photos/utown.jpg",
+    "credit": "Photo: Rory Daniel, via DP Architects, used for non-commercial academic purposes",
+    "source": "https://www.dpa.com.sg/projects/nus-university-town/"
+  },
+  "sktr": {
+    "src": "photos/sktr.jpg",
+    "credit": "Photo via Archello, used for non-commercial academic purposes",
+    "source": "https://archello.com/project/skyterrace-dawson"
+  },
+  "skyv": {
+    "src": "photos/skyv.jpg",
+    "credit": "Photo via Stacked Homes, used for non-commercial academic purposes",
+    "source": "https://stackedhomes.com/skyville-dawson-review/#sh.rsxxfq"
+  },
+  "cnpy": {
+    "src": "photos/cnpy.jpg",
+    "credit": "Photo via Capitaland, used for non-commercial academic purposes",
+    "source": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/may/capitaland-officially-opens-s-1-4-b-geneo.html"
   }
 }
