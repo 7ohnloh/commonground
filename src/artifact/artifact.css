@@ -2723,3 +2723,6 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 
 /* ==== Award trends: PDA on the winners bar in the site blue, the complement of the SIA yellow so the two stand apart ==== */
 #awardsView .erasum .wst i.p{background:#2B3FE0}
+
+/* ==== Map: public-only "everyday places" pop-up (no expert side, short note why) ==== */
+#mapSec #pop .pv-only .po-note{margin:10px 0 0;font-size:12px;line-height:1.4;color:var(--muted)}

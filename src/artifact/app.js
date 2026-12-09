@@ -38,6 +38,13 @@ export function initArtifact() {
   const bothReal = b => b.pubReal && b.expReal, realBs = CG.buildings.filter(bothReal);
   const mRP = realBs.reduce((s,b)=>s+b.P,0)/Math.max(1,realBs.length), mRE = realBs.reduce((s,b)=>s+b.E,0)/Math.max(1,realBs.length);
   const gap = (P,E,p0,e0) => { const p=P/p0, e=E/e0; return (p+e) ? (p-e)/(p+e) : 0; };
+  // Public-only "everyday places": malls, food centres, parks and attractions. Experts rarely write about them, so they have no expert
+  // numbers (cg.json, 9 Dec) and stay out of Gap. Their public comments still count in Value dimensions and Map limits.
+  const PUBLIC_ONLY = new Set(['gsm','tphub','wwp','srp','prp','lgl','zoo','sbp','nex','flyr','merl','sunt','ion','ngac','fcp','cgdn','dxp','krp','demp','tek','ccx','npc','amkh','bedr','admp','wcc','wrl','wayp','pwp','newt','maxw','btnr','sbwr','hpv','bbc','labp','mfp','hort','jun8','tmal','clem']);
+  const gapP = a => a.P - CG.buildings.reduce((s,b) => s + (b.area===a.id && PUBLIC_ONLY.has(b.id) ? b.P : 0), 0);
+  const gapN = a => CG.buildings.filter(b => b.area===a.id && PUBLIC_ONLY.has(b.id)).length;
+  const gRich = CG.areas.filter(a => gapP(a) >= THIN);
+  const mGP = gRich.reduce((s,a)=>s+gapP(a),0)/Math.max(1,gRich.length), mGE = gRich.reduce((s,a)=>s+a.E,0)/Math.max(1,gRich.length);
   const maxEv = Math.max(...CG.areas.map(a => Math.log(1+a.P+a.E*8)));
   const maxPop = Math.max(...CG.areas.map(a => a.pop));
   const dimMax = DIMS.map((d,i) => Math.max(...CG.areas.map(a => a.pub[i]+a.exp[i])));
@@ -64,8 +71,9 @@ export function initArtifact() {
       S.dims.forEach(i => { const idx = ((a.pub[i]+a.exp[i])/(a.P+a.E)) / dimMean[i]; const wt = Math.pow(idx,5); const c=rgb(DCOL[i]); acc=acc.map((v,k)=>v+c[k]*wt); w+=wt; vol+=(a.pub[i]+a.exp[i])/dimMax[i]; });
       return mix(C.paper, hex(acc.map(v=>v/w)), .3+.65*Math.min(1, Math.sqrt(vol/S.dims.length)));
     }
-    if (a.P < THIN) return C.paper;
-    return ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2);
+    const gp = gapP(a);   // Gap leaves out public-only everyday places
+    if (gp < THIN) return C.paper;
+    return ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(gp,a.E,mGP,mGE)*1.15+1)/2);
   }
   
   // Build static layers
@@ -243,7 +251,7 @@ export function initArtifact() {
     ringEls.forEach((e,i)=>e.setAttribute('opacity', (h && h.k==='b' && h.x===CG.buildings[i]) || S.open===CG.buildings[i] ? 1 : 0));
     if (!(h && h.k==='a') || dragging()) { $('tip').hidden = true; return; }
     const a = h.x, thin = a.P < THIN, none = a.P === 0; let l1 = '', l2 = '';
-    if (S.mode==='gap') { const g=gap(a.P,a.E,mP,mE); l1 = none ? 'No buildings tracked here yet' : thin ? 'Not enough evidence yet' : (Math.abs(g)<.15 ? 'Balanced attention' : (g>0?'Public-led':'Expert-led')); l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert across '+a.n+' building'+(a.n===1?'':'s'); }
+    if (S.mode==='gap') { const gp=gapP(a), po=gapN(a), g=gap(gp,a.E,mGP,mGE); l1 = none ? 'No buildings tracked here yet' : gp < THIN ? 'Not enough evidence yet' : (Math.abs(g)<.15 ? 'Balanced attention' : (g>0?'Public-led':'Expert-led')); l2 = none ? '' : fmt(gp)+' public · '+fmt(a.E)+' expert across '+(a.n-po)+' building'+(a.n-po===1?'':'s')+(po ? ' (not counting '+po+' public-only place'+(po===1?'':'s')+')' : ''); }
     if (S.mode==='silence') { l1 = none ? 'We haven’t found evidence here yet' : thin ? 'Little found here so far' : 'Enough found to compare'; l2 = none ? '' : 'Found so far: '+fmt(a.P)+' public · '+fmt(a.E)+' expert'; }
     if (S.mode==='value') {
       if (thin) { l1 = none ? 'No buildings tracked here yet' : 'Not enough evidence yet'; l2 = none ? '' : fmt(a.P)+' public · '+fmt(a.E)+' expert (needs '+THIN+' public)'; }
@@ -301,12 +309,12 @@ export function initArtifact() {
       <h3 id="popT">${esc(b.name)}</h3>
       <div class="meta">${esc(meta)}</div>
       ${b.award ? `<span class="award">${esc(b.award)}</span>` : ''}
-      <div class="pv-both"><div class="h">Both value</div><div class="v">${both.length ? top(both).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>No shared value stands out</em>'}</div></div>
+      ${PUBLIC_ONLY.has(b.id) ? `<div class="pv-both pv-only"><div class="h">Public mentions most</div><div class="v">${DIMS.map((d,i)=>[d,b.pub[i]]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).slice(0,3).map(([d])=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') || '<em>Nothing stands out</em>'}</div><p class="po-note">Everyday place: public comments only. Experts rarely write about places like this, so there is no expert comparison.</p></div>` : `<div class="pv-both"><div class="h">Both value</div><div class="v">${both.length ? top(both).map(d=>`<span style="--c:${DCOL[DIMS.indexOf(d)]}">${esc(d)}</span>`).join('') : '<em>No shared value stands out</em>'}</div></div>
       <div class="pv-split">
         ${side('Public values more','#D45A7A','#FBE8ED','#8A2E4A',pubM)}
         ${side('Experts value more','#E0A714','#FDF5DE','#7A5A08',expM)}
-      </div>
-      <div class="meta src">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}</div>
+      </div>`}
+      <div class="meta src">Based on ${fmt(b.P)} public comment${b.P===1?'':'s'}${b.pubReal||!b.P?'':' (sample)'} ${PUBLIC_ONLY.has(b.id) ? '' : ` · ${fmt(b.E)} expert source${b.E===1?'':'s'}${b.expReal||!b.E?'':' (sample)'}`}</div>
       <a class="explore" href="#sentiment-${b.id}">Explore sentiment analysis <span aria-hidden="true">→</span></a>`;
     $('pop').hidden = false; placePop(); readout();
   }
@@ -1377,7 +1385,7 @@ export function initArtifact() {
     const s1 = mk('svg',{viewBox:'14 0 980 642'}, $('pvMap'));
     const ps = CG.areas.map((a,i) => { const pth = mk('path',{d:a.d,class:'pv-area'}, s1); pth.style.transitionDelay = (a.cx/980*0.5).toFixed(2)+'s'; return [pth,a]; });
     const card1 = $('pvMap').closest('.tcard');
-    const paint = on => ps.forEach(([pth,a]) => pth.style.fill = on ? (a.P < THIN ? '#ECE8E0' : ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(a.P,a.E,mP,mE)*1.15+1)/2)) : '');
+    const paint = on => ps.forEach(([pth,a]) => pth.style.fill = on ? (gapP(a) < THIN ? '#ECE8E0' : ramp([C.blue,C.blueP,C.blueP,C.neu,C.oraP,C.oraP,C.ora],(gap(gapP(a),a.E,mGP,mGE)*1.15+1)/2)) : '');   // same Gap as the map: public-only places left out
     card1.addEventListener('mouseenter',()=>paint(true)); card1.addEventListener('mouseleave',()=>paint(false));
     if (matchMedia('(hover: none)').matches) paint(true);
     // mini radar of the example building
@@ -1420,7 +1428,7 @@ export function initArtifact() {
   function renderSoWhat(){
     const rich = CG.areas.filter(a=>a.P>=THIN), m = S.mode; let html = '', sub = '';
     if (m==='gap') {
-      const g = rich.map(a=>[a, gap(a.P,a.E,mP,mE)]);
+      const g = gRich.map(a=>[a, gap(gapP(a),a.E,mGP,mGE)]);   // same Gap as the map: public-only places left out
       const ex = g.filter(x=>x[1]<-.15).sort((a,b)=>a[1]-b[1]).slice(0,3).map(x=>title(x[0].id));
       const pu = g.filter(x=>x[1]>.15).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>title(x[0].id));
       const bg = realBs.map(b=>[b, gap(b.P,b.E,mRP,mRE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
