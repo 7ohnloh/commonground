@@ -3214,6 +3214,31 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 #homeView #mapSec .chip[aria-pressed=true]{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-weight:600}
 #homeView #mapSec .chip[aria-pressed=true]:before{background:var(--c)}
 
+/* ==== Award trends: PDA on the winners bar in the site blue, the complement of the SIA yellow so the two stand apart ==== */
+#awardsView .erasum .wst i.p{background:#2B3FE0}
+
+/* ==== Map: public-only "everyday places" pop-up (no expert side, short note why) ==== */
+#mapSec #pop .pv-only .po-note{margin:10px 0 0;font-size:12px;line-height:1.4;color:var(--muted)}
+
+/* ==== Map hero: big title colours, "Common" orange and "Ground" beige ==== */
+#hero3 h1 .cw{color:#F05628}
+#hero3 h1 .co{color:#F4EDE0}
+
+/* ==== Map hero: "See it on the map" hover animation (arrow glides right, a thicker white line sweeps in under the text) ==== */
+#hero3 .bod .go{position:relative;gap:6px}
+#hero3 .bod .go .ar{display:inline-block;transition:transform .35s cubic-bezier(.3,.7,.2,1)}
+#hero3 .bod .go::after{content:'';position:absolute;left:0;right:0;top:calc(85% - 1px);height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.3,.7,.2,1)}
+#hero3 .bod .go:is(:hover,:focus-visible) .ar{transform:translateX(6px)}
+#hero3 .bod .go:is(:hover,:focus-visible)::after{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){#hero3 .bod .go .ar,#hero3 .bod .go::after{transition:none}}
+
+/* ==== Map: pop-up value pills match the selected value pills in view B ==== */
+#mapSec #pop :is(.pv-both,.pv-side) .v span{display:inline-flex;align-items:center;gap:6px;min-height:0;padding:3px 10px 3px 8px;border:1px solid var(--c);border-radius:999px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-size:var(--type-label,13px);font-weight:600;line-height:1.5}
+#mapSec #pop :is(.pv-both,.pv-side) .v span::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:var(--c)}
+
+/* ==== Map: building pills in the side panel keep their text centred when a long name wraps ==== */
+#mapSec .mapbox :is(#swGrid,.sw) .bl button{padding:6px 12px;line-height:1.3}
+
 /* ==== Building page: MBS closest/furthest match, linked names ==== */
 #sentimentView .twin .tw-card .tx .nm a{color:inherit;text-decoration:none}
 #sentimentView .twin .tw-card .tx .nm a:hover{color:#F05628;text-decoration:underline}
