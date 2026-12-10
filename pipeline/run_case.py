@@ -21,10 +21,12 @@ tagged again) only when the feature list changes; delete reference/<id>-sheet.xl
     3  case_site_model.py        parks: drawing model from OpenStreetMap + explorer settings
     4  case_export_sheet.py     page data -> src/artifact/data/<id>-case-study/
        case_build_about.py      fact sheet (about.json)
+       case_sync_map.py         the deep dive's counts into cg.json, so the map shows the same numbers
     5  case_draw_explorer.py    explorer drawing (explorer.json), when there is a model
+       case_picks.py            Claude picks each part card's description, key values and quotes (picks.json)
     6  case_fetch_photos.py     free-licence photos from Wikimedia Commons
 
-Drafting (0) and tagging (2) are done by Claude. With no API key they run in a Claude Code session: the
+Drafting (0), tagging (2) and the card picks (5) are done by Claude. With no API key they run in a Claude Code session: the
 script writes the texts and rules, stops with exit code 2 and says where; Claude writes the answers; run the
 same command again and it carries on. The page finds the new case study by itself (app.js looks for
 data/*-case-study/ folders), so no code change is needed.
@@ -177,6 +179,9 @@ def main(argv=None):
     (out / "tier.json").write_text(json.dumps({"_note": "Written by pipeline/run_case.py. The page reads it to say why there is no part-by-part view.",
                                                "tier": tier, "reason": reason, "public": n_pub, "tier1_min": T1}, indent=1) + "\n", encoding="utf-8")
 
+    # 4b. Map: the heat map, the map popup and Value shapes show the deep dive's own counts
+    run(P / "case_sync_map.py", slug)
+
     # 5. Drawing
     if tier == 1 and "explorer" in s and site.exists():
         run(P / "case_draw_explorer.py", slug)
@@ -184,6 +189,20 @@ def main(argv=None):
     else:
         drawing = ("none: tier 2, fewer than %d public comments" % T1 if reason == "comments" else
                    "none: no drawing model could be made from OpenStreetMap (set \"osm_name\" in the settings to try another name)")
+
+    # 5b. Card picks for the explorer's part cards (Claude): description, label, key values, quotes per part.
+    #     Asked again whenever the tags change; the page has a fallback for parts without picks.
+    if tier == 1 and (out / "explorer.json").exists():
+        pk = RAW / f"case_{slug}_picks"
+        if not newer(out / "picks.json", out / "tags.json"):
+            if not newer(pk / "answer.json", out / "tags.json"):
+                if (pk / "answer.json").exists():
+                    (pk / "answer.json").unlink()  # picks for older tags would point at quotes that may be gone
+                run(P / "case_picks.py", slug, "--export")
+                wait(f"read {pk.relative_to(ROOT)}/rules.md, parts.json and facts.json, write answer.json there.")
+            run(P / "case_picks.py", slug, "--import")
+    elif (out / "picks.json").exists():
+        (out / "picks.json").unlink()
 
     # 6. Photos
     run(P / "case_fetch_photos.py", slug)

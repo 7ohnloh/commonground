@@ -605,11 +605,11 @@ export function initArtifact() {
   const MBS = { data:null, load:null };
   const CASE_FILES = {};
   Object.keys(VIS).forEach(id=>{ CASE_FILES[id] = () => Promise.all(
-    ['tags','features','comments','meta','findings','keyfindings','explorer','tier'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
+    ['tags','features','comments','meta','findings','keyfindings','explorer','tier','picks'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
   MBS.cache = {};
-  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp,tr]) =>
+  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp,tr,pk]) =>
     ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
-       explorer:xp ? xp.default : null, tier:tr ? tr.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
+       explorer:xp ? xp.default : null, tier:tr ? tr.default : null, picks:pk ? pk.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
   // "Sources behind this" on a case-study page lists every comment in the sheet (data/<id>-case-study/comments.json),
   // not only the few excerpts in quotes.json. Other buildings keep the quotes.json list.
   const _renderQuotes = renderResources;
@@ -1293,6 +1293,9 @@ export function initArtifact() {
       shoppes:'The Shoppes, a 74,000 m² retail arcade in the podium with 270+ stores and food outlets, part of the Grand Arcade spine.',
       access:'Getting there: Bayfront MRT, buses, and walking links to Gardens by the Bay and the waterfront.'
     };
+    // Other case studies use the same card. Their picks come from picks.json (pipeline/case_picks.py); a part with no
+    // picks keeps the sheet's feature description, the sheet's label, its most mentioned values and the first quotes.
+    if (XP) STEPS.forEach(id=>{ MBSPICK[id] = Object.assign({ about: D[id].ctx }, ((MBS.data.picks || {}).parts || {})[id] || {}); });
     Object.keys(MBSPICK).forEach(k=>{ const o = MBSPICK[k]; o.v2 = true; o.lens = o.lens || 'pub'; if (!o.about) o.about = MBSABOUT[k]; });
     // p / e = share of all public comments / expert texts on the building that are about this part
     const T = {};
