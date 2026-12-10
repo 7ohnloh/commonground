@@ -139,5 +139,44 @@ class BuildAndExport(unittest.TestCase):
         self.assertEqual(meta["feature_parts"], {"Upper floors": ["decks"]})
 
 
+
+@unittest.skipUnless(HAVE_XLSX, "openpyxl not installed")
+class FetchComments(unittest.TestCase):
+    """case_build_sheet writes the building's CSV straight from pipeline/raw/ (no pull in tests)."""
+
+    def setUp(self):
+        import case_build_sheet
+        self.m = case_build_sheet
+        self.dir = Path(tempfile.mkdtemp())
+        self.old = (self.m.RAW, self.m.EXPORTS)
+        self.m.RAW, self.m.EXPORTS = self.dir, self.dir / "exports"
+
+    def tearDown(self):
+        self.m.RAW, self.m.EXPORTS = self.old
+        shutil.rmtree(self.dir)
+
+    def test_writes_only_this_building(self):
+        mentions = [
+            {"id": "a1", "building_id": "mbs", "group": "public", "source": "google", "text": "Big hotel.",
+             "filter": {"status": "kept"}},
+            {"id": "b1", "building_id": "other", "group": "public", "source": "google", "text": "Elsewhere.",
+             "filter": {"status": "kept"}},
+        ]
+        (self.dir / "filtered.json").write_text(json.dumps(mentions), encoding="utf-8")
+        out = self.m.fetch_comments("mbs", pull=False)
+        with out.open(encoding="utf-8-sig") as fh:
+            rows = list(csv.DictReader(fh))
+        self.assertEqual([r["comment id"] for r in rows], ["a1"])
+        self.assertEqual(rows[0]["counts?"], "yes")
+
+    def test_no_raw_data(self):
+        self.assertIsNone(self.m.fetch_comments("mbs", pull=False))
+
+    def test_unknown_building_stops(self):
+        (self.dir / "filtered.json").write_text("[]", encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            self.m.fetch_comments("nope", pull=False)
+
+
 if __name__ == "__main__":
     unittest.main()
