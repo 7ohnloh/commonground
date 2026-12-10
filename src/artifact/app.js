@@ -1905,7 +1905,7 @@ export function initArtifact() {
     $('lc').style.display = yr ? 'none' : ''; $('bc').style.display = yr ? '' : 'none';
     AW.pin = null;
     if (yr) renderYear();
-    else { $('mH').textContent = 'How the balance of values has shifted'; $('mSub').textContent = 'Each line is one value, tracking how many award winners mention it each year.';
+    else { $('mH').textContent = 'Which values juries reward, over time'; $('mSub').textContent = 'Each line is one value, tracking how many award winners mention it each year.';
       AW.era = Math.max(0, eraIx(AW.year)); renderEras(); if (AW.built) updateYear(true); }
     dirSync();
   }
@@ -2115,21 +2115,21 @@ export function initArtifact() {
       const pu = g.filter(x=>x[1]>.15).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>title(x[0].id));
       const bg = realBs.map(b=>[b, gap(b.P,b.E,mRP,mRE)]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3).map(x=>x[0]);
       sub = 'Gap view';
-      html = card('Expert-led areas', `Experts write most about <b>${nameList(ex)}</b>.`, 'Expert writing is concentrated in central areas.', 'Check whether the qualities experts cite are noticed by the people who use these places.')
-           + card('Public-led areas', `The public talk most about <b>${nameList(pu)}</b>.`, 'Everyday places get more public attention than expert attention.', 'Possible design value that is not yet documented by the profession.')
-           + card('Largest gaps', 'Buildings where expert and public attention differ most.', `Only the ${realBs.length} buildings with real data on both sides.`, 'Candidates for a case study or a talk.', bChips(bg));
+      html = card('<i class="swdot exp"></i>Expert-led areas', `Experts write most about <b>${nameList(ex)}</b>.`, 'Expert writing is concentrated in central areas.', 'Ask whether the people who use these places notice what experts praise.')
+           + card('<i class="swdot pub"></i>Public-led areas', `The public talk most about <b>${nameList(pu)}</b>.`, 'Everyday places get more public attention than expert attention.', 'People value something here that architects have not written about yet.')
+           + card('Largest gaps', `Buildings where expert and public attention differ most, among the ${realBs.length} buildings with data on both sides.`, '', 'Good starting points for a case study or a talk.', bChips(bg));
     }
     if (m==='silence') {
       const none = CG.areas.filter(a=>a.P+a.E===0).length;
       const quiet = CG.areas.filter(a=>a.P<THIN && a.pop>=40).sort((a,b)=>b.pop-a.pop).slice(0,3);
-      const thinB = CG.buildings.filter(b=>b.P<40 || b.E<4).slice(0,3);
+      const deep = ['mbs','bamk','fortune-centre'].map(id=>CG.buildings.find(b=>b.id===id)).filter(Boolean);
       sub = 'Map limits';
-      html = card('Not found yet', `We haven’t found evidence in <b>${none} of 55</b> planning areas yet.`, 'This is a limit of our search so far, not a sign that these places lack value.', 'Hold off on conclusions here until we find more.')
-           + card('Where to look next', quiet.length ? `<b>${nameList(quiet.map(a=>title(a.id)))}</b> have many residents but little found so far.` : 'Most populous areas already have something found.', quiet.length ? quiet.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · ') : '', 'Look here first when collecting more comments.')
-           + card('Little found so far', 'We have found only a few public or expert mentions for these buildings.', '', 'Read them as early signals, not findings.', bChips(thinB));
+      html = card('<i class="swdot none"></i>Not found yet', `No evidence found yet in <b>${none} of 55</b> planning areas.`, 'A limit of our search, not of these places.', 'Hold off on conclusions here.')
+           + card('<i class="swdot thin"></i>Where to look next', quiet.length ? `<b>${nameList(quiet.map(a=>title(a.id)))}</b> have many residents but little found.` : 'Most populous areas already have something found.', quiet.length ? `About ${nameList(quiet.map(a=>a.pop+'k'))} residents.` : '', 'Collect comments here first.')
+           + card('<i class="swdot deep"></i>Deepest case studies', 'The buildings with the most data, each with a full case study.', '', 'Start here for the fullest picture.', bChips(deep));
     }
     if (m==='value') {
-      if (!S.dims.length) { $('swGrid').innerHTML = card('No value selected', 'Select a value to see where it is mentioned.', '', 'Values can be combined.'); $('swSub').textContent=''; return; }
+      if (!S.dims.length) { $('swGrid').innerHTML = card('No value selected', 'Pick a value below to see where it comes up.', '', ''); $('swSub').textContent=''; return; }
       const ds = S.dims, many = ds.length > 1;
       const idx = (a,i) => ((a.pub[i]+a.exp[i])/(a.P+a.E))/dimMean[i];
       const score = a => ds.reduce((s,i)=>s+idx(a,i),0)/ds.length;
@@ -2183,9 +2183,9 @@ export function initArtifact() {
       const most = [...CG.buildings].sort((a,b)=>b.aw-a.aw).slice(0,3);
       const bars = `<div class="bars"><div class="br"><span>Awards</span><i style="width:${ca}%;background:#D9A51E"></i><b>${ca}%</b></div><div class="br"><span>Residents</span><i style="width:${cp}%;background:#6B7684"></i><b>${cp}%</b></div></div>`;
       sub = 'Recognition view';
-      html = card('Where awards go', `The city centre holds <b>${ca}%</b> of awards but <b>${cp}%</b> of residents.`, '', 'Awards are concentrated away from where most people live.', bars)
-           + card('Populous, no awards', missing.length ? `<b>${nameList(missing.map(a=>title(a.id)))}</b> have no awarded projects.` : 'Every populous area has at least one award.', missing.map(a=>`~${a.pop}k residents in ${title(a.id)}`).join(' · '), 'Heartland projects could be entered and studied.')
-           + card('Most awarded', 'Buildings with the most awards.', '', 'Check public sentiment before citing them as proof of value.', bChips(most));
+      html = card('<i class="swdot aw"></i>Where awards go', `The city centre holds <b>${ca}%</b> of awards but <b>${cp}%</b> of residents.`, '', 'Most awards go to the centre, where few people live.', bars)
+           + card('<i class="swdot res"></i>Many residents, no awards', missing.length ? `<b>${nameList(missing.map(a=>title(a.id)))}</b> have no awarded projects.` : 'Every populous area has at least one award.', missing.length ? `About ${nameList(missing.map(a=>a.pop+'k'))} residents.` : '', 'Heartland projects here are worth entering for awards, or studying.')
+           + card('<i class="swdot aw"></i>Most awarded', 'Buildings with the most awards.', '', 'Check what the public say before citing them as proof of value.', bChips(most));
     }
     $('swSub').textContent = sub;
     $('swGrid').innerHTML = html;
@@ -2292,13 +2292,16 @@ export function initArtifact() {
   
   const TYPEG = t => /Park|Nature|Zoo|Playground/.test(t) ? 'Parks and nature' : /Hawker|Market/.test(t) ? 'Food and markets' : /Museum|Mosque|Temple|Arts|Performing|Monument|Heritage/.test(t) ? 'Culture and heritage' : /housing|Civic|Community|Library/i.test(t) ? 'Housing, civic, community' : /Education|Research|Hospital/.test(t) ? 'Education, research, health' : /Hotel|Residential/.test(t) ? 'Hotels and residential' : /Retail|Mixed|Airport|Observation|Integrated|Sports|Bridge|Infrastructure/.test(t) ? 'Retail, mixed-use, transport' : 'Other';
   const cvRow = (label, n, max) => `<div class="cvr"><span>${esc(label)}</span><i style="width:${Math.max(4,n/max*100)}%"></i><b>${n}</b></div>`;
-  $('cvStats').innerHTML = [[CG.buildings.length,'buildings listed'],[fmt(realP),'public comments, real'+(sumP>realP ? ' (+'+fmt(sumP-realP)+' sample)' : '')],[fmt(realE),'expert write-ups, real'+(sumE>realE ? ' (+'+fmt(sumE-realE)+' sample)' : '')],[nWith+' of 55','planning areas with a building'],[nSolid+' of 55','areas with 30+ real public comments']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  $('cvStats').innerHTML = [[CG.buildings.length,'','buildings'],[fmt(realP),'','public comments'+(sumP>realP ? ' (+'+fmt(sumP-realP)+' sample)' : '')],[fmt(realE),'','expert write-ups'+(sumE>realE ? ' (+'+fmt(sumE-realE)+' sample)' : '')],[nWith,' / 55','planning areas with a building'],[nSolid,' / 55','areas with 30+ public comments']].map(([a,o,b])=>`<div><b>${a}${o ? `<small>${o}</small>` : ''}</b><span>${b}</span></div>`).join('');
   const tl = {icon:'Landmarks',known:'Well known',everyday:'Everyday places'};
-  $('cvTier').innerHTML = ['icon','known','everyday'].map(k=>cvRow(tl[k], nTier(k), CG.buildings.length)).join('');
+  const td = {icon:'The best-known buildings in the city', known:'Familiar, but not citywide icons', everyday:'Neighbourhood places with little public profile'};
+  const tN = CG.buildings.length, tPc = k => Math.round(nTier(k)/tN*100);
+  $('cvTier').innerHTML = `<div class="cvstack">${['icon','known','everyday'].map(k=>`<i class="t-${k}" style="flex:${nTier(k)}" title="${tl[k]}: ${nTier(k)}"></i>`).join('')}</div>`
+    + ['icon','known','everyday'].map(k=>`<div class="cvtier t-${k}"><span class="cvsw"></span><div><b>${tl[k]}</b><span>${td[k]}</span></div><em>${nTier(k)}<small>${tPc(k)}%</small></em></div>`).join('');
   const tc = {}; CG.buildings.forEach(b=>{ const g = TYPEG(b.type); tc[g] = (tc[g]||0)+1; });
   const tcs = Object.entries(tc).sort((a,b)=>b[1]-a[1]);
   $('cvType').innerHTML = tcs.map(([k,n])=>cvRow(k,n,tcs[0][1])).join('');
-  $('cvNote').textContent = 'Landmarks are the best-known buildings in the city. Everyday places are neighbourhood buildings with little public profile. The target is 100+ buildings with at least a third in the everyday group. Positions are approximate. Award records are scraped from the SIA and PDA sites. Real public comments cover '+CG.buildings.filter(b=>b.pubReal).length+' buildings and real award texts cover '+CG.buildings.filter(b=>b.expReal).length+'. Other buildings still use sample numbers, marked as sample.';
+  $('cvNote').textContent = 'Public comments cover '+CG.buildings.filter(b=>b.pubReal).length+' of '+CG.buildings.length+' buildings and award texts cover '+CG.buildings.filter(b=>b.expReal).length+'. Award records come from the SIA and PDA sites. Map positions are approximate. The aim is 100+ buildings, at least a third of them everyday places.';
   
   applyVB(); update(); route();
 }
