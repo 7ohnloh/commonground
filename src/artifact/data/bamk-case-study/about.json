@@ -1,0 +1,46 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "An ageing concrete drainage canal ran through the old park. Rather than just rebuilding it, the team turned it into a meandering, planted river that still carries floodwater but gives residents soft banks to reach and more habitat for wildlife.",
+ "why": [
+  [
+   "Client",
+   "PUB and NParks (public)"
+  ],
+  [
+   "Designers",
+   "Atelier Dreiseitl Asia (Herbert Dreiseitl); engineer CH2M Hill; bioengineering Geitz & Associates"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "62 ha (park area)"
+  ],
+  [
+   "Features",
+   "Riverside park, naturalised river, flood control, water playground"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2012"
+  ]
+ ],
+ "awards": [
+  "President's Design Award Singapore 2012 - Design of the Year",
+  "World Architecture Festival 2012",
+  "Excellence on the Waterfront Honor Award 2012"
+ ],
+ "sources": "context card (data/context.json), https://pda.designsingapore.org/presidents-design-award/award-recipients/2012/bishan-ang-mo-kio-park.html, https://wikiwand.com/en/articles/Bishan_Park"
+}

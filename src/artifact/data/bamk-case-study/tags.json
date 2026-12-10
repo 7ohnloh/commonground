@@ -1,0 +1,815 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Environmental": "+"
+    },
+    "quote": "parks like this are “greenified” rainwater canals that still direct rainwater while also functioning as green spaces for wildlife and people",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "some people from the group spotted an otter",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It was fascinating to see the locals growing their own produce in such a busy city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Paths for walking, running and cycling",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "I was left with sore feet rather than massaged feet.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It was an adorable sight, and we watched them from a bridge as they ate fish and played with each other.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "with its wide open spaces and lush greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "a convenient location to stretch our legs and get close to nature without having to venture too far",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The Kallang River snakes along the backbone of the park, making it a conducive environment for the water creatures to hang out.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the family of Smooth-coated Otters ( Lutrogale perspicillata ) – endearingly named the Bishan family",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Along the river bed, little patches of mangrove vegetation seem to have drawn mangrove birds like the Mangrove Pitta",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "A small patch of garden enriched with nectar plants has been thoughtfully set aside to entice the butterflies to migrate to Bishan",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "more than 30 species of butterflies are known to have moved in",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "With ample wide open spaces, there is something for everyone in the park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Playgrounds and dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "several playgrounds for the kids",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "an expansive lawn for the aerobics buff",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Playgrounds and dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "a Dog Run, which provides a large field for the dogs to run around and expend energy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Playgrounds and dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "an excuse for the dog owner to chat up that other good-looking dog owner",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It’s one of those local gems in Singapore that tourists often miss.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "In recent years, this park has seriously leveled up in terms of wildlife.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It’s wild to see how this place has transformed from a simple park into a vibrant habitat.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Paths for walking, running and cycling",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Bishan Park still serves as a spot for jogging, running, or just a leisurely stroll.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It’s awesome to see a park evolve like this, coexisting with humans in a way that’s safe and harmonious.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "My journey started at the Bright Hill MRT station, just a six-minute walk to the park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "It’s a stunning piece of architecture that blends seamlessly with the peaceful surroundings.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The park’s design, with the river running through its heart, makes total sense.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The animals rely on the river for water and food, so keeping it protected from development is an important step in preserving the safety of the creatures.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It was incredible to see these little guys working together, creating a barrier and cornering fish.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "This neighborhood garden idea is brilliant and should be replicated across the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It promotes a healthier lifestyle and helps with food sustainability.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Playgrounds and dog run",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "By walking around this part, it brings out good memories of my childhood.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Playgrounds and dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "These ones are meant for playing and learning at the same time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Parks are no longer just for recreation—they’re becoming vital ecosystems where animals and humans coexist and thrive.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "One of the best parks in Singapore—spacious, peaceful, and beautifully designed.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Paths for walking, running and cycling",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Great for jogging, cycling",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "just relaxing by the river",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Lots of greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "birds, and even otters if you’re lucky",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Perfect for families, couples, or solo walks.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "A true urban escape.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Peaceful and refreshing park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "There’s a small pond like area where we saw tortoises, a monitor Lizard and fishes.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "It’s really nice spot for slow walks, fresh air and enjoying nature in the middle of the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It is green and quiet.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Paths for walking, running and cycling",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Perfect for running or cycling.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "There are quite many fully grown trees with huge canopies so it’s comfy for walk, run or cycle even on a hot sunny day.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Great park with a lot of things to see and do",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Environmental": "-",
+      "Contextual": "-"
+    },
+    "quote": "Pretty sure it came either from nearby construction site or factory.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "Whole river turn white",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Kallang River and ponds",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "Littering plus water pollution",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "They killing the sea creatures",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "Poor turtles and fish",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Bishan Ang mo kio park 1. Grey herons",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "WTKF aplenty in BP leh",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Egrets too... Swinhoe’s White-eye as well",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "there are woodpecker over there also",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "Like lesser this past year leh. Maybe they migrated else where. or got hunted down by humans",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Trees, lawns and gardens",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Got the butterfly corner",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "got shocked by a HUGE one",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "I have ever seen an otter laosai in Bishan Park before",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Smell was horrid though",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "I encountered a 2m long python lying across the path at night.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Spitting cobras are fairly common in Bishan Park. As well as reticulated pythons.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "can come here relax and eat $5 value meal.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "A lot of doggos, got people bring parrots and other pet birds.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "if lucky can encounter kingfisher and woodpecker over there",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Wildlife and nature",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "I think the long-tailed shrike is there too",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "The transformation of the Kallang River at Bishan–Ang Mo Kio Park offers one of the clearest examples of this approach.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "A 2.7-kilometer stretch of the former concrete canal was redesigned as a naturalized river , bringing the waterway into the surrounding park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "The central design decision was to allow the park to function as a flood conveyance area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "The park's ground is part of the flood conveyance system, not just the public space around it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Naturalised river and flood design",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "Soil bioengineering and naturalized banks support this arrangement, combining hydraulic requirements with a more varied river edge.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "Sites like Bishan-Ang Mo Kio Park, Kranji Marshes and Kent Ridge Park demonstrate measurable regenerative outcomes: microclimate regulation, water management, pollution reduction, biodiversity enhancement and cultural services.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]
