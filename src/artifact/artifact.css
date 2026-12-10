@@ -3496,3 +3496,18 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView section.res #resL li .rq-tags{margin-top:16px}
 #sentimentView section.res{padding-left:48px;padding-right:32px}
 @media (max-width:760px){#sentimentView section.res{padding-left:0;padding-right:0}}
+
+/* ==== Award trends: Browse winners in the same style as "Sources behind this" on building pages ==== */
+#awardsView .dir .wl .ct{font-family:'Instrument Serif',Georgia,serif!important;font-style:italic!important;font-size:19px!important;line-height:1.45;color:var(--ink)!important;margin-top:10px;padding-left:0;border-left:0;max-width:72ch}
+#awardsView .dir .wl .tags{gap:6px;margin-top:16px}
+#awardsView .dir .wl .tags span{gap:0;padding:5px 9px;font-size:11.5px;line-height:1;color:var(--ink);background:color-mix(in srgb,var(--c) 22%,#fff);box-shadow:none;font-weight:400}
+#awardsView .dir .wl .tags span::before{display:none}
+#awardsView .dir .wl .tags span.on{background:color-mix(in srgb,var(--c) 45%,#fff);font-weight:600;box-shadow:inset 0 0 0 1px var(--ink)}
+#awardsView .dir .wl .lks>a,#awardsView .dir .wl .lkb{border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:13px;font-weight:400}
+#awardsView .dir .wl .lks>a:hover,#awardsView .dir .wl .lkb:hover,#awardsView .dir .wl .lkdd.open .lkb{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+/* ==== Award trends: By year bars flat and square like the rest of the page ==== */
+#awardsView #bc .trk,#awardsView #bc .bar .trk{fill:transparent}
+#awardsView #bc .bar:hover .trk,#awardsView #bc .bar:focus-visible .trk{fill:#F4F0E8}
+#awardsView #bc .bar.top rect:not(.trk):not(.pill){filter:none}
+#awardsView #bc.hasLead .bar:not(.top) rect:not(.trk):not(.pill){opacity:1}
