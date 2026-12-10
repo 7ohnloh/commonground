@@ -1,0 +1,2321 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "I liked the relaxed feel of the place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "it had enough options to make choosing a meal easy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It felt like a convenient spot to drop by without any hassle",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I’d be happy to come back another time",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the price is so cheap",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Fortune Centre is such a fun escape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "It’s got this wonderfully quirky, lived-in vibe that feels miles away from your usual Orchard Road glass box.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "You won't spot any predictable high-street chains or the usual suspects you see in every other mall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It's mostly packed with indie shops, crystal sellers, and quirky little spaces.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the place is practically overflowing with tiny, independent vegetarian and vegan spots hiding around every corner",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "a bunch of shops selling Buddhist artifacts and spiritual supplies tucked between the eateries",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "the legendary dessert stall on the 2nd floor that’s been dishing out old-school local sweets and hot soups for decades",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Upper podium floors",
+    "parts": [
+      "decks"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "Certainly not a picturesque location",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Upper podium floors",
+    "parts": [
+      "decks"
+    ],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "it does actually kind of work once you're used to it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "will be going back for more!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "a store selling mostly asian vegetarian foods plus organic beans/quinoa etc for reasonable prices on the ground floor",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Convenient Shop in the Hotspot(Bugis) for Tourist.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "If I am around Bugis, I would definitely go to Fortune Centre which housed many vegetarian eateries!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "this is a convenient location to get there in town",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Traditional Hakka Heritage Food.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "never thought that lots of vegetarian restaurant there",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "One will be overwhelm and spoilt with vegetarian choices that can be found in this humble place - Fortune Centre.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "No onion, garlic or eggs are used in their dishes and cater to the special requirement of some Vegetarians.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Accidental discovery in the vegan wonderland that is Fortune centre.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "a bargain for the price.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "food is expensive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Easy walk from bugis mrt",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "More upscale decor and seating than the other dining spots in this shopping center.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Prices are definitely higher than the other eateries in this center, but worth it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This is simply a vegetarian heaven, just in Fortune Centre this building housed more than 10 vegetarian eateries.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The price is very reasonable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "I paid only 6$ for the dish.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "A bit pricey but so worth the money!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Located in a small mall full of vegetarian and vegan shops and restaurants.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "This is my 'go to' whenever I'm in this part of the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Well priced freshly made food",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Upper podium floors",
+    "parts": [
+      "decks"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Tucked away on the 4th floor, it's not as hectic as downstairs.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "it's not as hectic as downstairs",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "inexpensive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "The Nasi lemak is always my go-to when I’m at this outlet",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "There are a surprising number of vegetarian restaurants in the Fortune Center.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "popular with locals",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "an affordable taste of local flavor",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Fortune Centre is the place to try out all types of vegan/vegetarian food in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I like to bring my friends to this restaurant",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "cheap & good Asian food",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "I’ve been struggling to find the restaurants at the fortune centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "because of the affordable prices",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "It’s not really nice for sitting",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Not cheap",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Had a great atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "make sure to check out the rest of the “mall” it is located in because there are tons of veg/vegan places located inside!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Reasonable pricing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "A place to try different local delights.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Delicious and cheap local vegetarian food. $3.50 onwards.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Price was only around $5-6!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I will definitely come back to try other options soon.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "there are a lot of vegetarian eatery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "now is one of my favorite vegan places to eat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "you can look around in the mall, there are some vegan dessert options in the mall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Plenty of choices for Vegetarian in Fortune Centre, so many vegetarian eateries.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Cultural": "+"
+    },
+    "quote": "this downscale mall is a vegan heaven!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I have been here many times and have never been disappointed.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The setting and ambience is nice.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "it can be a bit annoying to find these places.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Was astoundingly quiet for being inside a mall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Pretty loud location, too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-42",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "perfect for beginner vegetarians who are just getting used to vegetarian food, or for vegetarian tourists/locals who want to enjoy our local fare!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-43",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "In this building of vegetarian/vegan haven",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-43",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Even my non vegetarian friends enjoyed the food here and I am happy to know that they come here on their own too!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-44",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-",
+      "Cultural": "+"
+    },
+    "quote": "one of those densely packed Asian shopping centers with all kinds of tiny variety shops",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-44",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "If I was a local, this would be one of my regular spots.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-45",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Affordable and delicious vegan food.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-45",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "This has become one of my favourite places to visit in Bugis for comfort Asian style food",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-46",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "cheap pricing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-46",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We will go again!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-47",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The place got really busy as soon as we sat down, but everyone seemed to get a table as soon as they came in",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Lovely place tucked away in a corner in Fortune Centre.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "We area spoiled for choice at the Fortune Centre because it's practically a Vegetarian Haven",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-48",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the prices are great",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-49",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "impressive yet affordable local classics.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-50",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "-"
+    },
+    "quote": "Casual, fast-food style, a little uncomfortable (but feels authentic and local)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-50",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "it is a delight to be able to try different local foods at a very reasonable price.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-50",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I'm happy to be able to eat local foods with my meateater friends together.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-51",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It is not easy to find an Indian restaurant that is allium free.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-51",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Will come back to try other food!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "One of the few places in the Fortune Centre open until 20:30, which is helpful when you want to head there for dinner.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "overall we found it quite pricey compared to most Fortune Centre places",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "nice to have the option of Indian food in the Fortune Centre for a change",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-52",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We will be back!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-53",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Recommended place to go if you are looking for something not that pricy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-54",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The fortune centre loos are sometimes difficult to access so use mrt loos or the other mall loos, every time we have been to fortune centre the loos have been locked.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-55",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "we’ll definitely be back for more.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Come here for lunch every Saturday.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-56",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Air conditioning, reasonable price.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-57",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Fair price Vegetarian food.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-58",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Local eatery that is crowded during peak hours.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-58",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Local cuisine at an affordable price.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-59",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "very reasonably priced",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-59",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "The stall is small and inside of a centre so there isn't much ambience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-59",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it is clean enough",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-60",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "A weekly affair for us to eat there.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-61",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "has longer opening hours",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-61",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Newly renovated so it looks modern and vibrant.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-62",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Easy to find in Fortune Center.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-62",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "will definitely go back again in the near future.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-63",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "yayyyy for a new haunt in Fortune center.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-64",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Had to wander around a little as it’s not on the list of traders.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-65",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "really tasty and cheap dishes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-65",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "very popular with locals and tourists alike",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-66",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Seriously overpriced",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-66",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "one of the other vegetarian restaurants in the building which probably would have been better, and certainly would have been less expensive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-67",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "selling affordable allium-free local dishes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-67",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Short walk from Bugis or Bencoolen MRT Station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-68",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We have been eating here for many years now and are there every Saturday for lunch.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-69",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Personally feel the portion isn't very value-for-money.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-69",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "There is a separate air-conditioned seating area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-70",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Technical": "-"
+    },
+    "quote": "Don’t be put off by the premises, after all js an old and a bit run down shopping centre.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-71",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "it’s very easy to find",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "tucked into a side hallway in Fortune Center",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Came back most Fridays for the Mee Rebus special",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-72",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The couple running the shop are also very kind and came to know us.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-73",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Healthy and affordable homecooked Chinese-style food",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-73",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "-"
+    },
+    "quote": "Old-school little shop (might get a little hot) tucked away in Fortune Centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-73",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "near Bencoolen MRT and Bugis MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-74",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Very popular and delicious veg spot in Fortune Center with many of the classic Singaporean dishes.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "A bowl of great laksa for $4",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This is what Singapore food is about.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-75",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Get your vegan groceries downstairs while you’re at it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the vegetarian market in Singapore. Many things are vegan suitable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "it’s walking distance from home and open on Sundays!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-76",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Added bonus lots of vegetarian/vegan options for a meal in same mall!!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-77",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Quite pricey",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-77",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "it's one of the few Japanese veg eateries in Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-77",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "few minutes' walk from Bencoolen MRT or Bugis MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-78",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Located at the famous Fortune Centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Great value for money.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-80",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There's something on the menu for everybody.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-81",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The whole centre is filled with vego/vegan options so it's hard to pick just one place!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-81",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "I think they all had very similar offerings",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-82",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Few minutes' walk from Bencoolen MRT or Bugis MRT.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "Fortune Centre, a hidden gem, and a vegan-friendly food hall",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "our hotel was just down the block from Fortune Centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-83",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "If you’re vegan in the Bugis area, this is the place to go.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-84",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "comfort lunch whenever I am nearby fortune centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-85",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "a bit pricey",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-85",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "A bit hard to find",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "a little bit expensive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-86",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "Nice ambience but a little small, tables are too close and a bit difficult to sit and enjoy meal comfortably.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-87",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "If I was living here I would come back more often.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Reasonably price.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-88",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "it's all home make with my childhood favor that you cannot find elsewhere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "reasonably priced cafe",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-89",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Quite a few options if you are vegetarian or vegan in Fortune Centre.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-90",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Nice atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-90",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "You really feel like you are eating like a local.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The food here is cheap and delicious.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-91",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the place is always busy and filled with locals",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Good to have a fully Vegan place and not have to worry about egg or dairy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There is a good amount of seating space, compared with many eateries here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-92",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "We did think it was slightly pricer for lunch, than you'd expect for a hawker centre.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The place was beautiful inside",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I can't wait to go back.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "there is a small sign saying 'more shops' at the back and that is where you'll find it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-93",
+    "side": "Public",
+    "feature": "Small shops and traders",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "I love the vegetarian supplies shop on the 1st/Ground floor",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-94",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the ever vegan Fortune centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a great atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Price was very fair",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-95",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "In the same location as many other vegan and vegetarian establishments. So worth a trip and look around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I have tried about half the menu now, over several visits with my partner.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-97",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Given so little is open in Singapore for vegans after 8:30, it was still good.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-98",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "The location is very basic, in a brightly lit mall",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "this is in a food court area in a shopping centre and there’s a ton of other veggie and vegan places here so it’s a really good spot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-99",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Delicious and affordable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-100",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Fortune Centre gets very busy though and people are rushing around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "If you are a vegan or vegetarian in Singapore, this is the place to go.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "The Fortune Center can also be a confusing place, because some signs are only in Chinese.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "walked a very crowded hallway to his kitchen",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-101",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the low price",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-102",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The \"Fortune Center\" is a great place in Singapore. It's a building containing many little restaurants, most of them vegetarian.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-102",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Considering the price, the quality of the food, the variety and the friendliness of the staff I can highly recommend",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-102",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I decided that only New Green Pasture was worth a second visit.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-103",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "many of the tiny restaurants in the Fortune Center don't offer seating",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-104",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Very well priced.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-104",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Located in fortune centre level 2 which is largely vegetarian.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-105",
+    "side": "Public",
+    "feature": "Upper podium floors",
+    "parts": [
+      "decks"
+    ],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Nice place to sit and people watch down below",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-105",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Not particularly cheap for the quality of food we received.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-106",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "It took me quite a while to find Moon Chay as it’s tucked away in a corner of the second floor of a multi-storey building packed with little eateries.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-106",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-",
+      "Cultural": "+"
+    },
+    "quote": "it’s worth navigating the maze to find!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-106",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the food was good value",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-107",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "reasonably priced in SGD",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-107",
+    "side": "Public",
+    "feature": "Shop and food floors",
+    "parts": [
+      "shops"
+    ],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Took us awhile to find it inside the mall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-108",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "Yummy and affordable hawker. Really good classic Singaporean hawker foods",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Great kitchen in a building full of choice.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-109",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "a very delicious price",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-110",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "awesome Local Food for a awesome price.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-111",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "They have wallet-friendly lunch sets as well",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-111",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Pretty design with lanterns.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-111",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "few minutes' walk from Bencoolen MRT or Bugis MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-112",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "-"
+    },
+    "quote": "No reason for me to go fortune centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-113",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Fortune centre is all about Japanese food leh",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-114",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "at bugis fortune centre also, the entrance and exit points",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-115",
+    "side": "Public",
+    "feature": "Vegetarian food cluster",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Used to be my fav lunch location last time when I was working nearby then.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-116",
+    "side": "Public",
+    "feature": "Upper podium floors",
+    "parts": [
+      "decks"
+    ],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "Now lvl 4 becum food haven.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

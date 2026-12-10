@@ -1,0 +1,89 @@
+{
+  "_note": "Settings for pipeline/case_export_sheet.py. Copied from the lists in pipeline/mbs_export_sheet.py (Rebecca's), so both scripts give the same output.",
+  "building": "Marina Bay Sands",
+  "out_dir": "src/artifact/data/mbs-case-study",
+  "feature_parts": {
+    "Hotel towers": [
+      "tower-1",
+      "tower-2",
+      "tower-3"
+    ],
+    "SkyPark": [
+      "skypark"
+    ],
+    "SkyPark Observation Deck": [
+      "skypark"
+    ],
+    "Infinity pool": [
+      "skypark"
+    ],
+    "Podium": [
+      "podium"
+    ],
+    "Hotel lobby atrium": [
+      "podium"
+    ],
+    "The Shoppes (mall)": [
+      "podium"
+    ],
+    "Canal & sampan ride": [
+      "podium"
+    ],
+    "Casino": [
+      "podium"
+    ],
+    "Sands Expo & Convention Centre": [
+      "podium"
+    ],
+    "Theatres": [
+      "podium"
+    ],
+    "Grand Arcade (urban spine)": [
+      "podium"
+    ],
+    "Digital Light Canvas": [
+      "podium"
+    ],
+    "ArtScience Museum": [
+      "artscience-museum"
+    ]
+  },
+  "explorer_parts": {
+    "ship": [
+      "SkyPark",
+      "SkyPark Observation Deck",
+      "Infinity pool"
+    ],
+    "towers": [
+      "Hotel towers"
+    ],
+    "shoppes": [
+      "Podium",
+      "The Shoppes (mall)",
+      "Casino",
+      "Grand Arcade (urban spine)",
+      "Sands Expo & Convention Centre",
+      "Theatres",
+      "Hotel lobby atrium",
+      "Canal & sampan ride",
+      "Digital Light Canvas"
+    ],
+    "museum": [
+      "ArtScience Museum"
+    ],
+    "crystal": [
+      "Crystal Pavilions"
+    ],
+    "plaza": [
+      "Event piazza",
+      "Spectra light & water show",
+      "Waterfront promenade"
+    ],
+    "site": [
+      "Whole complex (general)",
+      "Location & access",
+      "Gardens & landscape",
+      "Public art"
+    ]
+  }
+}

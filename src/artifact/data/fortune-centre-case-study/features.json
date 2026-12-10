@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Fortune Centre as a whole, not one part",
+    "sources": "Public comments",
+    "parts": []
+  },
+  {
+    "name": "Vegetarian food cluster",
+    "description": "The many vegetarian and vegan eateries across the building, which reviewers treat as one destination",
+    "sources": "Public comments; context card (vegetarian eateries)",
+    "parts": []
+  },
+  {
+    "name": "Shop and food floors",
+    "description": "The lower storeys of small shops and eateries: corridors, corners and side hallways people walk through",
+    "sources": "Team 3D model (part: shops); public comments",
+    "parts": [
+      "shops"
+    ]
+  },
+  {
+    "name": "Upper podium floors",
+    "description": "The upper podium levels, including the level 4 eateries reviewers describe as quieter than downstairs",
+    "sources": "Team 3D model (part: decks); public comments",
+    "parts": [
+      "decks"
+    ]
+  },
+  {
+    "name": "Basement food court",
+    "description": "The food court in the basement",
+    "sources": "Public comments",
+    "parts": []
+  },
+  {
+    "name": "Small shops and traders",
+    "description": "Independent shops: Buddhist supplies, crystals, vegetarian groceries and other small traders",
+    "sources": "Context card; public comments",
+    "parts": []
+  },
+  {
+    "name": "Shared facilities",
+    "description": "Toilets, signage and shared seating used by visitors",
+    "sources": "Public comments",
+    "parts": []
+  },
+  {
+    "name": "Office tower",
+    "description": "The office floors above the podium, with chamfered corners and deep concrete ledges over each band of windows",
+    "sources": "Team 3D model (parts: tower, crown)",
+    "parts": [
+      "tower",
+      "crown"
+    ]
+  },
+  {
+    "name": "Street frontage and entrance",
+    "description": "Street level along Middle Road and Waterloo Street, and the corner entrance below the tower",
+    "sources": "Team 3D model (parts: frontage, entrance)",
+    "parts": [
+      "frontage",
+      "entrance"
+    ]
+  },
+  {
+    "name": "Location and access",
+    "description": "Bugis and Bencoolen MRT, walking links and the car park",
+    "sources": "Public comments",
+    "parts": []
+  }
+]

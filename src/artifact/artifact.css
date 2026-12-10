@@ -2703,6 +2703,499 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 #mapSec #pop .pv-both .v span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:4px 11px 4px 9px;background:var(--c,var(--ink));color:#fff}
 #mapSec #pop .pv-both .v span::before{content:'';width:7px;height:7px;border-radius:50%;background:#fff}
 
+/* ==== Building page: MBS case study, visual panel (photos) and building explorer ==== */
+#sentimentView.has-vis .sv-split{display:grid;grid-template-columns:minmax(340px,5fr) minmax(0,7fr);gap:40px;align-items:stretch}
+#sentimentView .sv-split>.sv-body{min-width:0}
+#sentimentView.has-vis #svPhoto{display:none}
+#sentimentView .sv-vis{position:relative;display:flex;flex-direction:column;gap:12px;margin-top:8px}
+#sentimentView .sv-vis .stagev{position:relative;background:transparent;border:0;overflow:hidden;flex:1 1 auto;min-height:420px}
+#sentimentView .sv-vis .pane{position:absolute;inset:0;display:flex;flex-direction:column;animation:fadeIn .35s ease both}
+#sentimentView .sv-vis .pane[hidden]{display:none!important}
+#sentimentView .sv-vis .pane svg{flex:1;min-height:0;width:100%;height:100%;display:block}
+#sentimentView .sv-vis .phd{display:none;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 16px 0;font-size:13px;color:var(--muted)}
+#sentimentView .sv-vis .phd b{font-weight:500;color:var(--ink)}
+#sentimentView .vnote{font-size:12px;color:var(--muted);line-height:1.45}
+@media (prefers-reduced-motion: reduce){#sentimentView .sv-vis .pane{animation:none}}
+/* photos */
+#sentimentView .pgrid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.4fr 1fr 1fr;gap:8px;padding:0}
+#sentimentView .pgrid .ph-img{aspect-ratio:auto;border-radius:10px;height:100%}
+#sentimentView .pgrid .ph-img:first-child{grid-column:1/3}
+#sentimentView .pgrid .ph-img.empty{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:4px}
+#sentimentView .pgrid:has(> .ph-img:only-child){grid-template-columns:1fr;grid-template-rows:auto;align-content:start}
+#sentimentView .pgrid .ph-img:only-child{grid-column:auto;height:auto;aspect-ratio:4/3}
+@media (max-width:980px){
+  #sentimentView.has-vis .sv-split{grid-template-columns:1fr;gap:24px}
+  #sentimentView .sv-vis{position:relative;top:0}
+  #sentimentView .sv-vis .stagev{height:auto;flex:none;aspect-ratio:1.1;min-height:0}
+}
+/* ===== Building explorer ===== */
+#sentimentView .mx{margin-top:64px}
+#sentimentView .mx-hd{text-align:center;max-width:640px;margin:0 auto}
+#sentimentView .mx-hd h2{margin:14px 0 0;font-weight:300;font-size:clamp(32px,3.6vw,52px);line-height:1;letter-spacing:-.04em}
+#sentimentView .mx-hd p{margin:12px auto 0;font-size:16px;color:var(--body)}
+#sentimentView .mx-track{position:relative;height:calc(6 * 85vh + 100vh)}
+#sentimentView .mx-stage>*{min-width:0}
+#sentimentView .mx-stage{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(170px,230px) minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:center}
+#sentimentView .mx-draw{position:relative;height:100%;min-width:0;display:flex;align-items:center;justify-content:center}
+#sentimentView .mxd{width:100%;height:calc(100% - 40px);display:block;overflow:hidden}
+#sentimentView .mx-hint{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:13px;color:var(--muted);transition:opacity .3s}
+#sentimentView .mx[data-step]:not([data-step="0"]) .mx-hint{opacity:0}
+#sentimentView .mx-step{position:absolute;left:0;right:0;top:26px;text-align:center;font-size:13px;color:var(--muted);letter-spacing:.02em}
+#sentimentView .mx-step b{color:var(--ink);font-weight:600}
+/* drawing */
+#sentimentView .mxd .w{fill:var(--paper);stroke:#141414;stroke-width:.75;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .hz{fill:url(#hz2);stroke:#141414;stroke-width:.75;stroke-linejoin:round}
+#sentimentView .mxd .d{fill:none;stroke:#141414;stroke-width:.28}
+#sentimentView .mxd .m{fill:none;stroke:#141414;stroke-width:.55}
+#sentimentView .mxd .o{fill:none;stroke:#141414;stroke-width:.9}
+#sentimentView .mxd .g{stroke:#141414;stroke-width:.5}
+#sentimentView .mxd .gd{stroke:#141414;stroke-width:.45;stroke-dasharray:6 3 1 3}
+#sentimentView .mxd .wv{stroke:#141414;stroke-width:.4}
+#sentimentView .mxd .pp circle{fill:#141414}
+#sentimentView .mxd .pp path{fill:none;stroke:#141414;stroke-width:.6;stroke-linecap:round}
+#sentimentView .mxd .jet{stroke:#141414;stroke-width:.6;stroke-dasharray:1.5 1.5}
+#sentimentView .mxd .beam{stroke:#141414;stroke-width:.4;stroke-dasharray:6 3;opacity:.6}
+#sentimentView .mxd .tun{stroke:#141414;stroke-width:.7;stroke-dasharray:3 2}
+#sentimentView .mxd .gnd{transition:opacity .2s}
+#sentimentView .mxd .part{cursor:pointer;transition:opacity .35s}
+#sentimentView .mxd .part:focus{outline:none}
+#sentimentView .mxd .part.hov .w,#sentimentView .mxd .part.on .w{fill:color-mix(in srgb,var(--pc) 24%,var(--paper))}
+#sentimentView .mxd .part.dim{opacity:.14}
+#sentimentView .mxd .part.dim.hov{opacity:.45}
+#sentimentView .mxd .part [data-f].fh .w{fill:color-mix(in srgb,var(--pc) 60%,var(--paper))}
+#sentimentView .mxd .part [data-f].fh .d,#sentimentView .mxd .part [data-f].fh .o,#sentimentView .mxd .part [data-f].fh .tun,#sentimentView .mxd .part [data-f].fh .jet,#sentimentView .mxd .part [data-f].fh .beam{stroke:var(--pc);opacity:1}
+#sentimentView .mxd .part [data-f].fh .w{stroke:color-mix(in srgb,var(--pc) 70%,#141414)}
+/* leader line */
+#sentimentView .mx-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#sentimentView .mx-lines path{fill:none;stroke:#141414;stroke-width:1;stroke-dasharray:4 3}
+#sentimentView .mx-lines circle{fill:#fff;stroke:var(--lc,#141414);stroke-width:2.5}
+#sentimentView .mx-lines.off{display:none}
+/* hover tip */
+#sentimentView .mx-tip{position:absolute;z-index:6;pointer-events:none;width:260px;background:var(--ink);color:var(--paper);border-radius:12px;padding:12px 14px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+#sentimentView .mx-tip .k{display:flex;align-items:center;gap:8px;font-size:12px;color:#BDB8AE}
+#sentimentView .mx-tip .k i{width:9px;height:9px;border-radius:50%;background:var(--pc)}
+#sentimentView .mx-tip .t{font-size:17px;font-weight:500;letter-spacing:-.01em;margin-top:2px}
+#sentimentView .mx-tip .r{display:grid;grid-template-columns:56px 1fr;gap:8px;font-size:12.5px;line-height:1.4;margin-top:8px;color:#E4E0D8}
+#sentimentView .mx-tip .r b{font-weight:500;display:flex;align-items:center;gap:6px}
+#sentimentView .mx-tip .r b::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--c)}
+#sentimentView .mx-tip .go{margin-top:10px;font-size:12px;color:#BDB8AE}
+/* card */
+#sentimentView .mx-card{display:block;flex:none;gap:0;position:relative;align-self:center;max-height:calc(100vh - 48px);overflow:auto;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:20px 20px 18px;animation:fadeIn .3s ease both}
+#sentimentView .mx-card .mx-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;font-size:18px;color:var(--muted)}
+#sentimentView .mx-card .mx-x:hover{background:var(--paper);color:var(--ink)}
+#sentimentView .mx-card .mx-kk{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+#sentimentView .mx-card .mx-kk i{width:10px;height:10px;border-radius:50%;background:var(--pc)}
+#sentimentView .mx-card h3{margin:6px 0 0;font-size:26px;font-weight:400;letter-spacing:-.03em;line-height:1.05;padding-right:28px}
+#sentimentView .mx-card .mx-kick{font-size:13px;color:var(--muted);margin-top:4px}
+#sentimentView .mx-card .mx-fn{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+#sentimentView .mx-card .mx-fn span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--paper);color:var(--ink)}
+#sentimentView .mx-card .mx-dive{margin-top:14px;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:transparent;font-size:13px}
+#sentimentView .mx-card .mx-dive:hover{background:var(--ink);color:var(--paper)}
+#sentimentView .mx-card .mx-note{margin:14px 0 0;font-size:11.5px;color:var(--muted);line-height:1.4}
+@media (max-width:980px){
+  #sentimentView .mx-stage{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:8px;align-items:stretch;height:100svh;padding:8px 0}
+  #sentimentView .mx-card{max-height:42svh;align-self:end}
+  #sentimentView .mx-lines{display:none}
+  #sentimentView .mx-step{top:4px}
+}
+@media (hover:none){#sentimentView .mx-tip{display:none!important}}
+  @media (min-width:981px){#sentimentView .mx[data-v=B] .mx-draw{grid-column:1/3;grid-row:1}#sentimentView .mx[data-v=B] .mx-card{grid-column:2;grid-row:1;z-index:4}}
+  #sentimentView .mx-guides line{stroke:#141414;stroke-width:.8;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+  #sentimentView .mx[data-v=B] .mx-stage{grid-template-columns:minmax(0,1fr) minmax(380px,460px)}
+  @media (min-width:981px){#sentimentView .mx[data-v=B] .mx-step{text-align:left;left:8px}}
+  @media (min-width:981px){#sentimentView .mx[data-v=B] .mx-stage{grid-template-rows:minmax(0,1fr)}} /* keep the drawing inside the screen height */
+  #sentimentView .mx-co{position:absolute;z-index:3;width:172px;text-align:left;background:transparent;border:0;padding:0;opacity:var(--coop,0);display:flex;flex-direction:column;gap:2px;cursor:pointer;color:var(--ink)}
+  #sentimentView .mx-co.l{left:0}#sentimentView .mx-co.r{right:0}
+  #sentimentView .mx-co .n{font-size:13px;font-weight:600}
+  #sentimentView .mx-co .n i{font-style:normal;font-weight:400;color:var(--muted)}
+  #sentimentView .mx-co .kk{font-size:10.5px;color:var(--muted);line-height:1.25}
+  #sentimentView .mx-co .bx{margin-top:4px;border:1.5px solid var(--tc,#A39D92);border-radius:4px;background:#fff;padding:8px 10px;display:flex;flex-direction:column;gap:2px;transition:background .2s}
+  #sentimentView .mx-co .bx.gap{border-color:var(--ora)}
+  #sentimentView .mx-co .gl{font-size:10.5px;font-weight:600;color:var(--tc,var(--muted))}
+  #sentimentView .mx-co .vv{display:block;font-size:11px;line-height:1.35;color:var(--body)}
+  #sentimentView .mx-co .vv b{font-weight:600;color:var(--ink);margin-right:4px}
+  #sentimentView .mx-hd .hk{font-weight:600;color:var(--ink);border-bottom:2px solid var(--tc)}
+  #sentimentView .mxb-type{display:inline-flex;margin-top:10px;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:1.5px solid var(--tc);color:var(--ink)}
+  #sentimentView .mx-card .mxb-sec{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+  #sentimentView .mx-card .mxb-sec h4{margin:0 0 6px;font-size:13px;font-weight:600}
+  #sentimentView .mx-card .mxb-sec p{margin:0;font-size:13.5px;line-height:1.5;color:var(--body)}
+  #sentimentView .mx-card .mxb-sec .mx-fn{margin-top:10px}
+  #sentimentView .mxb-say{display:grid;gap:10px}
+  #sentimentView .mxb-say>div{padding-left:10px;border-left:3px solid var(--c)}
+  #sentimentView .mxb-say b{font-size:12px}
+  #sentimentView .mxb-cap{font-size:11.5px;color:var(--muted);margin-top:6px;text-align:center}
+  #sentimentView .mxb-say p{margin-top:2px!important}
+  #sentimentView .mxb-ins{margin:10px 0 0!important;font-size:14px!important;color:var(--ink)!important}
+  #sentimentView .mxb-tot{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  #sentimentView .mxb-tot>div{padding:8px 10px;border-radius:10px;background:var(--paper);border-left:3px solid var(--c)}
+  #sentimentView .mxb-tot b{display:block;font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.05}
+  #sentimentView .mxb-tot span{font-size:11.5px;color:var(--muted)}
+  #sentimentView .mxb-tbl{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+  #sentimentView .mxb-tbl .h,#sentimentView .mxb-tbl .r{display:grid;grid-template-columns:112px 1fr 1fr;gap:10px;align-items:center}
+  #sentimentView .mxb-tbl .h span{font-size:11px;color:var(--muted)}
+  #sentimentView .mxb-tbl .v{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ink)}
+  #sentimentView .mxb-tbl .v::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--c);flex:none}
+  #sentimentView .mxb-tbl .c{display:grid;grid-template-columns:1fr 24px;gap:6px;align-items:center}
+  #sentimentView .mxb-tbl .tr{display:block;height:7px;border-radius:4px;background:#EEE9DF;overflow:hidden}
+  #sentimentView .mxb-tbl .tr i{display:block;height:100%;border-radius:4px;background:var(--c)}
+  #sentimentView .mxb-tbl .c b{font-size:12px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+  #sentimentView .mxb-cap2{font-size:11px!important;color:var(--muted)!important;margin-top:8px!important}
+  #sentimentView .mxb-both{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+  #sentimentView .mxb-both>div{padding-left:10px;border-left:3px solid var(--c)}
+  #sentimentView .mxb-both b{font-size:12px}
+  #sentimentView .mxb-both .mxb-vals{margin-top:6px}
+  #sentimentView .mxb-sum{margin:8px 0 0!important;font-size:13px!important;line-height:1.45!important;color:var(--body)!important}
+  #sentimentView .mxb-q1{margin:8px 0 0!important;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:15px!important;line-height:1.3!important;color:var(--ink)!important}
+  #sentimentView .mxb-q1 span{display:block;font-family:'Inter Tight',sans-serif;font-style:normal;font-size:11px;color:var(--muted);margin-top:2px}
+  #sentimentView .mxb-tabs{display:grid;grid-template-columns:repeat(3,1fr);padding:3px;border-radius:999px;background:var(--paper);border:1px solid var(--rule);margin-top:4px}
+  #sentimentView .mxb-tabs button{min-height:34px;border:0;border-radius:999px;background:transparent;font-size:13px;color:var(--muted)}
+  #sentimentView .mxb-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+  #sentimentView .mxb-vals{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+  #sentimentView .mxb-vals span{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--paper)}
+  #sentimentView .mxb-vals span::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--c)}
+  #sentimentView .mxb-q{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+  #sentimentView .mxb-q li{font-size:14.5px;line-height:1.45;color:var(--ink);padding:8px 0 8px 12px;border-left:3px solid var(--c,var(--rule))}
+  #sentimentView .mxb-q li span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+  #sentimentView .mxb-one h5{margin:16px 0 6px;font-size:12px;font-weight:600;color:var(--muted)}
+  #sentimentView .mxb-n{margin-top:12px;font-size:13px;color:var(--body)}
+  #sentimentView .mxb-n b{font-size:22px;font-weight:600;color:var(--c);letter-spacing:-.02em;margin-right:4px}
+  #sentimentView .mxb-one .mxb-sum{margin-top:6px!important;font-size:14px!important;color:var(--ink)!important}
+  #sentimentView .mxb-rank{display:flex;flex-direction:column;gap:6px}
+  #sentimentView .mxb-rank .r{display:grid;grid-template-columns:112px 1fr 26px 34px;gap:8px;align-items:center;font-size:12px}
+  #sentimentView .mxb-rank .v{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+  #sentimentView .mxb-rank .v::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--c);flex:none}
+  #sentimentView .mxb-rank .tr{display:block;height:7px;border-radius:4px;background:#EEE9DF;overflow:hidden}
+  #sentimentView .mxb-rank .tr i{display:block;height:100%;border-radius:4px;background:var(--bc)}
+  #sentimentView .mxb-rank b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+  #sentimentView .mxb-rank em{font-style:normal;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+  #sentimentView .mxb-pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px}
+  #sentimentView .mxb-pts li{font-size:13.5px;line-height:1.4;padding-left:14px;position:relative;color:var(--ink)}
+  #sentimentView .mxb-pts li::before{content:'';position:absolute;left:0;top:8px;width:7px;height:1.5px;background:var(--bc)}
+  #sentimentView .mx-co .bx.gap .gl{color:var(--ora)}
+  #sentimentView .mx-co .fg{font-size:14px;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+  #sentimentView .mx-co .sub{font-size:11px;color:var(--muted);line-height:1.3}
+  #sentimentView .mx-hd .hl{color:var(--ora);font-weight:600}
+  #sentimentView .mx[data-v=B] .mx-hd{max-width:none;text-align:left;display:grid;grid-template-columns:1fr minmax(0,460px);grid-template-areas:"e p" "h p";column-gap:48px;align-items:end}
+  #sentimentView .mx[data-v=B] .mx-hd .eyebrow{grid-area:e;justify-self:start}
+  #sentimentView .mx[data-v=B] .mx-hd h2{grid-area:h}
+  #sentimentView .mx[data-v=B] .mx-hd p{grid-area:p;margin:0}
+  #sentimentView .mx[data-v=B] .mx-track{height:calc(6.5 * 50vh + 100vh)}
+  #sentimentView .mx[data-v=B] .mx-hint{display:flex;flex-direction:column;align-items:center;gap:2px;bottom:28px;font-size:13px;font-weight:500;color:var(--ink);pointer-events:none;opacity:var(--coop,0)}
+  #sentimentView .mx[data-v=B] .mx-hint span{font-size:16px;line-height:1;animation:mxHintBob 1.6s ease-in-out infinite}
+  @keyframes mxHintBob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+  @media (prefers-reduced-motion: reduce){#sentimentView .mx[data-v=B] .mx-hint span{animation:none}}
+  @media (max-width:980px){#sentimentView .mx[data-v=B] .mx-hint{opacity:1}} /* no callouts on small screens, so keep the cue */
+  #sentimentView .mx-cofoot{position:absolute;left:0;bottom:16px;font-size:12px;color:var(--muted);opacity:var(--coop,0);pointer-events:none}
+  @media (max-width:700px){#sentimentView .mx[data-v=B] .mx-hd{display:block}}
+  #sentimentView .mx-co:hover .bx,#sentimentView .mx-co:focus-visible .bx{background:color-mix(in srgb,var(--pc) 10%,#fff)}
+  #sentimentView .mx-colines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;opacity:var(--coop,0);z-index:2}
+  #sentimentView .mx-colines path{fill:none;stroke-width:1.2}
+  @media (max-width:980px){#sentimentView .mx-co,#sentimentView .mx-colines{display:none!important}}
+/* explorer cards: source under each quote */
+#sentimentView .radar .rd-src{margin:6px 0 0;font-size:11px;line-height:1.5;color:var(--muted)}
+/* ==== Building page: MBS public / expert colours (same palette as the heatmap's Gap mode and #about) ==== */
+#sentimentView.has-vis{--pub:#D45A7A;--pub-t:#D45A7A;--pub-d:#8A2E4A;--pub-p:#FBE8ED;--exp:#F5C64F;--exp-t:#E0A714;--exp-d:#7A5A08;--exp-p:#FDF5DE;--mid:#F05628}
+/* ==== Building page: MBS explorer findings (parts, hotspots, whole-site step, key, agree / differ lists) ==== */
+#sentimentView .mx .mx-track{height:calc(7 * 85vh + 100vh)}
+#sentimentView .mx[data-v=B] .mx-track{height:calc(7.5 * 50vh + 100vh)}
+#sentimentView .mx .mxd .part.hov .pi,#sentimentView .mx .mxd .part.on .pi{filter:brightness(.95) saturate(1.15)}
+#sentimentView .mx[data-site="1"] .mxd .part .w{stroke-width:1}
+/* callouts and pills: label text colour, striped border for contrasting, hatching for thin evidence */
+#sentimentView .mx-co .gl{color:var(--tt,var(--tc))}
+#sentimentView .mx-co .bx.split,#sentimentView .mxb-type.split,#sentimentView .mx-hd .hk.split{border-style:solid;border-image:repeating-linear-gradient(45deg,var(--pub) 0 5px,var(--exp) 5px 10px) 1}
+#sentimentView .mxb-type.thin,#sentimentView .mx-co .bx.thin{background:repeating-linear-gradient(45deg,#fff 0 3px,rgba(154,148,138,.35) 3px 4px)}
+#sentimentView .mx-card .mx-kick+.mxb-type{margin-top:8px}
+/* key and footnote */
+#sentimentView .mx-foot{max-width:720px;margin:16px auto 0;font-size:12px;line-height:1.5;color:var(--muted);text-align:center}
+/* "Where they agree" / "Where they differ" */
+#sentimentView .mx-card .mx-ad{display:grid;gap:14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+#sentimentView .mx-card .mx-adl h5{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--ink)}
+#sentimentView .mx-card .mx-adk,#sentimentView .mx-card .mx-adr{display:grid;grid-template-columns:minmax(96px,1.1fr) 1fr 1fr;gap:8px;align-items:center}
+#sentimentView .mx-card .mx-adk span{font-size:11px;color:var(--muted)}
+#sentimentView .mx-card .mx-adr{padding:3px 0}
+#sentimentView .mx-card .mx-adr .v{font-size:12.5px;line-height:1.25;color:var(--ink)}
+#sentimentView .mx-card .mx-adr .v em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+#sentimentView .mx-card .mx-adr .b{display:grid;grid-template-columns:1fr 32px;gap:5px;align-items:center}
+#sentimentView .mx-card .mx-adr .tr{display:block;height:7px;border-radius:4px;background:#EEE9DF;overflow:hidden}
+#sentimentView .mx-card .mx-adr .tr i{display:block;height:100%;border-radius:4px}
+#sentimentView .mx-card .mx-adr .b.p i{background:var(--pub)}
+#sentimentView .mx-card .mx-adr .b.e i{background:var(--exp)}
+#sentimentView .mx-card .mx-adr .b b{font-size:11.5px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+#sentimentView .mx-card .mx-adq{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+#sentimentView .mx-card .mx-adq li{padding-left:10px;border-left:3px solid var(--pub);font-size:13px;line-height:1.45;color:var(--ink)}
+#sentimentView .mx-card .mx-adq li.e{border-left-color:var(--exp)}
+#sentimentView .mx-card .mx-adq li span{display:block;margin-top:2px;font-size:11.5px;color:var(--muted)}
+#sentimentView .mx-card .mx-adn{margin:0;font-size:12.5px;color:var(--muted)}
+/* ==== Building page: photo gallery in the visual panel (main photo, thumbnail row with arrows) ==== */
+#sentimentView .pgrid:has(> .vp-gal){display:block}
+#sentimentView .vp-gal{display:flex;flex-direction:column;gap:10px}
+#sentimentView .vp-gal .vp-main{aspect-ratio:4/3;height:auto;border-radius:10px}
+#sentimentView .vp-strip{display:flex;align-items:center;gap:8px}
+#sentimentView .vp-thumbs{flex:1;min-width:0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+#sentimentView .vp-thumbs::-webkit-scrollbar{display:none}
+#sentimentView .vp-th{flex:0 0 calc((100% - 24px)/4);aspect-ratio:4/3;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#E4DECF;cursor:pointer;opacity:.6;transition:opacity .2s,border-color .2s;scroll-snap-align:start}
+#sentimentView .vp-th img{width:100%;height:100%;object-fit:cover;display:block}
+#sentimentView .vp-th:hover{opacity:1}
+#sentimentView .vp-th[aria-current=true]{opacity:1;border-color:var(--ink)}
+#sentimentView .vp-arr{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--rule);background:#fff;color:var(--ink);font-size:20px;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0 0 2px}
+#sentimentView .vp-arr:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#sentimentView .vp-th:focus-visible,#sentimentView .vp-arr:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* ==== Building page (MBS): top-section layout (version C) ==== */
+#sentimentView .top-more,#sentimentView .top-find{display:none}
+
+/* the context heading is hidden, the photo panel loses its tall stage, the full fact sheet sits behind "More details" */
+#sentimentView.has-vis[data-top=C] .sv-split{column-gap:48px;row-gap:0;align-items:start}
+#sentimentView.has-vis[data-top=C] :is(.sv-body,.ctx){display:contents}
+#sentimentView.has-vis[data-top=C] .ctx>div:first-child{display:none!important}
+#sentimentView.has-vis[data-top=C] .sv-vis .stagev{min-height:0;overflow:visible}
+#sentimentView.has-vis[data-top=C] .sv-vis .pane{position:static}
+#sentimentView.has-vis[data-top=C] .sv-head{display:block;margin:0}
+#sentimentView.has-vis[data-top=C] .sv-head .sub{margin-top:10px}
+#sentimentView.has-vis[data-top=C] .top-more{grid-column:2;grid-row:8;justify-self:start;display:inline-flex;align-items:center;gap:6px;margin-top:18px;padding:0;border:0;background:none;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#sentimentView.has-vis[data-top=C] .top-more::after{content:'\2193'}
+#sentimentView.has-vis[data-top=C].top-open .top-more::after{content:'\2191'}
+#sentimentView.has-vis[data-top=C] #svCtx{grid-column:1/-1;grid-row:5;margin-top:24px;padding-top:20px;border-top:1px solid var(--ink)}
+#sentimentView.has-vis[data-top=C] #svSrc{grid-column:1/-1;grid-row:6}
+#sentimentView.has-vis[data-top=C] #svAwards{grid-column:1/-1;grid-row:7}
+#sentimentView.has-vis[data-top=C]:not(.top-open) :is(#svCtx,#svSrc,#svAwards){display:none}
+
+/* C: findings first. Small photo on the left; name, the story, then what experts and the public agree and differ on, on the right */
+#sentimentView.has-vis[data-top=C] .sv-split{grid-template-columns:minmax(300px,4fr) minmax(0,7fr)}
+#sentimentView.has-vis[data-top=C] .sv-vis{grid-column:1;grid-row:1/5}
+#sentimentView.has-vis[data-top=C] .sv-head{grid-column:2;grid-row:1}
+#sentimentView.has-vis[data-top=C] .top-find{grid-column:2;grid-row:3;display:block;margin-top:24px;padding:22px 24px;border-radius:16px;background:#fff}
+#sentimentView.has-vis[data-top=C] .top-find .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+#sentimentView.has-vis[data-top=C] .top-find .lead{margin:10px 0 0;font-family:'Inter Tight',system-ui,sans-serif;font-size:26px;line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
+#sentimentView.has-vis[data-top=C] .top-find .lead b{font-weight:600}
+#sentimentView.has-vis[data-top=C] .fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px;border-top:1px solid var(--rule)}
+#sentimentView.has-vis[data-top=C] .fc{display:flex;flex-direction:column;gap:6px;padding:14px 14px 0 0}
+#sentimentView.has-vis[data-top=C] .fc+.fc{padding-left:14px;border-left:1px solid var(--rule)}
+#sentimentView.has-vis[data-top=C] .fc span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--tc,var(--c))} /* text colour as on the landing page (--exp-t for experts) */
+#sentimentView.has-vis[data-top=C] .fc span::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c)}
+#sentimentView.has-vis[data-top=C] .fc b{font-size:14px;font-weight:500;line-height:1.4;color:var(--ink)}
+#sentimentView.has-vis[data-top=C] .fnote{margin-top:16px;font-size:12px;color:var(--muted)}
+#sentimentView.has-vis[data-top=C] .fgo{padding:0;border:0;background:none;font:inherit;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#sentimentView.has-vis[data-top=C] .ctx .story{grid-column:2;grid-row:2;margin:22px 0 0;font-size:20px!important;line-height:1.35;color:var(--body)}
+
+#sentimentView.has-vis[data-top=C]:not(.top-open) .top-more{grid-column:2;grid-row:4}
+
+@media (max-width:980px){
+  #sentimentView.has-vis[data-top=C] .sv-split{display:flex;flex-direction:column}
+  #sentimentView.has-vis[data-top=C] .sv-head{order:1}
+  #sentimentView.has-vis[data-top=C] .top-find{order:3}
+  #sentimentView.has-vis[data-top=C] .sv-vis{order:4;margin-top:20px}
+  #sentimentView.has-vis[data-top=C] .ctx .story{order:2}
+  #sentimentView.has-vis[data-top=C] :is(#svCtx,#svSrc,#svAwards){order:5}
+  #sentimentView.has-vis[data-top=C] .top-more{order:6}
+  #sentimentView.has-vis[data-top=C] .fcols{grid-template-columns:1fr}
+  #sentimentView.has-vis[data-top=C] .fc+.fc{padding-left:0;border-left:0}
+}
+
+/* ==== Building page: square corners on cards and photos, as on the landing page and Award trends ==== */
+/* Pills, round buttons, dots and hover tips (#rtip, .mx-tip) stay rounded, as they do elsewhere on the site. */
+#sentimentView.has-vis :is(.radar,.sum,.sum .ex,.mx-card,.photo,.ph-img,.vp-th,.vp-strip,.top-find,.ph-img .cr){border-radius:0}
+
+/* ==== Building page: "More details" / "Fewer details" as an outlined pill (same as the .rq-link "Open" buttons) ==== */
+#sentimentView.has-vis[data-top=C] .top-more{min-height:40px;padding:0 16px;border:1px solid var(--ink);border-radius:999px;background:transparent;font-size:13px;font-weight:500;color:var(--ink);text-decoration:none;gap:8px;transition:background .15s,color .15s}
+#sentimentView.has-vis[data-top=C] .top-more::after{display:inline-block;transition:transform .2s}
+#sentimentView.has-vis[data-top=C] .top-more:is(:hover,:focus-visible){background:var(--ink);color:var(--paper)}
+#sentimentView.has-vis[data-top=C] .top-more:hover::after{transform:translateY(2px)}
+#sentimentView.has-vis[data-top=C].top-open .top-more:hover::after{transform:translateY(-2px)}
+#sentimentView.has-vis[data-top=C] .top-more:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* wider (3:2) photo instead of 4:3, in a wider photo column (5:6 instead of 4:7) */
+#sentimentView.has-vis[data-top=C] .vp-gal .vp-main{aspect-ratio:3/2}
+#sentimentView.has-vis[data-top=C] .sv-split{grid-template-columns:minmax(340px,5fr) minmax(0,6fr)}
+/* "More details" as five columns (Why, What, Who, Where, When) for buildings with a case-study fact sheet */
+#sentimentView .top-ctx{display:none}
+#sentimentView.has-vis.has-ctx5[data-top=C] #svCtx{display:none}
+#sentimentView.has-vis.has-ctx5[data-top=C].top-open .top-ctx{display:grid;grid-column:1/-1;grid-row:5;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:24px;padding-top:0;border-top:1px solid var(--ink)}
+#sentimentView.has-vis[data-top=C] .top-ctx dl{grid-template-columns:1fr;gap:2px 0}
+#sentimentView.has-vis[data-top=C] .top-ctx dd{margin-bottom:10px}
+#sentimentView.has-vis[data-top=C] .top-ctx .top-ctx-src{grid-column:1/-1;margin:12px 0 0;padding:0;border:0;font-size:11px;line-height:1.5;color:var(--muted)}
+@media (max-width:1100px){ #sentimentView.has-vis.has-ctx5[data-top=C].top-open .top-ctx{grid-template-columns:repeat(3,minmax(0,1fr))} #sentimentView.has-vis[data-top=C] .top-ctx>div:nth-child(4){padding-left:0;border-left:0} }
+@media (max-width:980px){ #sentimentView.has-vis.has-ctx5[data-top=C].top-open .top-ctx{order:5} }
+@media (max-width:640px){ #sentimentView.has-vis.has-ctx5[data-top=C].top-open .top-ctx{grid-template-columns:1fr} #sentimentView.has-vis[data-top=C] .top-ctx>div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)} }
+/* breadcrumb to wherever the reader came from; header and breadcrumb slide away on scroll down, back on scroll up */
+#sentimentView .top-crumb{display:none}
+#sentimentView.has-vis[data-top=C]>.crumb{display:none}
+#sentimentView.has-vis[data-top=C] .top-crumb{position:sticky;top:var(--mastH,0px);z-index:40;display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:8px;font-size:15px;background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax);transition:transform .25s ease}
+#sentimentView.has-vis[data-top=C] .top-crumb.stuck{clip-path:inset(0 -100vmax -1px);border-bottom:1px solid var(--rule)}
+#sentimentView.has-vis[data-top=C] .top-crumb a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--body);text-decoration:none}
+#sentimentView.has-vis[data-top=C] .top-crumb a:is(:hover,:focus-visible){color:var(--ora);text-decoration:underline;text-underline-offset:3px}
+#sentimentView.has-vis[data-top=C] .top-crumb .sep{color:var(--rule)}
+#sentimentView.has-vis[data-top=C] .top-crumb [aria-current]{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--ink);font-weight:500}
+body:has(#sentimentView.has-vis[data-top=C]:not([hidden])) header.mast{position:sticky;top:0;z-index:41;background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax);transition:transform .25s ease}
+body.cg-hdr-hide:has(#sentimentView.has-vis[data-top=C]:not([hidden])) header.mast{transform:translateY(-100%)}
+body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:translateY(calc(-100% - var(--mastH,0px) - 1px))}
+@media (prefers-reduced-motion:reduce){ body:has(#sentimentView.has-vis[data-top=C]:not([hidden])) header.mast,#sentimentView.has-vis[data-top=C] .top-crumb{transition:none} }
+/* tighter spacing between header, breadcrumb and content */
+#sentimentView.has-vis[data-top=C]{padding-top:16px}
+#sentimentView.has-vis[data-top=C] .top-crumb{min-height:36px;margin-bottom:6px}
+#sentimentView.has-vis[data-top=C] .top-crumb a{min-height:36px}
+#sentimentView.has-vis[data-top=C] .top-crumb *{min-height:0}
+#sentimentView.has-vis[data-top=C] .top-crumb>*{min-height:36px}
+/* the short fact sheet carries its own one-line sources, so the long sources note and award list are hidden */
+#sentimentView.has-vis.has-ctx5[data-top=C] :is(#svSrc,#svAwards){display:none!important}
+/* labels left, content right in each column, as in the full fact sheet (B) */
+#sentimentView.has-vis[data-top=C] .top-ctx dl{grid-template-columns:auto 1fr;gap:4px 10px}
+#sentimentView.has-vis[data-top=C] .top-ctx dd{margin-bottom:0}
+/* plain intro replaces the tender story (the story now sits in More details > Why > Brief) */
+#sentimentView .top-intro{display:none}
+#sentimentView.has-vis.has-ctx5[data-top=C] #svStory{display:none}
+#sentimentView.has-vis.has-ctx5[data-top=C] .ctx .top-intro{display:block}
+
+/* ==== Building page: spiderchart labels can draw past the chart edge (keeps "Place attachment" whole) ==== */
+#sentimentView #rd{overflow:visible}
+
+/* ==== Building page (MBS): value detail panel beside the spiderchart ==== */
+#sentimentView .sum .mvd-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:-6px}
+#sentimentView .sum .mvd-head .nm{font-family:'Inter Tight',sans-serif;font-size:30px;letter-spacing:-.03em;color:var(--ink)}
+#sentimentView .sum .mvd-gap{margin:-8px 0 0;font-size:14px;color:var(--muted)}
+#sentimentView .sum .mvd-rows{display:flex;flex-direction:column;gap:10px}
+#sentimentView .sum .mvd-row{display:grid;grid-template-columns:52px 1fr 40px;align-items:center;column-gap:10px;row-gap:2px}
+#sentimentView .sum .mvd-row .w{font-size:13px;color:var(--ink)}
+#sentimentView .sum .mvd-row .tr{height:8px;background:var(--rule);position:relative}
+#sentimentView .sum .mvd-row .tr i{position:absolute;inset:0 auto 0 0;background:var(--c)}
+#sentimentView .sum .mvd-row b{font-size:14px;text-align:right;color:var(--ink)}
+#sentimentView .sum .mvd-row .n{grid-column:2 / 4;font-size:12px;color:var(--muted)}
+#sentimentView .sum .mvd-sec{border-top:1px solid var(--rule);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+#sentimentView .sum .mvd-sec p{margin:0;font-size:14px;line-height:1.5;color:var(--body)}
+#sentimentView .sum .mvd-sec .src{color:#8C877D;font-size:12px}
+#sentimentView .sum .mvd-foot{margin:0;font-size:12px;line-height:1.45;color:#8C877D}
+#sentimentView.has-vis #rd text{cursor:pointer}
+#sentimentView #rd text.mvd-on{font-weight:700;fill:#F05628}
+
+/* ==== Building page (MBS): value overview list in the panel beside the spiderchart ==== */
+#sentimentView .sum .mvo-intro{margin:-6px 0 0;font-size:14px;line-height:1.5;color:var(--body)}
+#sentimentView .sum .mvo-intro b{color:var(--ink);font-weight:600}
+#sentimentView .sum .mvo-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted)}
+#sentimentView .sum .mvo-key span::before{content:'';display:inline-block;width:10px;height:6px;background:var(--c);margin-right:6px;vertical-align:middle}
+#sentimentView .sum .mvo-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+#sentimentView .sum .mvo-list li{border-bottom:1px solid var(--rule)}
+#sentimentView .sum .mvo-row{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:18px minmax(0,1fr) minmax(0,1.1fr) 12px;align-items:center;gap:10px;padding:9px 4px;cursor:pointer}
+#sentimentView .sum .mvo-row:hover{background:#F4F1EA}
+#sentimentView .sum .mvo-row:focus-visible{outline:2px solid #F05628;outline-offset:-2px}
+#sentimentView .sum .mvo-row .rk{font-size:12px;color:var(--muted)}
+#sentimentView .sum .mvo-row .nm{display:flex;flex-direction:column;font-size:14px;color:var(--ink);line-height:1.25}
+#sentimentView .sum .mvo-row .nm em{font-style:normal;font-family:"Inter Tight",sans-serif;font-size:11px;color:var(--tc)}
+#sentimentView .sum .mvo-row .bs{display:flex;flex-direction:column;gap:4px}
+#sentimentView .sum .mvo-row .br{display:grid;grid-template-columns:1fr 32px;align-items:center;gap:6px}
+#sentimentView .sum .mvo-row .br .tr{height:6px;background:var(--rule);position:relative}
+#sentimentView .sum .mvo-row .br .tr i{position:absolute;inset:0 auto 0 0;background:var(--c)}
+#sentimentView .sum .mvo-row .br b{font-size:11px;font-weight:500;text-align:right;color:var(--ink)}
+#sentimentView .sum .mvo-row .go{font-size:16px;color:var(--muted)}
+#sentimentView .sum .mvd-back{all:unset;cursor:pointer;align-self:flex-start;font-size:13px;color:var(--muted)}
+#sentimentView .sum .mvd-back:hover{color:#F05628}
+#sentimentView .sum .mvd-back:focus-visible{outline:2px solid #F05628;outline-offset:2px}
+#sentimentView .sum .mvo-tot{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:-4px}
+#sentimentView .sum .mvo-tot div{display:flex;flex-direction:column;gap:2px;border-top:3px solid var(--c);padding-top:8px}
+#sentimentView .sum .mvo-tot b{font-family:'Inter Tight',sans-serif;font-size:36px;font-weight:400;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+#sentimentView .sum .mvo-tot span{font-size:13px;color:var(--muted)}
+#sentimentView .sum .mvo-intro{font-size:13px;color:var(--muted)}
+#sentimentView .sum .mvo-row{grid-template-columns:18px minmax(0,1fr) minmax(0,1fr) 12px;gap:12px}
+#sentimentView .sum .mvo-row .br{grid-template-columns:1fr}
+#sentimentView .sum .mvo-row .bs{gap:3px}
+
+/* ==== Building page: value twins placeholder below the MBS spiderchart ==== */
+#sentimentView .radar .twin{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule,#E4DED3)}
+#sentimentView .radar .twin[hidden]{display:none}
+#sentimentView .twin .tw-hd{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+#sentimentView .twin .tw-hd .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#8C877D);font-weight:600}
+#sentimentView .twin .tw-hd .ph{font-size:11px;padding:2px 8px;border:1px dashed #B5AEA2;border-radius:999px;color:#8C877D}
+#sentimentView .twin .tw-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#sentimentView .twin .tw-card{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px dashed #CFC8BC;border-radius:10px}
+#sentimentView .twin .tw-card svg{width:72px;height:72px;flex:none}
+#sentimentView .twin .tw-card .g{fill:none;stroke:#E4DED3;stroke-width:1}
+#sentimentView .twin .tw-card .own{fill:rgba(240,86,40,.14);stroke:#F05628;stroke-width:1.5}
+#sentimentView .twin .tw-card .oth{fill:none;stroke:#141414;stroke-width:1.5;stroke-dasharray:3 2}
+#sentimentView .twin .tw-card .tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+#sentimentView .twin .tw-card .tx .k{font-size:12px;color:var(--muted,#8C877D)}
+#sentimentView .twin .tw-card .tx .nm{font-size:15px;font-weight:600;color:#141414}
+#sentimentView .twin .tw-card .tx .sub{font-size:12px;color:#A9A396}
+#sentimentView .twin .tw-note{margin:10px 0 0;font-size:12px;line-height:1.5;color:var(--muted,#8C877D)}
+#sentimentView .twin .tw-note .tw-sw{display:inline-block;width:14px;height:0;margin:0 6px 0 0;vertical-align:middle;border-top:2px solid #F05628}
+#sentimentView .twin .tw-note .tw-sw.tw-b{border-top:2px dashed #141414}
+@media (max-width:640px){#sentimentView .twin .tw-row{grid-template-columns:1fr}}
+
+/* ==== Building page: value splashes and combined share in the MBS value panel ==== */
+#sentimentView .sum .mvo-row{grid-template-columns:16px 22px minmax(0,1fr) minmax(0,.9fr) 34px 10px;gap:10px}
+#sentimentView .sum .mvo-row .splash{width:22px;height:22px;display:block}
+#sentimentView .sum .mvo-row .cb{font-family:"Inter Tight",sans-serif;font-size:14px;font-weight:600;text-align:right;color:var(--ink)}
+#sentimentView .sum .mvd-head .splash{width:34px;height:34px;flex:none}
+#sentimentView .sum .mvo-row{grid-template-columns:22px minmax(0,1fr) minmax(0,.9fr) 34px 10px}
+
+/* ==== Building page: MBS value labels as dark text with a coloured dot, like the Key findings card ==== */
+#sentimentView .sum .mvo-row .nm em{display:flex;align-items:center;gap:5px;color:#5F5A50}
+#sentimentView .sum .mvo-row .nm em::before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:var(--c)}
+#sentimentView .sum .mvd-head .tag{display:inline-flex;align-items:center;gap:6px;border-color:var(--rule)}
+#sentimentView .sum .mvd-head .tag::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c)}
+#sentimentView.has-vis .rtip .cat{display:inline-flex;align-items:center;gap:6px;color:var(--ink);border-color:var(--rule)}
+#sentimentView.has-vis .rtip .cat::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--c)}
+
+/* ==== Building page: MBS value labels as tinted pills (replaces the dot) ==== */
+#sentimentView .sum .mvo-row .nm em{display:inline-block;align-self:flex-start;margin-top:3px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--c) 22%,#fff);color:var(--ink);font-size:10.5px;line-height:1.5}
+#sentimentView .sum .mvo-row .nm em::before{content:none}
+#sentimentView .sum .mvd-head .tag{display:inline-block;border-color:transparent;background:color-mix(in srgb,var(--c) 22%,#fff)}
+#sentimentView .sum .mvd-head .tag::before{content:none}
+#sentimentView.has-vis .rtip .cat{display:inline-block;border-color:transparent;border-radius:999px;background:color-mix(in srgb,var(--c) 22%,#fff)}
+#sentimentView.has-vis .rtip .cat::before{content:none}
+#sentimentView .sum .mvo-row .nm em{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+#sentimentView .sum .mvo-row{grid-template-columns:22px minmax(0,1.25fr) minmax(0,.8fr) 34px 10px}
+
+/* ==== Building page: MBS value label pills with a coloured outline instead of a fill ==== */
+#sentimentView .sum .mvo-row .nm em{background:none;border:1px solid var(--c);padding:0 7px}
+#sentimentView .sum .mvd-head .tag{background:none;border-color:var(--c)}
+#sentimentView.has-vis .rtip .cat{background:none;border-color:var(--c)}
+#sentimentView .sum .mvd-head .tag{align-self:center}
+#sentimentView .sum .mvo-row .nm .thin{font-family:"Inter Tight",sans-serif;font-size:10.5px;color:var(--muted)}
+
+/* ==== Building page: MBS value overview labels as plain grey text (lighter than pills) ==== */
+#sentimentView .sum .mvo-row .nm em{border:0;padding:0;margin-top:2px;background:none;color:var(--muted);font-size:11px}
+#sentimentView .sum .mvd-head .tag{display:inline-flex;align-items:center;box-sizing:border-box;height:24px;padding:0 10px;line-height:1}
+#sentimentView .sum .mvd-head .tag{padding:0 10px 2px} /* optical: lifts lowercase text 1px to sit in the middle */
+
+/* ==== Building page: click through the quotes in the MBS value detail ==== */
+#sentimentView .sum .mvd-sec .qnav{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:11px;color:var(--muted)}
+#sentimentView .sum .mvd-sec .qnav button{all:unset;box-sizing:border-box;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--rule);border-radius:50%;font-size:14px;line-height:1;color:var(--ink);cursor:pointer}
+#sentimentView .sum .mvd-sec .qnav button:hover{border-color:var(--ink)}
+#sentimentView .sum .mvd-sec .qnav button:focus-visible{outline:2px solid #F05628;outline-offset:1px}
+
+/* ==== Building page: wider MBS side panel, same 440px as the Award trends side panel ==== */
+#sentimentView.has-vis .sv-main #svSum{flex:1 1 440px}
+#sentimentView .sum .mvd-sec .qnav{margin:0 0 6px}
+/* Centre the text in the MBS tooltip pill and the placeholder pill (fixed height, flex centring) */
+#sentimentView.has-vis .rtip .cat{display:inline-flex;align-items:center;box-sizing:border-box;height:22px;padding:0 8px;line-height:1}
+#sentimentView .twin .tw-hd .ph{display:inline-flex;align-items:center;box-sizing:border-box;height:20px;padding:0 8px;line-height:1}
+#sentimentView.has-vis .rtip .cat{padding:1.5px 8px 0} /* optical: JetBrains Mono capitals sit high; this moves them down to the middle */
+#sentimentView .sum .mvd-head .tag{height:25px} /* odd height: centred beside the 45px name it lands on a whole pixel, so both outline edges render the same */
+
+/* ==== Building page: MBS value overview rows rebalanced for the 440px panel (bars get the spare width) ==== */
+#sentimentView .sum .mvo-row{grid-template-columns:22px 116px minmax(0,1fr) 34px 10px;gap:8px}
+
+/* ==== Building page: MBS supporting labels in the same style as the "Key findings" label (mono, 11px, capitals) ==== */
+#sentimentView.has-vis #svSum > .k,
+#sentimentView .twin .tw-hd .k{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:400;text-transform:uppercase;letter-spacing:.06em;color:#55524C}
+
+/* ==== Building page: MBS spiderchart hover, same as the Award trends spiderchart (orange name and spoke) ==== */
+#sentimentView.has-vis #rd text.mv-on{fill:#F05628;font-weight:600}
+#sentimentView.has-vis #rd line.mv-on{stroke:rgba(240,86,40,.45);stroke-dasharray:none;stroke-width:1.25}
+
+/* ==== Building page: bigger numbers in the MBS spiderchart hover card ==== */
+#sentimentView.has-vis .rtip .mv-big{font-family:'Inter Tight',sans-serif;font-size:28px;font-weight:500;letter-spacing:-.02em;line-height:1.1;color:var(--ink);margin:2px 0 1px}
+#sentimentView.has-vis .rtip .say .h{font-size:12px}
+#sentimentView.has-vis .rtip .say .th{font-size:12px;color:var(--muted)}
+#sentimentView.has-vis .rtip .mv-comb{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--rule)}
+#sentimentView.has-vis .rtip .mv-comb .h{font-size:12px;color:#55524C}
+#sentimentView.has-vis .rtip .mv-comb .mv-big{color:#F05628;margin:0}
+#sentimentView.has-vis .rtip .mv-comb .th{font-size:12px;color:var(--muted)}
+/* Hover card toned down: 20px numbers, public and expert side by side */
+#sentimentView.has-vis .rtip .mv-big{font-size:20px;margin:1px 0 0}
+#sentimentView.has-vis .rtip .say{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#sentimentView.has-vis .rtip .say .th{font-size:11px}
+#sentimentView.has-vis .rtip .mv-comb{margin-top:10px;padding-top:8px;gap:6px}
+#sentimentView.has-vis .rtip .mv-comb .th{font-size:11px}
+
 /* ==== Value shapes tab support: map search box, pills and Heat map page margins (from the prototype) ==== */
 /* The Value shapes tab's own styles live in value-shapes.js, scoped to #fpView */
 /* Heat map search box: orange border at rest, light orange on hover, no glow */
@@ -2741,3 +3234,60 @@ body #awardsView .seg button[aria-pressed=true]{background:#fff;color:var(--ink)
 
 /* ==== Map: "Map limits" button, white text when selected ==== */
 #mapSec .modebar .mode.lim[aria-pressed="true"],#mapSec .modebar .mode.lim[aria-pressed="true"] :is(.t,.t b,.q){color:#fff}
+
+/* ==== Map: pop-up value pills match the selected value pills in view B ==== */
+#mapSec #pop :is(.pv-both,.pv-side) .v span{display:inline-flex;align-items:center;gap:6px;min-height:0;padding:3px 10px 3px 8px;border:1px solid var(--c);border-radius:999px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-size:var(--type-label,13px);font-weight:600;line-height:1.5}
+#mapSec #pop :is(.pv-both,.pv-side) .v span::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:var(--c)}
+
+/* ==== Map: building pills in the side panel keep their text centred when a long name wraps ==== */
+#mapSec .mapbox :is(#swGrid,.sw) .bl button{padding:6px 12px;line-height:1.3}
+
+/* ==== Building page: MBS closest/furthest match, linked names ==== */
+#sentimentView .twin .tw-card .tx .nm a{color:inherit;text-decoration:none}
+#sentimentView .twin .tw-card .tx .nm a:hover{color:#F05628;text-decoration:underline}
+#sentimentView .twin .tw-note a{color:inherit;text-decoration:underline}
+
+/* ==== Building page: MBS explorer drawing (pipeline/mbs_draw_explorer.py) ==== */
+#sentimentView .mxd .k-ws{fill:var(--paper);stroke:#141414;stroke-width:.35;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-gl{fill:#E9EEF0;stroke:#141414;stroke-width:.55;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-pool{fill:#CFE3EC;stroke:#141414;stroke-width:.5}
+#sentimentView .mxd .k-obs{fill:#EDE6D6}
+#sentimentView .mxd .k-tr{fill:#E3E6D3;stroke:#141414;stroke-width:.45}
+#sentimentView .mxd .k-tr.k-g2{fill:none;stroke-width:.4;opacity:.7}
+#sentimentView .mxd .k-pv{fill:#ECE5D5;stroke:#141414;stroke-width:.35}
+#sentimentView .mxd .k-rd{fill:#E2DBCB;stroke:#141414;stroke-width:.45}
+#sentimentView .mxd .k-cl{stroke:#141414;stroke-width:.45;stroke-dasharray:5 4}
+#sentimentView .mxd .k-hx{fill:none;stroke:#141414;stroke-width:.5}
+#sentimentView .mxd .k-sh{fill:none;stroke:#141414;stroke-width:.8}
+#sentimentView .mxd .k-pond{fill:#DCE9EE;stroke:#141414;stroke-width:.4}
+#sentimentView .mxd .k-lb{font:500 6.5px/1 'JetBrains Mono',ui-monospace,monospace;fill:var(--muted);letter-spacing:.02em}
+#sentimentView .mxd .k-mrtk circle{fill:#fff;stroke:#141414;stroke-width:.7}
+#sentimentView .mxd .k-mrtk > text:not(.k-lb){font:700 6px/1 'Inter Tight',system-ui,sans-serif;fill:#141414}
+#sentimentView .mxd .k-ctx{transition:opacity .2s}
+#sentimentView .mxd .part.hov .k-ws,#sentimentView .mxd .part.on .k-ws,#sentimentView .mxd .part.hov .k-gl,#sentimentView .mxd .part.on .k-gl{fill:color-mix(in srgb,var(--pc) 24%,var(--paper))}
+#sentimentView .mxd .part.hov .k-pv,#sentimentView .mxd .part.on .k-pv,#sentimentView .mxd .part.hov .k-rd,#sentimentView .mxd .part.on .k-rd{fill:color-mix(in srgb,var(--pc) 30%,var(--paper))}
+#sentimentView .mxd .part [data-f].fh .k-ws,#sentimentView .mxd .part [data-f].fh .k-gl{fill:color-mix(in srgb,var(--pc) 60%,var(--paper))}
+#sentimentView .mx[data-site="1"] .mxd .part .k-ws{stroke-width:.45}
+#sentimentView .mxd .k-lb{font:500 6.5px/1 'Inter Tight',system-ui,sans-serif;letter-spacing:0}
+#sentimentView .mxd .part[data-p="access"] .k-lb,#sentimentView .mxd .part[data-p="access"] .k-mrtk{opacity:0;transition:opacity .25s}
+#sentimentView .mxd .part[data-p="access"].on .k-lb,#sentimentView .mxd .part[data-p="access"].on .k-mrtk{opacity:1}
+#sentimentView .mxd .k-fp polygon{fill:none;stroke:#141414;stroke-width:.4;stroke-dasharray:3 2;opacity:.55}
+#sentimentView .mxd .k-fp polygon{fill:none;stroke:#141414;stroke-width:.4;stroke-dasharray:3 2;opacity:.55}
+#sentimentView .mxd .k-lb{font-size:11px;font-weight:500;fill:#141414}
+#sentimentView .mxd .k-mrtk > text:not(.k-lb){font-size:9px}
+#sentimentView .mxd .k-fp polygon{stroke-width:.6;opacity:.8}
+#sentimentView .mxd .k-oc{fill:#DCE9EE}
+/* whole-complex callout: above the drawing, no leader */
+#sentimentView .mx-co.mx-co-all{left:0;right:auto;top:6px;width:260px;--pc:#141414}
+
+/* ==== Landing page + Award trends: header stays on top, slides away on scroll down, back on scroll up (same as building pages; JS in app.js live()) ==== */
+body:has(#homeView:not([hidden])) header.mast,body:has(#awardsView:not([hidden])) header.mast{position:sticky;top:0;z-index:41;background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax);transition:transform .25s ease}
+body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#awardsView:not([hidden])) header.mast{transform:translateY(-100%)}
+@media (prefers-reduced-motion:reduce){body:has(#homeView:not([hidden])) header.mast,body:has(#awardsView:not([hidden])) header.mast{transition:none}}
+
+/* ==== Building page: explorer drawings made from a 3D model (pipeline/case_draw_explorer.py) ==== */
+#sentimentView .mxd .k-dk{fill:#D3CDBF;stroke:#141414;stroke-width:.5;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-bl{fill:#BCCFDC;stroke:#141414;stroke-width:.5;stroke-linejoin:round}
+#sentimentView .mxd .k-re{fill:#E4B9AE;stroke:#141414;stroke-width:.5;stroke-linejoin:round}
+#sentimentView .mxd .part.hov .k-dk,#sentimentView .mxd .part.on .k-dk{fill:color-mix(in srgb,var(--pc) 40%,#D3CDBF)}
+#sentimentView .mxd .part.hov .k-gl,#sentimentView .mxd .part.on .k-gl{fill:color-mix(in srgb,var(--pc) 18%,#E9EEF0)}

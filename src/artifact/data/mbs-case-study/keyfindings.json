@@ -1,0 +1,421 @@
+{
+  "note": "Order and 'text' are hand-written in the sheet's Summary tab (Key findings). Counts, shares, net polarity and labels are calculated by pipeline/mbs_export_sheet.py; rules are in findings.json.",
+  "totals": {
+    "public_comments": 110,
+    "expert_texts": 11
+  },
+  "features": [
+    {
+      "feature": "Whole complex (general)",
+      "text": "Both sides see a national icon (Cultural: public +17, expert +5, no negatives). Experts are more critical of how it fits the city (Contextual +5/−2) than the public (+13/−0).",
+      "category": "common_ground",
+      "label": "Common ground",
+      "thin": false,
+      "gap": 35,
+      "total": 61,
+      "public": {
+        "comments": 52,
+        "net": 101,
+        "share": 47
+      },
+      "expert": {
+        "comments": 9,
+        "net": 21,
+        "share": 82
+      }
+    },
+    {
+      "feature": "Hotel towers",
+      "text": "Both positive on looks (Aesthetic: public +13/−3, expert +2/−1). The public adds views and comfort (Wellbeing +11). Many public comments are about the new 4th tower.",
+      "category": "common_ground",
+      "label": "Common ground",
+      "thin": false,
+      "gap": 14,
+      "total": 29,
+      "public": {
+        "comments": 25,
+        "net": 39,
+        "share": 23
+      },
+      "expert": {
+        "comments": 4,
+        "net": 6,
+        "share": 36
+      }
+    },
+    {
+      "feature": "The Shoppes (mall)",
+      "text": "No expert writes about the mall. The public is divided: luxury and daylight praised (Economic +23, Aesthetic +18), but crowds, prices and nowhere to sit (Wellbeing −5, Economic −5, Social −3).",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 25,
+      "total": 27,
+      "public": {
+        "comments": 27,
+        "net": 58,
+        "share": 25
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Location & access",
+      "text": "Public: well connected and convenient (Contextual +14, Functional +13). The one expert, Teo (E-07), is negative: the district will struggle with crowds converging on it.",
+      "category": "contrasting",
+      "label": "Contrasting",
+      "thin": false,
+      "gap": 7,
+      "total": 19,
+      "public": {
+        "comments": 18,
+        "net": 22,
+        "share": 16
+      },
+      "expert": {
+        "comments": 1,
+        "net": -2,
+        "share": 9
+      }
+    },
+    {
+      "feature": "Casino",
+      "text": "The only feature both sides agree is bad. Public: Social −9 (gambling, 'vice', dodgy characters). Experts: Lee (E-08) and Hall (E-09) criticise its cultural fit and placement.",
+      "category": "agree_negative",
+      "label": "Agree (negative)",
+      "thin": false,
+      "gap": 8,
+      "total": 13,
+      "public": {
+        "comments": 11,
+        "net": -11,
+        "share": 10
+      },
+      "expert": {
+        "comments": 2,
+        "net": -2,
+        "share": 18
+      }
+    },
+    {
+      "feature": "SkyPark",
+      "text": "8 of 11 experts write about it, more than any other part; only 5 public comments do (they talk about the deck and pool). Experts are split on its looks (+3/−2, e.g. Turner's 'sits unhappily').",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": false,
+      "gap": 68,
+      "total": 13,
+      "public": {
+        "comments": 5,
+        "net": 7,
+        "share": 5
+      },
+      "expert": {
+        "comments": 8,
+        "net": 16,
+        "share": 73
+      }
+    },
+    {
+      "feature": "Infinity pool",
+      "text": "A guests' feature no expert mentions. Views praised, but crowded (Wellbeing +5/−4).",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 11,
+      "total": 12,
+      "public": {
+        "comments": 12,
+        "net": 8,
+        "share": 11
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Canal & sampan ride",
+      "text": "Public: iconic and fun (Aesthetic +7/−1). Lee (E-08): a Venetian-style remnant of an older model that 'lingers on uncomfortably' (Cultural −, Contextual −).",
+      "category": "contrasting",
+      "label": "Contrasting",
+      "thin": false,
+      "gap": 0,
+      "total": 11,
+      "public": {
+        "comments": 10,
+        "net": 12,
+        "share": 9
+      },
+      "expert": {
+        "comments": 1,
+        "net": -2,
+        "share": 9
+      }
+    },
+    {
+      "feature": "ArtScience Museum",
+      "text": "Strongest positive agreement: the lotus form (Aesthetic: public +5/−0, expert +3/−0) and its cultural role (Cultural: public +5/−1, expert +2/−0).",
+      "category": "common_ground",
+      "label": "Common ground",
+      "thin": true,
+      "gap": 22,
+      "total": 9,
+      "public": {
+        "comments": 6,
+        "net": 14,
+        "share": 5
+      },
+      "expert": {
+        "comments": 3,
+        "net": 8,
+        "share": 27
+      }
+    },
+    {
+      "feature": "Grand Arcade (urban spine)",
+      "text": "Experts value it as a civic spine (Functional +3, Social +2); the public notices the glass roof and daylight (Aesthetic +2).",
+      "category": "common_ground",
+      "label": "Common ground",
+      "thin": true,
+      "gap": 24,
+      "total": 7,
+      "public": {
+        "comments": 4,
+        "net": 7,
+        "share": 4
+      },
+      "expert": {
+        "comments": 3,
+        "net": 8,
+        "share": 27
+      }
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "text": "The value both sides talk about most. Both see MBS as an icon: 6 of 9 expert texts call it iconic or a symbol of Singapore, pointing to the three towers crowned by the SkyPark and the lotus-shaped ArtScience Museum. The public share that view, and also find beauty in being there: the luxurious mall and rooms, the views over the bay, and the building lit up at night.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": false,
+      "gap": 21,
+      "public": {
+        "comments": 67,
+        "positive": 63,
+        "negative": 6,
+        "net": 57,
+        "share": 61
+      },
+      "expert": {
+        "comments": 9,
+        "positive": 9,
+        "negative": 3,
+        "net": 6,
+        "share": 82
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "text": "Both sides give it the same share, and mostly mean the views. Experts point to the SkyPark as a planted public space with \"sweeping panoramic views\"; the public describe the skyline from the deck, pool and rooms, and the comfort of a clean, spacious place to wander. Their complaints are about comfort too: heat, crowds and too few seats.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": false,
+      "gap": 4,
+      "public": {
+        "comments": 64,
+        "positive": 58,
+        "negative": 16,
+        "net": 42,
+        "share": 58
+      },
+      "expert": {
+        "comments": 6,
+        "positive": 6,
+        "negative": 0,
+        "net": 6,
+        "share": 55
+      }
+    },
+    {
+      "value": "Contextual",
+      "text": "For experts this is about how MBS fits the city: towers set back from the water to open views between downtown and the harbour, gardens extending to Marina City Park, and a new gateway to the business district. The public mean where it sits: linked to Bayfront MRT and Gardens by the Bay, with views over the bay and skyline.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": false,
+      "gap": 36,
+      "public": {
+        "comments": 50,
+        "positive": 48,
+        "negative": 2,
+        "net": 46,
+        "share": 45
+      },
+      "expert": {
+        "comments": 9,
+        "positive": 7,
+        "negative": 4,
+        "net": 3,
+        "share": 82
+      }
+    },
+    {
+      "value": "Economic",
+      "text": "Mostly a public value, about shopping and spending: the line-up of luxury brands in The Shoppes, whether the hotel and observation deck are worth the price, and MBS as a money-maker for Singapore. Experts touch on it lightly, calling it a commercial as well as an architectural success.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": false,
+      "gap": 20,
+      "public": {
+        "comments": 52,
+        "positive": 45,
+        "negative": 14,
+        "net": 31,
+        "share": 47
+      },
+      "expert": {
+        "comments": 3,
+        "positive": 2,
+        "negative": 1,
+        "net": 1,
+        "share": 27
+      }
+    },
+    {
+      "value": "Functional",
+      "text": "Both sides give it the same share, at different scales. Experts write about planning: a huge mix of uses organised along two main axes so people can find their way. The public write about using it: easy links to the MRT and Gardens by the Bay, and spacious, well-organised spaces, though some find the walks long and the layout hard to navigate.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": false,
+      "gap": 2,
+      "public": {
+        "comments": 48,
+        "positive": 41,
+        "negative": 14,
+        "net": 27,
+        "share": 44
+      },
+      "expert": {
+        "comments": 5,
+        "positive": 4,
+        "negative": 1,
+        "net": 3,
+        "share": 45
+      }
+    },
+    {
+      "value": "Cultural",
+      "text": "Both sides mean MBS as a symbol of Singapore, but experts weigh it far more (8 of 11 texts): an architecture \"so strong and memorable that it would represent Singapore\", compared to the Sydney Opera House. The public call it \"an icon of Singapore\" too, and add the ArtScience Museum's lotus form and exhibitions.",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": false,
+      "gap": 42,
+      "public": {
+        "comments": 34,
+        "positive": 31,
+        "negative": 4,
+        "net": 27,
+        "share": 31
+      },
+      "expert": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 1,
+        "net": 7,
+        "share": 73
+      }
+    },
+    {
+      "value": "Social",
+      "text": "Experts see MBS as a public meeting place: \"a mixing bowl between Singapore and the world\", for Singaporeans as much as tourists. The public mean who it is for: free to enter, with things to do for families and people on a budget. Their concerns are the casino's social cost and the lack of places to sit.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": false,
+      "gap": 18,
+      "public": {
+        "comments": 30,
+        "positive": 17,
+        "negative": 13,
+        "net": 4,
+        "share": 27
+      },
+      "expert": {
+        "comments": 5,
+        "positive": 4,
+        "negative": 1,
+        "net": 3,
+        "share": 45
+      }
+    },
+    {
+      "value": "Place attachment",
+      "text": "Thin on both sides. For the public it means personal memories and coming back: anniversaries, birthdays, repeat stays, and pride in MBS. One expert asks that the skyline mean more to ordinary people than a \"pretty backdrop\" for National Day.",
+      "category": "shared",
+      "label": "Shared",
+      "thin": true,
+      "gap": 5,
+      "public": {
+        "comments": 14,
+        "positive": 13,
+        "negative": 1,
+        "net": 12,
+        "share": 13
+      },
+      "expert": {
+        "comments": 2,
+        "positive": 1,
+        "negative": 1,
+        "net": 0,
+        "share": 18
+      }
+    },
+    {
+      "value": "Technical",
+      "text": "An expert topic (5 of 11 texts, against 3 public comments). Experts mean the engineering: the SkyPark spanning the three towers and cantilevering 65 m beyond them, the ArtScience Museum's joint-less fibreglass skin, and a design-to-opening time of under five years. The few public mentions call the towers a feat of engineering.",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 43,
+      "public": {
+        "comments": 3,
+        "positive": 2,
+        "negative": 1,
+        "net": 1,
+        "share": 3
+      },
+      "expert": {
+        "comments": 5,
+        "positive": 4,
+        "negative": 1,
+        "net": 3,
+        "share": 45
+      }
+    },
+    {
+      "value": "Environmental",
+      "text": "Only experts raise it (3 of 11 texts), and they mean greenery: planted roofs, layered gardens linked to Marina City Park, a SkyPark with hundreds of trees, and the ArtScience Museum's rainwater-fed oculus. No public comment mentions climate, greenery or sustainability.",
+      "category": "expert_only",
+      "label": "Expert only",
+      "thin": true,
+      "gap": 27,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 3,
+        "positive": 3,
+        "negative": 0,
+        "net": 3,
+        "share": 27
+      }
+    }
+  ]
+}

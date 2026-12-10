@@ -84,7 +84,7 @@ def apply(cg, counts, order, log=print):
     old = {}  # area id -> [P of changed buildings before, pub before, P after, pub after]
     changed_b = []
     for b in cg["buildings"]:
-        if b["id"] not in counts or b.get("private"):
+        if b["id"] not in counts or b.get("private") or b["id"] in build_map_data.CASE_STUDY:
             continue
         P, tagged = counts[b["id"]]
         pub = tagged if tagged is not None else scaled(b["pub"], b["P"], P)
