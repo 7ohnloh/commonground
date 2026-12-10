@@ -3,8 +3,7 @@
 Copies the MBS sheet (Rebecca's template: same tabs, formulas, Summary and dropdowns), empties its data,
 and fills in the new building's comments and features, so the rest of the pipeline works unchanged:
 
-    python3 pipeline/export_comments.py --only <building id>     # Daena's export of the collected comments
-    python3 pipeline/case_build_sheet.py <slug>                  # -> reference/<slug>-sheet.xlsx
+    python3 pipeline/case_build_sheet.py <slug>                  # gets the latest comments -> reference/<slug>-sheet.xlsx
     python3 pipeline/classify.py --case reference/<slug>-sheet.xlsx --building "<name>" --export ...  # tag
     python3 pipeline/classify.py --case ... --import ...                                               # -> -tagged.xlsx
     python3 pipeline/case_build_sheet.py <slug> --summary reference/<slug>-sheet-tagged.xlsx  # top features in Summary
@@ -12,8 +11,11 @@ and fills in the new building's comments and features, so the rest of the pipeli
 
 Inputs
 - pipeline/case_studies/<slug>.json: "building", "building_id", "features" [{name, description, source}]
-- pipeline/raw/exports/comments_<building id>.csv (export_comments.py). Only comments the map counts
-  ("counts?" = yes) are used: off-topic, spam and too-short ones were already set aside by the filters.
+- the building's comments: when pipeline/raw/ is a clone of the data repo (README.md, "Raw data (team
+  only)"), this script pulls the latest and writes pipeline/raw/exports/comments_<building id>.csv itself,
+  as export_comments.py --only <building id> would (--no-pull to skip the pull, --comments to give a CSV).
+  Only comments the map counts ("counts?" = yes) are used: off-topic, spam and too-short ones were
+  already set aside by the filters.
 - reference/mbs-sheet.xlsx as the template (--template to change)
 
 The Comments tab gets IDs P-01, P-02 ... (public) and E-01 ... (expert), with the source, link and date;
@@ -31,6 +33,39 @@ from openpyxl import load_workbook
 ROOT = Path(__file__).resolve().parent.parent
 SETTINGS = Path(__file__).resolve().parent / "case_studies"
 EXPORTS = ROOT / "pipeline" / "raw" / "exports"
+RAW = ROOT / "pipeline" / "raw"
+
+
+def fetch_comments(bid, pull=True):
+    """Write pipeline/raw/exports/comments_<bid>.csv straight from the team's raw data.
+
+    pipeline/raw/ is a clone of the private data repo (README.md, "Raw data (team only)"). Gets the
+    latest from it first (fast-forward only, so local work is never overwritten), then exports this
+    building's comments the same way export_comments.py --only <bid> does. Returns the CSV path, or
+    None when pipeline/raw/ holds no tagged.json or filtered.json.
+    """
+    import subprocess
+    import export_comments as ec
+    if pull and (RAW / ".git").exists():
+        r = subprocess.run(["git", "-C", str(RAW), "pull", "--ff-only", "-q"], capture_output=True, text=True)
+        print("Got the latest raw data." if r.returncode == 0 else
+              "Could not get the latest raw data (using what is on this computer): " + (r.stderr or r.stdout).strip())
+    src = RAW / "tagged.json" if (RAW / "tagged.json").exists() else RAW / "filtered.json"
+    if not src.exists():
+        return None
+    mentions = json.loads(src.read_text(encoding="utf-8"))
+    if not any(m.get("building_id") == bid for m in mentions):
+        sys.exit(f"No comments for building id {bid!r} in {rel(src)}: check building_id, or ask whoever runs "
+                 "the scrapers to collect it")
+    names = {b["id"]: b["name"] for b in json.loads(ec.CG.read_text(encoding="utf-8"))["buildings"]}
+    dims = [(d["key"], d["label"]) for d in json.loads(ec.CODEBOOK.read_text(encoding="utf-8"))["dimensions"]]
+    table = ec.rows(mentions, names, dims, {bid})
+    out = EXPORTS / f"comments_{bid}.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open("w", newline="", encoding="utf-8-sig") as f:
+        csv.writer(f).writerows(table)
+    print(f"Wrote {rel(out)} from {rel(src)}: {len(table) - 1} rows. Team only, never commit or share by link.")
+    return out
 
 
 def rel(p):
@@ -172,7 +207,9 @@ def fill_summary(sheet):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("slug", help="case-study slug: pipeline/case_studies/<slug>.json")
-    ap.add_argument("--comments", help="comments CSV (default pipeline/raw/exports/comments_<building id>.csv)")
+    ap.add_argument("--comments", help="comments CSV (default: exported fresh from pipeline/raw/, "
+                    "else pipeline/raw/exports/comments_<building id>.csv)")
+    ap.add_argument("--no-pull", action="store_true", help="use the raw data on this computer without getting the latest")
     ap.add_argument("--template", default=str(ROOT / "reference" / "mbs-sheet.xlsx"))
     ap.add_argument("--out", help="default reference/<slug>-sheet.xlsx")
     ap.add_argument("--summary", metavar="SHEET", help="after tagging: fill the Summary's top features in this sheet")
@@ -187,10 +224,14 @@ def main():
     for k in ("building", "building_id", "features"):
         if k not in settings:
             sys.exit(f"{rel(path)} needs {k!r}")
-    csv_path = Path(args.comments) if args.comments else EXPORTS / f"comments_{settings['building_id']}.csv"
+    if args.comments:
+        csv_path = Path(args.comments)
+    else:
+        csv_path = (fetch_comments(settings["building_id"], pull=not args.no_pull)
+                    or EXPORTS / f"comments_{settings['building_id']}.csv")
     if not csv_path.exists():
-        sys.exit(f"{csv_path} not found: run python3 pipeline/export_comments.py --only {settings['building_id']} "
-                 "(or get the file from whoever ran the scrapers)")
+        sys.exit(f"{csv_path} not found and pipeline/raw/ has no raw data. Clone the data repo (README.md, "
+                 "\"Raw data (team only)\"): git clone https://github.com/heyitsdae/commongrounddata.git pipeline/raw")
     if not Path(args.template).exists():
         sys.exit(f"Template {args.template} not found: save the MBS case-study sheet there")
     out = Path(args.out) if args.out else ROOT / "reference" / f"{args.slug}-sheet.xlsx"
