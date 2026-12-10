@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "An everyday mixed-use block on Middle Road, known locally for its vegetarian food and Buddhist supply shops.",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "Vegetarian eateries, Buddhist supply shops and small traders on the lower floors; offices above"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public: shops and eateries open to all"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "—"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json)"
+}

@@ -1,0 +1,211 @@
+{
+ "_note": "Settings for the Fortune Centre case study (pipeline/case_build_sheet.py and case_export_sheet.py). Features drafted by Claude from the 116 kept public comments and the team's 3D model (sites/fortune-centre.json); the team should check them before tagging is trusted.",
+ "building": "Fortune Centre",
+ "building_id": "fortune-centre",
+ "out_dir": "src/artifact/data/fortune-centre-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Fortune Centre as a whole, not one part",
+   "source": "Public comments"
+  },
+  {
+   "name": "Vegetarian food cluster",
+   "description": "The many vegetarian and vegan eateries across the building, which reviewers treat as one destination",
+   "source": "Public comments; context card (vegetarian eateries)"
+  },
+  {
+   "name": "Shop and food floors",
+   "description": "The lower storeys of small shops and eateries: corridors, corners and side hallways people walk through",
+   "source": "Team 3D model (part: shops); public comments"
+  },
+  {
+   "name": "Upper podium floors",
+   "description": "The upper podium levels, including the level 4 eateries reviewers describe as quieter than downstairs",
+   "source": "Team 3D model (part: decks); public comments"
+  },
+  {
+   "name": "Basement food court",
+   "description": "The food court in the basement",
+   "source": "Public comments"
+  },
+  {
+   "name": "Small shops and traders",
+   "description": "Independent shops: Buddhist supplies, crystals, vegetarian groceries and other small traders",
+   "source": "Context card; public comments"
+  },
+  {
+   "name": "Shared facilities",
+   "description": "Toilets, signage and shared seating used by visitors",
+   "source": "Public comments"
+  },
+  {
+   "name": "Office tower",
+   "description": "The office floors above the podium, with chamfered corners and deep concrete ledges over each band of windows",
+   "source": "Team 3D model (parts: tower, crown)"
+  },
+  {
+   "name": "Street frontage and entrance",
+   "description": "Street level along Middle Road and Waterloo Street, and the corner entrance below the tower",
+   "source": "Team 3D model (parts: frontage, entrance)"
+  },
+  {
+   "name": "Location and access",
+   "description": "Bugis and Bencoolen MRT, walking links and the car park",
+   "source": "Public comments"
+  }
+ ],
+ "feature_parts": {
+  "Shop and food floors": [
+   "shops"
+  ],
+  "Upper podium floors": [
+   "decks"
+  ],
+  "Office tower": [
+   "tower",
+   "crown"
+  ],
+  "Street frontage and entrance": [
+   "frontage",
+   "entrance"
+  ]
+ },
+ "explorer_parts": {
+  "tower": [
+   "Office tower"
+  ],
+  "decks": [
+   "Upper podium floors"
+  ],
+  "shops": [
+   "Shop and food floors",
+   "Vegetarian food cluster",
+   "Small shops and traders"
+  ],
+  "frontage": [
+   "Street frontage and entrance"
+  ],
+  "access": [
+   "Location and access"
+  ],
+  "site": [
+   "Whole building (general)",
+   "Basement food court",
+   "Shared facilities"
+  ]
+ },
+ "explorer": {
+  "_note": "Read by pipeline/case_draw_explorer.py. Model part keys are the 'part' values in src/artifact/data/sites/fortune-centre.json; explorer part keys must match explorer_parts above.",
+  "short": "Fortune Centre",
+  "order": [
+   "tower",
+   "decks",
+   "shops",
+   "frontage",
+   "access"
+  ],
+  "model_parts": {
+   "tower": [
+    "tower",
+    "crown"
+   ],
+   "decks": [
+    "decks"
+   ],
+   "shops": [
+    "shops"
+   ],
+   "frontage": [
+    "frontage",
+    "entrance"
+   ],
+   "access": []
+  },
+  "names": {
+   "tower": [
+    "The office tower",
+    "Office tower"
+   ],
+   "decks": [
+    "The upper podium floors",
+    "Podium floors"
+   ],
+   "shops": [
+    "The shop and food floors",
+    "Shop and food floors"
+   ],
+   "frontage": [
+    "Street frontage & entrance",
+    "Frontage & entrance"
+   ],
+   "access": [
+    "Location & access",
+    "Location & access"
+   ],
+   "site": [
+    "The whole building",
+    "Whole building"
+   ]
+  },
+  "offsets_m": {
+   "tower": -30,
+   "decks": -12,
+   "shops": 0,
+   "frontage": 12,
+   "access": 26
+  },
+  "roads": [
+   {
+    "name": "Middle Road",
+    "edge": [
+     [
+      19.7,
+      -32.5
+     ],
+     [
+      -32.5,
+      11.8
+     ]
+    ],
+    "side": -1,
+    "offset": 10,
+    "width": 12,
+    "extend": [
+     30,
+     45
+    ]
+   },
+   {
+    "name": "Waterloo Street",
+    "edge": [
+     [
+      26.0,
+      -31.8
+     ],
+     [
+      52.9,
+      -1.1
+     ]
+    ],
+    "side": 1,
+    "offset": 9,
+    "width": 10,
+    "extend": [
+     25,
+     35
+    ]
+   }
+  ],
+  "site_note": "Most comments are about the vegetarian food on the lower floors or Fortune Centre as a whole, not one part.",
+  "sides": {
+   "tower": "l",
+   "decks": "r",
+   "shops": "l",
+   "frontage": "r",
+   "access": "l"
+  },
+  "context_m": 60
+ }
+}

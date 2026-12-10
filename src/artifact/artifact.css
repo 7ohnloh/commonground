@@ -3281,3 +3281,10 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 body:has(#homeView:not([hidden])) header.mast,body:has(#awardsView:not([hidden])) header.mast{position:sticky;top:0;z-index:41;background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax);transition:transform .25s ease}
 body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#awardsView:not([hidden])) header.mast{transform:translateY(-100%)}
 @media (prefers-reduced-motion:reduce){body:has(#homeView:not([hidden])) header.mast,body:has(#awardsView:not([hidden])) header.mast{transition:none}}
+
+/* ==== Building page: explorer drawings made from a 3D model (pipeline/case_draw_explorer.py) ==== */
+#sentimentView .mxd .k-dk{fill:#D3CDBF;stroke:#141414;stroke-width:.5;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-bl{fill:#BCCFDC;stroke:#141414;stroke-width:.5;stroke-linejoin:round}
+#sentimentView .mxd .k-re{fill:#E4B9AE;stroke:#141414;stroke-width:.5;stroke-linejoin:round}
+#sentimentView .mxd .part.hov .k-dk,#sentimentView .mxd .part.on .k-dk{fill:color-mix(in srgb,var(--pc) 40%,#D3CDBF)}
+#sentimentView .mxd .part.hov .k-gl,#sentimentView .mxd .part.on .k-gl{fill:color-mix(in srgb,var(--pc) 18%,#E9EEF0)}

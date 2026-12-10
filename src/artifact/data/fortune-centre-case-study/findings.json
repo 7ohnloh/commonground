@@ -1,0 +1,1275 @@
+{
+  "rules": {
+    "common_ground": "public >= 3 and experts >= 1, and none of the rules below applies (features and parts)",
+    "shared": "public >= 3 and experts >= 1, and none of the rules below applies (values)",
+    "contrasting": "public >= 3 and experts >= 1, and public and expert net polarity (+ minus -) have opposite signs",
+    "agree_negative": "public >= 3 and experts >= 1, and both net polarities are negative",
+    "mostly_public": "public >= 3 and experts >= 1, and the public's share is 40+ points higher",
+    "mostly_expert": "public >= 3 and experts >= 1, and the experts' share is 40+ points higher; or experts >= 1 with 1-2 public comments",
+    "public_only": "public >= 3, experts 0",
+    "expert_only": "values only: experts >= 1, public 0 (a feature in this case is mostly_expert)",
+    "not_enough_data": "none of the above",
+    "thin": "flag: fewer than 10 comments (public + expert) on a feature or part, fewer than 20 on a value",
+    "share": "share for labels = % of that side's total comments on the building; each comment counts once per feature and once per value",
+    "caveat": "Expert texts are few, so one text moves an expert share a lot."
+  },
+  "features": [
+    {
+      "feature": "Whole building (general)",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 8,
+      "public": {
+        "comments": 9,
+        "ids": [
+          "P-01",
+          "P-03",
+          "P-100",
+          "P-102",
+          "P-112",
+          "P-37",
+          "P-70",
+          "P-78",
+          "P-83"
+        ],
+        "net": 6,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 33,
+            "positive": 1,
+            "negative": 2
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 11,
+            "positive": 1,
+            "negative": 0
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 22,
+            "positive": 1,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 1,
+            "share": 11,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 5,
+            "share": 56,
+            "positive": 5,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 11,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 33,
+            "positive": 2,
+            "negative": 1
+          }
+        },
+        "share_of_all": 8
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Vegetarian food cluster",
+      "part": "shops",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 79,
+      "public": {
+        "comments": 92,
+        "ids": [
+          "P-01",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06",
+          "P-07",
+          "P-08",
+          "P-10",
+          "P-101",
+          "P-102",
+          "P-103",
+          "P-104",
+          "P-105",
+          "P-106",
+          "P-107",
+          "P-108",
+          "P-109",
+          "P-110",
+          "P-111",
+          "P-113",
+          "P-115",
+          "P-12",
+          "P-13",
+          "P-15",
+          "P-17",
+          "P-18",
+          "P-21",
+          "P-22",
+          "P-23",
+          "P-24",
+          "P-25",
+          "P-26",
+          "P-27",
+          "P-28",
+          "P-29",
+          "P-30",
+          "P-31",
+          "P-32",
+          "P-34",
+          "P-35",
+          "P-36",
+          "P-38",
+          "P-40",
+          "P-42",
+          "P-43",
+          "P-44",
+          "P-45",
+          "P-46",
+          "P-47",
+          "P-48",
+          "P-49",
+          "P-50",
+          "P-51",
+          "P-52",
+          "P-53",
+          "P-55",
+          "P-56",
+          "P-57",
+          "P-58",
+          "P-59",
+          "P-60",
+          "P-61",
+          "P-62",
+          "P-63",
+          "P-65",
+          "P-66",
+          "P-67",
+          "P-68",
+          "P-69",
+          "P-72",
+          "P-73",
+          "P-74",
+          "P-75",
+          "P-76",
+          "P-77",
+          "P-80",
+          "P-81",
+          "P-83",
+          "P-84",
+          "P-85",
+          "P-86",
+          "P-87",
+          "P-88",
+          "P-89",
+          "P-90",
+          "P-91",
+          "P-92",
+          "P-93",
+          "P-94",
+          "P-95",
+          "P-97",
+          "P-99"
+        ],
+        "net": 117,
+        "values": {
+          "Aesthetic": {
+            "comments": 6,
+            "share": 7,
+            "positive": 5,
+            "negative": 1
+          },
+          "Functional": {
+            "comments": 10,
+            "share": 11,
+            "positive": 8,
+            "negative": 2
+          },
+          "Place attachment": {
+            "comments": 26,
+            "share": 28,
+            "positive": 26,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 14,
+            "share": 15,
+            "positive": 14,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 33,
+            "share": 36,
+            "positive": 33,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 52,
+            "share": 57,
+            "positive": 43,
+            "negative": 10
+          },
+          "Wellbeing": {
+            "comments": 13,
+            "share": 14,
+            "positive": 7,
+            "negative": 6
+          }
+        },
+        "share_of_all": 79
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Shop and food floors",
+      "part": "shops",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 16,
+      "public": {
+        "comments": 18,
+        "ids": [
+          "P-03",
+          "P-101",
+          "P-104",
+          "P-106",
+          "P-107",
+          "P-22",
+          "P-28",
+          "P-39",
+          "P-44",
+          "P-48",
+          "P-59",
+          "P-62",
+          "P-64",
+          "P-71",
+          "P-72",
+          "P-85",
+          "P-93",
+          "P-98"
+        ],
+        "net": -1,
+        "values": {
+          "Aesthetic": {
+            "comments": 2,
+            "share": 11,
+            "positive": 0,
+            "negative": 2
+          },
+          "Functional": {
+            "comments": 10,
+            "share": 56,
+            "positive": 2,
+            "negative": 8
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 6,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 5,
+            "share": 28,
+            "positive": 5,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 5,
+            "share": 28,
+            "positive": 3,
+            "negative": 2
+          }
+        },
+        "share_of_all": 16
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Upper podium floors",
+      "part": "decks",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 3,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-04",
+          "P-105",
+          "P-116",
+          "P-22"
+        ],
+        "net": 5,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 2,
+            "share": 50,
+            "positive": 2,
+            "negative": 0
+          }
+        },
+        "share_of_all": 3
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Basement food court",
+      "part": "site",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 2,
+      "public": {
+        "comments": 2,
+        "ids": [
+          "P-02",
+          "P-99"
+        ],
+        "net": 2,
+        "values": {
+          "Cultural": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 2
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Small shops and traders",
+      "part": "shops",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 4,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-03",
+          "P-04",
+          "P-75",
+          "P-76",
+          "P-93"
+        ],
+        "net": 6,
+        "values": {
+          "Functional": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 4
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Shared facilities",
+      "part": "site",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 2,
+      "public": {
+        "comments": 2,
+        "ids": [
+          "P-101",
+          "P-54"
+        ],
+        "net": -3,
+        "values": {
+          "Functional": {
+            "comments": 2,
+            "share": 100,
+            "positive": 0,
+            "negative": 2
+          },
+          "Social": {
+            "comments": 1,
+            "share": 50,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "share_of_all": 2
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Office tower",
+      "part": "tower",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Street frontage and entrance",
+      "part": "frontage",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Location and access",
+      "part": "access",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 9,
+      "public": {
+        "comments": 10,
+        "ids": [
+          "P-05",
+          "P-111",
+          "P-114",
+          "P-13",
+          "P-67",
+          "P-73",
+          "P-76",
+          "P-77",
+          "P-82",
+          "P-83"
+        ],
+        "net": 8,
+        "values": {
+          "Functional": {
+            "comments": 10,
+            "share": 100,
+            "positive": 9,
+            "negative": 1
+          }
+        },
+        "share_of_all": 9
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    }
+  ],
+  "parts": [
+    {
+      "part": "tower",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Office tower",
+          "category": "not_enough_data"
+        }
+      ]
+    },
+    {
+      "part": "decks",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 3,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-04",
+          "P-105",
+          "P-116",
+          "P-22"
+        ],
+        "net": 5,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 2,
+            "share": 50,
+            "positive": 2,
+            "negative": 0
+          }
+        },
+        "share_of_all": 3
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Upper podium floors",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "shops",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 83,
+      "public": {
+        "comments": 96,
+        "ids": [
+          "P-01",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06",
+          "P-07",
+          "P-08",
+          "P-10",
+          "P-101",
+          "P-102",
+          "P-103",
+          "P-104",
+          "P-105",
+          "P-106",
+          "P-107",
+          "P-108",
+          "P-109",
+          "P-110",
+          "P-111",
+          "P-113",
+          "P-115",
+          "P-12",
+          "P-13",
+          "P-15",
+          "P-17",
+          "P-18",
+          "P-21",
+          "P-22",
+          "P-23",
+          "P-24",
+          "P-25",
+          "P-26",
+          "P-27",
+          "P-28",
+          "P-29",
+          "P-30",
+          "P-31",
+          "P-32",
+          "P-34",
+          "P-35",
+          "P-36",
+          "P-38",
+          "P-39",
+          "P-40",
+          "P-42",
+          "P-43",
+          "P-44",
+          "P-45",
+          "P-46",
+          "P-47",
+          "P-48",
+          "P-49",
+          "P-50",
+          "P-51",
+          "P-52",
+          "P-53",
+          "P-55",
+          "P-56",
+          "P-57",
+          "P-58",
+          "P-59",
+          "P-60",
+          "P-61",
+          "P-62",
+          "P-63",
+          "P-64",
+          "P-65",
+          "P-66",
+          "P-67",
+          "P-68",
+          "P-69",
+          "P-71",
+          "P-72",
+          "P-73",
+          "P-74",
+          "P-75",
+          "P-76",
+          "P-77",
+          "P-80",
+          "P-81",
+          "P-83",
+          "P-84",
+          "P-85",
+          "P-86",
+          "P-87",
+          "P-88",
+          "P-89",
+          "P-90",
+          "P-91",
+          "P-92",
+          "P-93",
+          "P-94",
+          "P-95",
+          "P-97",
+          "P-98",
+          "P-99"
+        ],
+        "net": 119,
+        "values": {
+          "Aesthetic": {
+            "comments": 8,
+            "share": 8,
+            "positive": 5,
+            "negative": 3
+          },
+          "Functional": {
+            "comments": 21,
+            "share": 22,
+            "positive": 11,
+            "negative": 10
+          },
+          "Place attachment": {
+            "comments": 27,
+            "share": 28,
+            "positive": 27,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 14,
+            "share": 15,
+            "positive": 14,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 37,
+            "share": 39,
+            "positive": 37,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 54,
+            "share": 56,
+            "positive": 45,
+            "negative": 10
+          },
+          "Wellbeing": {
+            "comments": 19,
+            "share": 20,
+            "positive": 11,
+            "negative": 8
+          }
+        },
+        "share_of_all": 83
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Shop and food floors",
+          "category": "public_only"
+        },
+        {
+          "feature": "Vegetarian food cluster",
+          "category": "public_only"
+        },
+        {
+          "feature": "Small shops and traders",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "frontage",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Street frontage and entrance",
+          "category": "not_enough_data"
+        }
+      ]
+    },
+    {
+      "part": "access",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 9,
+      "public": {
+        "comments": 10,
+        "ids": [
+          "P-05",
+          "P-111",
+          "P-114",
+          "P-13",
+          "P-67",
+          "P-73",
+          "P-76",
+          "P-77",
+          "P-82",
+          "P-83"
+        ],
+        "net": 8,
+        "values": {
+          "Functional": {
+            "comments": 10,
+            "share": 100,
+            "positive": 9,
+            "negative": 1
+          }
+        },
+        "share_of_all": 9
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Location and access",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 11,
+      "public": {
+        "comments": 13,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-100",
+          "P-101",
+          "P-102",
+          "P-112",
+          "P-37",
+          "P-54",
+          "P-70",
+          "P-78",
+          "P-83",
+          "P-99"
+        ],
+        "net": 5,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 23,
+            "positive": 1,
+            "negative": 2
+          },
+          "Functional": {
+            "comments": 3,
+            "share": 23,
+            "positive": 1,
+            "negative": 2
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 15,
+            "positive": 1,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 2,
+            "share": 15,
+            "positive": 1,
+            "negative": 1
+          },
+          "Cultural": {
+            "comments": 6,
+            "share": 46,
+            "positive": 6,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 8,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 8,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 23,
+            "positive": 2,
+            "negative": 1
+          }
+        },
+        "share_of_all": 11
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Whole building (general)",
+          "category": "public_only"
+        },
+        {
+          "feature": "Basement food court",
+          "category": "not_enough_data"
+        },
+        {
+          "feature": "Shared facilities",
+          "category": "not_enough_data"
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 12,
+        "positive": 7,
+        "negative": 6,
+        "net": 1,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 28,
+      "public": {
+        "comments": 32,
+        "positive": 19,
+        "negative": 13,
+        "net": 6,
+        "share": 28
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 25,
+      "public": {
+        "comments": 29,
+        "positive": 28,
+        "negative": 1,
+        "net": 27,
+        "share": 25
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 14,
+      "public": {
+        "comments": 16,
+        "positive": 16,
+        "negative": 1,
+        "net": 15,
+        "share": 14
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 36,
+      "public": {
+        "comments": 42,
+        "positive": 42,
+        "negative": 0,
+        "net": 42,
+        "share": 36
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 48,
+      "public": {
+        "comments": 56,
+        "positive": 47,
+        "negative": 10,
+        "net": 37,
+        "share": 48
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 1,
+      "public": {
+        "comments": 1,
+        "positive": 0,
+        "negative": 1,
+        "net": -1,
+        "share": 1
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 20,
+      "public": {
+        "comments": 23,
+        "positive": 15,
+        "negative": 9,
+        "net": 6,
+        "share": 20
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}
