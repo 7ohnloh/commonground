@@ -3488,6 +3488,14 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView .res .rq-ft{background:rgba(23,22,19,.07);color:var(--ink)}
 #sentimentView .res .rq-val{background:color-mix(in srgb,var(--c) 22%,#fff);color:var(--ink)}
 
+/* ==== Building page: more breathing room in "Sources behind this" ==== */
+#sentimentView section.res{margin-top:64px}
+#sentimentView section.res .hd{margin-bottom:12px}
+#sentimentView section.res #resL li{padding:28px 20px;column-gap:32px}
+#sentimentView section.res #resL li .q{margin-top:10px;max-width:72ch}
+#sentimentView section.res #resL li .rq-tags{margin-top:16px}
+#sentimentView section.res{padding-left:48px;padding-right:32px}
+@media (max-width:760px){#sentimentView section.res{padding-left:0;padding-right:0}}
 /* ==== Building page: deep-dive tier notes (no explorer, too few comments) ==== */
 #sentimentView .mx-none { max-width: 1100px; margin: 40px auto 8px; padding: 14px 18px; border: 1px dashed #CFC9BD; border-radius: 10px; color: #6B665C; font-size: 14px; }
 #sentimentView .sv-tier-note { margin: 6px 0 0; color: #8C877D; font-size: 13px; }
