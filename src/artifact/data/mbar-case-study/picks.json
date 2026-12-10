@@ -1,0 +1,131 @@
+{
+ "_note": "Written by pipeline/case_picks.py from Claude's answer.json (checked against tags.json). The explorer's part cards read it; a part left out uses the page's fallback.",
+ "parts": {
+  "site": {
+   "about": "Marina Barrage as a whole: a dam across the Marina Channel that keeps seawater out and makes a freshwater reservoir, with a green roof, gallery and paths. These comments are about the place in general.",
+   "keys": [
+    "Contextual",
+    "Wellbeing",
+    "Technical"
+   ],
+   "q": [
+    [
+     "P-05",
+     "it helps control flooding"
+    ],
+    [
+     "P-13",
+     "You get the full MBS"
+    ],
+    [
+     "P-21",
+     "a group of people singing"
+    ]
+   ]
+  },
+  "roof": {
+   "about": "The grassy green roof on top of the main building, used for picnics, kite flying and watching the city skyline.",
+   "keys": [
+    "Social",
+    "Wellbeing",
+    "Contextual"
+   ],
+   "q": [
+    [
+     "P-20",
+     "families flying kites"
+    ],
+    [
+     "P-13",
+     "There’s zero shelter"
+    ],
+    [
+     "P-15",
+     "the wide green roof opens"
+    ]
+   ]
+  },
+  "main": {
+   "about": "The Sustainable Singapore Gallery inside the building, an exhibition on water, climate and sustainability, with guided tours.",
+   "keys": [
+    "Environmental",
+    "Functional",
+    "Technical"
+   ],
+   "q": [
+    [
+     "P-14",
+     "There is a mockup"
+    ],
+    [
+     "P-19",
+     "much of the content"
+    ],
+    [
+     "P-24",
+     "I learned how Singapore"
+    ]
+   ]
+  },
+  "structures": {
+   "about": "The dam and bridge across the Marina Channel, the shared path along it and the viewpoint out over the sea.",
+   "keys": [
+    "Wellbeing",
+    "Contextual",
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-21",
+     "The long dam stretches"
+    ],
+    [
+     "P-09",
+     "This well-maintained paved path"
+    ],
+    [
+     "P-09",
+     "it's a shared path"
+    ]
+   ]
+  },
+  "play": {
+   "about": "The free children's water play area beside the building, with gentle jets and shallow pools.",
+   "keys": [
+    "Wellbeing",
+    "Social",
+    "Economic"
+   ],
+   "q": [
+    [
+     "P-08",
+     "it felt like our own"
+    ],
+    [
+     "P-11",
+     "It's a simple, safe"
+    ],
+    [
+     "P-12",
+     "Although small"
+    ]
+   ]
+  },
+  "access": {
+   "about": "Getting there: Gardens by the Bay MRT station on the Thomson-East Coast Line, bus 400, and the walk from Gardens by the Bay.",
+   "keys": [
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-13",
+     "Since the TEL"
+    ],
+    [
+     "P-31",
+     "You can reach Marina Barrage"
+    ]
+   ]
+  }
+ }
+}

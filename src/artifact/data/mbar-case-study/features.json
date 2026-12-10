@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Marina Barrage as a whole, not one part",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Green roof and lawn",
+    "description": "The grassy green roof on top of the building, used for picnics, kite flying and watching the skyline",
+    "sources": "Drafted by Claude from 6 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Sustainable Singapore Gallery",
+    "description": "The exhibition inside the building on water, climate and sustainability, with guided tours",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Dam, bridge and sea viewpoint",
+    "description": "The dam and bridge across the Marina Channel, the shared path along it and the viewpoint out over the sea",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Water playground",
+    "description": "The free children's water play area with jets and shallow pools beside the building",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Skyline and waterfront views",
+    "description": "The views of Marina Bay Sands, Gardens by the Bay, the Flyer, the bay and the sea, especially at sunset",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Water management and engineering",
+    "description": "The barrage's job: keeping seawater out, controlling floods and making a freshwater reservoir",
+    "sources": "Drafted by Claude from 4 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Location and access",
+    "description": "Getting there by MRT and bus, and the link to Gardens by the Bay",
+    "sources": "Drafted by Claude from 4 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Shared facilities",
+    "description": "Toilets, lifts, shelter and the minimart",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "National Day and events",
+    "description": "Watching the National Day flypasts and fireworks, and the crowds they bring",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

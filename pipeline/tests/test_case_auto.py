@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import case_draft_features as cdf  # noqa: E402
-import case_park_site as cps  # noqa: E402
+import case_site_model as cps  # noqa: E402
 import case_draw_explorer as cde  # noqa: E402
 import run_case  # noqa: E402
 
@@ -142,7 +142,68 @@ class Park(unittest.TestCase):
         self.assertAlmostEqual(abs(((b - axis) + 180) % 360 - 180) % 90, 45, delta=1)
 
 
+def building_data():
+    """A 40 m tall building with a green roof, a fountain beside it, a dam, a road and a neighbour."""
+    return {"elements": [
+        {"type": "way", "id": 10, "tags": {"building": "yes", "name": "Test Barrage", "building:levels": "4"}, "geometry": square(1.300, 103.870, 0.0003)},
+        {"type": "way", "id": 11, "tags": {"amenity": "fountain", "natural": "water"}, "geometry": square(1.3006, 103.8706, 0.0001)},
+        {"type": "way", "id": 12, "tags": {"waterway": "dam", "name": "Test Barrage"}, "geometry": [node(1.2995, 103.8690), node(1.2995, 103.8720)]},
+        {"type": "way", "id": 13, "tags": {"building": "yes", "height": "20"}, "geometry": square(1.3004, 103.8715, 0.0001)},
+        {"type": "way", "id": 14, "tags": {"highway": "primary"}, "geometry": [node(1.2990, 103.8690), node(1.3010, 103.8690)]},
+    ]}
+
+
+class Building(unittest.TestCase):
+    def setUp(self):
+        self.settings = {"building": "Test Barrage", "building_id": "tb", "type": "building", "features": [
+            {"name": "Whole building (general)", "kind": "aspect"},
+            {"name": "Green roof and lawn", "kind": "place", "osm": "roof"},
+            {"name": "Gallery", "kind": "place", "osm": "main"},
+            {"name": "Dam and bridge", "kind": "place", "osm": "structures"},
+            {"name": "Water playground", "kind": "place", "osm": "play"},
+            {"name": "Location and access", "kind": "aspect"}]}
+
+    def test_layers(self):
+        self.assertEqual(cps.layer({"amenity": "fountain", "natural": "water"}, True), ("play", "area"))
+        self.assertEqual(cps.layer({"waterway": "dam"}, False), ("structures", "line"))
+        self.assertEqual(cps.layer({"man_made": "pier"}, True), ("structures", "area"))
+
+    def test_bands(self):
+        got = cps.bands({"h": 14.0, "mh": 0.0}, "green")
+        self.assertEqual([g[0] for g in got], ["ground", "main", "roof"])
+        self.assertEqual(got[-1][2:], (14.0, "green"))
+        self.assertEqual([g[0] for g in cps.bands({"h": 4.0, "mh": 0.0}, "light")], ["main", "roof"])
+        self.assertEqual(cps.bands({"h": 0.5, "mh": 0.0}, "light"), [])
+
+    def test_build(self):
+        site, ex, parts, notes = cps.build(self.settings, building_data(), {("way", 10), ("way", 12)}, today="2026-12-10")
+        self.assertEqual(ex["order"], ["roof", "main", "structures", "play", "access"])
+        self.assertEqual(ex["model_parts"]["main"], ["main", "ground"])   # no feature for the ground floor: joins main
+        self.assertEqual(ex["drawn_from"], "osm")
+        self.assertEqual(notes, [])
+        roof = [x for x in site["shapes"] if x["part"] == "roof"]
+        self.assertEqual(roof[0]["tone"], "green")                         # a green-roof feature makes the roof green
+        self.assertTrue(any(x["part"] == "context" for x in site["shapes"]))  # the neighbour, for context
+        self.assertEqual(parts["site"], ["Whole building (general)"])
+        self.assertEqual(parts["access"], ["Location and access"])
+
+    def test_draws(self):
+        site, ex, parts, _ = cps.build(self.settings, building_data(), {("way", 10), ("way", 12)}, today="2026-12-10")
+        out = cde.draw("tb", dict(self.settings, explorer=ex, explorer_parts=parts, out_dir="x"), site)
+        self.assertEqual(out["order"], ex["order"])
+        self.assertIn("OpenStreetMap", out["aria"])
+
+    def test_no_model(self):
+        data = {"elements": [{"type": "way", "id": 14, "tags": {"highway": "primary"}, "geometry": [node(1.299, 103.869), node(1.301, 103.869)]}]}
+        with self.assertRaises(SystemExit) as e:
+            cps.build(self.settings, data, {("way", 99)})
+        self.assertEqual(e.exception.code, cps.NO_MODEL)
+
+
 class Runner(unittest.TestCase):
+    def test_tiers(self):
+        self.assertEqual([run_case.tier_for(n) for n in (0, 14, 15, 29, 30, 116)], [3, 3, 2, 2, 1, 1])
+
     def test_answers_done(self):
         d = Path(tempfile.mkdtemp())
         self.assertFalse(run_case.answers_done(d))

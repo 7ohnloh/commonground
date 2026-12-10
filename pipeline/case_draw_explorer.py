@@ -33,7 +33,7 @@ V = (-math.sin(PSI) * math.cos(EPS), math.cos(PSI) * math.cos(EPS), math.sin(EPS
 U = (math.sin(EPS) * math.sin(PSI), -math.sin(EPS) * math.cos(PSI), math.cos(EPS))
 COLOURS = ["#2F8FB0", "#D98E1E", "#D9667F", "#3E9B6E", "#8C9A2B", "#7A6FB0"]  # MBS explorer colours, in order
 TONE = {None: "w", "light": "w", "glass": "k-gl", "dark": "k-dk", "blue": "k-bl", "red": "k-re", "green": "k-gr",
-        "water": "k-wa", "play": "k-pl", "path": "k-pa", "stream": "k-st"}  # path and stream: line shapes (parks, case_park_site.py)
+        "water": "k-wa", "play": "k-pl", "path": "k-pa", "stream": "k-st"}  # path and stream: line shapes (case_site_model.py)
 
 dot = lambda a, b: a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
 f1 = lambda v: f"{v:.1f}".replace("-0.0", "0.0")
@@ -264,8 +264,9 @@ def draw(slug, settings, site):
     vb = [allb[0] - 10, allb[1] - 10, allb[2] - allb[0] + 20, allb[3] - allb[1] + 20]
     names = ex["names"]
     park = settings.get("type") == "park"
+    osm_made = park or ex.get("drawn_from") == "osm"
     aria = (f"Axonometric line drawing of {settings['building']}, drawn from "
-            + ("OpenStreetMap" if park else "its 3D massing model") + " and split into the parts "
+            + ("OpenStreetMap" if osm_made else "its 3D massing model") + " and split into the parts "
             "people talk about: " + ", ".join(names[p][0] for p in order_ids) + "."
             + ("" if park else " Neighbouring buildings are drawn for context."))
     defs = ('<defs><pattern id="hz2" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
