@@ -3301,3 +3301,78 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView .mxd .k-pl{fill:#E4B9AE;stroke:#141414;stroke-width:.45;stroke-linejoin:round;transition:fill .25s}
 #sentimentView .mxd .part.hov .k-wa,#sentimentView .mxd .part.on .k-wa,#sentimentView .mxd .part.hov .k-pl,#sentimentView .mxd .part.on .k-pl{fill:color-mix(in srgb,var(--pc) 40%,var(--paper))}
 #sentimentView .mxd .part.hov .k-pa,#sentimentView .mxd .part.on .k-pa,#sentimentView .mxd .part.hov .k-st,#sentimentView .mxd .part.on .k-st{stroke:var(--pc)}
+
+/* ==== Map: Gap view sidebar, coloured expert/public labels and building list ==== */
+#mapSec #swGrid .sw .k .swdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+#mapSec #swGrid .sw .k .swdot.exp{background:#F5C64F}
+#mapSec #swGrid .sw .k .swdot.pub{background:#D45A7A}
+#mapSec #swGrid .sw .k:has(.swdot.exp){color:#9A7300}
+#mapSec #swGrid .sw .k:has(.swdot.pub){color:#B8405F}
+#mapSec .mapbox #swGrid .sw .bl{flex-direction:column;flex-wrap:nowrap;gap:6px;margin-top:4px}
+#mapSec .mapbox #swGrid .sw .bl button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:36px;padding:7px 12px;border-radius:8px;text-align:left;line-height:1.3}
+#mapSec .mapbox #swGrid .sw .bl button::after{content:'→';flex:none;color:var(--muted)}
+#mapSec .mapbox #swGrid .sw .bl button:hover::after{color:#000}
+#mapSec #swSub{display:none!important}
+#mapSec #swGrid .sw .act:empty{display:none}
+#mapSec #swGrid .sw .k .swdot.res{background:#E0A714}
+#mapSec #swGrid .sw .k .swdot.aw{background:#17161A}
+#mapSec #swGrid .sw .k:has(.swdot.res){color:#9A7300}
+#mapSec #swGrid .sw .k:has(.swdot.aw){color:var(--ink)}
+#mapSec #swGrid .sw .k .swdot.none{background:repeating-linear-gradient(45deg,#fff 0 2px,#B9B2A6 2px 3.5px);box-shadow:inset 0 0 0 1px #CFC8BC}
+#mapSec #swGrid .sw .k .swdot.thin{background:#EFE9DD;box-shadow:inset 0 0 0 1px #D8D0C2}
+#mapSec #swGrid .sw .k .swdot.deep{background:#F05628}
+#mapSec #swGrid .sw .k:has(.swdot.deep){color:#C9441C}
+
+/* ==== Map: Dataset coverage, cleaner stats, profile split and type bars ==== */
+#coverage .cvstats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:8px;border-top:1px solid var(--ink)}
+#coverage .cvstats>div{padding:18px 20px 4px;border:0;border-left:1px solid var(--rule)}
+#coverage .cvstats>div:first-child{padding-left:0;border-left:0}
+#coverage .cvstats b{font-size:44px;font-weight:500;letter-spacing:-.04em;line-height:1}
+#coverage .cvstats b small{font-size:18px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:2px}
+#coverage .cvstats span{margin-top:8px;font-size:13px;line-height:1.35;color:var(--muted)}
+#coverage .cvcols{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0;margin-top:48px}
+#coverage .cvcols>div:first-child{padding-right:40px}
+#coverage .cvcols>div+div{padding-left:40px}
+#coverage .cvcols .mono{font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+#coverage .cvstack{display:flex;gap:3px;height:14px;margin:4px 0 18px}
+#coverage .cvstack i{display:block;border-radius:2px}
+#coverage .t-icon .cvsw,#coverage .cvstack .t-icon{background:#F05628}
+#coverage .t-known .cvsw,#coverage .cvstack .t-known{background:#F5A07E}
+#coverage .t-everyday .cvsw,#coverage .cvstack .t-everyday{background:#FAD6C5}
+#coverage #cvTier{gap:0}
+#coverage .cvtier{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--rule)}
+#coverage .cvtier .cvsw{width:12px;height:12px;border-radius:2px;margin-top:4px}
+#coverage .cvtier b{display:block;font-size:15px;font-weight:600;color:var(--ink)}
+#coverage .cvtier div span{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+#coverage .cvtier em{font-style:normal;font-size:22px;font-weight:500;letter-spacing:-.02em;color:var(--ink);text-align:right;line-height:1.1}
+#coverage .cvtier em small{display:block;font-size:12px;font-weight:400;color:var(--muted);letter-spacing:0}
+#coverage #cvType{gap:11px}
+#coverage .cvr{grid-template-columns:minmax(150px,210px) minmax(0,1fr) 28px;gap:14px}
+#coverage .cvr span{color:var(--ink)}
+#coverage .cvr i{height:8px;border-radius:2px;background:#F05628;opacity:.75}
+#coverage .cvr b{font-weight:600;font-variant-numeric:tabular-nums}
+#coverage .cvnote{margin-top:40px;padding-top:16px;border-top:1px solid var(--rule);max-width:none;font-size:12.5px}
+@media (max-width:900px){
+  #coverage .cvstats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:6px}
+  #coverage .cvstats>div{padding:14px 16px 10px 0;border-left:0;border-bottom:1px solid var(--rule)}
+  #coverage .cvstats b{font-size:34px}
+  #coverage .cvcols{grid-template-columns:1fr;margin-top:32px}
+  #coverage .cvcols>div:first-child{padding:0 0 28px}
+  #coverage .cvcols>div+div{padding:24px 0 0;border-left:0;border-top:1px solid var(--rule)}
+  #coverage .cvr{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 26px}
+}
+#coverage .cvtier em,#coverage .cvtier em small{font-family:'Inter Tight',sans-serif!important;font-style:normal!important}
+
+
+/* ==== Map hero: "Ground" in pure white ==== */
+#hero3 h1#heroH .co{color:#fff}
+
+/* ==== Map pop-up: orange "Explore sentiment analysis" pill ==== */
+#mapSec #pop .explore{min-height:40px!important;padding:0 16px;border:0;border-radius:999px;background:#F05628;color:#fff;font-size:14px;font-weight:600;transition:background .15s,color .15s,box-shadow .15s}
+#mapSec #pop .explore span{display:inline-block;transition:transform .2s ease}
+#mapSec #pop .explore:hover,#mapSec #pop .explore:focus-visible{background:#fff;color:#F05628;box-shadow:inset 0 0 0 1.5px #F05628}
+#mapSec #pop .explore:hover span,#mapSec #pop .explore:focus-visible span{transform:translateX(5px)}
+
+/* ==== Award trends: section headings in the site's heading style (ink, light weight) ==== */
+#awardsView :is(.macro,.micro) h2,#awardsView h2:is(#mH,#tH,#wH){color:var(--ink);font-weight:400;letter-spacing:-.03em}
+#awardsView .macro .hd h2#mH{font-size:30px;line-height:1.1}
