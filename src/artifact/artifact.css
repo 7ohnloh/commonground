@@ -3491,3 +3491,16 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 /* ==== Building page: deep-dive tier notes (no explorer, too few comments) ==== */
 #sentimentView .mx-none { max-width: 1100px; margin: 40px auto 8px; padding: 14px 18px; border: 1px dashed #CFC9BD; border-radius: 10px; color: #6B665C; font-size: 14px; }
 #sentimentView .sv-tier-note { margin: 6px 0 0; color: #8C877D; font-size: 13px; }
+
+/* ==== Building page: "Sources behind this" in pages ==== */
+#sentimentView #resL > li[hidden]{display:none}
+#sentimentView #resPg{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid var(--rule,#E6E1D6)}
+#sentimentView #resPg[hidden]{display:none}
+#sentimentView #resPg .cnt{font-size:13px;color:var(--muted,#8C877D)}
+#sentimentView #resPg .pgs{display:flex;align-items:center;gap:6px}
+#sentimentView #resPg button{min-width:38px;height:38px;padding:0 12px;border:1px solid var(--rule,#E6E1D6);border-radius:999px;background:#fff;font:inherit;font-size:14px;color:var(--ink,#17161A);cursor:pointer}
+#sentimentView #resPg button:hover{border-color:var(--ink,#17161A)}
+#sentimentView #resPg button.cur{background:var(--ink,#17161A);border-color:var(--ink,#17161A);color:#fff}
+#sentimentView #resPg button.off{opacity:.35;cursor:default}
+#sentimentView #resPg button.off:hover{border-color:var(--rule,#E6E1D6)}
+#sentimentView #resPg .gap{padding:0 4px;color:var(--muted,#8C877D)}

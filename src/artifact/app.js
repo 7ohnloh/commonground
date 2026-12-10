@@ -637,6 +637,27 @@ export function initArtifact() {
       if (note) note.textContent = `All ${items.length} comments from the case-study sheet: ${np} public, ${ne} expert. Reviewer names are never stored; names inside comments are blanked.`;
     }, ()=>{});
   };
+  // "Sources behind this" in pages of 10 (case studies list every comment, 100+). Any re-render of the list (new
+  // building, filter, the case-study list arriving) starts again at page 1; the closing note always shows.
+  const RP = { per:10, page:0 };
+  function resPaginate(){
+    const ul = $('resL'); if (!ul) return;
+    const rows = [...ul.children].filter(li=>!li.classList.contains('rq-note')), pages = Math.ceil(rows.length/RP.per);
+    let bar = $('resPg'); if (!bar) { bar = document.createElement('nav'); bar.id = 'resPg'; bar.setAttribute('aria-label','Source pages'); ul.after(bar); }
+    RP.page = Math.max(0, Math.min(RP.page, pages-1));
+    rows.forEach((li,i)=>{ li.hidden = Math.floor(i/RP.per) !== RP.page; });
+    if (pages <= 1) { bar.hidden = true; bar.innerHTML = ''; return; }
+    const p = RP.page, nums = [...new Set([0, p-1, p, p+1, pages-1])].filter(n=>n>=0 && n<pages).sort((x,y)=>x-y);
+    const bt = (n, lab, cls = '', aria = '') => `<button type="button" data-p="${n}" class="${cls}"${cls.includes('cur') ? ' aria-current="page"' : ''}${cls.includes('off') ? ' disabled' : ''} aria-label="${aria || 'Page ' + lab}">${lab}</button>`;
+    let btns = bt(p-1, '‹ Prev', p===0 ? 'nav off' : 'nav', 'Previous page'), last = -1;
+    nums.forEach(n=>{ if (n - last > 1) btns += '<span class="gap">…</span>'; btns += bt(n, n+1, n===p ? 'cur' : ''); last = n; });
+    btns += bt(p+1, 'Next ›', p===pages-1 ? 'nav off' : 'nav', 'Next page');
+    bar.hidden = false;
+    bar.innerHTML = `<span class="cnt">Showing ${p*RP.per+1}–${Math.min(rows.length, (p+1)*RP.per)} of ${rows.length}</span><div class="pgs">${btns}</div>`;
+    bar.querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{ RP.page = +b.dataset.p; resPaginate();
+      const h = document.querySelector('#sentimentView .res'); if (h && h.getBoundingClientRect().top < 0) h.scrollIntoView({ block:'start', behavior:'smooth' }); });
+  }
+  if ($('resL')) new MutationObserver(()=>{ RP.page = 0; resPaginate(); }).observe($('resL'), { childList:true });
   // Each part of the explorer drawing is one of the features the case-study sheet's Key findings highlight
   // (findings.json "features"); "site" is the whole complex, shown on the reassembled drawing.
   // The drawing itself is made by pipeline/mbs_draw_explorer.py.
