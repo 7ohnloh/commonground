@@ -592,21 +592,32 @@ export function initArtifact() {
   
   // ---- Sentiment page: MBS case study (visual panel + building explorer) ----
   // Only buildings listed in VIS get the visual panel (#svVis) and the building explorer (#mx).
-  // All case-study content (comments, tags, features, counts, findings) comes from data/mbs-case-study/*.json,
-  // written by pipeline/mbs_export_sheet.py. It is loaded only when the MBS page opens.
+  // All case-study content (comments, tags, features, counts, findings) comes from data/<id>-case-study/*.json,
+  // written by pipeline/mbs_export_sheet.py (MBS) or pipeline/case_export_sheet.py (other buildings). It is loaded
+  // only when that building's page opens; MBS.data holds the data of the case-study page showing now.
   // Photos tab: the building's entry in data/photos.json, its main photo first, then any { src, credit, cap } in "gallery".
-  const VIS = { mbs: {} };
+  const VIS = { mbs: {}, 'fortune-centre': {} };
   const MBS = { data:null, load:null };
-  const mbsData = () => MBS.load || (MBS.load = Promise.all([
-    import('./data/mbs-case-study/tags.json'), import('./data/mbs-case-study/features.json'),
-    import('./data/mbs-case-study/comments.json'), import('./data/mbs-case-study/meta.json'), import('./data/mbs-case-study/findings.json'),
-    import('./data/mbs-case-study/keyfindings.json')
-  ]).then(([t,f,c,m,x,kf]) => (MBS.data = { tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default })));
+  const CASE_FILES = {
+    mbs: () => Promise.all([
+      import('./data/mbs-case-study/tags.json'), import('./data/mbs-case-study/features.json'),
+      import('./data/mbs-case-study/comments.json'), import('./data/mbs-case-study/meta.json'), import('./data/mbs-case-study/findings.json'),
+      import('./data/mbs-case-study/keyfindings.json')]),
+    'fortune-centre': () => Promise.all([ // public comments only, so every finding reads "Public only" or "Not enough data"
+      import('./data/fortune-centre-case-study/tags.json'), import('./data/fortune-centre-case-study/features.json'),
+      import('./data/fortune-centre-case-study/comments.json'), import('./data/fortune-centre-case-study/meta.json'), import('./data/fortune-centre-case-study/findings.json'),
+      import('./data/fortune-centre-case-study/keyfindings.json'), import('./data/fortune-centre-case-study/explorer.json')])
+  };
+  MBS.cache = {};
+  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp]) =>
+    ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
+       explorer:xp ? xp.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
   // Each part of the explorer drawing is one of the features the case-study sheet's Key findings highlight
   // (findings.json "features"); "site" is the whole complex, shown on the reassembled drawing.
   // The drawing itself is made by pipeline/mbs_draw_explorer.py.
   const MXF = { skypark:'SkyPark', towers:'Hotel towers', casino:'Casino', shoppes:'The Shoppes (mall)', access:'Location & access', site:'Whole complex (general)' };
-  const mbsFinding = id => { const n = MXF[id], f = n && MBS.data.findings.features.find(o=>o.feature===n);
+  const mbsFinding = id => { if (MBS.data.explorer) return (MBS.data.findings.parts || []).find(o=>o.part===id);
+    const n = MXF[id], f = n && MBS.data.findings.features.find(o=>o.feature===n);
     return f && Object.assign({}, f, { part:id, features:[{ feature:n, category:f.category }] }); };
   const MBSCAT = { common_ground:'Common ground', contrasting:'Contrasting', public_mainly:'Mainly public', expert_mainly:'Mainly experts', thin:'Thin evidence', none:'No tagged comments',
     // Current categories from pipeline/mbs_export_sheet.py (the sheet's Key findings rules); the ones above are kept as fallbacks.
@@ -851,6 +862,20 @@ export function initArtifact() {
     const findBox = document.createElement('div'); findBox.className = 'top-find'; findBox.setAttribute('aria-label','Findings');
     document.querySelector('#sentimentView .sv-head').after(findBox);
     // Key findings from the same case-study counts as the fingerprint below (RD.b is the case-study copy once loaded).
+    // Key findings sentence for one side: its top values by share, which ones are almost all positive, which is most mixed.
+    function mbsOneLead(vals, side, and){
+      const u = side==='public' ? 'comments' : 'texts', who = side==='public' ? 'The public' : 'Experts';
+      const rows = vals.map(f=>({ v:f.value, thin:f.thin, ...f[side] })).filter(o=>o.comments && !o.thin);
+      if (!rows.length) return `Only a few ${side} ${u} are tagged so far: too few to read a pattern.`;
+      const top = rows.slice().sort((a,b)=>b.share-a.share).slice(0,3);
+      const pos = rows.filter(o=>o.comments>=5 && o.negative/o.comments<=.1).sort((a,b)=>b.comments-a.comments).slice(0,2).map(o=>o.v);
+      const mix = rows.filter(o=>o.comments>=5 && o.negative/o.comments>=.3).sort((a,b)=>b.negative/b.comments-a.negative/a.comments)[0];
+      const tone = [pos.length ? `${esc(and(pos))} ${pos.length>1?'are':'is'} almost all positive` : '',
+        mix ? `${esc(mix.v)} is the most mixed (${mix.negative} of ${mix.comments} negative)` : ''].filter(Boolean).join('; ');
+      return `${who} mostly raise <b>${esc(and(top.map(o=>o.v)))}</b> (in ${and(top.map(o=>o.share+'%'))} of ${u}).` +
+        (tone ? ` ${tone.charAt(0).toUpperCase()+tone.slice(1)}.` : '') +
+        ` No ${side==='public' ? 'expert texts' : 'public comments'} yet, so this can't be compared with ${side==='public' ? 'experts' : 'the public'}.`;
+    }
     function topFind(){
       const b = RD.b;
       if (!b || !b.mbsCase){ findBox.innerHTML = '<div class="k">Key findings</div><p class="lead">Loading the comparison…</p>'; return; }
@@ -858,22 +883,29 @@ export function initArtifact() {
       const vals = mbsValues(), inG = k => vals.filter(f=>mbsGroup(f).k===k), gap = mbsGap(vals);
       const and = a => a.length < 2 ? a.join('') : a.slice(0,-1).join(', ')+' and '+a[a.length-1];
       const both = inG('shared').filter(f=>!f.thin).map(f=>f.value);
-      const lead = (both.length ? `Experts and the public both raise <b>${esc(and(both))}</b>.` : 'No value is clearly raised by both groups yet.') +
+      // One side only (e.g. Fortune Centre: public comments, no expert texts): nothing to compare, so the sentence
+      // describes what that side raises and how, and the columns that need both sides (Shared, the other side's) drop out.
+      const C = MBS.data.meta.counts, one = !C.expert_texts && C.public_comments ? 'public' : !C.public_comments && C.expert_texts ? 'expert' : null;
+      const lead = !C.public_comments && !C.expert_texts ? 'No comments are tagged yet.' : one ? mbsOneLead(vals, one, and) :
+        (both.length ? `Experts and the public both raise <b>${esc(and(both))}</b>.` : 'No value is clearly raised by both groups yet.') +
         (gap ? ` The biggest gap is <b>${esc(gap.value)}</b>: ${gap.gap} points more from ${gap.category==='mostly_public'?'the public':'experts'}.` : '');
       const col = g => `<div class="fc" style="--c:${g.c};--tc:${g.k==='exp'?'var(--exp-t)':g.c}"><span>${g.tag}</span><b>${inG(g.k).length ? esc(inG(g.k).map(mbsValName).join(', ')) : 'None'}</b></div>`;
+      const keep = one ? [one==='public' ? 'pub' : 'exp'] : ['shared','pub','exp'];
       findBox.innerHTML = `<div class="k">Key findings</div><p class="lead">${lead}</p>
-        <div class="fcols">${MBSVG.filter(g=>['shared','pub','exp'].includes(g.k) || inG(g.k).length).map(col).join('')}</div>`;
+        <div class="fcols">${MBSVG.filter(g=>keep.includes(g.k) || (g.k!=='shared' && g.k!=='pub' && g.k!=='exp' && inG(g.k).length)).map(col).join('')}</div>`;
     }
     // "More details" as five columns (Why, What, Who, Where, When) from the case-study fact sheet; Where and the
     // card's awards are read back from the fact sheet the page has just rendered. Buildings without one keep the old sheet.
     const ctxBox = document.createElement('div'); ctxBox.className = 'grid top-ctx'; ctxBox.setAttribute('aria-label','Building details');
     $('svCtx').after(ctxBox);
     const intro = document.createElement('p'); intro.className = 'story top-intro'; $('svStory').after(intro); // plain two-line intro in place of the story
+    // Each case study's about.json (MBS: by hand; others: pipeline/case_build_about.py)
+    const ABOUT = { mbs: () => import('./data/mbs-case-study/about.json'), 'fortune-centre': () => import('./data/fortune-centre-case-study/about.json') };
     function topCtx(b){
       ctxBox.innerHTML = ''; intro.textContent = ''; sv.classList.remove('has-ctx5');
-      if (b.id !== 'mbs') return;
+      if (!ABOUT[b.id]) return;
       const m = {}; document.querySelectorAll('#svCtx dt').forEach(dt=>{ m[dt.textContent.trim()] = dt.nextElementSibling ? dt.nextElementSibling.innerHTML : ''; });
-      import('./data/mbs-case-study/about.json').then(({default:A})=>{
+      ABOUT[b.id]().then(({default:A})=>{
         if (!RD.b || RD.b.id !== b.id) return;
         const rows = r => r.map(([k,v])=>[esc(k), esc(v)]);
         // Awards from the building's real award record (cg.json "real"), not the full sheet's row, which reads the sample AWARDS list
@@ -973,15 +1005,26 @@ export function initArtifact() {
       const ph = photosData[b.id], photos = ph && ph.src ? [ph, ...(ph.gallery||[])].filter(p=>p && p.src) : [];
       if (photos.length) vpGallery(photos, b); else $('vpGrid').innerHTML = vpEmpty;
       topFind(); topCtx(b); topCrumb(b); setTop();
-      mbsData().then(()=>{ if (!RD.b || RD.b.id !== b.id) return; mbsFingerprint(b); topFind(); mxInit(); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error('MBS case-study data failed to load', err));
+      // The building explorer: MBS's hand-drawn axonometric, or the drawing made from the building's 3D model (explorer.json).
+      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer) return; mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
     };
   })();
 
   // Building explorer: callouts per part, then hover, click card + leader, scroll explode.
   const mxApi = { refresh(){} };
-  function mxInit(){
-    if (mxInit.done) return; mxInit.done = true;
-    const root = $('mx');
+  function mxInit(bid){
+    if (mxInit.done === bid) return; mxInit.done = bid;
+    const root = $('mx'), XP = MBS.data.explorer;
+    // Rebuilt when another case study opens: fresh drawing (MBS's from the markup, kept on first run), no old callouts or listeners
+    if (!mxInit.mbsSvg) mxInit.mbsSvg = $('mxSvg').outerHTML;
+    if (mxInit.ac) mxInit.ac.abort();
+    const ac = mxInit.ac = new AbortController();
+    root.querySelectorAll('.mx-foot, .mx-colines, .mx-cofoot, .mx-co').forEach(e=>e.remove());
+    root.querySelector('.mx-tip').hidden = true; $('mxCard').hidden = true;
+    for (const k in MXP) delete MXP[k];
+    { const t = document.createElement('div');
+      t.innerHTML = XP ? `<svg class="mxd" id="mxSvg" viewBox="${XP.viewBox}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(XP.aria)}">${XP.svg}</svg>` : mxInit.mbsSvg;
+      $('mxSvg').replaceWith(t.firstElementChild); }
     const svg = $('mxSvg'), stage = root.querySelector('.mx-stage'), track = root.querySelector('.mx-track');
     const card = $('mxCard'), tip = root.querySelector('.mx-tip'), lines = root.querySelector('.mx-lines');
     const lpath = lines.querySelector('path'), ldot = lines.querySelector('circle'), stepEl = root.querySelector('.mx-step');
@@ -989,6 +1032,10 @@ export function initArtifact() {
     // Part names follow the drawing's labels; everything else on the cards is read from the case-study data.
     const NAME = { skypark:['The SkyPark','SkyPark'], towers:['The three hotel towers','Hotel towers'], casino:['The casino','Casino'],
       shoppes:['The Shoppes','The Shoppes'], access:['Location & access','Location & access'], site:['The whole complex','Whole complex'] };
+    // Other case studies: parts, boxes, offsets, colours, anchors and names from explorer.json (the line above stays MBS's,
+    // as pipeline/mbs_draw_explorer.py rewrites it).
+    const swap = (o, n) => { for (const k in o) delete o[k]; Object.assign(o, n); };
+    if (XP){ ORDER.splice(0, ORDER.length, ...XP.order); swap(BOX, XP.box); swap(OFF, XP.off); swap(COL, XP.col); swap(ANCH, XP.anch); swap(NAME, XP.names); }
     // Scroll steps: first the whole complex (feature "Whole complex (general)", the one most comments are about) on the
     // assembled drawing, then the five drawn parts, pulled apart.
     const STEPS = ['site', ...ORDER];
@@ -1012,6 +1059,7 @@ export function initArtifact() {
     let target=0, cur=0, raf=0, step=-1, selected=null, hover=null, cardId=null;
     let intro=0, introGoal=0;
     const HOLD=.5, SOFF={skypark:0, towers:0, casino:0, shoppes:0, access:0}, narrow=()=>matchMedia('(max-width:980px)').matches;
+    ORDER.forEach(id=>{ SOFF[id] = SOFF[id] || 0; });
     const expl=()=>ease(clamp(cur-1,0,1)); // together for the whole complex (step 1), apart for the parts
     const off=id=>{ const e=expl(); return SOFF[id]*intro*(1-e) + OFF[id]*e; };
 
@@ -1060,7 +1108,7 @@ export function initArtifact() {
       showCard(focus, s>0);
     }
 
-    const NOTE = `From the MBS case-study sheet (exported ${esc(MBS.data.meta.exported)}): comments tagged to this part by feature. One comment can touch several parts and values.`;
+    const NOTE = `From the ${XP ? esc(XP.building) : 'MBS'} case-study sheet (exported ${esc(MBS.data.meta.exported)}): comments tagged to this part by feature. One comment can touch several parts and values.`;
     const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)}${t.thin ? ' · thin evidence' : ''} · Public ${t.p}% • Expert ${t.e}%</span>`; };
     const kk = id => `Part ${String(STEPS.indexOf(id)+1).padStart(2,'0')} of ${String(STEPS.length).padStart(2,'0')}`;
     const qli = (q, src) => `<li>“${esc(q)}”${src ? `<span>${esc(src)}</span>` : ''}</li>`;
@@ -1136,8 +1184,8 @@ export function initArtifact() {
     });
     svg.addEventListener('keydown', ev=>{ const g = ev.target.closest('.part'); if (g && (ev.key==='Enter'||ev.key===' ')){ ev.preventDefault(); pick(g.dataset.p); } });
 
-    addEventListener('scroll', ()=>{ if (root.hidden) return; target = progress(); kick(); }, { passive:true });
-    addEventListener('resize', ()=>{ if (!root.hidden){ target = progress(); kick(); } });
+    addEventListener('scroll', ()=>{ if (root.hidden) return; target = progress(); kick(); }, { passive:true, signal:ac.signal });
+    addEventListener('resize', ()=>{ if (!root.hidden){ target = progress(); kick(); } }, { signal:ac.signal });
     mxApi.refresh = ()=>{ intro=0; introGoal=0; target = progress(); cur = target; step = -1; cardId = null; kick(); checkIntro(); };
 
     const foot = document.createElement('p'); foot.className = 'mx-foot';
@@ -1147,8 +1195,9 @@ export function initArtifact() {
     // ---- Version B: lands slightly pulled apart with a callout per part, then the same scroll explorer ----
     const SVGNS = 'http://www.w3.org/2000/svg', draw = root.querySelector('.mx-draw');
     const coSvg = document.createElementNS(SVGNS,'svg'); coSvg.setAttribute('class','mx-colines'); coSvg.setAttribute('aria-hidden','true'); draw.appendChild(coSvg);
-    const coFoot = document.createElement('div'); coFoot.className = 'mx-cofoot'; coFoot.textContent = 'MBS case-study data · drawing traced from photos, sizes approximate.'; draw.appendChild(coFoot);
+    const coFoot = document.createElement('div'); coFoot.className = 'mx-cofoot'; coFoot.textContent = XP ? XP.foot : 'MBS case-study data · drawing traced from photos, sizes approximate.'; draw.appendChild(coFoot);
     const SIDE = {skypark:'r', towers:'l', casino:'l', shoppes:'r', access:'l'};
+    if (XP) swap(SIDE, XP.side);
     // Callout types = the part's category in findings.json (rules in findings.rules / pipeline/mbs_export_sheet.py).
     // c = border / line colour, t = label text colour. Contrasting draws a pink and yellow striped border.
     const TYPES = {
@@ -1201,7 +1250,7 @@ export function initArtifact() {
       const counts = `<div class="mxb-tot"><div style="--c:var(--pub)"><b>${x.pub.n}</b><span>public comments about this part</span></div><div style="--c:var(--exp)"><b>${x.exp.n}</b><span>expert texts about this part</span></div></div>
         ${rows.length ? `<div class="mxb-tbl"><div class="h"><span>Value</span><span>Public</span><span>Expert</span></div>${rows.map(o=>`<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span>${bar(x.pub.share[o.i], o.p, 'var(--pub)')}${bar(x.exp.share[o.i], o.e, 'var(--exp)')}</div>`).join('')}</div>
         <p class="mxb-cap2">Number of comments tagged with each value. One comment can carry more than one value, so the rows add up to more than the totals.</p>` : ''}`;
-      const kf = ((MBS.data.keyfindings && MBS.data.keyfindings.features) || []).find(o=>o.feature===MXF[id]);
+      const kf = ((MBS.data.keyfindings && MBS.data.keyfindings.features) || []).find(o=>o.feature===(XP ? (x.f.features[0]||{}).feature : MXF[id]));
       const lens = w => w==='both' ? `<p class="mxb-ins">${kf && kf.text ? esc(kf.text) : ins}</p>${mbsAD(x.f)}${counts}<p class="mxb-cap2">Switch to the Public or Expert lens to see what each group says and values in depth.</p>` : lensOne(w);
       card.style.setProperty('--pc', COL[id] || '#141414');
       card.innerHTML = `${stepMode?'':'<button class="mx-x" type="button" aria-label="Close">×</button>'}
@@ -1244,7 +1293,7 @@ export function initArtifact() {
     // and hovering it lights every part.
     const coAll = document.createElement('button'), dAll = D.site;
     coAll.type = 'button'; coAll.className = 'mx-co mx-co-all'; coAll.style.visibility = 'hidden';
-    coAll.innerHTML = `<span class="n"><i>01</i> ${esc(dAll.name)}</span><span class="kk">${esc(dAll.kick)}. Most comments are about Marina Bay Sands as a whole, not one part.</span>`;
+    coAll.innerHTML = `<span class="n"><i>01</i> ${esc(dAll.name)}</span><span class="kk">${esc(dAll.kick)}. ${XP ? esc(XP.site_note) : 'Most comments are about Marina Bay Sands as a whole, not one part.'}</span>`;
     coAll.onclick = ()=>jump(1);
     coAll.onmouseenter = coAll.onfocus = ()=>ORDER.forEach(id=>G[id].classList.add('hov'));
     coAll.onmouseleave = coAll.onblur = ()=>ORDER.forEach(id=>G[id].classList.remove('hov'));
@@ -1283,7 +1332,7 @@ export function initArtifact() {
       if (root.hidden) return;
       if (introGoal !== 1){ introGoal = 1; kick(); }
     }
-    addEventListener('scroll', checkIntro, { passive:true });
+    addEventListener('scroll', checkIntro, { passive:true, signal:ac.signal });
     // soft snap: when scrolling stops between two parts, glide to the nearest one
     let snapT = 0;
     addEventListener('scroll', ()=>{
@@ -1295,7 +1344,7 @@ export function initArtifact() {
         const p = progress(), k = Math.round(p);
         if (p > 0 && Math.abs(p - k) > .04) jump(k);
       }, 160);
-    }, { passive:true });
+    }, { passive:true, signal:ac.signal });
   }
 
   // ---- Award trends ----
