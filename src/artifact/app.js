@@ -610,6 +610,33 @@ export function initArtifact() {
   const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp]) =>
     ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
        explorer:xp ? xp.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
+  // "Sources behind this" on a case-study page lists every comment in the sheet (data/<id>-case-study/comments.json),
+  // not only the few excerpts in quotes.json. Other buildings keep the quotes.json list.
+  const _renderQuotes = renderResources;
+  renderResources = function(f){
+    const b = RD.b; _renderQuotes(f);
+    if (!b || !VIS[b.id]) return;
+    mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return;
+      const items = (d.comments || []).filter(c=>c.text).map(c=>({ id:c.id, side:c.side==='Expert'?'exp':'pub', source:c.source||'', date:c.date, text:c.text, url:c.link }));
+      if (!items.length) return;
+      const np = items.filter(r=>r.side==='pub').length, ne = items.length - np, keep = QUOTES[b.id];
+      QUOTES[b.id] = { items, public_total:np, expert_total:ne };
+      _renderQuotes(f); QUOTES[b.id] = keep;
+      // Feature and value tags of each comment (tags.json); a value tagged both + and - shows ±.
+      const tagsOf = id => { const ft = [], vs = {};
+        (d.tags || []).filter(t=>t.comment_id===id).forEach(t=>{ if (t.feature && !ft.includes(t.feature)) ft.push(t.feature);
+          Object.entries(t.values || {}).forEach(([v,s])=>{ vs[v] = vs[v] && vs[v] !== s ? '±' : s; }); });
+        return { ft, vs }; };
+      const lis = [...$('resL').querySelectorAll('li:not(.rq-note)')];
+      items.filter(r=>f==='all'||r.side===f).forEach((r,i)=>{ const li = lis[i], { ft, vs } = tagsOf(r.id); if (!li || (!ft.length && !Object.keys(vs).length)) return;
+        const box = document.createElement('div'); box.className = 'rq-tags';
+        box.innerHTML = ft.map(x=>`<span class="rq-ft">${esc(x)}</span>`).join('') +
+          DIMS.filter(v=>vs[v]).map(v=>`<span class="rq-val" style="--c:${DCOL[DIMS.indexOf(v)]}" data-s="${vs[v]==='+'?'pos':vs[v]==='-'?'neg':'mix'}">${esc(FULL(v))} ${vs[v]==='-'?'−':vs[v]}</span>`).join('');
+        (li.children[1] || li).appendChild(box); });
+      const note = $('resL').querySelector('li.rq-note:last-child .note');
+      if (note) note.textContent = `All ${items.length} comments from the case-study sheet: ${np} public, ${ne} expert. Reviewer names are never stored; names inside comments are blanked.`;
+    }, ()=>{});
+  };
   // Each part of the explorer drawing is one of the features the case-study sheet's Key findings highlight
   // (findings.json "features"); "site" is the whole complex, shown on the reassembled drawing.
   // The drawing itself is made by pipeline/mbs_draw_explorer.py.
