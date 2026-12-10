@@ -1,0 +1,1678 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Great connection for joggers, walkers and cyclists",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Beautiful 360 degrees views encompassing the Gardens",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Nice and quiet early in the morning",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "you can do fishing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Looks like a very fun place. The kids will definitely enjoy it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "the best thing is, it's free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "just a stone throw away from Garden by the Bay MRT Station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Toilet is available at Marina Barrage.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Not far from the garden by the bay.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Nice chilling places with jogging people.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Lovely place to spend a few quiet hours.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The rooftop lawn is perfect for picnics or kite flying",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the views of the city skyline are fantastic especially around sunset",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It's a peaceful break from the busy city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Water management and engineering",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "it helps control flooding, keeps seawater out, and turns rainwater into a freshwater reservoir",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Water management and engineering",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "contributing to the city’s long-term water sustainability",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Water management and engineering",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "designed to withstand tidal pressure and heavy rainfall",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "Green roof on the main building (Sustainable Singapore Gallery) for insulation and public recreation.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Equipped with solar panels (405 panels)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "Symbol of Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Design integrates public access",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Offers panoramic views of Gardens by the Bay and Marina Bay Sands",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Lovely place to spend the hour of sunset making a picnic.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "National Day and events",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "from here you have a great view on the aerial exhibitions and its fireworks.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "This small water playground is truly a hidden gem.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "it felt like our own private, free water park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "My kids absolutely loved it!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "This well-maintained paved path is a fantastic connection between Gardens by the Bay and Bay East Garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The walk offers breathtaking views of Marina Bay Sands",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It's a great spot for a relaxing stroll",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "with sheltered benches along the way if you need a rest",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "it's a shared path, so keep an eye out for cyclists",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "remember to wear a hat and apply sunscreen",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "2 days in a row within 3 days!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The kids were so happy enjoying this waterplay playground, also the parents!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Entering for free.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Sit here while waiting for sunset with a view of Marina Bay Sands!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Changing and shower rooms are available.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "very close to Gardens by The Bay MRT Station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "It's a simple, safe, and thoughtfully designed space perfect for toddlers and young kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "gentle water jets and shallow wading pools",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "amenities like changing rooms and toilets are available nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "head up to the famous green roof for a picnic and some kite flying",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It's the perfect combination of relaxation and play",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great small water playspace",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Although small",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Water playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the fountains were enough to make it entertaining",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "if you’re looking for a place to just vibe and decompress, Marina Barrage is it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "It’s one of those spots that never gets old, no matter how many times you’ve been there.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Contextual": "+"
+    },
+    "quote": "You get the full MBS, Gardens by the Bay, and Singapore Flyer skyline for free.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Nothing beats grabbing some snacks, a picnic mat, and just chilling on the grass.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The breeze from the sea is super refreshing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "You’ll always see dozens of colorful kites in the sky.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Since the TEL (Thomson-East Coast Line) opened, getting here is so much easier.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "You will literally melt.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "There’s zero shelter on the roof",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "There is a mockup of how the Marina Barrage actually keeps seawater",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "attractive, informative",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "set up for people of all ages to pitch in",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "how we manage our waste",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "discover how Singapore has evolved over the last 40yrs",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The uphill route makes it a good workout",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the wide green roof opens up to beautiful views of the city skyline, the water, and the surrounding parks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "It’s especially stunning during sunrise",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a place where you can slow down, relax, and take in the scenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Directly in the ocean",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "only short walk away from the gardens",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place to hang out",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "combining stunning waterfront views, green open spaces, sustainability education, and excellent facilities all in one place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The dam itself offers beautiful views of both the calm reservoir and the open sea",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The viewpoint overlooking the southern waters is equally rewarding",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The large grassy lawn attracts families flying kites, friends having picnics",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The views of Marina Bay Sands, Gardens by the Bay, and the Singapore Flyer are spectacular",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "It provides a fascinating look at Singapore’s water management, climate resilience, and sustainability efforts.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "some exhibits require a fair bit of reading",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "the gallery is well-designed and informative",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "There are plenty of sheltered areas to escape the midday heat, spacious walkways",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "The architecture itself is impressive and reflects Singapore’s ability to blend functionality with public spaces",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "A surprisingly informative and well-designed gallery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "explains how Singapore approaches sustainability, climate resilience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "The exhibits are modern, interactive, and visually engaging",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The gallery layout is spacious, air-conditioned",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "much of the content is presented through text panels and information boards, so it can be challenging to spend a long time reading everything",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "A spacious and iconic green space with some of the best panoramic views of Singapore’s skyline.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The elevated lawn offers a fantastic vantage point of Marina Bay Sands",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "families flying kites, children running around on the grass, and groups enjoying picnics under the open sky",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The wide open field and constant breeze make it one of the best places in Singapore for kite flying",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "some picnic groups brought food with rather strong smells",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "there is also limited shade on the grass itself",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A great place for a leisurely walk, jog",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The long dam stretches between the calm reservoir on one side and the open sea on the other",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Water management and engineering",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "appreciate both Singapore’s engineering achievements and natural scenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The wide pathways make it comfortable for runners, cyclists, and walkers",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the sheltered sections offer a welcome escape from the midday heat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The sea breeze and expansive views of the water, ships, and skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "a group of people singing karaoke very loudly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The viewpoint extends out over the water, giving you an unobstructed view of the southern coastline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a peaceful place to pause, enjoy the sea breeze",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The circular viewing platform at the end is a nice touch and provides 360-degree views",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "appreciate Singapore’s unique relationship with the sea",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "This place is just graceful and stunning.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "I was amazed at how someone can design this place with perfect angle",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "I was quite lost at the beginning, it made me take a longer route",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the beauty of the landscape is",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "I learned how Singapore managed to survive and grow despite their lack of natural resources",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The displays are unsderstandable and informative.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "one of the best places in Singapore to relax and enjoy breathtaking views of the city skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The rooftop lawn is spacious and perfect for picnics, kite flying, or just lying back and enjoying the breeze.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The panoramic views of the Supertree Grove, Marina Bay Sands",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It’s easy to reach by MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the large open space never feels too crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Water management and engineering",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "an engineering marvel that helps prevent flooding",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Water management and engineering",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "supports the country’s water sustainability",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "an iconic building that also has a super important purpose for Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "The gallery kinda explains the plight of Singapore as an island nation and how global warming can be detrimental to Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Dam, bridge and sea viewpoint",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Night view is perfect, peaceful and quiet on the dam bridge.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "take in the momentum of Singapore’s iconic landmarks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "With the open skyline, waterfront views, and a refreshing breeze",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a lovely place to slow down",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "a lovely place to relax and enjoy the views of Singapore’s skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The open green space is perfect for walking, having a picnic, or simply sitting and enjoying the breeze.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The view is especially beautiful around sunset",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "It can be a little hot during the day",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "away from the busy city streets",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The green roof provides plenty of open space and fantastic coastal breezes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the ultimate gathering place for flying kites and having a picnic with family and friends",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The panoramic skyline views of the city and Marina Bay are unbeatable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "National Day and events",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "It gets extremely crowded during major events",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "National Day and events",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "especially around National Day when people gather to catch the flypasts and fireworks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "an engaging introduction to Singapore’s efforts towards a greener future",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "The NEWater displays explain how treated used water is further purified and reused",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Admission is free, and you can walk in to explore without booking.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the gallery is easy to miss when visiting Marina Barrage for the rooftop views",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "You can reach Marina Barrage by bus 400 or walk from Gardens by the Bay MRT station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Sustainable Singapore Gallery",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "An educational visit for adults and children alike",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Beautiful green roof at Marina Barrage with lovely views of the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Green roof and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great open space to relax and enjoy the breeze.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-33",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the best place to see the sunset",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-33",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "enjoy the breeze, play with your pet",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-33",
+    "side": "Public",
+    "feature": "National Day and events",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "please come here to see the jets during the NDP, this is the most romantic and hard-to-erase from my memory",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It's a nice park for a picnic or a date.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Skyline and waterfront views",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The best place to see the marina bay sands hotel and the skyline of Singapore city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "It's free to go here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Economic": "-"
+    },
+    "quote": "there is just 1 minimarket and it doesn't have that much",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the lift is really small",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "it has a lot of nice view",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Shared facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the toilet itself is really clean",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

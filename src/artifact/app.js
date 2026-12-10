@@ -605,11 +605,11 @@ export function initArtifact() {
   const MBS = { data:null, load:null };
   const CASE_FILES = {};
   Object.keys(VIS).forEach(id=>{ CASE_FILES[id] = () => Promise.all(
-    ['tags','features','comments','meta','findings','keyfindings','explorer'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
+    ['tags','features','comments','meta','findings','keyfindings','explorer','tier','picks'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
   MBS.cache = {};
-  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp]) =>
+  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp,tr,pk]) =>
     ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
-       explorer:xp ? xp.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
+       explorer:xp ? xp.default : null, tier:tr ? tr.default : null, picks:pk ? pk.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
   // "Sources behind this" on a case-study page lists every comment in the sheet (data/<id>-case-study/comments.json),
   // not only the few excerpts in quotes.json. Other buildings keep the quotes.json list.
   const _renderQuotes = renderResources;
@@ -637,6 +637,27 @@ export function initArtifact() {
       if (note) note.textContent = `All ${items.length} comments from the case-study sheet: ${np} public, ${ne} expert. Reviewer names are never stored; names inside comments are blanked.`;
     }, ()=>{});
   };
+  // "Sources behind this" in pages of 10 (case studies list every comment, 100+). Any re-render of the list (new
+  // building, filter, the case-study list arriving) starts again at page 1; the closing note always shows.
+  const RP = { per:10, page:0 };
+  function resPaginate(){
+    const ul = $('resL'); if (!ul) return;
+    const rows = [...ul.children].filter(li=>!li.classList.contains('rq-note')), pages = Math.ceil(rows.length/RP.per);
+    let bar = $('resPg'); if (!bar) { bar = document.createElement('nav'); bar.id = 'resPg'; bar.setAttribute('aria-label','Source pages'); ul.after(bar); }
+    RP.page = Math.max(0, Math.min(RP.page, pages-1));
+    rows.forEach((li,i)=>{ li.hidden = Math.floor(i/RP.per) !== RP.page; });
+    if (pages <= 1) { bar.hidden = true; bar.innerHTML = ''; return; }
+    const p = RP.page, nums = [...new Set([0, p-1, p, p+1, pages-1])].filter(n=>n>=0 && n<pages).sort((x,y)=>x-y);
+    const bt = (n, lab, cls = '', aria = '') => `<button type="button" data-p="${n}" class="${cls}"${cls.includes('cur') ? ' aria-current="page"' : ''}${cls.includes('off') ? ' disabled' : ''} aria-label="${aria || 'Page ' + lab}">${lab}</button>`;
+    let btns = bt(p-1, '‹ Prev', p===0 ? 'nav off' : 'nav', 'Previous page'), last = -1;
+    nums.forEach(n=>{ if (n - last > 1) btns += '<span class="gap">…</span>'; btns += bt(n, n+1, n===p ? 'cur' : ''); last = n; });
+    btns += bt(p+1, 'Next ›', p===pages-1 ? 'nav off' : 'nav', 'Next page');
+    bar.hidden = false;
+    bar.innerHTML = `<span class="cnt">Showing ${p*RP.per+1}–${Math.min(rows.length, (p+1)*RP.per)} of ${rows.length}</span><div class="pgs">${btns}</div>`;
+    bar.querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{ RP.page = +b.dataset.p; resPaginate();
+      const h = document.querySelector('#sentimentView .res'); if (h && h.getBoundingClientRect().top < 0) h.scrollIntoView({ block:'start', behavior:'smooth' }); });
+  }
+  if ($('resL')) new MutationObserver(()=>{ RP.page = 0; resPaginate(); }).observe($('resL'), { childList:true });
   // Each part of the explorer drawing is one of the features the case-study sheet's Key findings highlight
   // (findings.json "features"); "site" is the whole complex, shown on the reassembled drawing.
   // The drawing itself is made by pipeline/mbs_draw_explorer.py.
@@ -1018,20 +1039,31 @@ export function initArtifact() {
       cr.textContent = photos[0].credit || ''; if (th[0]) th[0].setAttribute('aria-current','true');
     }
     const base = renderSentiment;
+    // Deep-dive tiers (pipeline/run_case.py): 30+ public comments get the explorer, 15-29 a deep dive without it
+    // (a line says why), fewer than 15 keep the general page with a note under the name.
+    const TIER2 = 15, OWN_DEEP_DIVE = ['touching-eden-house']; // a deep dive of its own (3D viewer), not a tier-3 page
+    const note = (id, cls, place) => { let e = $(id); if (!e){ e = document.createElement('p'); e.id = id; e.className = cls; e.hidden = true; place(e); } return e; };
+    const tierNote = note('svTierNote', 'sv-tier-note', e=>$('svSub').after(e));
+    const mxNone = note('mxNone', 'mx-none', e=>$('mx').before(e));
     renderSentiment = function(b){
       const v = VIS[b.id];
       $('sentimentView').classList.toggle('has-vis', !!v);
       const pb = document.querySelector('#rdToggles [data-k=peer]'); pb.textContent = 'Peer average'; pb.style.setProperty('--c', '#8C877D'); // MBS relabels it "Combined" once its data loads
       base(b);
       $('svVis').hidden = !v;
-      $('mx').hidden = true;
+      $('mx').hidden = true; mxNone.hidden = true;
       if ($('rdSrc')) $('rdSrc').hidden = true;
+      const t3 = !v && b.P < TIER2 && !OWN_DEEP_DIVE.includes(b.id);
+      tierNote.hidden = !t3;
+      if (t3) tierNote.textContent = `${fmt(b.P)} public comment${b.P === 1 ? '' : 's'}: too few for a deep dive (needs ${TIER2}+).`;
       if (!v) return;
       const ph = photosData[b.id], photos = ph && ph.src ? [ph, ...(ph.gallery||[])].filter(p=>p && p.src) : [];
       if (photos.length) vpGallery(photos, b); else $('vpGrid').innerHTML = vpEmpty;
       topFind(); topCtx(b); topCrumb(b); setTop();
       // The building explorer: MBS's hand-drawn axonometric, or the drawing made from the building's 3D model (explorer.json).
-      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer) return; mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
+      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer){ const t = d.tier;
+        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : `Not enough comments for a part-by-part view: ${fmt(t.public)} public comments (needs ${t.tier1_min}+).`; mxNone.hidden = false; }
+        return; } mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
     };
   })();
 
@@ -1261,6 +1293,9 @@ export function initArtifact() {
       shoppes:'The Shoppes, a 74,000 m² retail arcade in the podium with 270+ stores and food outlets, part of the Grand Arcade spine.',
       access:'Getting there: Bayfront MRT, buses, and walking links to Gardens by the Bay and the waterfront.'
     };
+    // Other case studies use the same card. Their picks come from picks.json (pipeline/case_picks.py); a part with no
+    // picks keeps the sheet's feature description, the sheet's label, its most mentioned values and the first quotes.
+    if (XP) STEPS.forEach(id=>{ MBSPICK[id] = Object.assign({ about: D[id].ctx }, ((MBS.data.picks || {}).parts || {})[id] || {}); });
     Object.keys(MBSPICK).forEach(k=>{ const o = MBSPICK[k]; o.v2 = true; o.lens = o.lens || 'pub'; if (!o.about) o.about = MBSABOUT[k]; });
     // p / e = share of all public comments / expert texts on the building that are about this part
     const T = {};
@@ -1850,21 +1885,19 @@ export function initArtifact() {
     const max = YMX(AW.src), L = 44, R = 976, T = 36, B = BCB, slot = (R-L)/DIMS.length, bw = slot*.6, step = max <= 4 ? 1 : max <= 10 ? 2 : 5;
     svg.innerHTML = '';   // max is the same for every year, so bars can be compared across years
     for (let v=0; v<=max; v+=step) { const yy = B-(B-T)*v/max; el('line',{x1:L,x2:R,y1:yy,y2:yy,stroke:'#ECE7DE'},svg);
-      const t = el('text',{x:L-12,y:yy+4,'text-anchor':'end','font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg); t.textContent = v; }
-    // Pill-shaped bars on a pale track, a gradient of each dimension's colour, and the leading dimension emphasised.
-    const bdefs = el('defs',{},svg), lead = cnt.indexOf(Math.max(...cnt)), hasLead = Math.max(...cnt) > 0;
-    DIMS.forEach((_,i)=>{ const gr = el('linearGradient',{id:'bg'+i,x1:0,y1:0,x2:0,y2:1},bdefs); el('stop',{offset:0,'stop-color':DCOL[i]},gr); el('stop',{offset:1,'stop-color':DCOL[i],'stop-opacity':.55},gr); });
+      const t = el('text',{x:L-12,y:yy+5,'text-anchor':'end','font-size':16,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg); t.textContent = v; }
+    // Square bars outlined in each dimension's colour with a tinted fill; the leading dimension has a stronger tint and a bold count.
+    const lead = cnt.indexOf(Math.max(...cnt)), hasLead = Math.max(...cnt) > 0;
     svg.classList.toggle('hasLead', hasLead);
     DIMS.forEach((d,i) => {
       const x = L + slot*i + (slot-bw)/2, h = (B-T)*cnt[i]/max, g = el('g',{class:'bar'+(hasLead && i===lead ? ' top' : ''),tabindex:0},svg);
-      el('rect',{class:'trk',x, y:T, width:bw, height:B-T, rx:bw/2, fill:'#F3EFE6'},g);
-      const r = el('rect',{x, y:B-h, width:bw, height:Math.max(h,0), rx:Math.min(bw/2,h/2), fill:`url(#bg${i})`},g);
+      el('rect',{class:'trk',x:L+slot*i+2, y:T, width:slot-4, height:B-T, fill:'transparent'},g);
+      const r = el('rect',{x:x+.75, y:B-h+.75, width:bw-1.5, height:Math.max(h-1.5,0), fill:DCOL[i], 'fill-opacity':hasLead && i===lead ? .5 : .22, stroke:DCOL[i], 'stroke-width':1.5, rx:Math.min(4,h/2)},g);   // outline with a tinted fill, slightly rounded
       const hit = el('rect',{x:L+slot*i, y:T, width:slot, height:B-T, fill:'transparent'},g);
-      const pw = 14+String(cnt[i]).length*8, isTop = hasLead && i===lead;
-      el('rect',{class:'pill',x:x+bw/2-pw/2,y:B-h-32,width:pw,height:22,rx:11,fill:isTop?DCOL[i]:'#fff',stroke:DCOL[i],'stroke-width':1.5},g);
-      const v = el('text',{x:x+bw/2,y:B-h-16.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:isTop?'#fff':'#191817','font-family':'Inter Tight, sans-serif'},g); v.textContent = cnt[i];
-      const lb = el('text',{x:x+bw/2,y:B+22,'text-anchor':'middle','font-size':12,fill:'#5F5A50','font-family':'Inter Tight, sans-serif'},svg);
-      if (d.includes(' ')) d.split(' ').forEach((w,j)=>{ const ts = el('tspan',{x:x+bw/2,dy:j?14:0},lb); ts.textContent = w; }); else lb.textContent = d;
+      const isTop = hasLead && i===lead;
+      const v = el('text',{x:x+bw/2,y:B-h-9,'text-anchor':'middle','font-size':19,'font-weight':isTop?700:500,fill:'#191817','font-family':'Inter Tight, sans-serif'},g); v.textContent = cnt[i];
+      const lb = el('text',{x:x+bw/2,y:B+24,'text-anchor':'middle','font-size':14.5,fill:'#5F5A50','font-family':'Inter Tight, sans-serif'},svg);
+      if (d.includes(' ')) d.split(' ').forEach((w,j)=>{ const ts = el('tspan',{x:x+bw/2,dy:j?17:0},lb); ts.textContent = w; }); else lb.textContent = d;
       const tipHTML = () => { const mine = ws.filter(o=>o.dims.includes(i)), pct = ws.length ? Math.round(100*mine.length/ws.length) : 0;
         if (!ws.length) return `<div class="tt-h"><i style="background:${DCOL[i]}"></i>${esc(d)}</div><div class="tt-n">No winners this year</div>`;
         // extra context the bars do not show: rank among the values that year, and the change from the previous year with winners
@@ -1877,6 +1910,7 @@ export function initArtifact() {
       g.addEventListener('mousemove',e=>{ const w = tip.offsetWidth; tip.style.left = Math.min(e.clientX+16, innerWidth-w-8)+'px'; tip.style.top = (e.clientY+16)+'px'; });
       g.addEventListener('mouseleave',()=>{ radarHi(-1); tip.hidden = true; });
     });
+    el('line',{x1:L,x2:R,y1:B,y2:B,stroke:'#191817','stroke-width':1},svg);   // baseline
     if (!ws.length) { const t = el('text',{x:(L+R)/2,y:180,'text-anchor':'middle','font-size':15,fill:'#8C877D','font-family':'Inter Tight, sans-serif'},svg);
       t.textContent = AW.src==='sia' && y<2021 ? 'SIA project pages start in 2021' : 'No winners for this year'; }
   }

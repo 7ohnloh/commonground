@@ -68,7 +68,9 @@ EXTRA_MATCHES = {
 # Buildings whose P, E, pub and exp come from a hand-checked case-study sheet
 # (src/artifact/data/<id>-case-study/meta.json). Both this script and
 # build_public_map_data.py leave those numbers alone; aw is still updated here.
-CASE_STUDY = {"mbs"}
+# Every case-study folder counts, so a deep dive made by run_case.py (which copies its
+# numbers in with case_sync_map.py) is kept too.
+CASE_STUDY = {"mbs"} | {p.parent.name[:-len("-case-study")] for p in CG.parent.glob("*-case-study/meta.json")}
 
 # cg.json "dims" holds labels; the codebook and awards.json use keys.
 # Every label except Technical is the codebook label.

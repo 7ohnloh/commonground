@@ -1,0 +1,189 @@
+{
+ "_note": "Settings for the Marina Barrage case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Marina Barrage",
+ "building_id": "mbar",
+ "type": "building",
+ "out_dir": "src/artifact/data/mbar-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Marina Barrage as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Green roof and lawn",
+   "description": "The grassy green roof on top of the building, used for picnics, kite flying and watching the skyline",
+   "kind": "place",
+   "source": "Drafted by Claude from 6 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Sustainable Singapore Gallery",
+   "description": "The exhibition inside the building on water, climate and sustainability, with guided tours",
+   "kind": "place",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Dam, bridge and sea viewpoint",
+   "description": "The dam and bridge across the Marina Channel, the shared path along it and the viewpoint out over the sea",
+   "kind": "place",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+   "osm": "structures"
+  },
+  {
+   "name": "Water playground",
+   "description": "The free children's water play area with jets and shallow pools beside the building",
+   "kind": "place",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Skyline and waterfront views",
+   "description": "The views of Marina Bay Sands, Gardens by the Bay, the Flyer, the bay and the sea, especially at sunset",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Water management and engineering",
+   "description": "The barrage's job: keeping seawater out, controlling floods and making a freshwater reservoir",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 4 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Location and access",
+   "description": "Getting there by MRT and bus, and the link to Gardens by the Bay",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 4 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Shared facilities",
+   "description": "Toilets, lifts, shelter and the minimart",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "National Day and events",
+   "description": "Watching the National Day flypasts and fireworks, and the crowds they bring",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Marina Barrage\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Green roof and lawn, Sustainable Singapore Gallery, Dam, bridge and sea viewpoint, Water playground, Skyline and waterfront views, Water management and engineering, Location and access, Shared facilities, National Day and events"
+ ],
+ "explorer": {
+  "_note": "Written by pipeline/case_site_model.py from OpenStreetMap and the features. Read by case_draw_explorer.py. Edit and re-run case_draw_explorer.py, or re-run case_site_model.py to start again.",
+  "drawn_from": "osm",
+  "short": "Marina Barrage",
+  "order": [
+   "roof",
+   "main",
+   "structures",
+   "play",
+   "access"
+  ],
+  "model_parts": {
+   "roof": [
+    "roof"
+   ],
+   "main": [
+    "main",
+    "ground"
+   ],
+   "structures": [
+    "structures"
+   ],
+   "play": [
+    "play"
+   ],
+   "access": [
+    "boundary",
+    "facilities",
+    "paths",
+    "green",
+    "water"
+   ]
+  },
+  "scale": 0.57,
+  "names": {
+   "roof": [
+    "Green roof and lawn",
+    "Green roof and lawn"
+   ],
+   "main": [
+    "Sustainable Singapore Gallery",
+    "Sustainable Singapore Gallery"
+   ],
+   "structures": [
+    "Dam, bridge and sea viewpoint",
+    "Dam"
+   ],
+   "play": [
+    "Water playground",
+    "Water playground"
+   ],
+   "access": [
+    "Location & access",
+    "Location & access"
+   ],
+   "site": [
+    "The whole place",
+    "Whole place"
+   ]
+  },
+  "offsets_m": {
+   "roof": -178.9,
+   "main": -133.3,
+   "structures": -87.7,
+   "play": -42.1,
+   "access": 70.2
+  },
+  "sides": {
+   "roof": "l",
+   "main": "r",
+   "structures": "l",
+   "play": "r",
+   "access": "l"
+  },
+  "context_m": 839,
+  "view": {
+   "eps_deg": 40
+  },
+  "labels": [],
+  "site_note": "Comments about the place as a whole, and about skyline and waterfront views and water management and engineering and shared facilities and national day and events, are counted here, not under one part.",
+  "foot": "Marina Barrage case-study data · drawing made from OpenStreetMap (© OpenStreetMap contributors), a diagram not to scale."
+ },
+ "explorer_parts": {
+  "roof": [
+   "Green roof and lawn"
+  ],
+  "main": [
+   "Sustainable Singapore Gallery"
+  ],
+  "structures": [
+   "Dam, bridge and sea viewpoint"
+  ],
+  "play": [
+   "Water playground"
+  ],
+  "access": [
+   "Location and access"
+  ],
+  "site": [
+   "Whole building (general)",
+   "Skyline and waterfront views",
+   "Water management and engineering",
+   "Shared facilities",
+   "National Day and events"
+  ]
+ },
+ "tier": 1
+}
