@@ -596,18 +596,16 @@ export function initArtifact() {
   // written by pipeline/mbs_export_sheet.py (MBS) or pipeline/case_export_sheet.py (other buildings). It is loaded
   // only when that building's page opens; MBS.data holds the data of the case-study page showing now.
   // Photos tab: the building's entry in data/photos.json, its main photo first, then any { src, credit, cap } in "gallery".
-  const VIS = { mbs: {}, 'fortune-centre': {} };
+  // Case studies are found by folder: every data/<building id>-case-study/ with a meta.json gets this page, so a new
+  // one made by pipeline/run_case.py needs no code change. Files load only when that building's page opens.
+  const CASE_GLOB = import.meta.glob('./data/*-case-study/*.json');
+  const caseFile = (id, f) => CASE_GLOB[`./data/${id}-case-study/${f}.json`];
+  const VIS = {};
+  Object.keys(CASE_GLOB).forEach(k=>{ const m = k.match(/^\.\/data\/(.+)-case-study\/meta\.json$/); if (m) VIS[m[1]] = {}; });
   const MBS = { data:null, load:null };
-  const CASE_FILES = {
-    mbs: () => Promise.all([
-      import('./data/mbs-case-study/tags.json'), import('./data/mbs-case-study/features.json'),
-      import('./data/mbs-case-study/comments.json'), import('./data/mbs-case-study/meta.json'), import('./data/mbs-case-study/findings.json'),
-      import('./data/mbs-case-study/keyfindings.json')]),
-    'fortune-centre': () => Promise.all([ // public comments only, so every finding reads "Public only" or "Not enough data"
-      import('./data/fortune-centre-case-study/tags.json'), import('./data/fortune-centre-case-study/features.json'),
-      import('./data/fortune-centre-case-study/comments.json'), import('./data/fortune-centre-case-study/meta.json'), import('./data/fortune-centre-case-study/findings.json'),
-      import('./data/fortune-centre-case-study/keyfindings.json'), import('./data/fortune-centre-case-study/explorer.json')])
-  };
+  const CASE_FILES = {};
+  Object.keys(VIS).forEach(id=>{ CASE_FILES[id] = () => Promise.all(
+    ['tags','features','comments','meta','findings','keyfindings','explorer'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
   MBS.cache = {};
   const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp]) =>
     ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
@@ -900,7 +898,7 @@ export function initArtifact() {
     $('svCtx').after(ctxBox);
     const intro = document.createElement('p'); intro.className = 'story top-intro'; $('svStory').after(intro); // plain two-line intro in place of the story
     // Each case study's about.json (MBS: by hand; others: pipeline/case_build_about.py)
-    const ABOUT = { mbs: () => import('./data/mbs-case-study/about.json'), 'fortune-centre': () => import('./data/fortune-centre-case-study/about.json') };
+    const ABOUT = {}; Object.keys(VIS).forEach(id=>{ if (caseFile(id, 'about')) ABOUT[id] = caseFile(id, 'about'); });
     function topCtx(b){
       ctxBox.innerHTML = ''; intro.textContent = ''; sv.classList.remove('has-ctx5');
       if (!ABOUT[b.id]) return;

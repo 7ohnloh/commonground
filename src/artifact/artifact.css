@@ -3291,3 +3291,13 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView .mxd .k-re{fill:#E4B9AE;stroke:#141414;stroke-width:.5;stroke-linejoin:round}
 #sentimentView .mxd .part.hov .k-dk,#sentimentView .mxd .part.on .k-dk{fill:color-mix(in srgb,var(--pc) 40%,#D3CDBF)}
 #sentimentView .mxd .part.hov .k-gl,#sentimentView .mxd .part.on .k-gl{fill:color-mix(in srgb,var(--pc) 18%,#E9EEF0)}
+
+/* ==== Building page: park explorer drawings (pipeline/case_park_site.py): greenery, paths and streams ==== */
+#sentimentView .mxd .k-gr{fill:#D5DFC3;stroke:#141414;stroke-width:.45;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-pa{fill:none;stroke:#8C877D;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round}
+#sentimentView .mxd .k-st{fill:none;stroke:#6F98B3;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+#sentimentView .mxd .part.hov .k-gr,#sentimentView .mxd .part.on .k-gr{fill:color-mix(in srgb,var(--pc) 35%,#D5DFC3)}
+#sentimentView .mxd .k-wa{fill:#BCCFDC;stroke:#141414;stroke-width:.45;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .k-pl{fill:#E4B9AE;stroke:#141414;stroke-width:.45;stroke-linejoin:round;transition:fill .25s}
+#sentimentView .mxd .part.hov .k-wa,#sentimentView .mxd .part.on .k-wa,#sentimentView .mxd .part.hov .k-pl,#sentimentView .mxd .part.on .k-pl{fill:color-mix(in srgb,var(--pc) 40%,var(--paper))}
+#sentimentView .mxd .part.hov .k-pa,#sentimentView .mxd .part.on .k-pa,#sentimentView .mxd .part.hov .k-st,#sentimentView .mxd .part.on .k-st{stroke:var(--pc)}

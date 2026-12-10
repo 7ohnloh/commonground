@@ -32,7 +32,8 @@ R = (math.cos(PSI), math.sin(PSI), 0.0)
 V = (-math.sin(PSI) * math.cos(EPS), math.cos(PSI) * math.cos(EPS), math.sin(EPS))  # towards the viewer
 U = (math.sin(EPS) * math.sin(PSI), -math.sin(EPS) * math.cos(PSI), math.cos(EPS))
 COLOURS = ["#2F8FB0", "#D98E1E", "#D9667F", "#3E9B6E", "#8C9A2B", "#7A6FB0"]  # MBS explorer colours, in order
-TONE = {None: "w", "light": "w", "glass": "k-gl", "dark": "k-dk", "blue": "k-bl", "red": "k-re"}
+TONE = {None: "w", "light": "w", "glass": "k-gl", "dark": "k-dk", "blue": "k-bl", "red": "k-re", "green": "k-gr",
+        "water": "k-wa", "play": "k-pl", "path": "k-pa", "stream": "k-st"}  # path and stream: line shapes (parks, case_park_site.py)
 
 dot = lambda a, b: a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
 f1 = lambda v: f"{v:.1f}".replace("-0.0", "0.0")
@@ -41,20 +42,25 @@ f1 = lambda v: f"{v:.1f}".replace("-0.0", "0.0")
 class View:
     """Turns site metres (x east, y north, z up) into drawing units, turned so the model's view_from_deg
     bearing becomes the MBS drawing's front-left viewpoint."""
-    def __init__(self, bearing, scale):
+    def __init__(self, bearing, scale, eps=None):
         h = math.atan2(math.cos(math.radians(bearing)), math.sin(math.radians(bearing)))  # towards viewer, site frame
         t = math.atan2(math.cos(PSI), -math.sin(PSI))                                      # same, drawing frame
         self.c, self.s, self.S = math.cos(t - h), math.sin(t - h), scale
+        self.R, self.V, self.U = R, V, U
+        if eps is not None:  # a steeper view (parks: settings "view": {"eps_deg": 55}); buildings keep the MBS angle
+            e = math.radians(eps)
+            self.V = (-math.sin(PSI) * math.cos(e), math.cos(PSI) * math.cos(e), math.sin(e))
+            self.U = (math.sin(e) * math.sin(PSI), -math.sin(e) * math.cos(PSI), math.cos(e))
 
     def rot(self, p):
         return (p[0] * self.c - p[1] * self.s, p[0] * self.s + p[1] * self.c, p[2])
 
     def P(self, p):
         q = self.rot(p)
-        return (self.S * dot(q, R), -self.S * dot(q, U))
+        return (self.S * dot(q, self.R), -self.S * dot(q, self.U))
 
     def depth(self, p):
-        return dot(self.rot(p), V)
+        return dot(self.rot(p), self.V)
 
     def pts(self, poly):
         return " ".join(f"{f1(x)},{f1(y)}" for x, y in (self.P(p) for p in poly))
@@ -105,6 +111,21 @@ class Prism:
         else:
             topsvg = f'<polygon class="{self.cls}" points="{vw.pts(top)}"/>'
         return "".join(s for _, s in sorted(sides, key=lambda t: t[0])) + topsvg
+
+
+class Line:
+    """A line shape ("line": [[x, y], ...] at one height): a park path or stream, drawn as a polyline."""
+    def __init__(self, vw, pts, z, cls):
+        self.vw, self.pts, self.z0, self.z1, self.cls = vw, pts, z, z, cls
+        rp = [vw.rot((x, y, 0)) for x, y in pts]
+        self.lo = (min(p[0] for p in rp), min(p[1] for p in rp), z)
+        self.hi = (max(p[0] for p in rp), max(p[1] for p in rp), z)
+        self.c = (sum(x for x, _ in pts) / len(pts), sum(y for _, y in pts) / len(pts), z)
+        sp = [vw.P((x, y, z)) for x, y in pts]
+        self.sb = (min(x for x, _ in sp), min(y for _, y in sp), max(x for x, _ in sp), max(y for _, y in sp))
+
+    def out(self):
+        return f'<polyline class="{self.cls}" points="{self.vw.pts([(x, y, self.z0) for x, y in self.pts])}"/>'
 
 
 def front(a, b):
@@ -163,10 +184,10 @@ def draw(slug, settings, site):
     ex = settings["explorer"]
     order_ids = ex["order"]
     own = [s for s in site["shapes"] if s["part"] != "context"]
-    xs = [p[0] for s in own for p in s["ring"]]; ys = [p[1] for s in own for p in s["ring"]]
+    xs = [p[0] for s in own for p in s.get("ring") or s["line"]]; ys = [p[1] for s in own for p in s.get("ring") or s["line"]]
     ctr = ((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2)
     width = max(max(xs) - min(xs), max(ys) - min(ys))
-    vw = View(site.get("view_from_deg", 200), ex.get("scale", round(480 / width, 2)))
+    vw = View(site.get("view_from_deg", 200), ex.get("scale", round(480 / width, 2)), ex.get("view", {}).get("eps_deg"))
     S = vw.S
 
     part_of = {k: pid for pid, keys in ex["model_parts"].items() for k in keys}
@@ -175,6 +196,8 @@ def draw(slug, settings, site):
         pid = part_of.get(s["part"])
         if pid is None: continue
         cls = TONE.get(s.get("tone"), "w")
+        if "line" in s:
+            pieces[pid].append(Line(vw, [tuple(p) for p in s["line"]], s["height_m"], cls)); continue
         pieces[pid].append(Prism(vw, [tuple(p) for p in s["ring"]], s["min_height_m"], s["height_m"], cls,
                                  holes=s.get("holes", ()), mullions=2.4 if s.get("tone") == "glass" else 0))
 
@@ -193,7 +216,7 @@ def draw(slug, settings, site):
     near = ex.get("context_m", 90)
     ctx = [s for s in site["shapes"] if s["part"] == "context"
            and math.hypot(sum(p[0] for p in s["ring"]) / len(s["ring"]) - ctr[0], sum(p[1] for p in s["ring"]) / len(s["ring"]) - ctr[1]) < near]
-    base = [s["ring"] for s in own if s["min_height_m"] <= .3 and s["height_m"] > 3][:1]
+    base = [s["ring"] for s in own if "ring" in s and s["min_height_m"] <= .3 and s["height_m"] > 3][:1]
     fps = "".join(f'<polygon points="{vw.pts([(x, y, 0) for x, y in q])}"/>' for q in [s["ring"] for s in ctx] + base)
     gsvg.append(f'<g class="k-fp">{fps}</g>')
     for s in ctx: gbox += [vw.P((x, y, 0)) for x, y in s["ring"]]
@@ -240,8 +263,11 @@ def draw(slug, settings, site):
     allb = sbox(list(BOX.values()))
     vb = [allb[0] - 10, allb[1] - 10, allb[2] - allb[0] + 20, allb[3] - allb[1] + 20]
     names = ex["names"]
-    aria = (f"Axonometric line drawing of {settings['building']}, drawn from its 3D massing model and split into the parts "
-            "people talk about: " + ", ".join(names[p][0] for p in order_ids) + ". Neighbouring buildings are drawn for context.")
+    park = settings.get("type") == "park"
+    aria = (f"Axonometric line drawing of {settings['building']}, drawn from "
+            + ("OpenStreetMap" if park else "its 3D massing model") + " and split into the parts "
+            "people talk about: " + ", ".join(names[p][0] for p in order_ids) + "."
+            + ("" if park else " Neighbouring buildings are drawn for context."))
     defs = ('<defs><pattern id="hz2" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
             '<line x1="0" y1="0" x2="0" y2="3" stroke="#141414" stroke-width=".45"/></pattern></defs>')
     return {

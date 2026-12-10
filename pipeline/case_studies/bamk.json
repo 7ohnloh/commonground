@@ -1,0 +1,197 @@
+{
+ "_note": "Settings for the Bishan-Ang Mo Kio Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Bishan-Ang Mo Kio Park",
+ "building_id": "bamk",
+ "type": "park",
+ "out_dir": "src/artifact/data/bamk-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Bishan-Ang Mo Kio Park as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 4 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Kallang River and ponds",
+   "description": "The Kallang River running through the park, its streams and ponds, and the state of the water",
+   "kind": "place",
+   "source": "Drafted by Claude from 7 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Wildlife and nature",
+   "description": "The otters, birds, monitor lizards, turtles, snakes and other animals people see in the park",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 7 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Trees, lawns and gardens",
+   "description": "The big shady trees, open lawns, community and allotment gardens and the butterfly garden",
+   "kind": "place",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Paths for walking, running and cycling",
+   "description": "The park's paths and park connector, used for walks, jogging and cycling",
+   "kind": "place",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Food and facilities",
+   "description": "McDonald's, the cafes and other facilities in the park",
+   "kind": "place",
+   "source": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Naturalised river and flood design",
+   "description": "The redesign of the concrete canal into a natural river, with the park ground taking flood water",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Playgrounds and dog run",
+   "description": "The children's playgrounds and the dog run",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Location and access",
+   "description": "Where the park sits between the Bishan and Ang Mo Kio estates, and how people get there",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Bishan-Ang Mo Kio Park\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Kallang River and ponds, Wildlife and nature, Trees, lawns and gardens, Paths for walking, running and cycling, Food and facilities, Naturalised river and flood design, Playgrounds and dog run, Location and access"
+ ],
+ "explorer": {
+  "_note": "Written by pipeline/case_park_site.py from OpenStreetMap and the features. Read by case_draw_explorer.py. Edit and re-run case_draw_explorer.py, or re-run case_park_site.py to start again.",
+  "short": "Bishan-Ang Mo Kio Park",
+  "order": [
+   "facilities",
+   "play",
+   "paths",
+   "green",
+   "water",
+   "access"
+  ],
+  "model_parts": {
+   "facilities": [
+    "facilities"
+   ],
+   "play": [
+    "play"
+   ],
+   "paths": [
+    "paths"
+   ],
+   "green": [
+    "green"
+   ],
+   "water": [
+    "water"
+   ],
+   "access": [
+    "boundary",
+    "sports"
+   ]
+  },
+  "names": {
+   "facilities": [
+    "Food and facilities",
+    "Food and facilities"
+   ],
+   "play": [
+    "Playgrounds and dog run",
+    "Playgrounds and dog run"
+   ],
+   "paths": [
+    "Paths for walking, running and cycling",
+    "Paths for walking"
+   ],
+   "green": [
+    "Trees, lawns and gardens",
+    "Trees, lawns and gardens"
+   ],
+   "water": [
+    "Water",
+    "Water"
+   ],
+   "access": [
+    "Location & access",
+    "Location & access"
+   ],
+   "site": [
+    "The whole park",
+    "Whole park"
+   ]
+  },
+  "offsets_m": {
+   "facilities": -711.1,
+   "play": -566.7,
+   "paths": -422.2,
+   "green": -277.8,
+   "water": -133.3,
+   "access": 222.2
+  },
+  "sides": {
+   "facilities": "l",
+   "play": "r",
+   "paths": "l",
+   "green": "r",
+   "water": "l",
+   "access": "r"
+  },
+  "context_m": 0,
+  "view": {
+   "eps_deg": 55
+  },
+  "labels": [
+   [
+    "Bishan Park 1 Ponds",
+    [
+     -741.2,
+     260.1
+    ]
+   ]
+  ],
+  "site_note": "Comments about the park as a whole, and about wildlife and nature, are counted here, not under one part.",
+  "foot": "Bishan-Ang Mo Kio Park case-study data · drawing made from OpenStreetMap (© OpenStreetMap contributors), a diagram not to scale."
+ },
+ "explorer_parts": {
+  "facilities": [
+   "Food and facilities"
+  ],
+  "play": [
+   "Playgrounds and dog run"
+  ],
+  "paths": [
+   "Paths for walking, running and cycling"
+  ],
+  "green": [
+   "Trees, lawns and gardens"
+  ],
+  "water": [
+   "Kallang River and ponds",
+   "Naturalised river and flood design"
+  ],
+  "access": [
+   "Location and access"
+  ],
+  "site": [
+   "Whole park (general)",
+   "Wildlife and nature"
+  ]
+ }
+}

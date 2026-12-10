@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Bishan-Ang Mo Kio Park as a whole, not one part",
+    "sources": "Drafted by Claude from 4 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Kallang River and ponds",
+    "description": "The Kallang River running through the park, its streams and ponds, and the state of the water",
+    "sources": "Drafted by Claude from 7 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Wildlife and nature",
+    "description": "The otters, birds, monitor lizards, turtles, snakes and other animals people see in the park",
+    "sources": "Drafted by Claude from 7 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Trees, lawns and gardens",
+    "description": "The big shady trees, open lawns, community and allotment gardens and the butterfly garden",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Paths for walking, running and cycling",
+    "description": "The park's paths and park connector, used for walks, jogging and cycling",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Food and facilities",
+    "description": "McDonald's, the cafes and other facilities in the park",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Naturalised river and flood design",
+    "description": "The redesign of the concrete canal into a natural river, with the park ground taking flood water",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Playgrounds and dog run",
+    "description": "The children's playgrounds and the dog run",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Location and access",
+    "description": "Where the park sits between the Bishan and Ang Mo Kio estates, and how people get there",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]
