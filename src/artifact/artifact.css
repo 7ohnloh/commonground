@@ -3496,3 +3496,6 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView section.res #resL li .rq-tags{margin-top:16px}
 #sentimentView section.res{padding-left:48px;padding-right:32px}
 @media (max-width:760px){#sentimentView section.res{padding-left:0;padding-right:0}}
+
+/* ==== Award trends: PDA on the winners bar in pink ==== */
+#awardsView .erasum .wst i.p{background:#E8639B}
