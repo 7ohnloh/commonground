@@ -1733,7 +1733,7 @@ export function initArtifact() {
   // Era tabs live inside the chart card. In the era view they pick the era; in the year view they jump to that era's latest year.
   function renderEraTabs(){
     const sel = AW.mode==='year' ? eraIx(AW.year) : AW.era;
-    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===sel}" data-e="${i}"><span class="yr"><span>${esc(e.years)}</span>${i===ERAS.length-1 ? '<span class="now">Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
+    $('eraTabs').innerHTML = ERAS.map((e,i)=>`<button type="button" role="tab" aria-selected="${i===sel}" data-e="${i}"><span class="yr"><span>From ${e.a}</span>${i===ERAS.length-1 ? '<span class="now">Now</span>' : ''}</span><span class="nm">${esc(e.name)}</span></button>`).join('');
     $('eraTabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ const i = +b.dataset.e;
       if (AW.mode==='year') { const e = ERAS[i]; let y = e.b; while (y>e.a && !WINS(y, AW.src).length) y--; pickYear(y); } else setEra(i, true); }));
   }
@@ -2048,7 +2048,7 @@ export function initArtifact() {
     const map = new Map(); Object.values(g).forEach(list => { if (new Set(list.map(o=>o.src)).size < 2) return;
       const sorted = [...list].sort((p,q) => q.y - p.y || p.src.localeCompare(q.src)); list.forEach(o => map.set(o, sorted)); }); return map; })();
   const dirChart = () => AW.mode==='year' ? { dims:[], era:null, year:AW.year }
-    : { dims:(AW.pin!=null && !(AW.cmpE && AW.cmpE.length)) ? [AW.pin] : [], era:AW.era, year:null };
+    : { dims:(AW.pin!=null && !(AW.cmpE && AW.cmpE.length)) ? [AW.pin] : [], era:null, year:null };
   function dirInit(){
     // Dimension is a multi-select: tick as many values as you like; a winner must mention ALL the ticked values
     const md = $('dDim');
@@ -2062,11 +2062,10 @@ export function initArtifact() {
       if (o) { const k = +o.dataset.k; D.dims = D.dims.includes(k) ? D.dims.filter(x => x !== k) : [...D.dims, k].sort((p,q) => p-q); dirUser(); }
       else if (c) { D.dims = []; dirUser(); } });
     document.addEventListener('click', e => { if (!md.contains(e.target)) mclose(); }); document.addEventListener('keydown', e => { if (e.key === 'Escape') mclose(); });
-    $('dEra').innerHTML = '<option value="">All eras</option>' + ERAS.map((e,i)=>`<option value="${i}">${esc(e.years)}</option>`).join('');
+    // No Era filter: eras have a start but no hard stop, so the list is not cut by era (D.era stays empty).
     $('dYear').innerHTML = '<option value="">All years</option>' + [...YEARS].reverse().map(y=>`<option value="${y}">${y}</option>`).join('');
     const num = v => v === '' ? null : +v;
-    $('dEra').addEventListener('change', () => { D.era = num($('dEra').value); if (D.year != null && eraIx(D.year) !== D.era) D.year = null; dirUser(); });
-    $('dYear').addEventListener('change', () => { D.year = num($('dYear').value); if (D.year != null) D.era = eraIx(D.year); dirUser(); });
+    $('dYear').addEventListener('change', () => { D.year = num($('dYear').value); dirUser(); });
     $('dReset').addEventListener('click', () => { D.synced = true; D.both = false; dirSync(); });
     $('dBoth').addEventListener('click', () => { D.both = !D.both; D.page = 0; dirApply(); });
     $('dSearch').addEventListener('input', () => { D.q = $('dSearch').value; D.page = 0; dirRender(); });
@@ -2078,16 +2077,16 @@ export function initArtifact() {
     $('wl').addEventListener('click', e => { const b = e.target.closest('.lkb'); if (!b) return; e.stopPropagation(); const d = b.closest('.lkdd'), open = !d.classList.contains('open'); closeLk(d);
       d.classList.toggle('open', open); d.querySelector('.lkm').hidden = !open; b.setAttribute('aria-expanded', open); d.closest('li').classList.toggle('lk-open', open); });
     document.addEventListener('click', () => closeLk()); document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLk(); });
-    ['dEra','dYear'].forEach(id => enhanceSelect($(id)));
+    ['dYear'].forEach(id => enhanceSelect($(id)));
   }
   function dirUser(){ D.synced = false; D.page = 0; dirApply(); }
-  function dirSync(){ if (!$('dDim')) return; if (D.synced) { Object.assign(D, dirChart()); if (D.year != null) D.era = eraIx(D.year); D.page = 0; } dirApply(); }
+  function dirSync(){ if (!$('dDim')) return; if (D.synced) { Object.assign(D, dirChart()); D.page = 0; } dirApply(); }
   function dirApply(){
     // the Year list only offers years inside the chosen era (and only years that have winners for the current source)
     $('dYear').innerHTML = `<option value="">${D.era == null ? 'All years' : 'All of ' + esc(ERAS[D.era].years)}</option>` + [...YEARS].reverse().filter(y => (D.era == null || eraIx(y) === D.era) && WINS(y, AW.src).length).map(y=>`<option value="${y}">${y}</option>`).join('');
     { const n = D.dims.length, lb = $('dDim').querySelector('.cdd-lab'); lb.textContent = n === 0 ? 'All dimensions' : n === 1 ? DIMS[D.dims[0]] : n + ' dimensions'; $('dDim').title = n ? D.dims.map(k => DIMS[k]).join(' + ') : '';
       $('dDim').querySelectorAll('[role=option]').forEach(o => o.setAttribute('aria-selected', D.dims.includes(+o.dataset.k))); }
-    $('dEra').value = D.era == null ? '' : String(D.era); $('dYear').value = D.year == null ? '' : String(D.year);
+    $('dYear').value = D.year == null ? '' : String(D.year);
     $('dReset').hidden = D.synced && !D.both; $('dBoth').setAttribute('aria-pressed', D.both); dirRender();
   }
   function dirRender(){

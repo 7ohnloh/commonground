@@ -3527,3 +3527,6 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #awardsView #bc .bar:hover .trk,#awardsView #bc .bar:focus-visible .trk{fill:#F4F0E8}
 #awardsView #bc .bar.top rect:not(.trk):not(.pill){filter:none}
 #awardsView #bc.hasLead .bar:not(.top) rect:not(.trk):not(.pill){opacity:1}
+
+/* ==== Award trends: PDA on the winners bar in pink ==== */
+#awardsView .erasum .wst i.p{background:#E8639B}
