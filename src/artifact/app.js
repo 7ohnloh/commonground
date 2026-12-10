@@ -1885,21 +1885,19 @@ export function initArtifact() {
     const max = YMX(AW.src), L = 44, R = 976, T = 36, B = BCB, slot = (R-L)/DIMS.length, bw = slot*.6, step = max <= 4 ? 1 : max <= 10 ? 2 : 5;
     svg.innerHTML = '';   // max is the same for every year, so bars can be compared across years
     for (let v=0; v<=max; v+=step) { const yy = B-(B-T)*v/max; el('line',{x1:L,x2:R,y1:yy,y2:yy,stroke:'#ECE7DE'},svg);
-      const t = el('text',{x:L-12,y:yy+4,'text-anchor':'end','font-size':11,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg); t.textContent = v; }
-    // Pill-shaped bars on a pale track, a gradient of each dimension's colour, and the leading dimension emphasised.
-    const bdefs = el('defs',{},svg), lead = cnt.indexOf(Math.max(...cnt)), hasLead = Math.max(...cnt) > 0;
-    DIMS.forEach((_,i)=>{ const gr = el('linearGradient',{id:'bg'+i,x1:0,y1:0,x2:0,y2:1},bdefs); el('stop',{offset:0,'stop-color':DCOL[i]},gr); el('stop',{offset:1,'stop-color':DCOL[i],'stop-opacity':.55},gr); });
+      const t = el('text',{x:L-12,y:yy+5,'text-anchor':'end','font-size':16,fill:'#A9A396','font-family':'Inter Tight, sans-serif'},svg); t.textContent = v; }
+    // Square bars outlined in each dimension's colour with a tinted fill; the leading dimension has a stronger tint and a bold count.
+    const lead = cnt.indexOf(Math.max(...cnt)), hasLead = Math.max(...cnt) > 0;
     svg.classList.toggle('hasLead', hasLead);
     DIMS.forEach((d,i) => {
       const x = L + slot*i + (slot-bw)/2, h = (B-T)*cnt[i]/max, g = el('g',{class:'bar'+(hasLead && i===lead ? ' top' : ''),tabindex:0},svg);
-      el('rect',{class:'trk',x, y:T, width:bw, height:B-T, rx:bw/2, fill:'#F3EFE6'},g);
-      const r = el('rect',{x, y:B-h, width:bw, height:Math.max(h,0), rx:Math.min(bw/2,h/2), fill:`url(#bg${i})`},g);
+      el('rect',{class:'trk',x:L+slot*i+2, y:T, width:slot-4, height:B-T, fill:'transparent'},g);
+      const r = el('rect',{x:x+.75, y:B-h+.75, width:bw-1.5, height:Math.max(h-1.5,0), fill:DCOL[i], 'fill-opacity':hasLead && i===lead ? .5 : .22, stroke:DCOL[i], 'stroke-width':1.5, rx:Math.min(4,h/2)},g);   // outline with a tinted fill, slightly rounded
       const hit = el('rect',{x:L+slot*i, y:T, width:slot, height:B-T, fill:'transparent'},g);
-      const pw = 14+String(cnt[i]).length*8, isTop = hasLead && i===lead;
-      el('rect',{class:'pill',x:x+bw/2-pw/2,y:B-h-32,width:pw,height:22,rx:11,fill:isTop?DCOL[i]:'#fff',stroke:DCOL[i],'stroke-width':1.5},g);
-      const v = el('text',{x:x+bw/2,y:B-h-16.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:isTop?'#fff':'#191817','font-family':'Inter Tight, sans-serif'},g); v.textContent = cnt[i];
-      const lb = el('text',{x:x+bw/2,y:B+22,'text-anchor':'middle','font-size':12,fill:'#5F5A50','font-family':'Inter Tight, sans-serif'},svg);
-      if (d.includes(' ')) d.split(' ').forEach((w,j)=>{ const ts = el('tspan',{x:x+bw/2,dy:j?14:0},lb); ts.textContent = w; }); else lb.textContent = d;
+      const isTop = hasLead && i===lead;
+      const v = el('text',{x:x+bw/2,y:B-h-9,'text-anchor':'middle','font-size':19,'font-weight':isTop?700:500,fill:'#191817','font-family':'Inter Tight, sans-serif'},g); v.textContent = cnt[i];
+      const lb = el('text',{x:x+bw/2,y:B+24,'text-anchor':'middle','font-size':14.5,fill:'#5F5A50','font-family':'Inter Tight, sans-serif'},svg);
+      if (d.includes(' ')) d.split(' ').forEach((w,j)=>{ const ts = el('tspan',{x:x+bw/2,dy:j?17:0},lb); ts.textContent = w; }); else lb.textContent = d;
       const tipHTML = () => { const mine = ws.filter(o=>o.dims.includes(i)), pct = ws.length ? Math.round(100*mine.length/ws.length) : 0;
         if (!ws.length) return `<div class="tt-h"><i style="background:${DCOL[i]}"></i>${esc(d)}</div><div class="tt-n">No winners this year</div>`;
         // extra context the bars do not show: rank among the values that year, and the change from the previous year with winners
@@ -1912,6 +1910,7 @@ export function initArtifact() {
       g.addEventListener('mousemove',e=>{ const w = tip.offsetWidth; tip.style.left = Math.min(e.clientX+16, innerWidth-w-8)+'px'; tip.style.top = (e.clientY+16)+'px'; });
       g.addEventListener('mouseleave',()=>{ radarHi(-1); tip.hidden = true; });
     });
+    el('line',{x1:L,x2:R,y1:B,y2:B,stroke:'#191817','stroke-width':1},svg);   // baseline
     if (!ws.length) { const t = el('text',{x:(L+R)/2,y:180,'text-anchor':'middle','font-size':15,fill:'#8C877D','font-family':'Inter Tight, sans-serif'},svg);
       t.textContent = AW.src==='sia' && y<2021 ? 'SIA project pages start in 2021' : 'No winners for this year'; }
   }
