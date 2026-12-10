@@ -207,5 +207,20 @@
    "access": "l"
   },
   "context_m": 60
+ },
+ "photos": {
+  "_note": "Read by pipeline/case_fetch_photos.py: Commons files first (from pipeline/model_fortune_centre.py's photo sources), then search hits, up to max.",
+  "files": [
+   "Fortune_Centre_3.JPG",
+   "Fortune_Centre.JPG",
+   "Fortune_Centre_2.JPG"
+  ],
+  "search": "\"Fortune Centre\" Singapore",
+  "max": 5,
+  "captions": {
+   "Fortune_Centre_3.JPG": "The office tower above the podium, with the blue-framed corner entrance on Middle Road",
+   "Fortune_Centre.JPG": "The tower and its bands of windows under deep ledges, seen over the trees",
+   "Fortune_Centre_2.JPG": "Looking up at the tower through the entrance frame, with the name sign and globe"
+  }
  }
 }

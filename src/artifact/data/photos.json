@@ -720,5 +720,25 @@
     "src": "photos/cnpy.jpg",
     "credit": "Photo via Capitaland, used for non-commercial academic purposes",
     "source": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/may/capitaland-officially-opens-s-1-4-b-geneo.html"
+  },
+  "fortune-centre": {
+    "src": "photos/fortune-centre.jpg",
+    "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Fortune_Centre_3.JPG",
+    "cap": "The office tower above the podium, with the blue-framed corner entrance on Middle Road",
+    "gallery": [
+      {
+        "src": "photos/fortune-centre-2.jpg",
+        "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Fortune_Centre.JPG",
+        "cap": "The tower and its bands of windows under deep ledges, seen over the trees"
+      },
+      {
+        "src": "photos/fortune-centre-3.jpg",
+        "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Fortune_Centre_2.JPG",
+        "cap": "Looking up at the tower through the entrance frame, with the name sign and globe"
+      }
+    ]
   }
 }
