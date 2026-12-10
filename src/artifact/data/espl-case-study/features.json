@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about the Esplanade as a whole, not one part",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Concert Hall and Theatre",
+    "description": "The performance halls: their acoustics, seats and views of the stage",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Waterfront promenade",
+    "description": "The walkway along Marina Bay outside the building, with its skyline views",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Esplanade Mall and food",
+    "description": "The mall's shops, restaurants and food options",
+    "sources": "Drafted by Claude from 5 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Domes and facade",
+    "description": "The two spiky 'durian' domes, their sunshade cladding and how the building looks from outside",
+    "sources": "Drafted by Claude from 4 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Location and access",
+    "description": "Getting there by MRT, bus and car, and finding the way inside",
+    "sources": "Drafted by Claude from 4 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

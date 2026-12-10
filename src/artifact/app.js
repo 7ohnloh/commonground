@@ -605,11 +605,11 @@ export function initArtifact() {
   const MBS = { data:null, load:null };
   const CASE_FILES = {};
   Object.keys(VIS).forEach(id=>{ CASE_FILES[id] = () => Promise.all(
-    ['tags','features','comments','meta','findings','keyfindings','explorer'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
+    ['tags','features','comments','meta','findings','keyfindings','explorer','tier'].map(f=>caseFile(id, f) ? caseFile(id, f)() : null)); });
   MBS.cache = {};
-  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp]) =>
+  const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp,tr]) =>
     ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
-       explorer:xp ? xp.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
+       explorer:xp ? xp.default : null, tier:tr ? tr.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
   // Each part of the explorer drawing is one of the features the case-study sheet's Key findings highlight
   // (findings.json "features"); "site" is the whole complex, shown on the reassembled drawing.
   // The drawing itself is made by pipeline/mbs_draw_explorer.py.
@@ -991,20 +991,31 @@ export function initArtifact() {
       cr.textContent = photos[0].credit || ''; if (th[0]) th[0].setAttribute('aria-current','true');
     }
     const base = renderSentiment;
+    // Deep-dive tiers (pipeline/run_case.py): 30+ public comments get the explorer, 15-29 a deep dive without it
+    // (a line says why), fewer than 15 keep the general page with a note under the name.
+    const TIER2 = 15, OWN_DEEP_DIVE = ['touching-eden-house']; // a deep dive of its own (3D viewer), not a tier-3 page
+    const note = (id, cls, place) => { let e = $(id); if (!e){ e = document.createElement('p'); e.id = id; e.className = cls; e.hidden = true; place(e); } return e; };
+    const tierNote = note('svTierNote', 'sv-tier-note', e=>$('svSub').after(e));
+    const mxNone = note('mxNone', 'mx-none', e=>$('mx').before(e));
     renderSentiment = function(b){
       const v = VIS[b.id];
       $('sentimentView').classList.toggle('has-vis', !!v);
       const pb = document.querySelector('#rdToggles [data-k=peer]'); pb.textContent = 'Peer average'; pb.style.setProperty('--c', '#8C877D'); // MBS relabels it "Combined" once its data loads
       base(b);
       $('svVis').hidden = !v;
-      $('mx').hidden = true;
+      $('mx').hidden = true; mxNone.hidden = true;
       if ($('rdSrc')) $('rdSrc').hidden = true;
+      const t3 = !v && b.P < TIER2 && !OWN_DEEP_DIVE.includes(b.id);
+      tierNote.hidden = !t3;
+      if (t3) tierNote.textContent = `${fmt(b.P)} public comment${b.P === 1 ? '' : 's'}: too few for a deep dive (needs ${TIER2}+).`;
       if (!v) return;
       const ph = photosData[b.id], photos = ph && ph.src ? [ph, ...(ph.gallery||[])].filter(p=>p && p.src) : [];
       if (photos.length) vpGallery(photos, b); else $('vpGrid').innerHTML = vpEmpty;
       topFind(); topCtx(b); topCrumb(b); setTop();
       // The building explorer: MBS's hand-drawn axonometric, or the drawing made from the building's 3D model (explorer.json).
-      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer) return; mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
+      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer){ const t = d.tier;
+        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : `Not enough comments for a part-by-part view: ${fmt(t.public)} public comments (needs ${t.tier1_min}+).`; mxNone.hidden = false; }
+        return; } mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
     };
   })();
 

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A performing arts centre first proposed in the 1970s to build a creative, culturally vibrant society, it was delivered as a cornerstone venue for Singapore's performing arts.",
+ "why": [
+  [
+   "Client",
+   "Ministry of Culture, Community and Youth (public); managed by Esplanade Company Ltd"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Arts centre"
+  ],
+  [
+   "Size",
+   "60,000 m² (stated area), 4 floors"
+  ],
+  [
+   "Features",
+   "Concert hall, theatre, performing arts venues"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2002"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://wikiwand.com/en/Esplanade_%E2%80%93_Theatres_on_the_Bay, https://www.roots.gov.sg/places/places-landing/Places/landmarks/jubilee-walk/esplanade-theatres-on-the-bay"
+}

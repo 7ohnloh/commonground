@@ -1,0 +1,1003 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great place to dine, hang-out and chill",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "it's quite near to different concert halls like Theaters by the Bay",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Although this mall is quite small",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "you can still find lots of dining options here and drinking spots",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "a vibrant blend of urban design and natural beauty",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "provides panoramic views of the city skyline and iconic landmarks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "The pathway is ideal for joggers, cyclists, and those looking to take leisurely strolls",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "artistic installations and lookout points that enhance the experience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "the space comes alive with lights reflecting off the water",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "this mall is catered more towards arts and performances instead of retail spaces",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Prices there might be more expensive than other stores and outlets",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "it will be a 10 minute walk from Esplanade Station, Promenade Station, Bayfront Station and City Hall Station, with bus services directly in front of the mall",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "very crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "still manage to get a picnic spot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "you can get a clear view of Singapore skyline and MBS",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "a relaxed, scenic walkway along Marina Bay",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The path is wide and well-maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "There are plenty of benches and shaded spots",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "What really stood out was how peaceful it felt even when there were other people around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "especially good for families, couples",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a peaceful escape in the middle of the city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "With its wide walkways, calming sea breeze, and stunning skyline views",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The atmosphere feels cinematic",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the promenade offers a calm, grounding energy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "Esplanade Mall has transformed into a cultural centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Around the mall they are multiple restaurants.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Food options are mainly expensive.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Good place for shows.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "nice view",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Small and cosy venue.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Sound system is ok.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Nice view in front.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Expensive food options nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The mall is exceptionally clean.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The Waterfront Promenade is the perfect place to enjoy a scenic walk along the bay.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "You get a front-row seat to the city skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "particularly beautiful in the evening when the area is lit up",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "This scenic 3.5 km promenade loops around Marina Bay and is one of the city's best walking routes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It was designed as a continuous pedestrian route connecting the bay's key districts.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Tricky to navigate here if it’s ur first time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "Holding/Waiting area felt overcrowded & stuffy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the theatre facility is well maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I also love the inclusive and relaxed environment that welcomes families with young children, seniors, and individuals with sensory sensitivities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "because the performances take place in an indoor space and can get quite loud",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "Creating a dedicated, comfortable space (such as a quiet or holding room) for parents with upset toddlers",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "I hope local residents can be prioritized for these community performances.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The concert hall offers outstanding acoustics.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The view from the seat is excellent, allowing you to fully appreciate both the performers and the beautiful architecture.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Core memories unlocked at this place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "the theatre still looks remarkably similar and is in pristine condition for its age",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The acoustics are great too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "the classic Esplanade experience still beats the newer, bigger theatre across the river",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "we could still see the actors’ faces quite clearly from up there",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "There was a little blockage at the side",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The seats were comfortable and plush",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The toilets were also clean and dry",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The venue also offers a good view of the sea",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "quite a long walk from the MRT station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Great place to watch a concert/performance.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the toilets were closed before the concert was over",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "how it brings together music, architecture, public space, and the surrounding city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The architecture is distinctive, and its location along Marina Bay makes it a wonderful setting",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "The public spaces make the arts feel like an accessible part of the city itself.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "a cultural destination where people can gather, explore, enjoy the waterfront",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "It’s an excellent example of how thoughtful public spaces can contribute to the character of a city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "The two spiky domes of this complex look a lot like the durian",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "later became one of Singapore’s architectural signatures",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "besides giving it a distinctive look, also help control sunlight and heat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "A good chunk of the Esplanade’s programs are free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The Esplanade’s roof terrace offers a more open, relaxed space for taking in the city skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "General entry to the complex is free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The music sound better than indoor stadium in my opinion and the whole atmosphere was much more comfortable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the carpark entrance was abit difficult to find",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Esplanade Mall and food",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are also restaurants by the way for quick bites",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The architecture is elegant",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the interior is beautifully designed, and the overall atmosphere feels both sophisticated and welcoming",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The acoustics are outstanding",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The seating arrangement also offers a good view of the stage",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The facilities are well-maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Located at the Esplanade waterfront, it is also a lovely area to explore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "An elegant venue for smaller concerts and performances.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the sound quality was exquisite",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "one might argue the view wasn't the best",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Iconic place to perform.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Beautiful theatre on the Bay.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Concert Hall and Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Amazing green rooms",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "This project showcases a sophisticated elevational treatment that transforms itself from day to night through successful lighting design.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Domes and facade",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "rise up to the urban design challenge of creating a 360o building with no true rear or backyard, fully addressing the waterfront and the surrounding developments",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

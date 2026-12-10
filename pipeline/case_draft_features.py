@@ -21,8 +21,9 @@ Checks on the answer (so nothing is invented):
 - a feature needs at least min_comments different comments (template, default 3), else it is dropped and
   its comments count under the general feature;
 - at most max_features (default 10), the general feature always first;
-- for parks, a 'place' feature needs an OpenStreetMap layer from the template's list, else it becomes
-  an 'aspect' (drawn as part of the whole park).
+- a 'place' feature needs a drawing layer from the template's list (case_site_model.py), else it becomes
+  an 'aspect' (counted under the whole place).
+- --max N lowers the feature cap (run_case.py uses 6 for a basic deep dive).
 """
 import argparse
 import json
@@ -53,6 +54,9 @@ def counted(bid, raw=RAW):
     out = [{"id": m["id"], "group": m.get("group", "public"), "text": m.get("text") or ""}
            for m in json.loads(src.read_text(encoding="utf-8"))
            if m.get("building_id") == bid and (m.get("filter") or {}).get("status") == "kept" and m.get("text")]
+    import case_build_sheet as cbs
+    seen = {cbs.norm_text(c["text"]) for c in out}
+    out += [{"id": a["id"], "group": "expert", "text": a["text"]} for a in cbs.award_texts(bid) if cbs.norm_text(a["text"]) not in seen]
     if not out:
         sys.exit(f"No counted comments for {bid!r} in {src.name}")
     return out
@@ -101,8 +105,8 @@ def rules(settings, template, comments):
         f"- At most {t['max_features']} features in all. Prefer the place's own names (e.g. a named river or pond) when comments use them.",
         "- kind is 'place' if you could point to it on a drawing of the place, else 'aspect'.",
     ]
-    if settings["type"] == "park":
-        lines.append(f"- Every 'place' needs osm, one of: {', '.join(template['osm_layers'])} (the map layer it is drawn from).")
+    lines.append(f"- Every 'place' needs osm, one of: {', '.join(t['layers'])} (the drawing layer it belongs to"
+                 + ("; roof, main and ground are the building itself" if "roof" in t["layers"] else "") + ").")
     lines += [
         "- Evidence quotes must be the exact words of the comment (a short phrase is enough). Expert texts count too.",
         "- Descriptions: one plain sentence saying what the feature covers.",
@@ -132,12 +136,12 @@ def check(answer, settings, template, comments):
         if bad > 0:
             notes.append(f"{name}: {bad} evidence quote(s) not found in the comment, ignored")
         kind = f.get("kind") if f.get("kind") in ("place", "aspect") else "aspect"
-        osm = f.get("osm") if f.get("osm") in template["osm_layers"] else None
-        if settings["type"] == "park" and kind == "place" and not osm:
-            notes.append(f"{name}: no map layer, treated as about the whole park")
+        osm = f.get("osm") if f.get("osm") in t["layers"] else None
+        if kind == "place" and not osm:
+            notes.append(f"{name}: no drawing layer, treated as about the whole place")
             kind = "aspect"
         item = {"name": name, "description": str(f.get("description") or "").strip() or name, "kind": kind, "n": len(ids)}
-        if settings["type"] == "park" and kind == "place":
+        if kind == "place":
             item["osm"] = osm
         if name != general and len(ids) < t["min_comments"]:
             notes.append(f"{name}: only {len(ids)} comment(s), dropped (below {t['min_comments']})")
@@ -166,9 +170,13 @@ def main(argv=None):
     g.add_argument("--export", action="store_true", help="write rules.md and comments.json for Claude")
     g.add_argument("--import", dest="imp", action="store_true", help="check answer.json and write the features")
     ap.add_argument("--force", action="store_true", help="replace features that already exist")
+    ap.add_argument("--max", type=int, help="at most this many features (default: the template's max_features)")
     a = ap.parse_args(argv)
 
     template = json.loads(TEMPLATES.read_text(encoding="utf-8"))
+    if a.max:
+        for k in ("building", "park"):
+            template[k]["max_features"] = min(template[k]["max_features"], a.max)
     comments = counted(a.bid)
     path = SETTINGS / f"{a.bid}.json"
     settings = json.loads(path.read_text(encoding="utf-8")) if path.exists() else init_settings(a.bid, comments=comments)

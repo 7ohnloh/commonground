@@ -76,7 +76,8 @@
   "Drafted features: Whole park (general), Kallang River and ponds, Wildlife and nature, Trees, lawns and gardens, Paths for walking, running and cycling, Food and facilities, Naturalised river and flood design, Playgrounds and dog run, Location and access"
  ],
  "explorer": {
-  "_note": "Written by pipeline/case_park_site.py from OpenStreetMap and the features. Read by case_draw_explorer.py. Edit and re-run case_draw_explorer.py, or re-run case_park_site.py to start again.",
+  "_note": "Written by pipeline/case_site_model.py from OpenStreetMap and the features. Read by case_draw_explorer.py. Edit and re-run case_draw_explorer.py, or re-run case_site_model.py to start again.",
+  "drawn_from": "osm",
   "short": "Bishan-Ang Mo Kio Park",
   "order": [
    "facilities",
@@ -107,6 +108,7 @@
     "sports"
    ]
   },
+  "scale": 0.18,
   "names": {
    "facilities": [
     "Food and facilities",

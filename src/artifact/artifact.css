@@ -3301,3 +3301,7 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView .mxd .k-pl{fill:#E4B9AE;stroke:#141414;stroke-width:.45;stroke-linejoin:round;transition:fill .25s}
 #sentimentView .mxd .part.hov .k-wa,#sentimentView .mxd .part.on .k-wa,#sentimentView .mxd .part.hov .k-pl,#sentimentView .mxd .part.on .k-pl{fill:color-mix(in srgb,var(--pc) 40%,var(--paper))}
 #sentimentView .mxd .part.hov .k-pa,#sentimentView .mxd .part.on .k-pa,#sentimentView .mxd .part.hov .k-st,#sentimentView .mxd .part.on .k-st{stroke:var(--pc)}
+
+/* ==== Building page: deep-dive tier notes (no explorer, too few comments) ==== */
+#sentimentView .mx-none { max-width: 1100px; margin: 40px auto 8px; padding: 14px 18px; border: 1px dashed #CFC9BD; border-radius: 10px; color: #6B665C; font-size: 14px; }
+#sentimentView .sv-tier-note { margin: 6px 0 0; color: #8C877D; font-size: 13px; }

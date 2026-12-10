@@ -4,6 +4,13 @@
     python3 pipeline/run_case.py <building id> --no-pull  # use the raw data on this computer as it is
     python3 pipeline/run_case.py <building id> --refetch  # parks: fetch OpenStreetMap again
 
+Tiers, from the number of public comments the map counts for the place:
+    tier 1 (30+)    full deep dive, with the part-by-part explorer drawn from OpenStreetMap (or a hand-made model);
+                    if no drawing model can be made it becomes tier 2
+    tier 2 (15-29)  basic deep dive: the same page without the explorer, at most 6 features
+    tier 3 (<15)    no deep dive: the place keeps its general page, and the runner stops
+--tier N overrides it.
+
 Runs every step in order and skips the ones whose output is already up to date, so you can run it again
 at any point (after editing the settings, after Claude has written answers, ...). The sheet is rebuilt (and
 tagged again) only when the feature list changes; delete reference/<id>-sheet.xlsx to pick up new comments.
@@ -11,7 +18,7 @@ tagged again) only when the feature list changes; delete reference/<id>-sheet.xl
     0  case_draft_features.py   start the settings from cg.json; Claude drafts the features from the comments
     1  case_build_sheet.py      latest comments from the data repo -> reference/<id>-sheet.xlsx
     2  classify.py --case       Claude tags every comment -> reference/<id>-sheet-tagged.xlsx (+ Summary top features)
-    3  case_park_site.py        parks: drawing model from OpenStreetMap + explorer settings
+    3  case_site_model.py        parks: drawing model from OpenStreetMap + explorer settings
     4  case_export_sheet.py     page data -> src/artifact/data/<id>-case-study/
        case_build_about.py      fact sheet (about.json)
     5  case_draw_explorer.py    explorer drawing (explorer.json), when there is a model
@@ -35,6 +42,14 @@ ROOT = Path(__file__).resolve().parent.parent
 P = ROOT / "pipeline"
 RAW = P / "raw"
 WAIT = 2  # exit code: waiting for Claude's answers
+
+
+T1, T2 = 30, 15  # public comments for a full deep dive (tier 1) and a basic one (tier 2)
+TIERS = {1: "full deep dive with explorer", 2: "basic deep dive, no explorer", 3: "general page only"}
+
+
+def tier_for(n_public):
+    return 1 if n_public >= T1 else 2 if n_public >= T2 else 3
 
 
 def run(*args):
@@ -78,11 +93,23 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("bid", help="building id in cg.json")
     ap.add_argument("--no-pull", action="store_true")
-    ap.add_argument("--refetch", action="store_true", help="parks: fetch OpenStreetMap again")
+    ap.add_argument("--refetch", action="store_true", help="fetch OpenStreetMap again")
+    ap.add_argument("--tier", type=int, choices=[1, 2, 3], help="override the tier worked out from the comment count")
     a = ap.parse_args(argv)
     bid = a.bid
     settings_path = P / "case_studies" / f"{bid}.json"
     load = lambda: json.loads(settings_path.read_text(encoding="utf-8"))  # noqa: E731
+    save = lambda d: settings_path.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")  # noqa: E731
+
+    # Tier, from the number of public comments the map counts
+    sys.path.insert(0, str(P))
+    import case_draft_features as cdf
+    n_pub = sum(1 for c in cdf.counted(bid) if c["group"] == "public")
+    tier = a.tier or tier_for(n_pub)
+    print(f"{bid}: {n_pub} public comments -> tier {tier} ({TIERS[tier]})")
+    if tier == 3:
+        print(f"Tier 3: too few comments for a deep dive (needs {T2}+). The building keeps its general page; nothing to run.")
+        return 3
 
     # 0. Settings and features
     if not settings_path.exists() or not load().get("features"):
@@ -90,9 +117,9 @@ def main(argv=None):
         if not (fd / "answer.json").exists():
             if not a.no_pull and (RAW / ".git").exists():
                 subprocess.run(["git", "-C", str(RAW), "pull", "--ff-only", "-q"])
-            run(P / "case_draft_features.py", bid, "--export")
+            run(P / "case_draft_features.py", bid, "--export", *(["--max", "6"] if tier == 2 else []))
             wait(f"read {fd.relative_to(ROOT)}/rules.md and comments.json, write answer.json there.")
-        run(P / "case_draft_features.py", bid, "--import")
+        run(P / "case_draft_features.py", bid, "--import", *(["--max", "6"] if tier == 2 else []))
     s = load()
     name, slug = s["building"], bid
 
@@ -117,26 +144,46 @@ def main(argv=None):
         run(P / "classify.py", "--case", sheet, "--building", name, "--slug", slug, "--import", exp)
         run(P / "case_build_sheet.py", slug, "--summary", tagged)
 
-    # 3. Parks: drawing model and explorer settings (the export needs explorer_parts)
+    # 3. Tier 1: drawing model from OpenStreetMap and explorer settings (the export needs explorer_parts).
+    #    A hand-made model (Fortune Centre) is kept. If no model can be made, the place drops to tier 2.
     site = ROOT / "src" / "artifact" / "data" / "sites" / f"{bid}.json"
-    if s.get("type") == "park":
-        cached = (RAW / f"case_{bid}_osm.json").exists() and not a.refetch
-        run(P / "case_park_site.py", bid, *(["--cached"] if cached else []))
-        s = load()
-    elif "explorer_parts" not in s:  # no drawing: every feature belongs to the whole building
+    out = ROOT / s["out_dir"]
+    reason = "comments" if tier == 2 else None
+    if tier == 1:
+        hand = "explorer" in s and site.exists() and s["explorer"].get("drawn_from") != "osm"
+        if not hand:
+            cached = (RAW / f"case_{bid}_osm.json").exists() and not a.refetch
+            print("\n$ python3 pipeline/case_site_model.py " + bid + (" --cached" if cached else ""), flush=True)
+            r = subprocess.run([sys.executable, str(P / "case_site_model.py"), bid, *(["--cached"] if cached else [])], cwd=ROOT)
+            if r.returncode == 3:
+                tier, reason = 2, "no_model"
+                print("No drawing model could be made: carrying on as tier 2 (no explorer).")
+            elif r.returncode:
+                sys.exit(f"Stopped: case_site_model.py failed (exit {r.returncode}). Fix the error above and run again.")
+            s = load()
+    if tier == 2:  # no drawing: every feature belongs to the whole place
+        s.pop("explorer", None)
         s["explorer_parts"] = {"site": [f["name"] for f in s["features"]]}
-        settings_path.write_text(json.dumps(s, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        if (out / "explorer.json").exists():
+            (out / "explorer.json").unlink()
+    s["tier"] = tier
+    save(s)
 
     # 4. Page data and fact sheet
     run(P / "case_export_sheet.py", slug, tagged)
     run(P / "case_build_about.py", slug)
 
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "tier.json").write_text(json.dumps({"_note": "Written by pipeline/run_case.py. The page reads it to say why there is no part-by-part view.",
+                                               "tier": tier, "reason": reason, "public": n_pub, "tier1_min": T1}, indent=1) + "\n", encoding="utf-8")
+
     # 5. Drawing
-    if "explorer" in s and site.exists():
+    if tier == 1 and "explorer" in s and site.exists():
         run(P / "case_draw_explorer.py", slug)
         drawing = "made"
     else:
-        drawing = "none: needs a 3D model in src/artifact/data/sites/ and an \"explorer\" block (the page shows no explorer)"
+        drawing = ("none: tier 2, fewer than %d public comments" % T1 if reason == "comments" else
+                   "none: no drawing model could be made from OpenStreetMap (set \"osm_name\" in the settings to try another name)")
 
     # 6. Photos
     run(P / "case_fetch_photos.py", slug)
@@ -149,7 +196,7 @@ def main(argv=None):
     photos = json.loads((ROOT / "src/artifact/data/photos.json").read_text(encoding="utf-8")).get(bid, {})
     pics = [photos, *photos.get("gallery", [])] if photos.get("src") else []
     n_flag = flagged(tagged)
-    print(f"\nDONE: {name} deep dive. Open http://localhost:5173/#sentiment-{bid}\n\nReview list (nothing here blocks the page):")
+    print(f"\nDONE: {name} deep dive, tier {tier} ({TIERS[tier]}). Open http://localhost:5173/#sentiment-{bid}\n\nReview list (nothing here blocks the page):")
     for r in s.get("_review", []):
         print("  - " + r)
     print(f"  - Tag rows flagged for a person: {n_flag if n_flag is not None else '?'} (column \"Check (classify.py)\" in {tagged.relative_to(ROOT)})")

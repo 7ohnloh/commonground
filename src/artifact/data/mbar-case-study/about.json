@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Conceived in 1987 to make Singapore more self-sufficient in water by turning Marina Bay into a freshwater reservoir. The dam also keeps seawater out, easing flooding in low-lying areas such as Chinatown, Jalan Besar and Geylang.",
+ "why": [
+  [
+   "Client",
+   "PUB (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Infrastructure"
+  ],
+  [
+   "Size",
+   "Dam 350 m long; reservoir 240 ha; catchment 10,000 ha"
+  ],
+  [
+   "Features",
+   "Water storage, flood control, recreation"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open for viewing 24/7; information counter 9am-9pm"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2008"
+  ]
+ ],
+ "awards": [
+  "Superior Achievement Award, American Academy of Environmental Engineers and Scientists 2009"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Marina_Barrage"
+}

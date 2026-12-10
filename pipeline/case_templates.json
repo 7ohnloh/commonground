@@ -1,18 +1,19 @@
 {
- "_note": "Starting feature lists per place type, read by pipeline/case_draft_features.py. Claude keeps, renames, drops or adds features to fit what the comments actually talk about. kind: 'place' (a part you can point to on a drawing) or 'aspect' (about the whole place). osm: for parks, which OpenStreetMap layer a place feature is drawn from (pipeline/case_park_site.py).",
- "osm_layers": ["water", "green", "paths", "play", "sports", "facilities"],
+ "_note": "Starting feature lists per place type, read by pipeline/case_draft_features.py. Claude keeps, renames, drops or adds features to fit what the comments actually talk about. kind: 'place' (a part you can point to on a drawing) or 'aspect' (about the whole place). osm: which drawing layer a place feature belongs to (pipeline/case_site_model.py): roof / main / ground are the place's own building, the rest are landscape layers. Each type lists the layers it may use.",
  "building": {
   "general": "Whole building (general)",
   "min_comments": 3,
   "max_features": 10,
   "features": [
-   {"name": "Whole building (general)", "description": "Comments about the building as a whole, not one part", "kind": "aspect"},
-   {"name": "Street frontage and entrance", "description": "Street level, entrances and the building's face to the street", "kind": "place"},
-   {"name": "Main floors and spaces", "description": "The floors and rooms people use most: shops, halls, lobbies", "kind": "place"},
-   {"name": "Roof and upper floors", "description": "Roof gardens, terraces and the upper storeys", "kind": "place"},
+   {"name": "Whole building (general)", "description": "Comments about the place as a whole, not one part", "kind": "aspect"},
+   {"name": "Street frontage and entrance", "description": "Street level, entrances and the building's face to the street", "kind": "place", "osm": "ground"},
+   {"name": "Main floors and spaces", "description": "The floors and rooms people use most: shops, halls, galleries, lobbies", "kind": "place", "osm": "main"},
+   {"name": "Roof and upper floors", "description": "Roof gardens, terraces and the upper storeys", "kind": "place", "osm": "roof"},
+   {"name": "Surroundings and waterfront", "description": "Open spaces, water, bridges or gardens around the building", "kind": "place", "osm": "water"},
    {"name": "Shared facilities", "description": "Toilets, signage, seating and other shared facilities", "kind": "aspect"},
    {"name": "Location and access", "description": "Public transport, walking links and parking", "kind": "aspect"}
-  ]
+  ],
+  "layers": ["roof", "main", "ground", "water", "green", "paths", "play", "sports", "facilities", "structures"]
  },
  "park": {
   "general": "Whole park (general)",
@@ -28,6 +29,7 @@
    {"name": "Food and facilities", "description": "Cafes, restaurants, shelters and toilets in the park", "kind": "place", "osm": "facilities"},
    {"name": "Wildlife and nature", "description": "Birds, otters, fish and other animals and plants people see", "kind": "aspect"},
    {"name": "Location and access", "description": "How people get there, nearby estates and entrances", "kind": "aspect"}
-  ]
+  ],
+  "layers": ["water", "green", "paths", "play", "sports", "facilities", "structures"]
  }
 }
