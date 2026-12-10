@@ -1107,7 +1107,7 @@ export function initArtifact() {
     }
 
     const NOTE = `From the ${XP ? esc(XP.building) : 'MBS'} case-study sheet (exported ${esc(MBS.data.meta.exported)}): comments tagged to this part by feature. One comment can touch several parts and values.`;
-    const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)}${t.thin ? ' · thin evidence' : ''} · Public ${t.p}% • Expert ${t.e}%</span>`; };
+    const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)}${t.thin ? ' · thin evidence' : ''} <small>${t.p}% of public comments · ${t.e}% of expert texts</small></span>`; };
     const kk = id => `Part ${String(STEPS.indexOf(id)+1).padStart(2,'0')} of ${String(STEPS.length).padStart(2,'0')}`;
     const qli = (q, src) => `<li>“${esc(q)}”${src ? `<span>${esc(src)}</span>` : ''}</li>`;
     function showCard(id, stepMode){
@@ -1209,10 +1209,36 @@ export function initArtifact() {
     };
     const CATT = { common_ground:'common', contrasting:'contrast', public_mainly:'public', expert_mainly:'experts', thin:'thin', none:'none',
       shared:'common', mostly_public:'public', public_only:'public', mostly_expert:'experts', expert_only:'experts', agree_negative:'negative', not_enough_data:'thin' };
+    // MBS card picks (part review, 10 Dec): a tighter takeaway, the label shown to visitors, the values that matter most
+    // and hand-picked quotes (comment id + the start of its tagged quote in tags.json, so the words stay exact).
+    // Other case studies (XP) have none and fall back to keyfindings.json, the top values and the first quotes found.
+    const MBSPICK = XP ? {} : {
+      site:{ take:'Both sides call it a national icon (Cultural: public +17, expert +5, no negatives). Experts are more critical of how it fits the city (Contextual +5/−2; public +13/−0).',
+        keys:['Cultural','Aesthetic','Contextual'], q:[['P-42','Marina Bay Sands is truly'],['P-61','it truly stands out'],['E-08','has become a spectacle']] },
+      skypark:{ show:'Experts talk about it far more', v2:true, lens:'pub', about:'A roof deck bridging all three towers. It holds a public observatory, gardens and the infinity pool, and is meant to celebrate the Garden City idea.', arch:'About 200 m above ground · about 1.2 ha · cantilevers 65 m beyond the last tower', take:'8 of 11 expert texts discuss it, more than any other drawn part; only 5 public comments do.',
+        keys:['Contextual','Aesthetic','Wellbeing'], q:[['P-01','The SkyPark and panoramic'],['E-11','the Tropical Island shape']] },
+      towers:{ take:'Both like how the towers look (Aesthetic: public +13/−3, expert +2/−1), but they judge different things: experts the three-tower form, most of the public their rooms and views (Wellbeing +11). Some forum comments mock the shape (‘3 incense sticks’).',
+        keys:['Aesthetic','Wellbeing','Contextual'], q:[['P-54','three towers with spaceship'],['P-22','Why I feel like'],['E-01','Sited prominently']] },
+      casino:{ show:'Both negative', take:'The only part both sides see negatively. The public object to gambling itself (Social −9: losses, crime, money laundering); the two expert texts question its cultural fit and placement.',
+        keys:['Social','Economic','Cultural'], q:[['P-36','Only the gamblers'],['P-108','With casinos will come'],['E-08','Though it is tempting']] },
+      shoppes:{ take:'No expert writes about the mall itself. The public is split: luxury and daylight praised (Economic +23, Aesthetic +18), but crowds, prices and nowhere to sit (Wellbeing −5, Economic −5).',
+        keys:['Economic','Aesthetic','Wellbeing'], q:[['P-92','The architecture is futuristic'],['P-96','there is a shortage']] },
+      access:{ show:'Contrasting · rests on 1 expert text', take:'The public find it well connected (Contextual +14, Functional +13), though a few mention traffic jams and parking costs. The only expert text, about the wider district, expects crowding as people converge on it.',
+        keys:['Contextual','Functional','Economic'], q:[['P-03','Located near Gardens'],['P-38','Its located in town'],['E-07','the intensive developments']] }
+    };
+    // Artifact draft: every MBS part uses the SkyPark card layout, with a one-line description each.
+    const MBSABOUT = {
+      site:'Marina Bay Sands as a whole: hotel towers, SkyPark, mall, casino, convention centre and museum on the bay. These comments are about the complex in general, not one part.',
+      towers:'Three 55-storey hotel towers, each made of two splayed slabs that meet at level 23. Three towers instead of one keep views open between downtown and the harbour.',
+      casino:'The casino in the podium: about 15,000 m² of gaming space around a four-storey central atrium.',
+      shoppes:'The Shoppes, a 74,000 m² retail arcade in the podium with 270+ stores and food outlets, part of the Grand Arcade spine.',
+      access:'Getting there: Bayfront MRT, buses, and walking links to Gardens by the Bay and the waterfront.'
+    };
+    Object.keys(MBSPICK).forEach(k=>{ const o = MBSPICK[k]; o.v2 = true; o.lens = o.lens || 'pub'; if (!o.about) o.about = MBSABOUT[k]; });
     // p / e = share of all public comments / expert texts on the building that are about this part
     const T = {};
     STEPS.forEach(id=>{ const x = D[id].x, tp = mbsTop(x.pub,3), te = mbsTop(x.exp,3), t = CATT[x.f.category] || 'none';
-      T[id] = { t, label:x.f.label || MBSCAT[x.f.category], thin:!!x.f.thin, p:x.p, e:x.e, pub:tp, exp:te, agree:x.f.agree_values.map(o=>o.value), differ:x.f.differ_values.map(o=>o.value),
+      T[id] = { t, label:(MBSPICK[id] && MBSPICK[id].show) || x.f.label || MBSCAT[x.f.category], thin:!!x.f.thin, p:x.p, e:x.e, pub:tp, exp:te, agree:x.f.agree_values.map(o=>o.value), differ:x.f.differ_values.map(o=>o.value),
         vals: t==='experts' ? te : t==='common' ? x.f.agree_values.map(o=>o.value).slice(0,3) : tp };
     });
     const V = MBS.data.meta.values, vcol = v => DCOL[DIMS.indexOf(v)] || '#999';
@@ -1224,7 +1250,7 @@ export function initArtifact() {
         const ranked = s.ranked.slice(0,5);
         if (!s.n) return `<div class="mxb-one" style="--bc:${col}"><p class="mxb-sum">${esc(d[w][0])}</p></div>`;
         return `<div class="mxb-one" style="--bc:${col}">
-          <div class="mxb-n" style="--c:${colT}"><b>${s.n}</b>${pub ? 'public comments' : 'expert texts'} about this part</div>
+          <div class="mxb-n" style="--c:${colT}"><b>${s.n}</b>${pub ? (s.n===1 ? 'public comment' : 'public comments') : (s.n===1 ? 'expert text' : 'expert texts')} about this part</div>
           <p class="mxb-sum">${esc(d[w][0])}</p>
           <h5>What they value most</h5>
           <div class="mxb-rank">${ranked.map(o=>`<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span><span class="tr"><i style="width:${Math.round(o.n/s.n*100)}%"></i></span><b>${o.n}</b><em>${Math.round(o.n/s.n*100)}%</em></div>`).join('')}</div>
@@ -1232,6 +1258,21 @@ export function initArtifact() {
           <ul class="mxb-pts">${ranked.slice(0,3).map(o=>`<li>${esc(o.v)}: ${o.pos} positive, ${o.neg} negative</li>`).join('')}</ul>
           <h5>In their words</h5>
           <ul class="mxb-q" style="--c:${col}">${s.quotes.slice(0,4).map(q=>qli(q[0], q[1])).join('')}</ul>
+        </div>`;
+      };
+      const lensV2 = w => {
+        const pub = w==='pub', s = pub ? x.pub : x.exp, col = pub ? 'var(--pub)' : 'var(--exp)', colT = pub ? 'var(--pub-t)' : 'var(--exp-t)';
+        const unit = pub ? (s.n===1 ? 'public comment' : 'public comments') : (s.n===1 ? 'expert text' : 'expert texts');
+        if (!s.n) return `<div class="mxb-one mxb-v2" style="--bc:${col}"><p class="mxb-sum">No ${pub ? 'public comments' : 'expert texts'} about this part.</p></div>`;
+        const ranked = s.ranked.slice(0,5);
+        return `<div class="mxb-one mxb-v2" style="--bc:${col}">
+          <p class="mxb-lead2">${s.n===1 ? `The values the 1 ${unit} mentions.` : `How many of the ${s.n} ${unit} mention each value. One can mention several.`}</p>
+          <p class="mxb-sum">Most often about ${mbsTop(s,2).map(v=>`<b>${esc(v)}</b>`).join(' and ') || 'nothing yet'}.</p>
+          <div class="mxb-vt">${ranked.map(o=>{ const neu = Math.max(0, o.n - o.pos - o.neg), w = k => (k/s.n*100).toFixed(1);
+            return `<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span><span class="tr"><i class="ps" style="width:${w(o.pos)}%"></i><i class="ng" style="width:${w(o.neg)}%"></i><i class="nu" style="width:${w(neu)}%"></i></span><b>${o.n} of ${s.n}</b><em>${o.pos} positive · ${o.neg} negative${neu ? ` · ${neu} neutral` : ''}</em></div>`; }).join('')}</div>
+          <div class="mxb-key"><span class="ps">positive</span><span class="ng">negative</span></div>
+          <p class="mxb-qt">In their words</p>
+          <div class="mxb-qbox"><ul class="mxb-q" style="--c:${col}">${s.quotes.slice(0,4).map(q=>qli(q[0], q[1])).join('')}</ul></div>
         </div>`;
       };
       const ins = {
@@ -1249,20 +1290,42 @@ export function initArtifact() {
         ${rows.length ? `<div class="mxb-tbl"><div class="h"><span>Value</span><span>Public</span><span>Expert</span></div>${rows.map(o=>`<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span>${bar(x.pub.share[o.i], o.p, 'var(--pub)')}${bar(x.exp.share[o.i], o.e, 'var(--exp)')}</div>`).join('')}</div>
         <p class="mxb-cap2">Number of comments tagged with each value. One comment can carry more than one value, so the rows add up to more than the totals.</p>` : ''}`;
       const kf = ((MBS.data.keyfindings && MBS.data.keyfindings.features) || []).find(o=>o.feature===(XP ? (x.f.features[0]||{}).feature : MXF[id]));
-      const lens = w => w==='both' ? `<p class="mxb-ins">${kf && kf.text ? esc(kf.text) : ins}</p>${mbsAD(x.f)}${counts}<p class="mxb-cap2">Switch to the Public or Expert lens to see what each group says and values in depth.</p>` : lensOne(w);
-      card.style.setProperty('--pc', COL[id] || '#141414');
+      const lens = w => (MBSPICK[id] || {}).v2 ? lensV2(w) : w==='both' ? `<p class="mxb-ins">${kf && kf.text ? esc(kf.text) : ins}</p>${mbsAD(x.f)}${counts}<p class="mxb-cap2">Switch to the Public or Expert lens to see what each group says and values in depth.</p>` : lensOne(w);
+      // Card order (part review): takeaway, quotes that show it, the values that matter most, then the description and each group's detail.
+      const PK = MBSPICK[id] || {};
+      const take = PK.take ? esc(PK.take) : (kf && kf.text ? esc(kf.text) : ins);
+      const srcS = c => mbsSrc(c).split(/,\s|:\s*['‘"]|\s['‘"]/)[0];
+      const picked = (PK.q || []).map(([c, s])=>x.tags.find(o=>o.comment_id===c && o.quote && o.quote.startsWith(s))).filter(Boolean);
+      const shown = picked.length ? picked : ['Public','Expert'].map(sd=>x.tags.find(o=>o.side===sd && o.quote)).filter(Boolean);
+      const pickQ = `<ul class="mxb-q mxb-pick">${shown.map(o=>`<li style="--c:${o.side==='Public' ? 'var(--pub)' : 'var(--exp)'}">“${esc(o.quote)}”<span>${esc(o.comment_id)} · ${esc(srcS(o.comment_id))}</span></li>`).join('')}</ul>${x.exp.n ? '' : '<p class="mxb-cap2">No expert text is about this part.</p>'}`;
+      const pickQ2 = `<ul class="mxb-q mxb-pick">${shown.map(o=>`<li style="--c:${o.side==='Public' ? 'var(--pub)' : 'var(--exp)'}">“${esc(o.quote)}”<span><b class="mxb-who" style="--c:${o.side==='Public' ? 'var(--pub-t)' : 'var(--exp-t)'}">${o.side==='Public' ? 'Public' : 'Expert'}</b> · ${esc(srcS(o.comment_id))}</span></li>`).join('')}</ul>`;
+      const keys = PK.keys || V.map((v,i)=>[v, x.pub.per[i].n + x.exp.per[i].n]).filter(o=>o[1]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(o=>o[0]);
+      const pm = (s, v, c) => { const o = s.per[V.indexOf(v)]; if (!o || !o.n) return `<span class="mxb-pm none"><span class="tr"></span><b>none</b></span>`;
+        const w = n => s.n ? Math.round(n/s.n*100) : 0;
+        return `<span class="mxb-pm"><span class="tr"><i style="width:${w(o.pos)}%;background:${c}"></i><i class="ng" style="width:${w(o.neg)}%"></i></span><b>+${o.pos} / −${o.neg}</b></span>`; };
+      const keyRows = keys.length ? `<div class="mxb-keys"><span class="h">Value</span><span class="h">Public</span><span class="h">Expert</span>${keys.map(v=>`<span class="v" style="--c:${vcol(v)}">${esc(v)}</span>${pm(x.pub, v, 'var(--pub)')}${pm(x.exp, v, 'var(--exp)')}`).join('')}</div>
+        <p class="mxb-cap2">Comments with a positive / negative mention of each value. Bar length is the share of that group’s comments on this part.</p>` : '<p>No values tagged yet.</p>';
+      card.style.setProperty('--pc', COL[id] || '#141414'); card.classList.toggle('mx-v2', !!(MBSPICK[id] || {}).v2);
       card.innerHTML = `${stepMode?'':'<button class="mx-x" type="button" aria-label="Close">×</button>'}
         <div class="mx-kk"><i></i>${kk(id)}</div>
-        <h3>${esc(d.name)}</h3><div class="mx-kick">${esc(d.kick)}</div>
-        ${pill(id)}
+        <h3>${esc(d.name)}</h3>${PK.v2 ? '' : `<div class="mx-kick">${esc(d.kick)}</div>`}
+        ${PK.v2 ? '' : pill(id)}
+        ${PK.v2 ? `<p class="mxb-about">${esc(PK.about)}</p>
+        <div class="mxb-sec mxb-top"><div class="mxb-flag${TYPES[T[id].t].split ? ' split' : ''}" style="--tc:${TYPES[T[id].t].c}"><b>${esc(T[id].label)}</b><span>${esc(d.kick)}</span></div>${pickQ2}</div>
+        <div class="mxb-sec"><h4 class="mxb-hq">Most talked-about values <button type="button" class="mxb-qm" aria-expanded="false" aria-label="How to read this table"><i>?</i>How to read</button></h4><p class="mxb-how mxb-howpop" hidden>Each row is a value. <b>+4 / −1</b> under Expert means 4 expert texts speak well of this part on that value and 1 speaks badly. The coloured part of the bar is positive, the dark part negative; a longer bar means more of that group raised it.</p>${keyRows.replace('<span class="h">Public</span><span class="h">Expert</span>', `<span class="h">Public (${x.pub.n})</span><span class="h">Expert (${x.exp.n})</span>`).replace(/<p class="mxb-cap2">[^<]*<\/p>/, '')}</div>
+        <div class="mxb-sec mxb-grp"><h4>Each group in detail</h4><div class="mxb-tabs mxb-tabs2 mxb-ul" role="tablist" aria-label="View"><button type="button" role="tab" aria-selected="true" data-w="pub" style="--c:var(--pub)">Public (${x.pub.n})</button><button type="button" role="tab" aria-selected="false" data-w="exp" style="--c:var(--exp)">Expert (${x.exp.n})</button></div><div class="mxb-lens">${lens(PK.lens)}</div></div>` : `
+        <div class="mxb-sec"><h4>What the data shows</h4><p class="mxb-ins">${take}</p></div>
+        <div class="mxb-sec"><h4>In their words</h4>${pickQ}</div>
+        <div class="mxb-sec"><h4>Most talked-about values</h4>${keyRows}</div>
         <div class="mxb-sec"><h4>About this part</h4><p>${esc(d.ctx)}</p><div class="mx-fn">${d.fn.map(v=>`<span>${esc(v)}</span>`).join('')}</div></div>
-        <div class="mxb-sec"><h4>Insight</h4><div class="mxb-tabs" role="tablist" aria-label="View"><button type="button" role="tab" aria-selected="true" data-w="both">Both views</button><button type="button" role="tab" aria-selected="false" data-w="pub">Public lens</button><button type="button" role="tab" aria-selected="false" data-w="exp">Expert lens</button></div><div class="mxb-lens">${lens('both')}</div></div>
-        ${stepMode?'':'<button type="button" class="mx-dive">Explore this part ↓</button>'}
+        <div class="mxb-sec"><h4>Each group in detail</h4><div class="mxb-tabs mxb-tabs2" role="tablist" aria-label="View"><button type="button" role="tab" aria-selected="true" data-w="pub">Public (${x.pub.n})</button><button type="button" role="tab" aria-selected="false" data-w="exp">Expert (${x.exp.n})</button></div><div class="mxb-lens">${lens('pub')}</div></div>`}
+        ${stepMode || PK.v2 ?'':'<button type="button" class="mx-dive">Explore this part ↓</button>'}
         <p class="mx-note">${NOTE}</p>`;
       card.hidden = false; card.scrollTop = 0;
       card.style.animation = 'none'; card.offsetHeight; card.style.animation = '';
       const xb = card.querySelector('.mx-x'); if (xb) xb.onclick = ()=>{ selected=null; applyStep(step); };
       const dv = card.querySelector('.mx-dive'); if (dv) dv.onclick = ()=> jump(k);
+      const qm = card.querySelector('.mxb-qm'); if (qm) qm.onclick = () => { const h = card.querySelector('.mxb-howpop'), open = h.hidden; h.hidden = !open; qm.setAttribute('aria-expanded', open); };
       const tb = [...card.querySelectorAll('.mxb-tabs button')], lensEl = card.querySelector('.mxb-lens');
       const setLens = (w, go) => {
         tb.forEach(o=>o.setAttribute('aria-selected', o.dataset.w===w));
@@ -1270,7 +1333,7 @@ export function initArtifact() {
         if (go) card.scrollTo({ top: Math.max(0, lensEl.parentNode.offsetTop - 12), behavior: reduce ? 'auto' : 'smooth' });
       };
       tb.forEach(b=> b.onclick = ()=>setLens(b.dataset.w));
-      setLens('both');
+      setLens(PK.lens || 'pub');
     }
     const CO = {};
     ORDER.forEach(id=>{
