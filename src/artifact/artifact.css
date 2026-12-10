@@ -3482,6 +3482,12 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView .mx-card .mxb-v2 .mxb-qt{margin:30px 0 8px;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 #sentimentView .mx-card .mxb-v2 .mxb-qt + .mxb-qbox{margin-top:0}
 
+/* ==== Building page: feature and value tags under each comment in "Sources behind this" (case-study pages) ==== */
+#sentimentView .res .rq-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#sentimentView .res .rq-tags span{font-family:'Inter Tight',sans-serif;font-size:11.5px;line-height:1;padding:5px 9px;border-radius:999px;white-space:nowrap}
+#sentimentView .res .rq-ft{background:rgba(23,22,19,.07);color:var(--ink)}
+#sentimentView .res .rq-val{background:color-mix(in srgb,var(--c) 22%,#fff);color:var(--ink)}
+
 /* ==== Building page: deep-dive tier notes (no explorer, too few comments) ==== */
 #sentimentView .mx-none { max-width: 1100px; margin: 40px auto 8px; padding: 14px 18px; border: 1px dashed #CFC9BD; border-radius: 10px; color: #6B665C; font-size: 14px; }
 #sentimentView .sv-tier-note { margin: 6px 0 0; color: #8C877D; font-size: 13px; }
