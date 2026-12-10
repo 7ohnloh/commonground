@@ -1,0 +1,89 @@
+{
+ "_note": "Written by pipeline/case_picks.py from Claude's answer.json (checked against tags.json). The explorer's part cards read it; a part left out uses the page's fallback.",
+ "parts": {
+  "site": {
+   "about": "Fortune Centre as a whole: an everyday mixed-use block on Middle Road, known for vegetarian food and Buddhist supply shops. These comments are about the building in general.",
+   "keys": [
+    "Cultural",
+    "Aesthetic",
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-03",
+     "It’s got this wonderfully quirky"
+    ],
+    [
+     "P-70",
+     "Don’t be put off"
+    ],
+    [
+     "P-101",
+     "The Fortune Center can also"
+    ]
+   ]
+  },
+  "shops": {
+   "about": "The lower storeys of small shops and eateries: many vegetarian and vegan places, Buddhist supply shops and other small traders, along corridors and side hallways.",
+   "keys": [
+    "Economic",
+    "Cultural",
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-03",
+     "You won't spot any predictable"
+    ],
+    [
+     "P-66",
+     "Seriously overpriced"
+    ],
+    [
+     "P-106",
+     "it’s worth navigating the maze"
+    ]
+   ]
+  },
+  "decks": {
+   "about": "The upper podium levels, including the level 4 eateries, which reviewers describe as quieter than downstairs.",
+   "keys": [
+    "Wellbeing",
+    "Aesthetic",
+    "Cultural"
+   ],
+   "q": [
+    [
+     "P-22",
+     "Tucked away on the 4th floor"
+    ],
+    [
+     "P-04",
+     "Certainly not a picturesque"
+    ]
+   ]
+  },
+  "access": {
+   "about": "Getting there: a short walk from Bugis and Bencoolen MRT stations, with walking links and a car park.",
+   "keys": [
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-67",
+     "Short walk from Bugis"
+    ],
+    [
+     "P-114",
+     "at bugis fortune centre also"
+    ]
+   ]
+  },
+  "tower": {
+   "about": "The office floors above the podium, with chamfered corners and deep concrete ledges over each band of windows."
+  },
+  "frontage": {
+   "about": "Street level along Middle Road and Waterloo Street, and the corner entrance below the tower."
+  }
+ }
+}

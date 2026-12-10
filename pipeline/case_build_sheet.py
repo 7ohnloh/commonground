@@ -36,6 +36,28 @@ EXPORTS = ROOT / "pipeline" / "raw" / "exports"
 RAW = ROOT / "pipeline" / "raw"
 
 
+AWARDS = ROOT / "src" / "artifact" / "data" / "awards.json"
+AWARD_SRC = {"pda": "President*s Design Award", "sia": "SIA Architectural Design Awards"}
+
+
+def award_texts(bid, awards=None, buildings=None):
+    """The building's award citations (awards.json "cite", linked as on the map by build_map_data.link) as
+    expert texts: [{id, source, date, link, text}]. Most buildings have none or one, a sentence long."""
+    import build_map_data as bmd
+    awards = awards if awards is not None else json.loads(AWARDS.read_text(encoding="utf-8"))
+    buildings = buildings if buildings is not None else json.loads((ROOT / "src/artifact/data/cg.json").read_text(encoding="utf-8"))["buildings"]
+    linked, _ = bmd.link(awards, buildings)
+    out = []
+    for r, _ in linked.get(bid, []):
+        cite = (r.get("cite") or "").strip()
+        if not cite:
+            continue
+        src = AWARD_SRC.get(r.get("src"), r.get("src") or "Award").replace("*", "'")
+        out.append({"id": f"award-{r.get('src', 'x')}-{r.get('y', '')}-{len(out) + 1}", "source": f"{src}: {r.get('level', '')}".strip(": "),
+                    "date": str(r.get("y", "")), "link": r.get("url", ""), "text": cite})
+    return out
+
+
 def fetch_comments(bid, pull=True):
     """Write pipeline/raw/exports/comments_<bid>.csv straight from the team's raw data.
 
@@ -60,12 +82,26 @@ def fetch_comments(bid, pull=True):
     names = {b["id"]: b["name"] for b in json.loads(ec.CG.read_text(encoding="utf-8"))["buildings"]}
     dims = [(d["key"], d["label"]) for d in json.loads(ec.CODEBOOK.read_text(encoding="utf-8"))["dimensions"]]
     table = ec.rows(mentions, names, dims, {bid})
+    head = table[0]
+    have = {norm_text(r[head.index("text")]) for r in table[1:]}
+    for a in award_texts(bid):  # award citations as expert texts, unless the scrape already has them
+        if norm_text(a["text"]) in have:
+            continue
+        row = [""] * len(head)
+        for k, v in (("building", names.get(bid, bid)), ("building id", bid), ("group", "expert"), ("source", a["source"]),
+                     ("date", a["date"]), ("link", a["link"]), ("counts?", "yes"), ("text", a["text"]), ("comment id", a["id"])):
+            row[head.index(k)] = v
+        table.append(row)
     out = EXPORTS / f"comments_{bid}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="", encoding="utf-8-sig") as f:
         csv.writer(f).writerows(table)
     print(f"Wrote {rel(out)} from {rel(src)}: {len(table) - 1} rows. Team only, never commit or share by link.")
     return out
+
+
+def norm_text(t):
+    return " ".join(str(t or "").split()).lower()
 
 
 def rel(p):

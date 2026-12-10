@@ -1,0 +1,133 @@
+{
+ "_note": "Written by pipeline/case_picks.py from Claude's answer.json (checked against tags.json). The explorer's part cards read it; a part left out uses the page's fallback.",
+ "parts": {
+  "site": {
+   "about": "Bishan-Ang Mo Kio Park as a whole: a 62 ha riverside park between the Bishan and Ang Mo Kio estates, known for its wildlife. These comments are about the park in general.",
+   "keys": [
+    "Environmental",
+    "Wellbeing",
+    "Social"
+   ],
+   "q": [
+    [
+     "P-03",
+     "In recent years, this park"
+    ],
+    [
+     "P-13",
+     "They killing the sea"
+    ],
+    [
+     "E-02",
+     "Sites like Bishan-Ang Mo Kio Park"
+    ]
+   ]
+  },
+  "water": {
+   "about": "The Kallang River, turned from a concrete canal into a meandering planted river with ponds; the park ground also takes floodwater.",
+   "show": "Common ground · rests on 1 expert text",
+   "keys": [
+    "Environmental",
+    "Functional",
+    "Technical"
+   ],
+   "q": [
+    [
+     "P-01",
+     "parks like this"
+    ],
+    [
+     "P-11",
+     "Whole river turn white"
+    ],
+    [
+     "E-01",
+     "The central design decision"
+    ]
+   ]
+  },
+  "green": {
+   "about": "The big shady trees, open lawns, community and allotment gardens and the butterfly garden.",
+   "keys": [
+    "Environmental",
+    "Social",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-08",
+     "There are quite many"
+    ],
+    [
+     "P-03",
+     "This neighborhood garden idea"
+    ]
+   ]
+  },
+  "paths": {
+   "about": "The park's paths and park connector, used for walks, jogging and cycling.",
+   "keys": [
+    "Functional",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-03",
+     "Bishan Park still serves"
+    ],
+    [
+     "P-01",
+     "I was left with sore feet"
+    ]
+   ]
+  },
+  "play": {
+   "about": "The children's playgrounds and the dog run.",
+   "keys": [
+    "Functional",
+    "Social",
+    "Place attachment"
+   ],
+   "q": [
+    [
+     "P-02",
+     "a Dog Run"
+    ],
+    [
+     "P-03",
+     "By walking around"
+    ]
+   ]
+  },
+  "facilities": {
+   "about": "McDonald's, the cafes and other facilities in the park.",
+   "keys": [
+    "Economic",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-26",
+     "can come here relax"
+    ]
+   ]
+  },
+  "access": {
+   "about": "Where the park sits, between the Bishan and Ang Mo Kio estates, and how people get there.",
+   "keys": [
+    "Functional",
+    "Contextual"
+   ],
+   "q": [
+    [
+     "P-02",
+     "a convenient location"
+    ],
+    [
+     "P-03",
+     "My journey started"
+    ]
+   ]
+  }
+ }
+}

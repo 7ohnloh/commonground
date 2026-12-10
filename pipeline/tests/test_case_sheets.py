@@ -163,11 +163,27 @@ class FetchComments(unittest.TestCase):
              "filter": {"status": "kept"}},
         ]
         (self.dir / "filtered.json").write_text(json.dumps(mentions), encoding="utf-8")
-        out = self.m.fetch_comments("mbs", pull=False)
+        old = self.m.award_texts
+        self.m.award_texts = lambda bid: [{"id": "award-pda-2011-1", "source": "PDA", "date": "2011", "link": "https://x",
+                                           "text": "A fine building."}, {"id": "award-dup", "source": "PDA", "date": "2011",
+                                                                         "link": "", "text": "Big  hotel."}]
+        try:
+            out = self.m.fetch_comments("mbs", pull=False)
+        finally:
+            self.m.award_texts = old
         with out.open(encoding="utf-8-sig") as fh:
             rows = list(csv.DictReader(fh))
-        self.assertEqual([r["comment id"] for r in rows], ["a1"])
+        self.assertEqual([r["comment id"] for r in rows], ["a1", "award-pda-2011-1"])  # duplicate text left out
         self.assertEqual(rows[0]["counts?"], "yes")
+        self.assertEqual((rows[1]["group"], rows[1]["counts?"]), ("expert", "yes"))
+
+    def test_award_texts(self):
+        awards = [{"name": "Test Hall", "y": "2020", "src": "pda", "level": "Design of the Year", "url": "u", "cite": "Bold and civic."},
+                  {"name": "Test Hall", "y": "2021", "src": "sia", "level": "Merit", "url": "", "cite": ""}]
+        real = json.loads((Path(__file__).resolve().parents[2] / "src/artifact/data/cg.json").read_text(encoding="utf-8"))["buildings"]
+        got = self.m.award_texts("th", awards, real + [{"id": "th", "name": "Test Hall", "area": "X"}])
+        self.assertEqual([(g["text"], g["date"]) for g in got], [("Bold and civic.", "2020")])
+        self.assertIn("President's Design Award", got[0]["source"])
 
     def test_no_raw_data(self):
         self.assertIsNone(self.m.fetch_comments("mbs", pull=False))
