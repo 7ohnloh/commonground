@@ -3232,6 +3232,9 @@ body.cg-hdr-hide #sentimentView.has-vis[data-top=C] .top-crumb{transform:transla
 #hero3 .bod .go:is(:hover,:focus-visible)::after{transform:scaleX(1)}
 @media (prefers-reduced-motion:reduce){#hero3 .bod .go .ar,#hero3 .bod .go::after{transition:none}}
 
+/* ==== Map: "Map limits" button, white text when selected ==== */
+#mapSec .modebar .mode.lim[aria-pressed="true"],#mapSec .modebar .mode.lim[aria-pressed="true"] :is(.t,.t b,.q){color:#fff}
+
 /* ==== Map: pop-up value pills match the selected value pills in view B ==== */
 #mapSec #pop :is(.pv-both,.pv-side) .v span{display:inline-flex;align-items:center;gap:6px;min-height:0;padding:3px 10px 3px 8px;border:1px solid var(--c);border-radius:999px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ink);font-size:var(--type-label,13px);font-weight:600;line-height:1.5}
 #mapSec #pop :is(.pv-both,.pv-side) .v span::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:var(--c)}
