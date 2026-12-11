@@ -1,0 +1,167 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "a huge swarm of mangrove jellyfishes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Its a park for all to have their fun activities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "breeze is so nice",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The kids playground is huge",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The sea breeze is cooling",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "tranquil and relaxing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "accessible from the Pasir Ris MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "wonderful recreational hub for the community",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Fitness Corner and a paved, flat jogging track",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place for kids to have a first time fishing experience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Have been going there every 2 weeks for the past 3 months",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "celebrate his birthday",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "You can bring your family during weekends",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Lorry for contractor always park inside",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the big group of 17 kids had such a great time",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

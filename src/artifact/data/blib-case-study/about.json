@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Conceived as a tree-house for learning through discovery and play. The children's library is placed in the basement to separate noise, and a tall atrium and ramp draw people in from the street despite a modest budget.",
+ "why": [
+  [
+   "Client",
+   "National Library Board (public)"
+  ],
+  [
+   "Designers",
+   "LOOK Architects (Look Boon Gee)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Library"
+  ],
+  [
+   "Size",
+   "Floor area 4,000 m² over five floors"
+  ],
+  [
+   "Features",
+   "Public library, children's library, reading pods"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Daily 10am-9pm, closed public holidays; bookdrop and lockers 24 hours"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "—"
+  ]
+ ],
+ "awards": [
+  "President's Design Award Singapore 2007 - Design of the Year"
+ ],
+ "sources": "context card (data/context.json), https://pda.designsingapore.org/presidents-design-award/award-recipients/2007/bishan-community-library.html, https://nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/bishan-public-library"
+}

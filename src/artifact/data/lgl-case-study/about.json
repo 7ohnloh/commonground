@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A disused granite quarry had filled with rainwater and HDB first planned to fill it and build a road. Its scenic granite outcrops led HDB to make it a park instead in 1984. The rock faces resemble Guilin's hills, hence the nickname.",
+ "why": [
+  [
+   "Client",
+   "HDB converted the quarry (public); NParks involved"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "~42 ha (shared with Bukit Batok Nature Park)"
+  ],
+  [
+   "Features",
+   "Walking, jogging, angling, picnics, stage performances"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public park on Bukit Batok East Avenue 5 (hours not stated)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1984 (established)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Bukit_Batok_Town_Park"
+}

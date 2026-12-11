@@ -1,0 +1,46 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Looks like a cool upcoming HDB on Dawson road. It has a bus stop right below to go to downtown.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNvdDY2YlNREAE!2m1!1s0x31da1a2fb272be9d:0xe0bfc675d98235eb",
+    "date": "2019-03-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2613c5655760",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Great view from the top floors (I'm not sure about the bottom floor) but way too far from the MRT. No shops around except for a 7/11.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMtNC16SWZnEAE!2m1!1s0x31da1a2fb272be9d:0xe0bfc675d98235eb",
+    "date": "2022-11-12",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-df02fbe0c29f",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Amazing view!! Those who got the property here are the lucky one! Convenient location with 7-11, Sheng Siong and food court just down stairs",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUR4bHJXeFJnEAE!2m1!1s0x31da1a2fb272be9d:0xe0bfc675d98235eb",
+    "date": "2023-06-07",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-272c39cfdfe3",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "Amidst stringent requirements for public housing, the Jury commends SkyParc@Dawson for its efforts at being able to synergize landscape and views on multiple levels through thoughtful layered composition.",
+    "source": "SIA Architectural Design Awards: Merit Award",
+    "link": "https://singaporearchitect.sg/awards/projects/skyparc--dawson",
+    "date": "2021",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2021-1",
+    "voice_type": null
+  }
+]

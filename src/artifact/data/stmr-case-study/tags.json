@@ -1,0 +1,36 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "well maintenance, cleanliness, spacious, and excellent ventilation",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Located within minutes walk from the stadium",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The dramatic volume the architects have delivered makes this a landmark station appropriate to the importance of the new stadium facility",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

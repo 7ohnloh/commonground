@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Come here for a school assignment. It is a rather nice place with a double volume Loft unit. It's only very dark during the night. Exploring it during the day would be better.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURnX3FmdjhBRRAB!2m1!1s0x31da1a2e4099834b:0xd87c2a0ce4ee320b",
+    "date": "2017-03-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-15e41942aa0f",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "To be honest, Skyville is more awesome than here no matter the view or the building structure. But here connect to a park walkway for resident to do exercise.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURrNDZxM2lBRRAB!2m1!1s0x31da1a2e4099834b:0xd87c2a0ce4ee320b",
+    "date": "2019-07-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e89230ef1422",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Amazing architecture and greenery. It is really unbelievable that this is public housing. The views on the higher levels are really nice and you will see all the way to the southern part of Singapore.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURDaXVQWmxnRRAB!2m1!1s0x31da1a2e4099834b:0xd87c2a0ce4ee320b",
+    "date": "2020-09-21",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-ee4912ba26a9",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Visited on 6 Jan 2024 for the views and take some pictures",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQxNnZTbjdBRRAB!2m1!1s0x31da1a2e4099834b:0xd87c2a0ce4ee320b",
+    "date": "2024-01-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-47e8363911a0",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "HDB started building flats with low cost and naturally low quality to cater for urgent housing needs. That is history! With its high quality in last 10 years' housing projects, it has established a premium quality image.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WcFVXb3hiazFKYVRaM1dUaHdWMHR0VlRGRmMxRRAB!2m1!1s0x31da1a2e4099834b:0xd87c2a0ce4ee320b",
+    "date": "2025-12-30",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b4002fa75c1d",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "SkyTerrace @ Dawson is a fresh and innovative project that provides a solution for public housing in Singapore with a specific focus on the concept of multi-generational living.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2016/skyterrace-at-dawson/",
+    "date": "2016",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2016-1",
+    "voice_type": null
+  }
+]

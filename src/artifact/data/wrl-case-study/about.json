@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "It was Singapore's first full-fledged regional library, after a prototype in Tampines. It serves as a one-stop information centre for the north of Singapore.",
+ "why": [
+  [
+   "Client",
+   "National Library Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Library"
+  ],
+  [
+   "Size",
+   "11,100 m² floor area, 4 storeys plus basement"
+  ],
+  [
+   "Features",
+   "Regional library, 250-seat auditorium, makerspace, children's area"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Daily 10am-9pm, free; closed public holidays"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2001"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Woodlands_Regional_Library, https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/Woodlands-Regional-Library"
+}

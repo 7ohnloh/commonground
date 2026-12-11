@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Very nice wooden architecture. Impressive. Windy and Zen. IG/tiktok: gohht13",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR4bXF6S19BRRAB!2m1!1s0x31da0f9e11806bb7:0xd8a177c86289dff1",
+    "date": "2023-06-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-60c1d37e6742",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "The largest wooden building made from mass laminated timber in Asia. Built by famed Japanese architect Toyo Ito, it's like walking into a forest.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR4cHViVDV3RRAB!2m1!1s0x31da0f9e11806bb7:0xd8a177c86289dff1",
+    "date": "2023-06-07",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2bd0cdd8b5be",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Another gorgeous building on the main campus of Nanyang Technological University. No longer called the Gaia building thanks to what I presume to be a healthy endowment, the Wee Cho Yaw Plaza building (not a plaza) is how I hope every office and educational institution building will be like in the tropical climate all over the world. No need for too much energy-hungry air-conditioning due to the materials, orientation and overall design of the building, it feels really cool and breezy when 'indoors' and there were more than enough ceiling fans all along the corridors for when the days are hot and devoid of wind. The water feature and small oases of plants in the middle of the building brings a sense of calm and tranquility.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Kc1NGRm1XRmhLWDNOa09XUm1jRnB0VTI5Nk5VRRAB!2m1!1s0x31da0f9e11806bb7:0xd8a177c86289dff1",
+    "date": "2025-10-19",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-079e490852ce",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "2025-12-26 Came here during Christmas Holiday. Nice building with sustainable features. Comfortable.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20xbE1YUk9VSEIxY1RKME9HSkNObGxHVTJabVNsRRAB!2m1!1s0x31da0f9e11806bb7:0xd8a177c86289dff1",
+    "date": "2025-12-26",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-7dd9894ffef7",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Beautiful and practical building. A bit jealous my daughter gets to study here!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twRVgzUkZMWFZPVERSRVJFdFJkVkkxTFZwUmJHYxAB!2m1!1s0x31da0f9e11806bb7:0xd8a177c86289dff1",
+    "date": "2026-02-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-1d2f57d75b05",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The jury is impressed with the Design Team’s effort in utilising a relatively locally untested material- Mass Engineered Timber in the tropics on an extensive urban scale.",
+    "source": "SIA Architectural Design Awards: Design Award",
+    "link": "https://singaporearchitect.sg/awards/projects/ntu-academic-building-south",
+    "date": "2023",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2023-1",
+    "voice_type": null
+  }
+]

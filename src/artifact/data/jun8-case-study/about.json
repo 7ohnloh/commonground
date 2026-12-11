@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Developed by joint venture to provide a shopping mall in the centre of Bishan; the source gives no further rationale.",
+ "why": [
+  [
+   "Client",
+   "CapitaMall Trust (private); developers ST Industrial and Liang Court Holdings"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "35,000 m²; 12 floors incl. basements"
+  ],
+  [
+   "Features",
+   "Shopping mall, offices, roof garden, playground"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1993"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Junction_8"
+}

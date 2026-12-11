@@ -1,0 +1,250 @@
+{
+  "note": "Order and 'text' are hand-written in the sheet's Summary tab (Key findings). Counts, shares, net polarity and labels are calculated by pipeline/mbs_export_sheet.py; rules are in findings.json.",
+  "totals": {
+    "public_comments": 10,
+    "expert_texts": 0
+  },
+  "features": [
+    {
+      "feature": "Whole building (general)",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 100,
+      "total": 10,
+      "public": {
+        "comments": 10,
+        "net": 7,
+        "share": 100
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 1,
+        "positive": 0,
+        "negative": 1,
+        "net": -1,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 40,
+      "public": {
+        "comments": 4,
+        "positive": 4,
+        "negative": 0,
+        "net": 4,
+        "share": 40
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 20,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 20
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 20,
+      "public": {
+        "comments": 2,
+        "positive": 1,
+        "negative": 1,
+        "net": 0,
+        "share": 20
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 30,
+      "public": {
+        "comments": 3,
+        "positive": 2,
+        "negative": 1,
+        "net": 1,
+        "share": 30
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 20,
+      "public": {
+        "comments": 2,
+        "positive": 0,
+        "negative": 2,
+        "net": -2,
+        "share": 20
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 20,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 20
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}

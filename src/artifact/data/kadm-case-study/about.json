@@ -1,0 +1,46 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Singapore's population is ageing and land is scarce, so HDB wanted housing for seniors that sits beside care, food, retail and social space rather than apart from them. The result stacks flats, a clinic, a hawker centre and garden in one compact block, modelled on the idea of a modern kampong. HDB treats it as a prototype for later developments.",
+ "why": [
+  [
+   "Client",
+   "Housing and Development Board (public)"
+  ],
+  [
+   "Designers",
+   "WOHA"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use public housing"
+  ],
+  [
+   "Size",
+   "11 storeys; ~100 studio apartments in two residential blocks"
+  ],
+  [
+   "Features",
+   "Senior housing, hawker centre, medical centre, retail, community garden"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2017"
+  ]
+ ],
+ "awards": [
+  "World Architecture Festival 2016 – Best Commercial Mixed-Use Future Project",
+  "International Chapter Architecture Awards 2018 – Commendation (commercial architecture)",
+  "World Architecture Festival 2018 – World Building of the Year"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Kampung_Admiralty, https://www.wallpaper.com/architecture/designing-communities-woha"
+}

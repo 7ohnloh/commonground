@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The old Marine Parade Community Club was ageing and the People's Association was upgrading community centres from 1995. Combining the club with a public library on one site responded to land scarcity and aimed to make a one-stop destination for families.",
+ "why": [
+  [
+   "Client",
+   "People's Association (public); Marine Parade Community Club funded 30%"
+  ],
+  [
+   "Designers",
+   "William Lim Associates (mural by Surachai Yeamsiri)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Community"
+  ],
+  [
+   "Size",
+   "Library 3,500 m² over four floors; cost S$30 million"
+  ],
+  [
+   "Features",
+   "Community club, public library, black-box theatre, sports hall, cafés"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public building at 278 Marine Parade Road (hours not stated)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2000"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Marine_Parade_Community_Building"
+}

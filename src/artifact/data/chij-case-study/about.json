@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A former convent and girls' school, closed in 1983 when the religious service ended, was restored and converted in 1996 into a dining and entertainment complex.",
+ "why": [
+  [
+   "Client",
+   "National Heritage Board / Singapore Government (public)"
+  ],
+  [
+   "Designers",
+   "G. D. Coleman (Caldwell House); Fr Charles Benedict Nain (chapel)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "Dining, shops, function hall, performance venue"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1996"
+  ]
+ ],
+ "awards": [
+  "UNESCO Asia-Pacific Heritage Awards Merit 2002"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/CHIJMES"
+}

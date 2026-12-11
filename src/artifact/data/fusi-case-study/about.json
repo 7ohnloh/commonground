@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Phase 1 was planned as the first integrated work-live-play-learn development at one-north, bringing research bodies, firms, retail and housing together.",
+ "why": [
+  [
+   "Client",
+   "JTC (public)"
+  ],
+  [
+   "Designers",
+   "Kisho Kurokawa (concept); Jurong Consultants; Arup (structure)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Research"
+  ],
+  [
+   "Size",
+   "27 floors above ground, 6 below; Phase 1 GFA ~120,000 m²"
+  ],
+  [
+   "Features",
+   "R&D offices, retail, serviced apartments, theatre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Connected to one-north MRT (hours not stated)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2008"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Fusionopolis, https://structurae.net/en/structures/fusionopolis"
+}

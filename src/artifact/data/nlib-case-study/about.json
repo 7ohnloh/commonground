@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The old Stamford Road library was demolished for a road tunnel and a university campus, so Singapore needed a new national library. The new building was commissioned on Victoria Street with a bioclimatic, garden-filled design. A large donation from the Lee Foundation helped fund it.",
+ "why": [
+  [
+   "Client",
+   "National Library Board (public)"
+  ],
+  [
+   "Designers",
+   "T. R. Hamzah & Yeang (Ken Yeang)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Library"
+  ],
+  [
+   "Size",
+   "16 storeys, ~103 m; GFA ~58,800 m²; 3 basements"
+  ],
+  [
+   "Features",
+   "Reference and public library, NLB offices, Drama Centre theatre, gardens"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Only Courtyard (L5) and Retreat (L10) gardens open to public daily; hours not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2005"
+  ]
+ ],
+ "awards": [
+  "Green Mark Platinum (BCA) 2005",
+  "ASEAN Energy Efficiency Award top prize 2007"
+ ],
+ "sources": "context card (data/context.json), https://eresources.nlb.gov.sg/infopedia/articles/SIP_1834_2011-08-31.html, https://en.wikipedia.org/wiki/National_Library,_Singapore"
+}

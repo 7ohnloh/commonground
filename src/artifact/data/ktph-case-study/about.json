@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Designed to be patient-friendly and energy-efficient: fins channel breezes, courtyards cool the wards, and a single drop-off point sits near key services, cutting energy use about 30%.",
+ "why": [
+  [
+   "Client",
+   "Yishun Health / National Healthcare Group (public); S$125m donation from Khoo family"
+  ],
+  [
+   "Designers",
+   "CPG Consultants with RMJM"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hospital"
+  ],
+  [
+   "Size",
+   "795 beds; ~3.5 ha site"
+  ],
+  [
+   "Features",
+   "Acute hospital, A&E, specialist clinics, day surgery"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2010"
+  ]
+ ],
+ "awards": [
+  "President's Design Award 2011 (title reference only)"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Khoo_Teck_Puat_Hospital"
+}

@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "HDB held a competition for waterfront housing in Punggol meant to model sustainable mass housing. The winning scheme stacks terraces recalling rice terraces and early public housing. It aims for shade, ventilation and community contact with the waterway.",
+ "why": [
+  [
+   "Client",
+   "Housing and Development Board (public; ran the design competition)"
+  ],
+  [
+   "Designers",
+   "G8A Architecture & Urban Planning (group8asia) with Aedas"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Public housing"
+  ],
+  [
+   "Size",
+   "Site 80,000 m²; 258,000 m² area"
+  ],
+  [
+   "Features",
+   "Public housing"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015"
+  ]
+ ],
+ "awards": [
+  "Won HDB's second international public housing design competition (50th anniversary)"
+ ],
+ "sources": "context card (data/context.json), https://www.archdaily.com/787479, https://www.designboom.com/architecture/group8asia-punggol-waterway-terraces-singapore-01-18-2015/"
+}

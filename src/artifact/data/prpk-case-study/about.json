@@ -1,0 +1,49 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The page does not state a purpose; the concept is a hotel-as-garden, with green walls, water features and sky gardens woven into the building.",
+ "why": [
+  [
+   "Client",
+   "UOL Group (private); managed by Pan Pacific Hotels Group"
+  ],
+  [
+   "Designers",
+   "WOHA; TEP Consultants (structural); Beca (services)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hotel"
+  ],
+  [
+   "Size",
+   "Floor area 29,812 m²; 367 rooms; ~15,000 m² sky gardens; 16 floors, 89 m"
+  ],
+  [
+   "Features",
+   "Hotel, offices, tiered sky gardens"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2013"
+  ]
+ ],
+ "awards": [
+  "President's Design Award 2013 - Design of the Year",
+  "WAN Hotel of the Year 2013",
+  "INSIDE World Festival of Interiors 2013 - Best Interior Design (hotels)",
+  "Australian Institute of Architects International Architecture Award 2014",
+  "CTBUH Skyscraper Award 2015 - Urban Habitat",
+  "SIA Architectural Design Award 2016 (commercial)"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Parkroyal_on_Pickering (via wikiwand.com/en/articles/Parkroyal_Collection_Pickering)"
+}

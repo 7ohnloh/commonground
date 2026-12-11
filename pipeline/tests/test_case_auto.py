@@ -275,6 +275,8 @@ class Runner(unittest.TestCase):
         self.assertFalse(run_case.needs_redraft({"features": f, "tier": 2}, 2))
         self.assertFalse(run_case.needs_redraft({"features": f, "tier": 1}, 1))
         self.assertFalse(run_case.needs_redraft({"tier": 2}, 1))                         # nothing drafted yet
+        self.assertTrue(run_case.needs_redraft({"features": f, "features_max": 1, "tier": 3}, 2))   # tier 3 grew to 15+
+        self.assertFalse(run_case.needs_redraft({"features": f, "features_max": 1, "tier": 3}, 3))
 
     def test_busy_parts(self):
         # Parts count distinct public comments on their features; the whole place ("site") and expert texts do not count

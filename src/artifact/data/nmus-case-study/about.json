@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Singapore's oldest museum, begun as the Raffles Library and Museum in 1849 and moved to Stamford Road in 1887. It keeps and interprets the nation's social history. It was gazetted a National Monument in 1992 and restored in 2006.",
+ "why": [
+  [
+   "Client",
+   "National Heritage Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Museum"
+  ],
+  [
+   "Size",
+   "Singapore History Gallery 2,800 m²"
+  ],
+  [
+   "Features",
+   "Singapore history, art and culture exhibitions and programmes"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Free for citizens and PRs; other fees and hours not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1887 (moved to Stamford Road; restoration reopened 2006)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Raffles_Museum, https://en.wikipedia.org/wiki/National_Museum_of_Singapore"
+}

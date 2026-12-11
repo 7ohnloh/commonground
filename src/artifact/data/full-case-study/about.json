@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built as a government office and General Post Office, it lost its post office use in 1996 and was gazetted for conservation in 1997. Conservation rules kept the exterior, so the interior was adapted into a five-star hotel.",
+ "why": [
+  [
+   "Client",
+   "Sino Land (Hong Kong), sister of Far East Organization (private); bought from URA 1997"
+  ],
+  [
+   "Designers",
+   "Major P.H. Keys of Keys & Dowdeswell (original); Architects 61 with DP Consultants (restoration)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hotel"
+  ],
+  [
+   "Size",
+   "400 rooms; 41,100 m² site"
+  ],
+  [
+   "Features",
+   "Hotel, spa, restaurants, meeting rooms"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1928 (hotel opened 2001)"
+  ]
+ ],
+ "awards": [
+  "URA Architectural Heritage Award 2001",
+  "Condé Nast Traveler Gold List"
+ ],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/articles/Fullerton_Building, https://en.wikipedia.org/wiki/The_Fullerton_Hotel_Singapore"
+}

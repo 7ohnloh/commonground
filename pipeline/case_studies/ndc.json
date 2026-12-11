@@ -1,0 +1,28 @@
+{
+ "_note": "Settings for the National Design Centre case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "National Design Centre",
+ "building_id": "ndc",
+ "type": "building",
+ "out_dir": "src/artifact/data/ndc-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "kind": "aspect",
+   "source": "Template (tier 3: the whole place only)",
+   "description": "Comments about the place as a whole, not one part"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"National Design Centre\" Singapore",
+  "max": 5
+ },
+ "features_max": 1,
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)"
+  ]
+ },
+ "tier": 3
+}

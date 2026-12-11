@@ -1,0 +1,151 @@
+{
+  "exported": "2026-12-11",
+  "source_file": "ndc-sheet-tagged.xlsx",
+  "values": [
+    "Aesthetic",
+    "Functional",
+    "Place attachment",
+    "Social",
+    "Cultural",
+    "Environmental",
+    "Economic",
+    "Technical",
+    "Wellbeing",
+    "Contextual"
+  ],
+  "counts": {
+    "public_comments": 4,
+    "expert_texts": 1,
+    "tag_rows": 8
+  },
+  "by_value": {
+    "Aesthetic": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    "Functional": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "Place attachment": {
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "Social": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "Cultural": {
+      "public": {
+        "comments": 3,
+        "positive": 3,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    "Environmental": {
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "Economic": {
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "Technical": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "Wellbeing": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    "Contextual": {
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0
+      }
+    }
+  },
+  "rules": {
+    "count": "Each comment counts at most once per value.",
+    "polarity": "'+' positive, '-' negative; a comment can have both on one value.",
+    "common_ground": "public >= 3 and expert >= 1",
+    "thin": "fewer than 10 public comments on a value",
+    "experts": "Architects and architecture/design award juries (incl. nominator and award-body editorial)."
+  },
+  "feature_parts": {}
+}

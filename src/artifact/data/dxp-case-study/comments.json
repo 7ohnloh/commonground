@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "There is such a pleasant neighborhood vibe at this park. Great for exercising, people watching and even just sitting down to rest. You'll find exercise stations with fun things to keep you fit. There are swinging benches and shady or sunny areas. A very nice link through neighborhoods.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURBZ09YWmxBRRAB!2m1!1s0x31da197270738329:0xba8d1ae257902003",
+    "date": "2018-04-29",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-9307984fa4f0",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Walked down this narrow, tree lined, green path flanked by the Duxton shop house eateries - exiting at Duxton Plain Park! It was a peaceful/serene walk in the heart of bustling Duxton. Some of the shop houses are painted in eye catching colours. Came across a strange sight .. a solitary Muslim tomb on the grassway… which seems to be frequented by believers (I read later that it is believed to hold special powers)!! A short but interesting walk.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUQ2MTVqbU13EAE!2m1!1s0x31da197270738329:0xba8d1ae257902003",
+    "date": "2021-10-14",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-5c35aab58d32",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Duxton Plain Park connect New Bridge Road to Yan Kit Road. It's like a park connector connecting both roads. This neighbourhood linear park provide a quiet retreat to the hectic city life. The short but shady path leads to an underpass crossing over the busy Neil Road above. Strangely, there is a Keramat placed by the side of the greens along this Park. The Park was built on the land of a former Railway line which operated from Tank Road to the wharves of Tanjong Pagar.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR0NVlTWmh3RRAB!2m1!1s0x31da197270738329:0xba8d1ae257902003",
+    "date": "2024-02-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-c2b8bd8c8b4d",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "A nice narrow park connecting Chinatown and the Tanjong Pagar area. Walking through here feels much more pleasant than taking the surrounding concrete streets, especially during the day when those routes can feel hotter. The greenery and shade make it a relaxing shortcut.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSTllsSXhlVXBLWTFCNFJUVjRUMVZ5YURoelEwRRAB!2m1!1s0x31da197270738329:0xba8d1ae257902003",
+    "date": "2026-08-01",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-cf4e25befc3f",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "A park with green scenery in the middle of residential area and tall buildings. Easy walking track.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSeFpVbExSbFprZEVseVRHTmxNMHBHZDJOR1ExRRAB!2m1!1s0x31da197270738329:0xba8d1ae257902003",
+    "date": "2026-08-01",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-6135937a6da4",
+    "voice_type": null
+  }
+]

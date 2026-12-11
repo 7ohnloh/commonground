@@ -1,0 +1,35 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "NUS E7 is quite the standout on campus! 🌟 Its modern design is seriously eye-catching, and once you step inside, you're greeted with a tech-savvy learning environment. The classrooms are decked out with the latest gear, making studying here a breeze. Those big windows are a nice touch, letting in lots of natural light and giving the place a welcoming vibe. But here's what's really cool: E7 is all about sustainability. It's eco-friendly and energy-efficient, which is awesome for our planet. And don't get me started on that rooftop garden – it's like a hidden gem in the middle of the campus! Being right in the heart of NUS means you're close to everything, making it easy to meet up with friends and collaborate on projects. All in all, NUS E7 is a top-notch hub for learning and innovation. 🏫🌿",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNadXI2NGVBEAE!2m1!1s0x31da1b3281615883:0xfd3b5eca64e2ae61",
+    "date": "2023-09-09",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-04c83187b3f6",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Love this research space! The laboratories and offices are well organized and spacious. Big windows, so natural sunlight helps with the mood while working. The overall look outside and inside of this building is matching: technology, sustainability, progress.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oVmNqWldZVVZKVjNJMWJtY3dMVGRxVUZsS2JVRRAB!2m1!1s0x31da1b3281615883:0xfd3b5eca64e2ae61",
+    "date": "2026-04-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b6248c77221d",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "NUS E7 is a research facility nested in the centre of the NUS campus. The jury commended the project for its beautiful façade design.",
+    "source": "SIA Architectural Design Awards: Merit Award",
+    "link": "https://singaporearchitect.sg/awards/projects/nus-e7",
+    "date": "2021",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2021-1",
+    "voice_type": null
+  }
+]

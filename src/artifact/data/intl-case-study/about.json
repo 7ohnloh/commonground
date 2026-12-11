@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Instead of the usual isolated residential tower, the design stacks six-storey blocks in a staggered hexagonal pattern around courtyards. The aim is to give every home daylight, views and shared outdoor space, in a dense city setting.",
+ "why": [
+  [
+   "Client",
+   "CapitaLand (private developer)"
+  ],
+  [
+   "Designers",
+   "OMA / Ole Scheeren (design); RSP Architects Planners & Engineers (project architect)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Residential"
+  ],
+  [
+   "Size",
+   "GFA 170,000 m²; site 8 ha; 1,040 units; 31 blocks, up to 24 storeys; 88.7 m high"
+  ],
+  [
+   "Features",
+   "Residential, pools, gym, tennis courts, courtyards"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Private residential estate, residents only (access not stated on page)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2013"
+  ]
+ ],
+ "awards": [
+  "World Architecture Festival 2015 – World Building of the Year",
+  "Urban Habitat Award 2014"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/The_Interlace, https://www.oma.com/projects/the-interlace"
+}

@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built as a private house, it later served as a courthouse and government offices, and held Parliament from 1965 to 1999. It reopened in 2004 as an arts and heritage centre so the old building could serve the public.",
+ "why": [
+  [
+   "Client",
+   "John Argyle Maxwell (original, private); now Government of Singapore"
+  ],
+  [
+   "Designers",
+   "George Drumgoole Coleman; later J.F.A. McNair, T.H.H. Hancock"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Arts centre"
+  ],
+  [
+   "Size",
+   "2 floors"
+  ],
+  [
+   "Features",
+   "Arts venue, exhibitions, concerts, 150-seat chamber"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1827"
+  ]
+ ],
+ "awards": [
+  "National Monument 1992"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/The_Arts_House"
+}

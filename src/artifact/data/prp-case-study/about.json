@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Planned from the late 1970s to give nearby new-town residents a seaside recreation area. About 44 ha was reclaimed from the sea for it, with construction starting in 1984.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "Two Japanese landscape specialists (unnamed)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "70 ha, ~3.2 km long"
+  ],
+  [
+   "Features",
+   "Beach park, BBQ pits, cycling, camping, mangrove boardwalk, bird tower"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open 24 hours"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1986 (first stage opened; phases done by 1991)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Pasir_Ris_Park, https://www.nparks.gov.sg/visit/parks/pasir-ris-park"
+}

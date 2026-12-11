@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "Far East Hospitality Management (private)"
+  ],
+  [
+   "Designers",
+   "WOHA"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hotel"
+  ],
+  [
+   "Size",
+   "27 storeys; ~193 m tall (Wikipedia) / 207 m roof (SkyscraperPage); 314 rooms"
+  ],
+  [
+   "Features",
+   "Hotel, office, retail, restaurant, fitness, sky gardens"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2016"
+  ]
+ ],
+ "awards": [
+  "Emporis Skyscraper Award 2016 – 3rd place",
+  "Frankfurt International Skyscraper Award 2018 – finalist"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Oasia_Hotel, https://skyscraperpage.com/b4418"
+}

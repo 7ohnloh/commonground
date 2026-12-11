@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The project restores and joins three conserved buildings, Stamford House, Capitol Theatre and Capitol Building, on the former Capitol Centre site. It reuses them as a mixed retail, hotel and residential complex.",
+ "why": [
+  [
+   "Client",
+   "Capitol Investment Holdings (private)"
+  ],
+  [
+   "Designers",
+   "Richard Meier & Partners Architects; Jaya Ibrahim (hotel interiors)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "2 floors, 4 basements (retail); GFA not stated"
+  ],
+  [
+   "Features",
+   "Theatre, retail mall, hotel, residences, dining arcade"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public retail and dining areas; hotel and residences private"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015 (partial opening; renamed Capitol Singapore 2020)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Capitol_Singapore"
+}

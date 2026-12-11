@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Part of state urban renewal of the Central Area, replacing squatters and marine industries. Conceived as a prototype high-rise 'vertical city' to spur development along Beach Road.",
+ "why": [
+  [
+   "Client",
+   "Singapura Developments (private); site from HDB Sales of Sites programme"
+  ],
+  [
+   "Designers",
+   "Design Partnership (now DP Architects): Gan Eng Oon, William Lim, Tay Kheng Soon"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "16 storeys, 89 m high, 1.3 ha site"
+  ],
+  [
+   "Features",
+   "Shops, offices, apartments, entertainment"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1973"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://wikiwand.com/en/Golden_Mile_Complex"
+}

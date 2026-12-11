@@ -1,0 +1,46 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "We came here for the first time as it is a cars&coffee place. We had a nice coffee, looked at a lot of cool cars and also chatted with the car owners. It was a Beautiful and peaceful place with many trees (like botanical gardens), restaurants and cafes",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUMteTZqRWd3RRAB!2m1!1s0x31da1a23443fceaf:0xe709dbf520ba8e5b",
+    "date": "2022-11-13",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-1de95ac801a7",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "This place is a true sanctuary! The moment I walked in, I was greeted by a calm and peaceful atmosphere. The cleanliness was absolutely impeccable—everything sparkled and felt so fresh. The serene environment helped me unwind immediately. The attention to detail, from the decor to the soothing music in the background, made this place the perfect escape from the hustle and bustle of daily life. If you’re looking for a spot to relax and recharge, this is the place. I left feeling refreshed and can’t wait to return!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURIdXVhREF3EAE!2m1!1s0x31da1a23443fceaf:0xe709dbf520ba8e5b",
+    "date": "2024-09-15",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-de1c84f8b8d7",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Very atas and quaint neighbourhood with a lot of great dining options. Definitely not v accessible by public transport and you will need a car to get here despite its central location. Definitely a nice place to explore on weekends especially in the morning if one wants to walk and get some peace and quiet.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURudnR1SktREAE!2m1!1s0x31da1a23443fceaf:0xe709dbf520ba8e5b",
+    "date": "2024-10-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-80a6560ae015",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "We enjoyed our lunch at Jumbo Dempseyon Sunday. Fortunately we were given a room which was indoor area as the weather was very hot.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pseGRsZzFXbk5IVmxodWJESkNXR0ZyZVdKSFZFRRAB!2m1!1s0x31da1a23443fceaf:0xe709dbf520ba8e5b",
+    "date": "2026-03-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-9295ef76ee38",
+    "voice_type": null
+  }
+]
