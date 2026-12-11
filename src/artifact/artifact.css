@@ -3530,3 +3530,6 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 
 /* ==== Award trends: PDA on the winners bar in pink ==== */
 #awardsView .erasum .wst i.p{background:#E8639B}
+
+/* ==== Award trends: Browse winners year filter is multi-select, with a scrolling list ==== */
+#awardsView .dir #dYear .yopts{max-height:264px;overflow-y:auto}
