@@ -1,0 +1,590 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Comfortable interchange with many buses to all over singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Technical": "+"
+    },
+    "quote": "It’s also the only bus interchange in singapore that have sbs transit bendy bus",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "there is a shopping center once u get outta the interchange",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Yishun library is well maintained near and tidy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "This library is open for public, even tourist can access this place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "Decidicated study is here with ample seating. Computer is available for surfing as well.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "very good for travelers , local as well as foreigner",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "cool ambiance with retail stores at the side",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "staff friendly helpful attentive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Yishun Library moved over to Northpoint lv 4 since ages ago from the Blk 290",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "it’s clean and very cosy to be",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "it fascinating and fun to visit a library to browse through interesting books and comics",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "A very beautiful mall",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "mall is within mrt station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "many foods to eat:fast foods,snacks, kopitiam food court",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "was met with a rude condescending tone from the bus driver",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The ambience is cozy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "The choices of selection was quite a good range of the authentic varierty together with side dishes.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A modern designed and cosy place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "is smaller size as compared to the other libraries being single level",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Few sitting areas and you may have difficulty booking library seats during the peak seasons",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Can be noisy at times.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "The library carries diverse collections of themed books, such as comics, animation and illustration, which are great for the children.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Several multimedia and digital stations make access to digital content and e-services conveniently.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the queue is often jammed at the entrance",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Been coming here a lot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Love the place and the small reading nooks.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "It can get crowded with a lot of students",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "their collection of fiction books is always updated and the shelves not overfilled",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "What is the point of having digital display with bus arrival times when buses are frequently 2 or 3 minutes earlier",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "serves as an important gathering place for residents",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The development combines shopping, dining, entertainment, community facilities and residential living.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "The mall incorporates community spaces and services, reflecting Singapore's approach of integrating commercial facilities with neighbourhood amenities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Its convenient MRT and bus connections also make it easily accessible from other parts of northern Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "It functions as a convenient lifestyle hub for Yishun residents and visitors",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Went there to check out the Isetan Summer Festival.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Many shoppers feel that Northpoint City🏬 layout makes many shoppers get lost within it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "I love that it’s conveniently located and connected to Yishun MRT Station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "So many eating options that I can’t make up my mind whenever I am there.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the toilets here are quite clean",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Food court is also quite good food and service.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "need to improve is the overall cleanliness inside and outside the Shopping centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "THE WORST EXPERIENCE FROM THE PASSENGER OFFICE.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Yishun Bus Interchange",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "I eventually topped up at the machine at the interchange itself.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "children were running around while adults were on their phones",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "My friends and I sat on the floor at one side because it was crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Yishun Public Library",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "she said she would call security and escorted us to the escalator, which left me feeling intimidated",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Huge lively mall with lots of shops and eating places. They have everything under one roof.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Technical": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "My only complain about Northpoint City is the underground carpark. It is like an oven.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "Wasn't allowed by the security through the telecom cus I wasn't with my baby.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "3 out of the soap dispensers there were empty",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Shopping mall",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Place attachment": "+"
+    },
+    "quote": "I'm a frequent patron in northpoint and never liked the cleanliness of the toilet.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

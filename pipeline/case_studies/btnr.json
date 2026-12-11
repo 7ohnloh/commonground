@@ -1,0 +1,80 @@
+{
+ "_note": "Settings for the Bukit Timah Nature Reserve case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Bukit Timah Nature Reserve",
+ "building_id": "btnr",
+ "type": "park",
+ "out_dir": "src/artifact/data/btnr-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Bukit Timah Nature Reserve as a whole, not one part",
+   "kind": "aspect",
+   "source": "Template"
+  },
+  {
+   "name": "Hiking trails and summit",
+   "description": "The routes up Bukit Timah Hill: steep paths, steps and side trails",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Visitor Centre",
+   "description": "The visitor centre at the entrance, with exhibits, toilets and drinks",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Hindhede Nature Park and Quarry",
+   "description": "The small park next door and its lookout over the water-filled quarry",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Mountain bike trail",
+   "description": "The mountain bike trail and its technical sections",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "sports"
+  },
+  {
+   "name": "Wildlife and forest",
+   "description": "The rainforest and the animals people see: monkeys, snakes, colugos and more",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Bukit Timah Nature Reserve\" Singapore",
+  "max": 3,
+  "files": [
+   "A_hike_to_the_Bukit_Timah_Summit_(2025)_-_img_12.jpg",
+   "Bukit_Timah_Nature_Reserve_-_Bukit_Timah_Summit_09-08-2025(11).jpg",
+   "Bukit_Timah_Nature_Reserve_Visitor_Centre.jpg"
+  ],
+  "captions": {
+   "Bukit_Timah_Nature_Reserve_-_Bukit_Timah_Summit_09-08-2025(11).jpg": "The summit stone at 163.63 m, the highest point in Singapore",
+   "Bukit_Timah_Nature_Reserve_Visitor_Centre.jpg": "The visitor centre at the foot of the hill"
+  },
+  "_note": "Read by pipeline/case_fetch_photos.py. Files picked by looking at them; first stays the main photo."
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Hiking trails and summit, Visitor Centre, Hindhede Nature Park and Quarry, Mountain bike trail, Wildlife and forest",
+  "Whole reserve (general): only 1 comment(s), dropped (below 3)"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Hiking trails and summit",
+   "Visitor Centre",
+   "Hindhede Nature Park and Quarry",
+   "Mountain bike trail",
+   "Wildlife and forest"
+  ]
+ },
+ "tier": 2
+}

@@ -1,0 +1,621 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "was blown away by the modern community centre where the library is located",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The place is well designed, with soothing lights all round",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Food and shops",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "no lack of shops and services",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A very comfortable place to chill and hang around in the mature estate of Bedok.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "Looks so new and design so contemporary.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the design is thoughtful with good reading areas, working areas, charging points",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "These days I love going to the library because it is such an enjoyment experience.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Food and shops",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Nestled within heartbeat@bedok with supermarket and f&b.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Water dispenser avail just outside lib.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "A well laid out community club with social facilities like medical , food , library and recreation needs for the Bedok residences.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "Events are organised on the ground floor podium where is visible and arouse public interest.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "To attract more people to the hub, centre groups can hold more community programmes.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It's a great location, close to the MRT and shops around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It's a Fantastic place for kids to learn swimming at Level 5.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "They Have Indoor pools too in case it rains, So confirm wont miss the lessons.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "Love the design of the place, very lively and green!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Has a lot of activities happening as well related to community activities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "There are 3 pools. One for small kiddies, one intermediate and one advanced.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The Olympic pool has a shelter.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Contextual": "+"
+    },
+    "quote": "There is an activesg gym on the 6th floor that overlooks the pool if you want to work out (separate entrance fee of 2.50 sgd).",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the gym are strict with footwear and need to bring your own towel",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "it’s a beautifully designed, integrated lifestyle hub that truly feels like the pulse of the neighborhood",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It features high ceilings and clever natural ventilation that keeps the entire complex feeling breezy and airy, even on warmer days.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The lush greenery integrated into the terraces makes it feel like an urban forest.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Food and shops",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "There are lots of restaurants and cafes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are plenty of seats scattered throughout the levels",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "there are table tennis tables (TTX) available for public use",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "There’s even a dedicated handicraft corner and various interest group rooms where residents can pick up new skills",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "the environment is very senior-friendly (ramps, elevators, and large-print books in the library)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great pool with indoor and outdoor options. You could even swim when there is lightning alert.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Swimming complex and gym",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Toilet is a little run down but it’s ok.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "A nice beautiful place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "a really convenient and welcoming community space, especially for the elderly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Food and shops",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "There’s a great variety of food options, grocery stores, NTUC and coffee shops around the area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The two-storey library is comfortable, quiet and offers plenty of privacy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There are also many different classes, swimming lessons and activities available for seniors to learn, exercise and socialise.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There’s even a huge TV in the main lobby area where elderly residents can simply sit, relax",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "This is a good oasis of calm for reading & reflection",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Social": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "No staff was around to intervene as he walked all over the place talking loud enough to be heard.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Always had a pleasant time in this library",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "one of the librarian staff, [name], went out of his way to guide me through the perfect aisle!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great atmosphere, lighting and study tables that you need to book.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Technical": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "can we have better soundproofing of the place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "when there are weekend events downstairs at Heartbeat I can hear the loudspeakers and crowds on blast",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Place attachment": "-"
+    },
+    "quote": "I miss the old library I've been going to for decades before this",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "The court is affordable and convenient, and we appreciate having a place like this in the community.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "recently the court has felt quite dirty and uncomfortable to use",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "Near the door curtain, there are many flying ant nests",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "those of us playing badminton are seriously affected by the wind—it makes the shuttlecock very difficult to control",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It’s clean, modern, and well-connected to Bedok Mall and MRT.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There’s a good mix of facilities — sports hall, swimming pool, library, childcare, and lots of community activities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "The building is bright and spacious, great for families and seniors.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Community activities",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "I love coming here for classes and events.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Bedok Public Library",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "I don’t know why the staffs don’t allow people having a nap while reading or seating.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

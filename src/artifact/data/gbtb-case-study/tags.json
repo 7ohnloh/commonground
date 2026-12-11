@@ -1,0 +1,897 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "At the rooftop, you get a stunning 360 view of the Marina landscape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s complete magic and tranquility.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "But the best views are from ground level - which is completely free.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Watching the city lights turn on and seeing the Supertrees glow from above is unforgettable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s very breezy and relaxing up here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Not worth the price of admission.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "I can say the views around were nice but really nothing special.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "The cafe at the observatory was also extremely overpriced.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Technical": "-"
+    },
+    "quote": "What made our visit worse was the malfunctioning elevator.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "It is worth every penny.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The views from up there are absolutely fantastic.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Still at times it swings a little bit.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "It may sounds a bit overpriced, but still worth it in my opinion.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "tickets Should be brought earlier, as it sold out at around 5-6pm",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The view is amazing, you can see the Marina Bay Sands Hotel and the whole Bayfront.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "This is an amazing observatory.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Amazing view of the Super Tree, Gardens by the Bay, Marina Sands Hotel and Singapore skyline.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "tickets will not be sold if there is rain or thunderstorms expected that day",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Technical": "+"
+    },
+    "quote": "The OCBC Skyway is an iconic suspended walkway",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "offering spectacular panoramic views of Marina Bay, the gardens, and the Singapore skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "to avoid the intense heat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Beautiful. Lights and music.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Just lie on the lawns unders the super trees.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Cost: Free.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "This remarkable attraction is a perfect example of how nature, technology, and sustainability can come together to create something truly extraordinary.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "I was impressed by the sheer scale and beauty of the place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Environmental": "+"
+    },
+    "quote": "The landscape is meticulously maintained, featuring a stunning variety of plants, flowers, and themed gardens from around the world.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The iconic Supertree Grove is undoubtedly the highlight, with its futuristic structures creating a breathtaking skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "the climate-controlled environments showcase unique plant species from different regions",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The attention to detail, cleanliness, and visitor-friendly facilities were outstanding.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "What impressed me most was Singapore’s commitment to environmental sustainability, which is reflected throughout the entire garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Despite being located in the heart of a modern city, the gardens provide a peaceful escape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Walking among the iconic Supertrees offers breathtaking panoramic views of the gardens and Singapore’s skyline.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The walkway is clean, safe, and easy to navigate",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "OCBC Skyway and Supertree Observatory",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The experience is peaceful, well-organized",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The spectacular views, breathtaking nighttime lighting shows, and the iconic Supertrees create an unforgettable atmosphere.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "There are also beautiful walking trails, waterfront views, themed gardens, impressive art installations",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "It's a destination that perfectly combines nature, innovation, sustainability, and entertainment.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The area around Garden Rhapsody is beautiful and well worth visiting",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "it could be even better with more upbeat, energetic music that better matches the lights",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Excellent wheelchair access through our.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "There are some gentle inclines to be aware of.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Definitely a little more on the expensive side considering that we’re more budget conscious, but worth every single dollar.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The sheer amount of variety that was shown off in addition to the way that it was showcased was so beautiful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "The 30m tall indoor waterfall was shown off from the very beginning and made you feel like you had walked into a brand new world.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Temperature is kept around 23-25C (~75F) so we were nice and cool walking around the garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "You can get some great birds eye views and photos up there!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Way too many people and it was so hot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "getting out by a grab or taxi could take some time",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "If definitely have better signs to show where to go.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "we did enjoy the light show. It was beautiful!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The combination of music, lights, and the towering illuminated trees created such a beautiful, almost surreal atmosphere.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "You could see how much everyone was enjoying it, with people looking up in amazement and sharing the moment together.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "It's the perfect combination of nature, technology, and art.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "The lights, music and the people. It’s all very wonderful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Location and access",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "We did struggle with entry by foot and went a very long way round.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "you really get a sense of their scale when you’re standing underneath them",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "how they stand out against the skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "Up close, you can see the ferns and other plants growing along the trunks.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "especially where you can fit the Supertrees and Marina Bay Sands into the same shot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The show is free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Cloud Forest and Flower Dome",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Flower Dome and Cloud Forest are equally nice",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "It's so refreshing and excited to visit Garden by the Bay each time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "it’s easily the most iconic spot inside Gardens by the Bay and completely free to enter!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "especially with Marina Bay Sands towering right behind them in the background",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Watching the entire grove light up and dance in sync with the soundtrack is genuinely mesmerizing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The combination of colourful lights, beautiful music and sound effects creates a magical atmosphere beneath the Supertrees.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "A wonderful experience for families, couples and tourists.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "Loved that this was.such a fabulous exhibition and free !!! The grounds are gorgeous",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The place is absolutely beautiful, well maintained and truly breathtaking.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The stunning gardens, unique architecture and beautiful greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A great place to relax, explore and appreciate the beauty of nature.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I would love to come back again!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The trees look stunning, especially at night",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The atmosphere, music, lights, and overall ambience make it truly magical.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Garden Rhapsody light show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Watching the Supertrees light up in sync with the music is beautiful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the towering structures make the whole show feel immersive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "The jury commends the architect’s intentional use of this small-scaled project to test bed sustainable principles, off-site fabrication and efficient on-site assembly.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Supertree Grove",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "To the world, the Supertrees of the Gardens by the Bay have been recognizable emblems of Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

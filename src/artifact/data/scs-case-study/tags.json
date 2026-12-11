@@ -1,0 +1,887 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Lots of kinetic related structures to explore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "FOC entry.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Not every area is shaded.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Environmental": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "But have to be wary of red ants and mosquitoes.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "This garden is free entry.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "It is so fun and interesting to check out the interactive items especially the magic swing, absolutely fascinating!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Take some time to \"finger walk\" the labyrinth, quiet your mind and spirits. Really quite a therapeutic experience, lifts your spirits.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great outdoors Wet Works for children and adults!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Technical": "+"
+    },
+    "quote": "the Omni-Theatre is Southeast Asia’s first and only IMAX dome theatre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "The massive 23-meter wide screen curves around your field of vision, fully immersing you in stunning visuals.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Seats are angled for optimal viewing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "if you’re prone to motion sickness or have neck strain issues, the dome format might feel overwhelming during some scenes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It starts with an informative tour of the night sky in the Omni Theatre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "stargazing at the observatories, where you can get a closer look at celestial objects through various telescopes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "there was a promotion to visit the science centre and the Omni theatre free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "It was a bit confusing though as although the ticket listed this two places as free, you would have to book separately for each movie slot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "I found the dome screen rather dim though.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "There were a lot of stairs climbing up and down.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "If you are mobility challenged you could seek help from the staff and gained access via a lift.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Place attachment": "-",
+      "Cultural": "-"
+    },
+    "quote": "This theatre along with the science centre would be torn down for another new building.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Kinetic Garden",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "it is easily one of the best outdoor educational spaces for children I’ve ever seen",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "This area are worth to visit with your kids .",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the massive dome screen and immersive surround sound make you feel like you’re inside the movie",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The experience is more relaxed, quieter, and way more enjoyable without the usual weekend rush.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Ticket prices are also very reasonable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "After the Omni-Theatre, you can easily spend more time nearby.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The pricing is insane compared to Kiztopia but I feel the value at KidsStop is much more.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "very nice to see the various stat boards in SG contributing to the setup!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The ant kingdom one is like just superb even the ballpit is meant to resemble ant eggs!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "Finally, some thing in the West side I’m proud of!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "the omnitheatre experience was cool",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The most disappointing part was the stargazing… it was cloudy and we saw nothing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "$17 is not expensive but it adds up for a family, and it was just not worth it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "It’s a very affordable and fun place for the kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "They came for the 5th time maybe but never bored!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Definitely cheaper and more worth it then indoor playgrounds",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The evening was extremely well organised",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Technical": "+"
+    },
+    "quote": "The highlight of the night was looking at Venus through their Pentax telescope—it was an incredible experience and something we’ll remember for a long time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "there was a lot of light pollution",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "if you have motion sickness then be careful as it can be a bit 4D in the theatre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "There was live stations to look into the telescope to see star clusters and planets too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "We saw through the various telescopes Venus, M6 Butterfly cluster, M7 Ptolemy’s cluster, etc.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Observatory and stargazing",
+    "parts": [],
+    "values": {
+      "Environmental": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "the grass patch with the telescopes had some sandflies or insects that would bite your legs",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "inside playground so wont be too hot watching them play",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Learnt a lot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "watched the fire tornado and the lightning show",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "place well maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The only complaint I have is the lack of food choices",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "the hands-on exhibits were mediocre and couldn't hold our interest for long",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Technical": "-"
+    },
+    "quote": "The place also feels a bit run down",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "most displays are just posters or information boards you have to read",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "The only real highlights were the fire tornado show and the laser show",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I was feeling nostalgic reminiscing the time I went there in my sec school days",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "the quality was terrible",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the worst part was that the aircon was switched off!!!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "due to boredom and the stifling heat!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "I really like the cozy vibes of omni-theatre, unique dome shape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "we enjoyed the cool and fun hands-on bioluminescence!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "it is a good place for Kids and family together, good memories.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "we couldn’t get tickets for all four of us for a few attractions because of the 11.11 bundle promotion",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "it’s a great place for the whole family to learn and have fun together!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Science Centre Singapore offers a good variety of interactive exhibits and hands-on activities that make learning about science engaging and enjoyable for both kids and adults.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "were pleasantly surprised that there was no queue to enter",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "Some exhibits could benefit from better maintenance and updates",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We have been annual member for a few years.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The garden at the back of the back of science center is nice",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Looking forward to the new science center next to Chinese garden MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I probably was last here 30 years ago. This place still holds alot of charm",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the place feels relaxed and accessible at your own pace",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Omni-Theatre",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Omni theatre is still one of the best experience one can have without the help of technology",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the ocean VR was a standout . It’s immersive , engaging and actually really exciting",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The only letdown is the choice of food and drinks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "The displays were dated and many exhibits barely worked.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I brought my boys back for my son's 8th birthday, and I'm glad I did.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Their favourite was the VR at One Ocean",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Exhibits and galleries",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Some exhibits, like the VR, are paid add-ons.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Really huge place with lots of different stations and activities for kids of all ages to play!!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The ticket prices are affordable too compared to other children playgrounds.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "KidsSTOP",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "It was quite crowded when i went on a saturday afternoon",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

@@ -1,0 +1,699 @@
+{
+  "rules": {
+    "common_ground": "public >= 3 and experts >= 1, and none of the rules below applies (features and parts)",
+    "shared": "public >= 3 and experts >= 1, and none of the rules below applies (values)",
+    "contrasting": "public >= 3 and experts >= 1, and public and expert net polarity (+ minus -) have opposite signs",
+    "agree_negative": "public >= 3 and experts >= 1, and both net polarities are negative",
+    "mostly_public": "public >= 3 and experts >= 1, and the public's share is 40+ points higher",
+    "mostly_expert": "public >= 3 and experts >= 1, and the experts' share is 40+ points higher; or experts >= 1 with 1-2 public comments",
+    "public_only": "public >= 3, experts 0",
+    "expert_only": "values only: experts >= 1, public 0 (a feature in this case is mostly_expert)",
+    "not_enough_data": "none of the above",
+    "thin": "flag: fewer than 10 comments (public + expert) on a feature or part, fewer than 20 on a value",
+    "share": "share for labels = % of that side's total comments on the building; each comment counts once per feature and once per value",
+    "caveat": "Expert texts are few, so one text moves an expert share a lot."
+  },
+  "features": [
+    {
+      "feature": "Whole building (general)",
+      "part": "site",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": false,
+      "gap": 55,
+      "public": {
+        "comments": 9,
+        "ids": [
+          "P-03",
+          "P-07",
+          "P-09",
+          "P-10",
+          "P-12",
+          "P-14",
+          "P-15",
+          "P-19",
+          "P-20"
+        ],
+        "net": 12,
+        "values": {
+          "Functional": {
+            "comments": 7,
+            "share": 78,
+            "positive": 6,
+            "negative": 1
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 22,
+            "positive": 2,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 4,
+            "share": 44,
+            "positive": 3,
+            "negative": 1
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 11,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 11,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 11,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 45
+      },
+      "expert": {
+        "comments": 2,
+        "ids": [
+          "E-01",
+          "E-02"
+        ],
+        "net": 6,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 2,
+            "share": 100,
+            "positive": 2,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 100
+      },
+      "agree_values": [
+        {
+          "value": "Place attachment",
+          "public_share": 22,
+          "expert_share": 50,
+          "public_net": 2,
+          "expert_net": 1
+        },
+        {
+          "value": "Social",
+          "public_share": 44,
+          "expert_share": 50,
+          "public_net": 2,
+          "expert_net": 1
+        }
+      ],
+      "differ_values": []
+    },
+    {
+      "feature": "Swimming pools",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-06",
+          "P-08",
+          "P-11",
+          "P-13",
+          "P-17"
+        ],
+        "net": 3,
+        "values": {
+          "Functional": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 3
+          },
+          "Social": {
+            "comments": 3,
+            "share": 60,
+            "positive": 2,
+            "negative": 2
+          },
+          "Economic": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 3,
+            "share": 60,
+            "positive": 1,
+            "negative": 2
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 25
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Gym",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-04",
+          "P-05",
+          "P-10",
+          "P-16",
+          "P-18"
+        ],
+        "net": 6,
+        "values": {
+          "Functional": {
+            "comments": 4,
+            "share": 80,
+            "positive": 4,
+            "negative": 2
+          },
+          "Social": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 1
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 2,
+            "share": 40,
+            "positive": 1,
+            "negative": 1
+          }
+        },
+        "share_of_all": 25
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Pickleball and outdoor courts",
+      "part": "site",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 2,
+        "ids": [
+          "P-02",
+          "P-15"
+        ],
+        "net": 0,
+        "values": {
+          "Functional": {
+            "comments": 2,
+            "share": 100,
+            "positive": 2,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 50,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "share_of_all": 10
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Badminton hall",
+      "part": "site",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 5,
+      "public": {
+        "comments": 1,
+        "ids": [
+          "P-01"
+        ],
+        "net": 0,
+        "values": {
+          "Functional": {
+            "comments": 1,
+            "share": 100,
+            "positive": 1,
+            "negative": 1
+          }
+        },
+        "share_of_all": 5
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    }
+  ],
+  "parts": [
+    {
+      "part": "site",
+      "category": "common_ground",
+      "label": "Common ground",
+      "thin": false,
+      "gap": 0,
+      "public": {
+        "comments": 20,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06",
+          "P-07",
+          "P-08",
+          "P-09",
+          "P-10",
+          "P-11",
+          "P-12",
+          "P-13",
+          "P-14",
+          "P-15",
+          "P-16",
+          "P-17",
+          "P-18",
+          "P-19",
+          "P-20"
+        ],
+        "net": 21,
+        "values": {
+          "Functional": {
+            "comments": 17,
+            "share": 85,
+            "positive": 16,
+            "negative": 8
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 10,
+            "positive": 2,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 10,
+            "share": 50,
+            "positive": 8,
+            "negative": 4
+          },
+          "Economic": {
+            "comments": 5,
+            "share": 25,
+            "positive": 5,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 5,
+            "share": 25,
+            "positive": 3,
+            "negative": 2
+          },
+          "Wellbeing": {
+            "comments": 5,
+            "share": 25,
+            "positive": 3,
+            "negative": 2
+          }
+        },
+        "share_of_all": 100
+      },
+      "expert": {
+        "comments": 2,
+        "ids": [
+          "E-01",
+          "E-02"
+        ],
+        "net": 6,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 2,
+            "share": 100,
+            "positive": 2,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 50,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 100
+      },
+      "agree_values": [
+        {
+          "value": "Place attachment",
+          "public_share": 10,
+          "expert_share": 50,
+          "public_net": 2,
+          "expert_net": 1
+        },
+        {
+          "value": "Social",
+          "public_share": 50,
+          "expert_share": 50,
+          "public_net": 4,
+          "expert_net": 1
+        }
+      ],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Whole building (general)",
+          "category": "mostly_expert"
+        },
+        {
+          "feature": "Swimming pools",
+          "category": "public_only"
+        },
+        {
+          "feature": "Gym",
+          "category": "public_only"
+        },
+        {
+          "feature": "Pickleball and outdoor courts",
+          "category": "not_enough_data"
+        },
+        {
+          "feature": "Badminton hall",
+          "category": "not_enough_data"
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "category": "expert_only",
+      "label": "Expert only",
+      "thin": true,
+      "gap": 50,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 50
+      }
+    },
+    {
+      "value": "Functional",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 85,
+      "public": {
+        "comments": 17,
+        "positive": 16,
+        "negative": 8,
+        "net": 8,
+        "share": 85
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 40,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 10
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 50
+      }
+    },
+    {
+      "value": "Social",
+      "category": "shared",
+      "label": "Shared",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 10,
+        "positive": 8,
+        "negative": 4,
+        "net": 4,
+        "share": 50
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 50
+      }
+    },
+    {
+      "value": "Cultural",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "category": "expert_only",
+      "label": "Expert only",
+      "thin": true,
+      "gap": 100,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 100
+      }
+    },
+    {
+      "value": "Economic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 5,
+        "positive": 5,
+        "negative": 0,
+        "net": 5,
+        "share": 25
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 5,
+        "positive": 3,
+        "negative": 2,
+        "net": 1,
+        "share": 25
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 5,
+        "positive": 3,
+        "negative": 2,
+        "net": 1,
+        "share": 25
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "category": "expert_only",
+      "label": "Expert only",
+      "thin": true,
+      "gap": 50,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 50
+      }
+    }
+  ]
+}

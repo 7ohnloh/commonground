@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Heartbeat@Bedok as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Bedok Public Library",
+    "description": "The two-storey public library inside the hub",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Swimming complex and gym",
+    "description": "The pools on level 5 and the gym on level 6",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Food and shops",
+    "description": "The restaurants, supermarket and shops in and around the hub",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Community activities",
+    "description": "Classes, events and programmes for residents, held on the ground-floor podium and elsewhere",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

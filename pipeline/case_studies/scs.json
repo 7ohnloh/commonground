@@ -1,0 +1,70 @@
+{
+ "_note": "Settings for the Science Centre Singapore case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Science Centre Singapore",
+ "building_id": "scs",
+ "type": "building",
+ "out_dir": "src/artifact/data/scs-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Science Centre Singapore as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Exhibits and galleries",
+   "description": "The hands-on science exhibits and themed exhibitions inside the centre",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Omni-Theatre",
+   "description": "The IMAX dome theatre and its films and planetarium shows",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "KidsSTOP",
+   "description": "The paid indoor play and learning area for young children",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground"
+  },
+  {
+   "name": "Kinetic Garden",
+   "description": "The free outdoor garden of interactive swings, sound and water play",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Observatory and stargazing",
+   "description": "The observatory and the Friday night stargazing sessions",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Science Centre Singapore\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Exhibits and galleries, Omni-Theatre, KidsSTOP, Kinetic Garden, Observatory and stargazing"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Exhibits and galleries",
+   "Omni-Theatre",
+   "KidsSTOP",
+   "Kinetic Garden",
+   "Observatory and stargazing"
+  ]
+ },
+ "tier": 2
+}

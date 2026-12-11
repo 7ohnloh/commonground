@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The old National Stadium was ageing, and a 2001 parliamentary proposal sought a new sports venue to build a stronger sports culture. The Sports Hub was delivered as a public-private partnership combining several venues and community and retail space.",
+ "why": [
+  [
+   "Client",
+   "Government of Singapore via Singapore Sports Hub Consortium (PPP, 25-year contract; Sport Singapore took ownership Dec 2022)"
+  ],
+  [
+   "Designers",
+   "Arup Architecture (stadium and sports venues); DP Architects (non-sport venues); AECOM (landscape)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Sports"
+  ],
+  [
+   "Size",
+   "35 ha site; National Stadium 55,000 capacity"
+  ],
+  [
+   "Features",
+   "Stadium, indoor arena, aquatics centre, museum, library, mall, water sports"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2014 (soft opening 30 Jun 2014; official opening 26 Jul 2015)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://wikiwand.com/en/Singapore%20Sports%20Hub, https://en.wikipedia.org/wiki/The_Kallang (Singapore Sports Hub)"
+}

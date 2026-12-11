@@ -1,0 +1,62 @@
+{
+ "_note": "Settings for the Woodlands Waterfront Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Woodlands Waterfront Park",
+ "building_id": "wwp",
+ "type": "park",
+ "out_dir": "src/artifact/data/wwp-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Woodlands Waterfront Park as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Woodlands Jetty",
+   "description": "The 400 m jetty, a former navy mooring, used for fishing and views of Malaysia",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "structures"
+  },
+  {
+   "name": "Waterfront promenade",
+   "description": "The 1.5 km promenade along the Johor Strait for walking, jogging and cycling",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Dog run",
+   "description": "The small, sloped dog run with a wash area",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Food and facilities",
+   "description": "The restaurant, toilets, parking and vending machines",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Woodlands Waterfront Park\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Woodlands Jetty, Waterfront promenade, Dog run, Food and facilities"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Woodlands Jetty",
+   "Waterfront promenade",
+   "Dog run",
+   "Food and facilities"
+  ]
+ },
+ "tier": 2
+}

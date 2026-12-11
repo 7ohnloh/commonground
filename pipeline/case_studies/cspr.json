@@ -1,0 +1,60 @@
+{
+ "_note": "Settings for the CapitaSpring case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "CapitaSpring",
+ "building_id": "cspr",
+ "type": "building",
+ "out_dir": "src/artifact/data/cspr-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about CapitaSpring as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Sky Garden (level 51)",
+   "description": "The rooftop garden and bar on level 51 with city and Marina Bay views",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Green Oasis (levels 17 to 20)",
+   "description": "The four-storey garden in the middle of the tower",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Booking and entry",
+   "description": "Free entry by reservation, paid walk-in entry, and how staff handle it",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"CapitaSpring\" Singapore",
+  "max": 5,
+  "files": [
+   "CapitaSpring2.jpg"
+  ],
+  "captions": {
+   "CapitaSpring2.jpg": "The landscaped sky garden levels inside the CapitaSpring tower"
+  },
+  "_note": "Read by pipeline/case_fetch_photos.py. Files picked by looking at them; first stays the main photo."
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Sky Garden (level 51), Green Oasis (levels 17 to 20), Booking and entry"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Sky Garden (level 51)",
+   "Green Oasis (levels 17 to 20)",
+   "Booking and entry"
+  ]
+ },
+ "tier": 2
+}

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The original 1992 mall was the first suburban mall in the north. The 2017 redevelopment folded public facilities and the transport hub into one integrated complex.",
+ "why": [
+  [
+   "Client",
+   "Frasers Centrepoint Trust (owner), Frasers Centrepoint (developer) (private)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "~120,000 m² net lettable area; 7 floors"
+  ],
+  [
+   "Features",
+   "Mall, community club, library, bus interchange, condominium"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Connected to Yishun MRT and bus interchange (hours not stated)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2018 (South Wing Dec 2017; original 1992)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Northpoint_City"
+}

@@ -1,0 +1,634 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Really huge sand-filled playground that's shaped like a ship.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "it's an ideal place for young kids to run around & play with the sand to aid their physical development",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are seats at the side for parents to sit & keep watch. There's also a public toilet nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "It's also a few minutes walk to the jetty so you can head there to enjoy the sea breeze",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Place attachment": "+"
+    },
+    "quote": "The playground look old, but the battle ship still function well.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Environmental": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "need to be extra careful as there have monkeys around n they’re not afraid of u",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Sembawang Park Dog Run is located at a quiet corner of the Park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "to have a leash-free quality time together and to socialise with other dog owners and their dogs",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Tables and benches are available inside the big (by local standard) Dog Run area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Note that there is no water point at the Dog Run.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Playground features a beautiful battleship design play structure centrepiece.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "The design is inspired by the Park's past as a Naval Base.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Drinking water fountain is located close by.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Battleship Playground is a great place for the children to explore and have lots of fun.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "This was a team bonding site for us Sec 4 and 5s",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Thank you for this opportunity for closing the large gaps between classmates.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Great playground, novel design.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Do wish it was a bit better maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "A very large dog run area. Not very crowded most of the time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place for your dog to have the freedom to roam without a leash.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Will be back with my dog again.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The area is big and shady and most importantly its clean.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Would be perfect if there's a water point.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Quiet enough for a good walk and chat with a friend.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It has a nice and clean toilet in the middle of the park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There's a jetty for casual fishing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "You can also see parts of Malaysia in the distance..",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Not much more public vehicles are available",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Little scary to walk",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Environmental": "+"
+    },
+    "quote": "Fully green two sides. It’s kind of village area of Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Nice quiet park and great for taking slow walk.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "BBQ pits available for booking. Nice shelter and a beautiful playground.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Plenty of plants and trees.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "plants lovers could rent a small plot of \"land\" to start farming",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "It is near the coast and used to be a navy base. So there are things inspired by the naval heritage",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "It is only accesible by bus 882 and it come in 15 min frequency.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "can catch a glismp of malaysia",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Has many climbing nets and 2 slides.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The swing is filled with sand so it can be a bit uncomfortable using the swing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "great places for children to play catching or hide and seek",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the zipline / Flying fox helped me get over my fear of heights",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The dorms are wayy better and thank fully no bedbugs were seen",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "I made really great memories with everyone and got to learn about the outdoor more",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Avoid this dog run at all cost.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "it was confirmed she caught bacteria infection from the dog run",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the campfire at the camp had everyone covering their eyes because there were ashes flying in all directions",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "mosquitoes everywhere and filthy toilets",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Serene place for relaxation. Oversee the beach.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There is also a restaurant that serve Chinese and Western food.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "School camps",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The camp was kinda suck but overall ok lah.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "I remember I saw 3 building from MY",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Huge dog park which is great for both my dogs",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "There were ants crawling all over my feet after. Grass was tall when I was there.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "offering a quiet, rustic coastal escape far removed from the crowds at most major parks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Battleship Playground",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The Battleship Playground, which nods to the area's rich history as a former British naval base",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Coast and jetty",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "a 30-meter jetty for fishing and sunset views",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

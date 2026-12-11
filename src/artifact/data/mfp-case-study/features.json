@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Mount Faber Park as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Faber Peak and cable car",
+    "description": "The hilltop Faber Peak with its cable car station, restaurants and glasshouse venue",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Merlion at Faber Point",
+    "description": "The small official Merlion statue at the park's highest point",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Bells of Happiness and Happy Steps",
+    "description": "Poland's Bells of Happiness and the rainbow staircase up to them",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Trails up the hill",
+    "description": "The steep walking trails and stairs up Mount Faber",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

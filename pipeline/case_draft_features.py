@@ -43,7 +43,8 @@ def norm(s):
 
 
 def place_type(building):
-    return "park" if norm(building.get("type")).startswith("park") else "building"
+    t = norm(building.get("type"))
+    return "park" if t.startswith("park") or "nature reserve" in t or t.startswith("garden") else "building"
 
 
 def counted(bid, raw=RAW):
@@ -106,7 +107,10 @@ def rules(settings, template, comments):
         "- kind is 'place' if you could point to it on a drawing of the place, else 'aspect'.",
     ]
     lines.append(f"- Every 'place' needs osm, one of: {', '.join(t['layers'])} (the drawing layer it belongs to"
-                 + ("; roof, main and ground are the building itself" if "roof" in t["layers"] else "") + ").")
+                 + ("; roof, main and ground are the building itself" if "roof" in t["layers"] else "")
+                 + "; any building inside a park, historic ones included, is on 'facilities', and 'structures' is only"
+                   " bridges, dams and piers)."
+                 + " Two or more features on one layer share one explorer part, so give each its own layer where you can.")
     lines += [
         "- Evidence quotes must be the exact words of the comment (a short phrase is enough). Expert texts count too.",
         "- Descriptions: one plain sentence saying what the feature covers.",

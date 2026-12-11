@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Site of the British Fort Pasir Panjang from the 1890s. It was protected after public appeals because it holds the last rocky shore and coral reef on mainland Singapore.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "22 ha park (10 ha reserve)"
+  ],
+  [
+   "Features",
+   "Nature reserve and park, WWII fort relics, coastal trail"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open 24 hours; reserve section 7am-7pm"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "—"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Labrador_Nature_Reserve, https://www.nparks.gov.sg/visit/parks/labrador-nature-reserve"
+}

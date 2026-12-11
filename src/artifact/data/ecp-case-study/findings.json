@@ -1,0 +1,732 @@
+{
+  "rules": {
+    "common_ground": "public >= 3 and experts >= 1, and none of the rules below applies (features and parts)",
+    "shared": "public >= 3 and experts >= 1, and none of the rules below applies (values)",
+    "contrasting": "public >= 3 and experts >= 1, and public and expert net polarity (+ minus -) have opposite signs",
+    "agree_negative": "public >= 3 and experts >= 1, and both net polarities are negative",
+    "mostly_public": "public >= 3 and experts >= 1, and the public's share is 40+ points higher",
+    "mostly_expert": "public >= 3 and experts >= 1, and the experts' share is 40+ points higher; or experts >= 1 with 1-2 public comments",
+    "public_only": "public >= 3, experts 0",
+    "expert_only": "values only: experts >= 1, public 0 (a feature in this case is mostly_expert)",
+    "not_enough_data": "none of the above",
+    "thin": "flag: fewer than 10 comments (public + expert) on a feature or part, fewer than 20 on a value",
+    "share": "share for labels = % of that side's total comments on the building; each comment counts once per feature and once per value",
+    "caveat": "Expert texts are few, so one text moves an expert share a lot."
+  },
+  "features": [
+    {
+      "feature": "Whole park (general)",
+      "part": "site",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 69,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-02",
+          "P-08",
+          "P-13",
+          "P-15",
+          "P-16"
+        ],
+        "net": 11,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          }
+        },
+        "share_of_all": 31
+      },
+      "expert": {
+        "comments": 1,
+        "ids": [
+          "E-01"
+        ],
+        "net": 2,
+        "values": {
+          "Functional": {
+            "comments": 1,
+            "share": 100,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 100,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 100
+      },
+      "agree_values": [
+        {
+          "value": "Functional",
+          "public_share": 20,
+          "expert_share": 100,
+          "public_net": 1,
+          "expert_net": 1
+        }
+      ],
+      "differ_values": []
+    },
+    {
+      "feature": "Marine Cove Playground",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 56,
+      "public": {
+        "comments": 9,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06",
+          "P-07",
+          "P-09",
+          "P-12"
+        ],
+        "net": 15,
+        "values": {
+          "Aesthetic": {
+            "comments": 2,
+            "share": 22,
+            "positive": 2,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 5,
+            "share": 56,
+            "positive": 5,
+            "negative": 2
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 22,
+            "positive": 2,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 8,
+            "share": 89,
+            "positive": 7,
+            "negative": 1
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 11,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 33,
+            "positive": 1,
+            "negative": 2
+          },
+          "Contextual": {
+            "comments": 2,
+            "share": 22,
+            "positive": 2,
+            "negative": 0
+          }
+        },
+        "share_of_all": 56
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Beach and sea",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-11",
+          "P-13",
+          "P-15",
+          "P-16"
+        ],
+        "net": 3,
+        "values": {
+          "Aesthetic": {
+            "comments": 2,
+            "share": 50,
+            "positive": 2,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 25,
+            "positive": 0,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 1,
+            "share": 25,
+            "positive": 0,
+            "negative": 1
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 25
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Cycling and running paths",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 19,
+      "public": {
+        "comments": 3,
+        "ids": [
+          "P-10",
+          "P-13",
+          "P-14"
+        ],
+        "net": 6,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 2,
+            "share": 67,
+            "positive": 2,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 2,
+            "share": 67,
+            "positive": 2,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 19
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Food and facilities",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 31,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-08",
+          "P-11"
+        ],
+        "net": 8,
+        "values": {
+          "Functional": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 4,
+            "share": 80,
+            "positive": 4,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 31
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    }
+  ],
+  "parts": [
+    {
+      "part": "site",
+      "category": "common_ground",
+      "label": "Common ground",
+      "thin": false,
+      "gap": 0,
+      "public": {
+        "comments": 16,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06",
+          "P-07",
+          "P-08",
+          "P-09",
+          "P-10",
+          "P-11",
+          "P-12",
+          "P-13",
+          "P-14",
+          "P-15",
+          "P-16"
+        ],
+        "net": 38,
+        "values": {
+          "Aesthetic": {
+            "comments": 5,
+            "share": 31,
+            "positive": 5,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 7,
+            "share": 44,
+            "positive": 6,
+            "negative": 3
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 12,
+            "positive": 2,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 11,
+            "share": 69,
+            "positive": 10,
+            "negative": 1
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 6,
+            "positive": 1,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 4,
+            "share": 25,
+            "positive": 3,
+            "negative": 1
+          },
+          "Economic": {
+            "comments": 8,
+            "share": 50,
+            "positive": 8,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 6,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 8,
+            "share": 50,
+            "positive": 6,
+            "negative": 3
+          },
+          "Contextual": {
+            "comments": 4,
+            "share": 25,
+            "positive": 4,
+            "negative": 0
+          }
+        },
+        "share_of_all": 100
+      },
+      "expert": {
+        "comments": 1,
+        "ids": [
+          "E-01"
+        ],
+        "net": 2,
+        "values": {
+          "Functional": {
+            "comments": 1,
+            "share": 100,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 100,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 100
+      },
+      "agree_values": [
+        {
+          "value": "Functional",
+          "public_share": 44,
+          "expert_share": 100,
+          "public_net": 3,
+          "expert_net": 1
+        },
+        {
+          "value": "Contextual",
+          "public_share": 25,
+          "expert_share": 100,
+          "public_net": 4,
+          "expert_net": 1
+        }
+      ],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Whole park (general)",
+          "category": "mostly_expert"
+        },
+        {
+          "feature": "Marine Cove Playground",
+          "category": "public_only"
+        },
+        {
+          "feature": "Beach and sea",
+          "category": "public_only"
+        },
+        {
+          "feature": "Cycling and running paths",
+          "category": "public_only"
+        },
+        {
+          "feature": "Food and facilities",
+          "category": "public_only"
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 31,
+      "public": {
+        "comments": 5,
+        "positive": 5,
+        "negative": 0,
+        "net": 5,
+        "share": 31
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 56,
+      "public": {
+        "comments": 7,
+        "positive": 6,
+        "negative": 3,
+        "net": 3,
+        "share": 44
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 100
+      }
+    },
+    {
+      "value": "Place attachment",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 69,
+      "public": {
+        "comments": 11,
+        "positive": 10,
+        "negative": 1,
+        "net": 9,
+        "share": 69
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 6,
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 6
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 25,
+      "public": {
+        "comments": 4,
+        "positive": 3,
+        "negative": 1,
+        "net": 2,
+        "share": 25
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 50,
+      "public": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 0,
+        "net": 8,
+        "share": 50
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 6,
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 6
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 50,
+      "public": {
+        "comments": 8,
+        "positive": 6,
+        "negative": 3,
+        "net": 3,
+        "share": 50
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 75,
+      "public": {
+        "comments": 4,
+        "positive": 4,
+        "negative": 0,
+        "net": 4,
+        "share": 25
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 100
+      }
+    }
+  ]
+}

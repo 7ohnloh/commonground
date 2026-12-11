@@ -1,0 +1,70 @@
+{
+ "_note": "Settings for the Jurong Lake Gardens case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Jurong Lake Gardens",
+ "building_id": "jlg",
+ "type": "park",
+ "out_dir": "src/artifact/data/jlg-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Jurong Lake Gardens as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Grasslands and Lone Tree",
+   "description": "The field of tall grasses with bird hides, mounds and the Lone Tree sculpture",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Garden House",
+   "description": "The glass-walled Garden House with halls, toilets and rest areas",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Children's play areas",
+   "description": "The nature-themed play zones and the Children Discovery Area",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Therapeutic Garden",
+   "description": "The quiet garden designed for rest, with sensory planting and seating",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Lake and access",
+   "description": "The lake, its views, and getting there by MRT, bus or car",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Jurong Lake Gardens\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Grasslands and Lone Tree, Garden House, Children's play areas, Therapeutic Garden, Lake and access"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Grasslands and Lone Tree",
+   "Garden House",
+   "Children's play areas",
+   "Therapeutic Garden",
+   "Lake and access"
+  ]
+ },
+ "tier": 2
+}

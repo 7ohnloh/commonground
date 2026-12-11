@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Northpoint City as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Shopping mall",
+    "description": "The mall floors: shops, food courts, toilets and car park",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Yishun Public Library",
+    "description": "The public library on level 4",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Yishun Bus Interchange",
+    "description": "The bus interchange at the mall's ground level",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

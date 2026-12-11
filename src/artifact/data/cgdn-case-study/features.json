@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about the Chinese Garden as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Bonsai Garden",
+    "description": "The Suzhou-style walled garden of over 2,000 bonsai, with its air-conditioned gallery",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Cloud Pagoda",
+    "description": "The seven-storey pagoda on a mound, the garden's tallest landmark",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Stone Boat and Lotus Pond",
+    "description": "The stone boat pavilion and tea pavilion beside the lotus pond",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Bamboo Grove and Waterfall",
+    "description": "The bamboo-lined path leading to a man-made waterfall",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

@@ -1,0 +1,199 @@
+{
+ "_note": "Settings for the Fort Canning Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Fort Canning Park",
+ "building_id": "fcp",
+ "type": "park",
+ "out_dir": "src/artifact/data/fcp-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Fort Canning Park as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Battlebox bunker",
+   "description": "The WWII underground command bunker and its guided and audio tours",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Fort Canning Centre",
+   "description": "The restored colonial building at the heart of the park, with its exhibitions and cafe",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Heritage Gallery",
+   "description": "The free gallery and film on the history of Fort Canning Hill",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Fort Gate",
+   "description": "The old fort gate and the battlements visitors can climb",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Tree Tunnel",
+   "description": "The spiral stair looking up at the trees, popular for photos",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Fort Canning Green",
+   "description": "The big lawn in front of Fort Canning Centre, used for picnics and events",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Jubilee Park playground",
+   "description": "The sand playground with slides built into the western slope",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Pancur Larangan (Forbidden Spring)",
+   "description": "The Javanese-style water garden where royal ladies once bathed",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Hill, steps and escalators",
+   "description": "Getting up and around the hill: steps, outdoor escalators and lifts",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Fort Canning Park\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Battlebox bunker, Fort Canning Centre, Heritage Gallery, Fort Gate, Tree Tunnel, Fort Canning Green, Jubilee Park playground, Pancur Larangan (Forbidden Spring), Hill, steps and escalators"
+ ],
+ "explorer": {
+  "_note": "Written by pipeline/case_site_model.py from OpenStreetMap and the features. Read by case_draw_explorer.py. Edit and re-run case_draw_explorer.py, or re-run case_site_model.py to start again.",
+  "drawn_from": "osm",
+  "short": "Fort Canning Park",
+  "order": [
+   "facilities",
+   "play",
+   "paths",
+   "green",
+   "water",
+   "access"
+  ],
+  "model_parts": {
+   "facilities": [
+    "facilities"
+   ],
+   "play": [
+    "play"
+   ],
+   "paths": [
+    "paths"
+   ],
+   "green": [
+    "green"
+   ],
+   "water": [
+    "water"
+   ],
+   "access": [
+    "boundary"
+   ]
+  },
+  "scale": 0.63,
+  "names": {
+   "facilities": [
+    "Buildings and facilities",
+    "Buildings and facilities"
+   ],
+   "play": [
+    "Jubilee Park playground",
+    "Jubilee Park playground"
+   ],
+   "paths": [
+    "Tree Tunnel",
+    "Tree Tunnel"
+   ],
+   "green": [
+    "Fort Canning Green",
+    "Fort Canning Green"
+   ],
+   "water": [
+    "Pancur Larangan (Forbidden Spring)",
+    "Pancur Larangan (Forbidden Spring)"
+   ],
+   "access": [
+    "Location & access",
+    "Location & access"
+   ],
+   "site": [
+    "The whole park",
+    "Whole park"
+   ]
+  },
+  "offsets_m": {
+   "facilities": -203.2,
+   "play": -161.9,
+   "paths": -120.6,
+   "green": -79.4,
+   "water": -38.1,
+   "access": 63.5
+  },
+  "sides": {
+   "facilities": "l",
+   "play": "r",
+   "paths": "l",
+   "green": "r",
+   "water": "l",
+   "access": "r"
+  },
+  "context_m": 0,
+  "view": {
+   "eps_deg": 55
+  },
+  "labels": [],
+  "site_note": "Comments about the park as a whole, and about hill, steps and escalators, are counted here, not under one part.",
+  "foot": "Fort Canning Park case-study data · drawing made from OpenStreetMap (© OpenStreetMap contributors), a diagram not to scale."
+ },
+ "explorer_parts": {
+  "facilities": [
+   "Battlebox bunker",
+   "Fort Canning Centre",
+   "Heritage Gallery",
+   "Fort Gate"
+  ],
+  "play": [
+   "Jubilee Park playground"
+  ],
+  "paths": [
+   "Tree Tunnel"
+  ],
+  "green": [
+   "Fort Canning Green"
+  ],
+  "water": [
+   "Pancur Larangan (Forbidden Spring)"
+  ],
+  "access": [],
+  "site": [
+   "Whole park (general)",
+   "Hill, steps and escalators"
+  ]
+ },
+ "tier": 1
+}

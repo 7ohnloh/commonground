@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about East Coast Park as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Marine Cove Playground",
+    "description": "The large playground at Marine Cove with a three-storey slide and toddler zone",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Beach and sea",
+    "description": "The beach, sea views and breeze",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Cycling and running paths",
+    "description": "The coastal path for running, cycling and skating, with bike rentals",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Food and facilities",
+    "description": "The restaurants, coffee shops, BBQ pits and showers near the playground",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

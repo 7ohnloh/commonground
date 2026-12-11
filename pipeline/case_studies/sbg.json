@@ -1,0 +1,69 @@
+{
+ "_note": "Settings for the Singapore Botanic Gardens case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Singapore Botanic Gardens",
+ "building_id": "sbg",
+ "type": "park",
+ "out_dir": "src/artifact/data/sbg-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about the Singapore Botanic Gardens as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "National Orchid Garden",
+   "description": "The paid orchid garden and its displays",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Cool House",
+   "description": "The cooled glasshouse in the Orchid Garden for high-altitude orchids",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Symphony Stage and lawn",
+   "description": "The shell-shaped Shaw Foundation Symphony Stage and its sloping lawn for concerts and picnics",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Lakes and ponds",
+   "description": "Swan Lake, Symphony Lake, the lily ponds and waterfalls",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Wildlife",
+   "description": "Otters, swans, snakes, squirrels and other animals people see",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Singapore Botanic Gardens\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), National Orchid Garden, Cool House, Symphony Stage and lawn, Lakes and ponds, Wildlife"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "National Orchid Garden",
+   "Cool House",
+   "Symphony Stage and lawn",
+   "Lakes and ponds",
+   "Wildlife"
+  ]
+ },
+ "tier": 2
+}

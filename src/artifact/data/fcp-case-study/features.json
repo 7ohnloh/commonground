@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Fort Canning Park as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Battlebox bunker",
+    "description": "The WWII underground command bunker and its guided and audio tours",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Fort Canning Centre",
+    "description": "The restored colonial building at the heart of the park, with its exhibitions and cafe",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Heritage Gallery",
+    "description": "The free gallery and film on the history of Fort Canning Hill",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Fort Gate",
+    "description": "The old fort gate and the battlements visitors can climb",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Tree Tunnel",
+    "description": "The spiral stair looking up at the trees, popular for photos",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Fort Canning Green",
+    "description": "The big lawn in front of Fort Canning Centre, used for picnics and events",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Jubilee Park playground",
+    "description": "The sand playground with slides built into the western slope",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Pancur Larangan (Forbidden Spring)",
+    "description": "The Javanese-style water garden where royal ladies once bathed",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Hill, steps and escalators",
+    "description": "Getting up and around the hill: steps, outdoor escalators and lifts",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

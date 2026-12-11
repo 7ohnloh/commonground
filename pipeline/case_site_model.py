@@ -27,6 +27,12 @@ pull-apart offsets and the view angle are worked out from the shapes.
     python3 pipeline/case_site_model.py bamk            # fetch OSM, write sites/bamk.json and the explorer settings
     python3 pipeline/case_site_model.py bamk --cached   # reuse the last fetch (pipeline/raw/case_bamk_osm.json)
 
+Finding the place (find_place): the settings' osm_name if set, else the place's name and simpler versions of it
+(without a leading acronym such as "NUS" or "The", without brackets, "&" as "and"); each searched as a building or
+site and as a park or campus outline; hits more than 3 km from the place's map position (public/data/buildings.json)
+are ignored. If no name matches, the outline or buildings at the place's map position are used, and the review list
+says so. A campus outline's buildings are the place's own; features are matched to the buildings they name.
+
 Exit code 3 means no model could be made (nothing in OpenStreetMap by that name, or nothing to draw): run_case.py
 then makes the page without an explorer (tier 2).
 
@@ -38,6 +44,7 @@ import argparse
 import datetime
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -65,7 +72,7 @@ LAYERS = {
 }
 BANDS = ["roof", "main", "ground"]  # a building's own parts, top first, drawn above the landscape layers
 LABEL = {"water": "Water", "green": "Greenery", "paths": "Paths", "play": "Play areas", "sports": "Sports and fitness",
-         "facilities": "Food and facilities", "structures": "Bridges and structures",
+         "facilities": "Buildings and facilities", "structures": "Bridges and structures",
          "roof": "Roof", "main": "Main floors", "ground": "Ground floor and entrance"}
 SKIP_BUILDINGS = {"residential", "apartments", "house", "construction"}
 
@@ -173,17 +180,82 @@ class Box:
         return [r for r in runs + [cur] if len(r) > 1]
 
 
-def find_park(name, alt=()):
-    names = "|".join(n.replace('"', "") for n in [name, *alt] if n)
-    q = (f'[out:json][timeout:60];(way["leisure"="park"]["name"~"^({names})$"]{SG};'
-         f'relation["leisure"="park"]["name"~"^({names})$"]{SG};);out ids tags;')
+def rx(name):
+    """A name as an Overpass regex: characters regex would read specially match any character."""
+    return re.sub(r'[.^$*+?()\[\]{}|\\"]', ".", name)
+
+
+def name_variants(name):
+    """The name, then simpler versions OpenStreetMap may use instead (no leading acronym or "The", no brackets, & as and)."""
+    v = [name, re.sub(r"\s*\(.*?\)", "", name)]
+    v += [re.sub(r"^(The|[A-Z]{2,6})\s+(?=\S)", "", n) for n in list(v)]
+    v += [n.replace("&", "and") for n in list(v)] + [n.replace(" and ", " & ") for n in list(v)]
+    return [n.strip() for n in dict.fromkeys(v) if n.strip()]
+
+
+def place_point(bid):
+    """(lat, lon) of the place from public/data/buildings.json, if its position is from Google or the site; else None."""
+    path = ROOT / "public" / "data" / "buildings.json"
+    if not path.exists():
+        return None
+    b = next((x for x in json.loads(path.read_text(encoding="utf-8")) if x.get("id") == bid), None)
+    return (b["lat"], b["lng"]) if b and b.get("lat") is not None and b.get("coords") in ("google", "site") else None
+
+
+def near(found, pt, km=3.0):
+    """Drop hits far from the place (namesakes elsewhere); hits without a centre are kept."""
+    if not pt:
+        return found
+    def d(e):
+        c = e.get("center") or ({"lat": e["lat"], "lon": e["lon"]} if "lat" in e else None)
+        return 0 if not c else math.hypot((c["lat"] - pt[0]) * 111.0, (c["lon"] - pt[1]) * 111.0 * math.cos(math.radians(pt[0])))
+    return [e for e in found if d(e) <= km]
+
+
+def find_at(pt, mode):
+    """Last resort, by position: the park (or campus) outline the point lies in, or for a building the buildings at the point."""
+    lat, lon = pt
+    kinds = '["leisure"~"^(park|garden|nature_reserve)$"]' if mode == "park" else '["amenity"~"^(university|college|school|hospital)$"]'
+    q = f"[out:json][timeout:60];(way{kinds}(around:300,{lat},{lon});relation{kinds}(around:300,{lat},{lon}););out ids tags geom;"
+    hits = []
+    for e in osm.overpass(q).get("elements", []):
+        rings = [[(p["lon"], p["lat"]) for p in e.get("geometry", [])]] if e["type"] == "way" else \
+                [[(p["lon"], p["lat"]) for p in m.get("geometry", []) or []] for m in e.get("members", []) if (m.get("role") or "outer") == "outer"]
+        if any(len(r) > 3 and osm.inside((lon, lat), r) for r in rings):
+            hits.append({"type": e["type"], "id": e["id"], "tags": e.get("tags", {})})
+    if hits or mode == "park":
+        return hits
+    q = f'[out:json][timeout:60];(way["building"](around:40,{lat},{lon});relation["building"](around:40,{lat},{lon}););out ids tags;'
+    return [{"type": e["type"], "id": e["id"], "tags": e.get("tags", {})} for e in osm.overpass(q).get("elements", [])]
+
+
+def find_place(names, mode, pt):
+    """(OSM features for the place, how they were found). Tries each name as the place's own kind first, then the other."""
+    for n in names:
+        tries = [lambda: find_park(n), lambda: find_venue(n)] if mode == "park" else [lambda: find_venue(n), lambda: find_park(n, broad=True)]
+        for get in tries:
+            found = near(get(), pt)
+            if found:
+                return found, f"name “{n}”"
+    if pt:
+        found = find_at(pt, mode)
+        if found:
+            return found, "its map position (no name matched): check the drawing shows the right place"
+    return [], ""
+
+
+def find_park(name, alt=(), broad=False):
+    names = "|".join(rx(n) for n in [name, *alt] if n)
+    kind = '["leisure"~"^(park|garden|nature_reserve)$"]' if broad else '["leisure"="park"]'
+    q = (f'[out:json][timeout:60];(way{kind}["name"~"^({names})$"]{SG};'
+         f'relation{kind}["name"~"^({names})$"]{SG};);out ids tags center;')
     return osm.overpass(q).get("elements", [])
 
 
 def find_venue(name):
     """OSM features named after a building or site (its buildings, a dam, a bridge ...), not car parks or roads."""
-    n = name.replace('"', "")
-    q = f'[out:json][timeout:60];(way["name"~"^{n}( |$)",i]{SG};relation["name"~"^{n}( |$)",i]{SG};);out ids tags;'
+    n = rx(name)
+    q = f'[out:json][timeout:60];(way["name"~"^{n}( |$)",i]{SG};relation["name"~"^{n}( |$)",i]{SG};);out ids tags center;'
     keep = ("building", "man_made", "waterway", "leisure", "tourism", "amenity")
     return [e for e in osm.overpass(q).get("elements", [])
             if any(k in e.get("tags", {}) for k in keep) and e["tags"].get("amenity") != "parking" and "highway" not in e["tags"]]
@@ -223,6 +295,12 @@ def shapes_from(data, park_ids, mode="park"):
     lon0 = sum(p["lon"] for p in pts) / len(pts)
     pr = osm.projector(lat0, lon0)
     boundary, out, named, own, others = [], {k: [] for k in LAYERS}, [], [], []
+    # A place found as an outline that is not itself a building (a campus such as "University Town"): the buildings
+    # whose centre lies inside it are the place's own.
+    grounds = [] if mode != "building" else [
+        osm.close_ring([pr(p) for p in e["geometry"]]) for e in els
+        if (e["type"], e["id"]) in park_ids and e["type"] == "way" and not e.get("tags", {}).get("building")
+        and len(e.get("geometry", [])) > 3 and e["geometry"][0] == e["geometry"][-1]]
     for e in els:
         tags = e.get("tags", {})
         rings, inners, line = [], [], None
@@ -252,7 +330,8 @@ def shapes_from(data, park_ids, mode="park"):
         if mode == "building" and tags.get("building") and rings and "building:part" not in tags:
             h, mh, _ = osm.heights(tags)
             item = [{"ring": r, "holes": [x for x in inners if osm.inside(osm.centroid(x), r)], "h": h, "mh": mh, "name": tags.get("name")} for r in rings]
-            (own if (e["type"], e["id"]) in park_ids else others).extend(item)
+            mine = (e["type"], e["id"]) in park_ids or any(osm.inside(osm.centroid(rings[0]), g) for g in grounds)
+            (own if mine else others).extend(item)
             continue
         lk = layer(tags, closed)
         if not lk:
@@ -340,21 +419,49 @@ def build(settings, data, park_ids, today=None):
     feats = settings["features"]
     roof_green = any(f.get("osm") == "roof" and any(w in (f["name"] + f.get("description", "")).lower() for w in ("green", "lawn", "garden", "park"))
                      for f in feats)
-    own_bands = {}
+    # A feature can name the OSM buildings it is about ("osm_buildings": name starts, e.g. a campus's halls). Those
+    # buildings become that feature's part, drawn whole; the place's other buildings are then drawn for context only.
+    # Without osm_buildings, a feature on a place with several named buildings (a campus) gets the buildings it names:
+    # those whose name starts with the feature's name ("UTown Residence" -> "UTown Residence North Tower"), or whose
+    # full name (two words or more) appears in the feature's name or description ("... the Education Resource Centre").
+    bnames = sorted({b["name"] for b in own if b.get("name")})
+    def named_in(f):
+        core, text = re.sub(r"\s*\(.*?\)", "", f["name"]).lower(), (f["name"] + " " + f.get("description", "")).lower()
+        return tuple(n.lower() for n in bnames if n.lower().startswith(core) or (len(n.split()) > 1 and re.search(r"\b" + re.escape(n.lower()) + r"\b", text)))
+    blocks = {}
+    for i, f in enumerate(feats):
+        if mode != "building" or f.get("kind") != "place":
+            continue
+        pats = tuple(n.lower() for n in f.get("osm_buildings", [])) or (named_in(f) if len(bnames) > 1 else ())
+        if pats:
+            blocks[f"bldg{i}"] = (f["name"], pats)
+    block_items, own_bands = {}, {}
     for b in own:
         r = box.ring(b["ring"]) if mode == "building" else b["ring"]
         if len(r) < 3:
+            continue
+        key = next((k for k, (_, pats) in blocks.items() if (b.get("name") or "").lower().startswith(pats)), None)
+        if key:
+            block_items.setdefault(key, []).append({"ring": r, "holes": b["holes"], "z0": b["mh"] or 0.0, "z1": b["h"] or DEFAULT_H, "name": b["name"]})
+            continue
+        if blocks:
+            others.append(b)
             continue
         for band, z0, z1, tone in bands(b, "green" if roof_green else "light"):
             own_bands.setdefault(band, []).append({"ring": r, "holes": b["holes"], "z0": z0, "z1": z1, "tone": tone})
     by_layer = {}
     for f in feats:
-        if f.get("kind") == "place" and f.get("osm"):
+        if f.get("kind") == "place" and f.get("osm") and not f.get("osm_buildings"):
             by_layer.setdefault(f["osm"], []).append(f["name"])
     notes = []
+    for k, (n, pats) in blocks.items():
+        if block_items.get(k):
+            by_layer[k] = [n]
+        else:
+            notes.append(f"No OpenStreetMap building named {', '.join(pats)}; {n} counted under the whole place")
     noun = "park" if mode == "park" else "place"
     for lk, names in list(by_layer.items()):
-        if not (found.get(lk) or own_bands.get(lk)):
+        if not (found.get(lk) or own_bands.get(lk) or block_items.get(lk)):
             notes.append(f"No OpenStreetMap shapes for layer {lk!r}; {', '.join(names)} counted under the whole {noun}")
             del by_layer[lk]
     # a building band no feature is about joins the nearest band one is about (or the ground, if none is)
@@ -364,7 +471,7 @@ def build(settings, data, park_ids, today=None):
         if b not in featured:
             to = min(featured, key=lambda f: abs(BANDS.index(f) - BANDS.index(b))) if featured else "access"
             merged.setdefault(to, []).append(b)
-    rank = lambda k: BANDS.index(k) - 10 if k in BANDS else LAYERS[k][3]  # noqa: E731
+    rank = lambda k: list(blocks).index(k) - 20 if k in blocks else BANDS.index(k) - 10 if k in BANDS else LAYERS[k][3]  # noqa: E731
     order = sorted(set(by_layer) | set(featured), key=rank) + ["access"]
 
     rnd = lambda r: [[round(x, 1), round(y, 1)] for x, y in r]  # noqa: E731
@@ -382,6 +489,16 @@ def build(settings, data, park_ids, today=None):
         cx, cy = osm.centroid(top["ring"])
         parts.append({"key": band, "label": LABEL[band], "description": f"{LABEL[band]} of the place's building, from OpenStreetMap.",
                       "label_at": [round(cx, 1), round(cy, 1), round(top["z1"] + 0.5 * u, 2)]})
+    for key, items in block_items.items():
+        top = max(items, key=lambda it: it["z1"])
+        for it in items:
+            r = simplify(it["ring"] + it["ring"][:1], tol / 2)[:-1]
+            if len(r) >= 3:
+                shapes.append({"part": key, "min_height_m": round(it["z0"] + 0.5 * u, 2), "height_m": round(it["z1"] + 0.5 * u, 2),
+                               "tone": "light", "ring": rnd(r)})
+        cx, cy = osm.centroid(top["ring"])
+        parts.append({"key": key, "label": blocks[key][0], "label_at": [round(cx, 1), round(cy, 1), round(top["z1"] + 0.5 * u, 2)],
+                      "description": ", ".join(sorted({it["name"] for it in items})) + ", from OpenStreetMap."})
     if mode == "building":
         dc = osm.centroid(boundary[0])
         for b in others:
@@ -482,15 +599,19 @@ def main(argv=None):
     else:
         b = next(x for x in json.loads(CG.read_text(encoding="utf-8"))["buildings"] if x["id"] == a.bid)
         name = settings.get("osm_name") or b["name"]
-        if settings.get("type") == "park":
-            alt = [name.replace("-", " "), name.split("-")[0] + " Park"] if "-" in name else []
-            found = find_park(name, alt)
-        else:
-            found = find_venue(name)
+        mode = "park" if settings.get("type") == "park" else "building"
+        names = [name] if settings.get("osm_name") else name_variants(name)
+        if mode == "park" and "-" in name:
+            names += [name.replace("-", " "), name.split("-")[0] + " Park"]
+        found, how = find_place(names, mode, place_point(a.bid))
         if not found:
-            print(f"Nothing called {name!r} in OpenStreetMap, so no drawing model (set \"osm_name\" in the settings to try another name)")
+            print(f"Nothing called {name!r} (or {', '.join(names[1:]) or 'a simpler name'}) in OpenStreetMap and nothing at its map "
+                  f"position, so no drawing model (set \"osm_name\" in the settings to try another name)")
             sys.exit(NO_MODEL)
-        print(f"Found {len(found)} OpenStreetMap feature(s) for {name}: " + ", ".join(f"{p['type']}/{p['id']}" for p in found))
+        print(f"Found {len(found)} OpenStreetMap feature(s) for {name} by {how}: " + ", ".join(f"{p['type']}/{p['id']}" for p in found))
+        settings["_review"] = [r for r in settings.get("_review", []) if not r.startswith("Drawing found by")]
+        if how != f"name “{b['name']}”":
+            settings["_review"].append(f"Drawing found by {how}")
         saved = {"parks": [[p["type"], p["id"]] for p in found],
                  "data": fetch(found) if settings.get("type") == "park" else fetch_around(found)}
         cache.write_text(json.dumps(saved), encoding="utf-8")

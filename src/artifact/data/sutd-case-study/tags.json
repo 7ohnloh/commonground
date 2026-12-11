@@ -1,0 +1,632 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "Single and double rooms for students look good, are decent sized and well designed.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "The housing is more expensive than other universities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "it's located right next to the campus, offers many facilities (recreation rooms, etc.) and is a pretty safe place to stay",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Some rooms offer great views of the campus and there is a roof-top viewing deck on every block.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Spacious library with nice interiors.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Books selection, meeting rooms and study space are limited",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "still a good place to meet, read, relax and study",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "Built with nice architecture and ambience with modern concepts.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "For an example about different surfaces samples are stored in one section.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "Also lot of iMacs are provided all over the library. Enough free space for individuals or groups to work.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It's a good place do your runs.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "At the moment is close to the public due to COVID-19 restrictions.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There is a public exercise area you can use.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It's about a 15min walk from Upper Changi Mrt.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Very windy, quiet and nice surroundings",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the tennis court on the roof of central building",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Full of students having their meals.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "One of the youngest universities in Singapore has already been ranked among the top 100 universities in the world.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "This modern University is famous for its research on robotics, future cities, intelligent cities, and 5G",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There is a vast library, world-class sports facilities, cafes, restaurants, and hostel facilities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great facilities, well maintained room, secure, and has lots of greenery around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "It's mostly only for students and not for visitors/outsiders.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Strong emphasis on interdisciplinary design and technology",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Fosters personalized attention, engaging discussions, and a highly collaborative learning environment.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "Modern campus with well-equipped labs (e.g., Fab Lab) supporting hands-on learning.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "High graduate employment rate and competitive salaries",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Compulsory first-year hostel stay builds a strong sense of community and facilitates collaboration.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Project-intensive nature can lead to tight deadlines and high demands.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "A nice modern design building indeed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "in Changi South next to Changi Airport near its runways",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Running track is open to public.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Nice and not too crowded place for run or brisk walk around the track.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Track pretty well maintained though not in tip top condition.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "welcoming, quite & spacious",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "nearby ATM machine, Cafe & Cheers convenience store",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Quiet, comfortable with a strong learning vibe",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Best stay for student stay V safe and quiet space",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The living environment was great: clean, comfortable, well-ventilated, and not humid.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The internet was free,fast and stable, and each room had both air-conditioning and a fan",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "having an individual single room, which provided enough privacy and a good space to study and rest",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The laundry room payment system did not seem to support regular MasterCard/Visa credit cards",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Student hostel",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the bathrooms and showers are shared facilities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Look out for the 400 year old Chinese houses, pavilion and an opera stage donated by HK veteran action star, Jackie Chan.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Really appreciate the ease and convenience of having the SUTD running track available for public use.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "we may only find out that the track is closed to public use after arriving and seeing the notice at the track",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The accessibility of the track is greatly appreciated",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The grass has been somewhat consistently nice to play on for the last 4 years.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Seats are very comfortable & you can eat dinner here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Vibes here at night are immaculate.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "one of the most peaceful fields i have ever been",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Running track and field",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "it was very entertaining because of my friends for sure",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Teaching and learning",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "Excellent school with innovative design!!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It has a hand shower with enough force, and completely avoids using toilet papers.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "very nice people to help us to move things to our bus",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "This is definitely a venue worth considering for team-building activities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "there were no tables available for us to enjoy our food comfortably",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

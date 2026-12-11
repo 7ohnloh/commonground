@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Grew from the government's 1987 announcement of an exhibition and convention centre for Marina Centre, won by a developer in a 1988 tender. Layout was shaped by feng shui, resembling a left hand with the Fountain of Wealth as its palm.",
+ "why": [
+  [
+   "Client",
+   "Suntec City Development (private); now Suntec REIT"
+  ],
+  [
+   "Designers",
+   "Tsao & McKown (Tsao & McKuan Architects)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "Offices ~210,000 m²; convention centre 100,000 m²; mall 82,500 m² at opening"
+  ],
+  [
+   "Features",
+   "Offices, retail mall, convention centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1997"
+  ]
+ ],
+ "awards": [
+  "FIABCI Prix d'Excellence 1999 (overall and commercial/retail)",
+  "Singapore Tourism Board Tourism Award 1998"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Suntec_City"
+}

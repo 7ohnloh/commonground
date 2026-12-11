@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about CapitaSpring as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Sky Garden (level 51)",
+    "description": "The rooftop garden and bar on level 51 with city and Marina Bay views",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Green Oasis (levels 17 to 20)",
+    "description": "The four-storey garden in the middle of the tower",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Booking and entry",
+    "description": "Free entry by reservation, paid walk-in entry, and how staff handle it",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

@@ -1,0 +1,575 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The CapitalSpring tower just won the International High-Rise Award 2024/2025 and it is justified.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "It's organic design combines nature and architecture perfectly.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It offers a magnificent view all over Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "are open to public, however you need to make your free reservation",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The views are the best in Singapore, if you visit on a clear day, you can see most of Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "the 51st floor has a well-established garden showing fruit, spices and some vegetables along with garden flowers and plants",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Excellent value for the $10 cost",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "definitely one of the best views in Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "make a reservation about two months in advance, as slots fill up quickly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "For $10, you’ll receive a drink and access to Level 51",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "If you book it's free.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "We went up at 3:00 only to be told that there was a private event and that we couldn't sit inside",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "a rooftop that was stunning",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "This is probably one of the most stunning free attractions in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "which is a 2 minutes walk from Raffles Place MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The garden offers a terrific view of Singapore skyline especially in the city area, financial district and seafront at Marina Bay.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "This is a gorgeous four levels of greenery in heart of the financial district",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The garden is beautifully designed and sprawled over 4 levels of the building.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "there is a good variety of plants in the garden offering a terrific retreat in the city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are secluded single seats, pavilions, playground and toilets within the garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "You can also see great elevated views of the financial district and city area here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The terrace offers breathtaking panoramic views of Singapore’s skyline, including Marina Bay, the CBD, and the surrounding cityscape.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The combination of lush greenery and modern architecture creates a peaceful escape right in the heart of the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The open-air rooftop is well maintained, less crowded than many other viewpoints",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "without the crowds and ITS FREE",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "There were very few visitors at that time, making it peaceful and enjoyable to explore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The views from Levels 51 and 17–20 were absolutely breathtaking and offered some of the best city panoramas in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Visitors are required to make a reservation through the website, with bookings opening two weeks before the visit date.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Admission is free with a reservation, while walk-in visitors are charged S$10.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Not too many people yet.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Staff at the counter was helpful too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Beautiful gardens between 17-20th floors",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the awesome rooftop garden which offers a 360 degree view of the CBD skyline and beyond",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Need to book tickets online 2 weeks prior to visit, with selective time slots.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "This is a free viewing experience that’s is priceless.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The park-like space inside the building is quite large.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Green Oasis (levels 17 to 20)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "A good walk between the levels is nice with city skyline views in every corner.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "A perfect spot to get a panoramic view of Singapore marina bay.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "it’s totally worth the 20 for the view you get",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Conveniently located at CBE, near Raffles station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the reservation obligation two weeks in advance makes it impossible to predict the presence or absence of haze",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "Watch Formula 1 from here!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Easily the best observation deck in Singapore and completely free!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The skyscraper being so close to it makes you really able to see and hear the cars well.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "for safety reasons, I was only allowed access to floors 17–20",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "I asked the receptionist if she could arrange a reservation for the following day, but she was very unhelpful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "It is free entry but slots fill up fast.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Sky Garden (level 51)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "The view is nice from up there and in the morning, there were barely any people around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Booking and entry",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Entry was smooth.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "CapitaSpring stands out for its vertical urbanism, filled with lush greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "a range of publicly accessible spaces",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

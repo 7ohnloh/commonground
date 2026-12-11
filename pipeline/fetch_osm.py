@@ -6,7 +6,6 @@ source of truth (the browser never calls Overpass).
 
     python3 pipeline/fetch_osm.py mbs
     python3 pipeline/fetch_osm.py fortune-centre
-    python3 pipeline/fetch_osm.py touching-eden-house --lat <approx> --lon <approx>
     python3 pipeline/fetch_osm.py mbs --dry-run     # print what was found, save nothing
 
 Output: src/artifact/data/sites/<id>.json
@@ -117,17 +116,6 @@ SITES = {
         "rules": [
             {"name": r"Fortune Cent(re|er)", "part": "block"},
         ],
-    },
-    "touching-eden-house": {
-        "name": "Touching Eden House",
-        "private": True,  # likely a private home: no coordinates here, pass --lat/--lon
-        "radius_m": 40,
-        "view_from_deg": 200,
-        "parts": [
-            {"key": "house", "label": "House",
-             "description": "The house as a single volume. Location is deliberately approximate."},
-        ],
-        "rules": [],  # private sites keep only the building nearest the given point
     },
 }
 

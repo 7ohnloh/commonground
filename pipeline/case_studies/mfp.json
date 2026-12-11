@@ -1,0 +1,62 @@
+{
+ "_note": "Settings for the Mount Faber Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Mount Faber Park",
+ "building_id": "mfp",
+ "type": "park",
+ "out_dir": "src/artifact/data/mfp-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Mount Faber Park as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Faber Peak and cable car",
+   "description": "The hilltop Faber Peak with its cable car station, restaurants and glasshouse venue",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Merlion at Faber Point",
+   "description": "The small official Merlion statue at the park's highest point",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Bells of Happiness and Happy Steps",
+   "description": "Poland's Bells of Happiness and the rainbow staircase up to them",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Trails up the hill",
+   "description": "The steep walking trails and stairs up Mount Faber",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Mount Faber Park\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Faber Peak and cable car, Merlion at Faber Point, Bells of Happiness and Happy Steps, Trails up the hill"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Faber Peak and cable car",
+   "Merlion at Faber Point",
+   "Bells of Happiness and Happy Steps",
+   "Trails up the hill"
+  ]
+ },
+ "tier": 2
+}

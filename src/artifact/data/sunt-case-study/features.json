@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Suntec City as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Fountain of Wealth",
+    "description": "The bronze-ring fountain at the centre of the five towers, with dining around its lower ring",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Shopping mall",
+    "description": "The mall floors: shops, restaurants and seating",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Convention centre and events",
+    "description": "The convention centre and its fairs, festivals and conventions",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Location and access",
+    "description": "MRT links and walking distance to nearby sights",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

@@ -1,0 +1,134 @@
+{
+ "_note": "Written by pipeline/case_picks.py from Claude's answer.json (checked against tags.json). The explorer's part cards read it; a part left out uses the page's fallback.",
+ "parts": {
+  "facilities": {
+   "about": "The park's historic buildings: the Battlebox WWII bunker, Fort Canning Centre, the Heritage Gallery and Fort Gate, most with exhibitions on the hill's history.",
+   "show": "Heritage buildings",
+   "keys": [
+    "Cultural",
+    "Wellbeing",
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-37",
+     "Walking through the low-ceilinged rooms"
+    ],
+    [
+     "P-12",
+     "Fort Canning Centre is a beautifully"
+    ],
+    [
+     "P-14",
+     "though it would be nice"
+    ]
+   ]
+  },
+  "play": {
+   "about": "Jubilee Park, a sand playground with swings and slides built into the western slope of the hill.",
+   "keys": [
+    "Functional",
+    "Social",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-08",
+     "Slides that is built into"
+    ],
+    [
+     "P-16",
+     "There are open taps to"
+    ],
+    [
+     "P-16",
+     "Parking is limited at the"
+    ]
+   ]
+  },
+  "paths": {
+   "about": "The Tree Tunnel, a spiral staircase looking up through the trees, popular as a photo spot.",
+   "keys": [
+    "Aesthetic",
+    "Functional",
+    "Cultural"
+   ],
+   "q": [
+    [
+     "P-30",
+     "the famous Fort Canning Tree"
+    ],
+    [
+     "P-23",
+     "The pic with the line"
+    ]
+   ]
+  },
+  "green": {
+   "about": "Fort Canning Green, the big lawn in front of Fort Canning Centre, used for picnics, concerts and events.",
+   "keys": [
+    "Contextual",
+    "Environmental",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-04",
+     "you get a lovely grand"
+    ],
+    [
+     "P-05",
+     "it’s a great escape from"
+    ],
+    [
+     "P-21",
+     "It's a peaceful spot to"
+    ]
+   ]
+  },
+  "water": {
+   "about": "Pancur Larangan, the 'Forbidden Spring': a Javanese-style water garden where ladies of the royal court once bathed, with a wall mural.",
+   "keys": [
+    "Cultural",
+    "Aesthetic",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-11",
+     "A water themed Garden set"
+    ],
+    [
+     "P-25",
+     "BECAUSE IT GETS SO CROWDED"
+    ],
+    [
+     "P-34",
+     "it has been redone and"
+    ]
+   ]
+  },
+  "site": {
+   "about": "Fort Canning Park is a historic hill park in the city centre. These comments are about the park in general, including getting up the hill, not one part.",
+   "keys": [
+    "Wellbeing",
+    "Environmental",
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-13",
+     "It is a beautiful park"
+    ],
+    [
+     "P-23",
+     "Be advised there are lots"
+    ],
+    [
+     "P-24",
+     "it’s also really helpful for"
+    ]
+   ]
+  }
+ }
+}

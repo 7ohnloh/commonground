@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built entirely on land reclaimed from the sea between Kallang and Changi, with a man-made beach behind breakwaters, giving the east coast a large public recreation strip.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "185 ha; perimeter track over 15 km"
+  ],
+  [
+   "Features",
+   "Beach, BBQ pits, chalets, food centres, cycling and skating, fishing"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1970s"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/East_Coast_Park, https://www.sg101.gov.sg/resources/archives/heritage-east-coast-park/"
+}

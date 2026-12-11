@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Woodlands Waterfront Park as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Woodlands Jetty",
+    "description": "The 400 m jetty, a former navy mooring, used for fishing and views of Malaysia",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Waterfront promenade",
+    "description": "The 1.5 km promenade along the Johor Strait for walking, jogging and cycling",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Dog run",
+    "description": "The small, sloped dog run with a wash area",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Food and facilities",
+    "description": "The restaurant, toilets, parking and vending machines",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

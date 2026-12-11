@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Singapore's first national gardens in a residential neighbourhood, meant as a people's garden for families. It joins the lakeside, Chinese and Japanese gardens into one park. It also serves as a testbed for sustainable and green-tech design in the Jurong Lake District.",
+ "why": [
+  [
+   "Client",
+   "NParks / National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "~90 ha total; Lakeside Garden 60 ha"
+  ],
+  [
+   "Features",
+   "Nature, play and community spaces; Chinese and Japanese gardens"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Lakeside Garden open 24 hours; Chinese Garden 5:30am-12am; Japanese Garden 5:30am-7pm"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2019 (Lakeside Garden; Chinese and Japanese gardens reopened 2024)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://nparks.gov.sg/juronglakegardens/who-we-are/jurong-lake-gardens, https://en.wikipedia.org/wiki/Jurong_Lake_Gardens, https://en.wikipedia.org/wiki/Jurong_Lake_Gardens (Chinese Garden coords stated on page)"
+}

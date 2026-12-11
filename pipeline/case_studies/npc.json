@@ -1,0 +1,54 @@
+{
+ "_note": "Settings for the Northpoint City case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Northpoint City",
+ "building_id": "npc",
+ "type": "building",
+ "out_dir": "src/artifact/data/npc-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Northpoint City as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Shopping mall",
+   "description": "The mall floors: shops, food courts, toilets and car park",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Yishun Public Library",
+   "description": "The public library on level 4",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Yishun Bus Interchange",
+   "description": "The bus interchange at the mall's ground level",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Northpoint City\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Shopping mall, Yishun Public Library, Yishun Bus Interchange"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Shopping mall",
+   "Yishun Public Library",
+   "Yishun Bus Interchange"
+  ]
+ },
+ "tier": 2
+}

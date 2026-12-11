@@ -1,0 +1,457 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "A small size mall which integrated with our headquarters of the Housing and Development Board, bus interchange and a MRT station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "There are nice eateries, cafe and more shops around the area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "was previously freely accessible but now requires an appointment for entry",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "It remains a great place to view new BTO project models and site plans, offering valuable insights for prospective buyers.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The waiting areas are clean and comfortable, making the experience more pleasant.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "there’s a vibrant food and beverage area with plenty of dining options to suit all tastes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the HDB Hub is easily accessible via MRT and the nearby bus interchange",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Toa Payoh Hub is arguably one of the oldest and most frequently visited plazas in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "it remains bustling from dawn till dusk",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The hub offers a wide array of food choices, heartland-style retail shops, popular bakeries, banks, and supermarkets.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "There's always something going on, especially in the central bazaar area, where regular events and pop-up stalls add to the vibrancy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "Food Varieties Galore. Food legend must try: Soon Heng rojak.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Air-con spacious food court with easy access via mrt and bus.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Local prices for good food.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Hdb hub I everyday must walk here simply because I live in toa payoh.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The best toilet to use is the basement toilet near the coffee bean that one very clean and little ppl.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "the best rojak stall at the basement food court",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "Stepping into the HDB Hub feels a little like walking into the blueprint of Singapore’s public housing story.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "an appointment is required for entry",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Its architecture is striking in a quietly confident way, with clean lines and open common access ways that make the space feel airy and purposeful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "These panels touch on environmental sustainability initiatives, long-term planning strategies, and future projects",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Contextual": "+"
+    },
+    "quote": "They’re incredibly detailed and give you a tangible sense of what various neighbourhoods will look like",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are multiple offices catering to HDB registration, BTO exploration, and related services, all conveniently housed under one roof.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Getting here is easy thanks to its direct MRT access and the nearby bus interchange.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "Wonderful exhibition on the history of HDB and the future masterplan of HDB.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Worth visiting and learning.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "It was fascinating to see how successful and well‑managed social housing is here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "We also enjoyed a tasty lunch at the hawker food centre in the basement — a great local experience.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We are there 2-3 times a week for breakfast",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Lots of varieties of food to choose from and theres so many coffee shops.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Technical": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The Biz 3 Lift Lobby's freshener so fumigates the lobby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Toh payoh hub there r lots of food to eat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there is a sitting area in tohpayoh hub",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "both bus interchange n mrt station is together in the the toh payoh hub",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "toh payoh hub is best for food,clothes shops",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "Must visit n view the 3d dimensional layouts of different zone n find your zone",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Shops and transport links",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "She is exceptionally patient, helpful and kind towards elderly like me.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "HDB Gallery and exhibitions",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "very good must vsit to view...its open to public",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The underground food court has been renovated and is now reopened.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Basement food court",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "You have got a few more new choices.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

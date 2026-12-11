@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Based on Chinese garden art blending architecture with nature. Plans were first raised in 1968 by the then JTC chairman.",
+ "why": [
+  [
+   "Client",
+   "JTC Corporation (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "13.5 ha"
+  ],
+  [
+   "Features",
+   "Pagodas, bonsai garden, stone boat, tea pavilion, bridges"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open daily 5:30am-12am; admission not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1975 (reopened 2024)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Chinese_Garden,_Singapore"
+}

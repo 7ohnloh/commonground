@@ -1,0 +1,860 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Amazing place to chill out and spend the whole day.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Food courts and eateries",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Inexpensive university food courts and a 24 hours Starbucks.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Nice ambiance and amenities, green and soothing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Town Green",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It's wonderful place with green.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Study spaces",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "Sometimes I group study here with my friends. Most frequent visit the place near to exam time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Food courts and eateries",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Good dining place with airy eateries.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Environmental": "+"
+    },
+    "quote": "Great space, plenty of space and greenary.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Ample parking spaces and accessible to the handicaped.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Sports and culture venues",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The auditorium is big and spacious. Is very comfortable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Technical": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The toilet seats look at least 20 years old! Very unhygienic!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "The meal plan is compulsory but definitely not worth it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Very stingy and very filthy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Have all facilities needed for student life",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "have guest rooms for parents of students can come and visit their children",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Town Green",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "Beautiful green field",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Utown is so quite but still very beautiful!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "last days of my stay on campus, hope to visit and see the vibe of campus life again in the near future!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Our home for nearly 3 months.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Very clean environment.. So much greenery... Peaceful and serene..",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Town Green",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Watching frisbee games for the first time..",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Sports and culture venues",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The UTown auditorium is a popular gathering place for functions and lectures.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Town Green",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Contextual": "-"
+    },
+    "quote": "It looks like it doesn't belong here and just like a random thing has fallen down from somewhere else.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Town Green",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "makes the lawn ugly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "it is definitely a privileged experience in my University life that I'll never forget",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Staying in UTown Residence (UTR) provides great convenience to get to classes, buy food at various cuisines nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Study spaces",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "to study at Education Resource Centre until late hours",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "it is very difficult for local students to get a room in UTR",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Nice and pleasant place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Room is fairly clean, common amenities (e.g., lifts, toilets, pantries, lounges) are well maintained.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "Located right in the heart of Utown means easy accessibility to a lot of facilities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Nearest public bus stop runs buses 33 and 196 which connects to Buona Vista and Clementi stations.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Modern design yet calming and tranquil ambience during the night.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Study spaces",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It accommodates students well with many facilities such as LTs, studying rooms",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Has been taking these for granted as I use them daily.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Study spaces",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Lots of facilities including study areas and space for activities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Nice and quiet place on weekend.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "Modern building within NUS.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Food courts and eateries",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Food options are decent and prices are reasonable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the toilet condition needs attention. The floor was generally wet, some stalls had water continuously running",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The toilets also felt rather dark due to the grey tiles, creating a gloomy atmosphere.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Hope maintenance standards can be improved.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Town Green",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Visited the field and the foodcourt, that is a good place and suitable for students.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Good for exchange students and has a good community of people.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the non ac rooms are 🤨",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Like a big town on its own, with eateries, gym, etc.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "UTown feels like “new town”",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The administration is confusing and poorly organised.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "-",
+      "Economic": "-"
+    },
+    "quote": "students paying exactly the same accommodation fee receive rooms of very different quality",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Others have a single window, much less daylight and feel significantly smaller.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "my request was rejected without any real solution",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Not to mention the extreme noise you need to live with bringer in the lower floors.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "one of few places where public and students can park their cars",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Food courts and eateries",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "The foodcourt is really the STAR attraction.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Food courts and eateries",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "2 Foodcourts here with a wide variety of food.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Food courts and eateries",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "they are also open on Public holidays",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "only open to students not public",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "decent dorm that comes with food, lodging and some courses I think, kid enjoys parents happy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "UTown Residence at the National University of Singapore is a pleasant and comfortable place to stay",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The area is generally quiet, clean, and well maintained, with plenty of greenery and open spaces around the residence.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are food outlets, cafés, and dining options nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The shuttle bus service is another useful feature of staying at UTown Residence.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The residence also has a lively atmosphere, with many students living, studying, and socialising in the area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "UTown Residence",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "When there are many visitors, the environment may become more crowded and less peaceful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "It's large, spacious, open and welcoming.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place for students to get together to watch concerts, do projects, or have fun as a group",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Sports and culture venues",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The Stephen Riady Centre is a great place for students to gather. It feels like a community centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Sports and culture venues",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It's also pretty large and open, so it can cater to large crowds and not feel too cramped.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Sports and culture venues",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "there is a recreational pool you can chill in with friends, as well as a well equipped gym and multiple sport halls",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Noisy and hot place situated in the middle of an urban jungle.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "The incessant amount of noise coming from some cheerleading group with their loudspeaker music is enough to hurt your eardrums.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Sports and culture venues",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The place to be for modern dance, dikir barat, hip hop, pop lock etc.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "my home for such an incredible 1.5 years",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "they literally have anythinv in here to support your study and living causes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "minus is just a lot of tourist from a particular country during summer and labour day holiday",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Comfortable space to hangout, study, or just simply rest.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "A vibrant community Carrying the precious memory of my exchange semester",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

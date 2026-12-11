@@ -6,17 +6,15 @@ What experts write and what the public says about buildings in Singapore, compar
 
 This site shows what the product should do. It is not the finished product. If SIA wants a live, always-updated version, developers can build it from this.
 
-- **Map.** The award-winning buildings from our original prototype, with real names, locations and award details. Only three have real comment data so far; the rest are shown as "not yet analysed".
-- **Three deep dives with real data**, each picked to show a different kind of gap:
-  - **Fortune Centre**: the public talks about it, experts don't.
-  - **Marina Bay Sands**: both talk about it.
-  - **Touching Eden House**: experts talk about it, the public doesn't. It is a private home, so its 3D model is illustrative and the site never shows its address or exact location.
-- **3D models** for the three deep dives, with labelled parts you can click to see what each part is.
+- **Map.** The award-winning buildings from our original prototype, with real names, locations and award details, coloured by the tagged comment data.
+- **Deep dives in tiers**, made by one pipeline command (`pipeline/run_case.py`): places with 30+ public comments whose comments single out at least 5 drawn parts (3+ comments each) get a full deep dive with a part-by-part explorer drawing; other places with 15+ get a basic deep dive; fewer than 15 a general page with a note.
+- **Three manual deep dives**: Marina Bay Sands, Fortune Centre and Bishan-Ang Mo Kio Park were made by hand to shape the pipeline for different kinds of place (a landmark, a mall, a park). They sit outside the tiers and the pipeline leaves them as they are.
+- **Touching Eden House** is a private home, so the site never shows its address or exact location. With no public comments it is tier 3: a general page only.
 - **Award trends.** Which of the 10 values SIA Design Award and President's Design Award juries focus on over the years, based on the real award write-ups.
 
 Data is collected once and tagged once. We are not building a scraper that runs on a schedule.
 
-> Some numbers are still placeholders. The building list and awards are real; comment counts for the three deep dives will be replaced once tagging is done.
+> The building list, awards and comment counts are real. Places with fewer than 15 public comments say so on their page.
 
 ## Run the site
 
@@ -33,7 +31,7 @@ Test the pipeline (no API keys needed): `npm run test:pipeline`
 
 ```
 src/
-  App.tsx, main.tsx     React wrapper: puts the page on screen, adds the 3D viewer
+  App.tsx, main.tsx     React wrapper: puts the page on screen
   artifact/             the site itself, ported from our prototype
     markup.html         page structure
     app.js              everything the page does (map, building pages, Award trends)
@@ -45,8 +43,7 @@ src/
       eras.json         era names and readings for Award trends
       photos.json       photo credits (images in public/photos/)
       quotes.json       real quotes with source links (written by pipeline/export_quotes.py)
-      sites/            3D models for the three deep dives
-  deepdive/             3D viewer (three.js)
+      sites/            drawing models the case-study explorers are drawn from
 pipeline/               Python, run once by hand
   build_buildings.py    cg.json -> public/data/buildings.json
   scrape_public.py      Google and Tripadvisor reviews (needs API keys in .env)
@@ -58,8 +55,8 @@ pipeline/               Python, run once by hand
   scrape_expert.py      SIA and PDA award write-ups -> awards.json
   filter_basic.py       removes short, spam and duplicate comments; blanks personal names (PDPA)
   codebook.json         the 10 values and how to tag them
-  fetch_osm.py          building shapes from OpenStreetMap for the 3D models
-  model_fortune_centre.py, illustrative_house.py   hand-built 3D detail
+  fetch_osm.py          building shapes from OpenStreetMap for the drawing models
+  model_fortune_centre.py   hand-built model of Fortune Centre (its explorer drawing)
 public/data/buildings.json   building list the scrapers use
 docs/DATA_FORMAT.md     field-by-field format of the data files
 ```
@@ -82,7 +79,7 @@ Most features live in the same three files (`markup.html`, `app.js`, `artifact.c
 
 - Google and Tripadvisor return only a few reviews per place, and Google limits storing review text.
 - Reviewer names are never stored, and names inside comments are blanked (PDPA).
-- 3D building shapes © OpenStreetMap contributors.
+- Explorer drawings made from OpenStreetMap data © OpenStreetMap contributors.
 
 ## Raw data (team only)
 

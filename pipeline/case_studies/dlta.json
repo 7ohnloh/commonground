@@ -1,0 +1,62 @@
+{
+ "_note": "Settings for the Delta Sport Centre case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Delta Sport Centre",
+ "building_id": "dlta",
+ "type": "building",
+ "out_dir": "src/artifact/data/dlta-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Delta Sport Centre as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Swimming pools",
+   "description": "The 50 m lap pool, teaching pool and wading pool, with changing rooms",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Gym",
+   "description": "The gym on the 3rd floor above the pool",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Pickleball and outdoor courts",
+   "description": "The partly sheltered pickleball courts, futsal court and hockey pitch",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground"
+  },
+  {
+   "name": "Badminton hall",
+   "description": "The indoor multi-purpose hall with badminton courts",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Delta Sport Centre\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Swimming pools, Gym, Pickleball and outdoor courts, Badminton hall"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Swimming pools",
+   "Gym",
+   "Pickleball and outdoor courts",
+   "Badminton hall"
+  ]
+ },
+ "tier": 2
+}

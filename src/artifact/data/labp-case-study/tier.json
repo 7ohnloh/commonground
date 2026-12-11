@@ -1,0 +1,7 @@
+{
+ "_note": "Written by pipeline/run_case.py. The page reads it to say why there is no part-by-part view.",
+ "tier": 2,
+ "reason": "comments",
+ "public": 21,
+ "tier1_min": 30
+}

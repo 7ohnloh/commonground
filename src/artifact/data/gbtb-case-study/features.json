@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Gardens by the Bay as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Supertree Grove",
+    "description": "The grove of tall vertical-garden Supertrees and the gardens around them",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Garden Rhapsody light show",
+    "description": "The free nightly light and music show in the Supertree Grove",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "OCBC Skyway and Supertree Observatory",
+    "description": "The paid walkway between the Supertrees and the observation deck on top of one",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Cloud Forest and Flower Dome",
+    "description": "The two cooled glass conservatories with the indoor waterfall and flower displays",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Location and access",
+    "description": "Getting in and out, signs and finding entrances",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

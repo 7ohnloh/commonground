@@ -1,0 +1,70 @@
+{
+ "_note": "Settings for the Singapore Sports Hub case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Singapore Sports Hub",
+ "building_id": "shub",
+ "type": "building",
+ "out_dir": "src/artifact/data/shub-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about the Singapore Sports Hub as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "National Stadium",
+   "description": "The domed stadium with a retractable roof, used for matches and concerts",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "OCBC Arena",
+   "description": "The indoor arena with bookable air-conditioned courts",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "sports"
+  },
+  {
+   "name": "OCBC Aquatic Centre",
+   "description": "The covered competition and training pools and their changing rooms",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Kallang Wave Mall",
+   "description": "The mall at the hub, with shops, food, climbing and water play",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground"
+  },
+  {
+   "name": "Running track and outdoor courts",
+   "description": "The covered running track and outdoor courts around the stadium",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Singapore Sports Hub\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), National Stadium, OCBC Arena, OCBC Aquatic Centre, Kallang Wave Mall, Running track and outdoor courts"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "National Stadium",
+   "OCBC Arena",
+   "OCBC Aquatic Centre",
+   "Kallang Wave Mall",
+   "Running track and outdoor courts"
+  ]
+ },
+ "tier": 2
+}

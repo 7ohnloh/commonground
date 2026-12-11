@@ -1,0 +1,62 @@
+{
+ "_note": "Settings for the East Coast Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "East Coast Park",
+ "building_id": "ecp",
+ "type": "park",
+ "out_dir": "src/artifact/data/ecp-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about East Coast Park as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Marine Cove Playground",
+   "description": "The large playground at Marine Cove with a three-storey slide and toddler zone",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "play"
+  },
+  {
+   "name": "Beach and sea",
+   "description": "The beach, sea views and breeze",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Cycling and running paths",
+   "description": "The coastal path for running, cycling and skating, with bike rentals",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Food and facilities",
+   "description": "The restaurants, coffee shops, BBQ pits and showers near the playground",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"East Coast Park\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Marine Cove Playground, Beach and sea, Cycling and running paths, Food and facilities"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Marine Cove Playground",
+   "Beach and sea",
+   "Cycling and running paths",
+   "Food and facilities"
+  ]
+ },
+ "tier": 2
+}

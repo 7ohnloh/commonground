@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Jurong Lake Gardens as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Grasslands and Lone Tree",
+    "description": "The field of tall grasses with bird hides, mounds and the Lone Tree sculpture",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Garden House",
+    "description": "The glass-walled Garden House with halls, toilets and rest areas",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Children's play areas",
+    "description": "The nature-themed play zones and the Children Discovery Area",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Therapeutic Garden",
+    "description": "The quiet garden designed for rest, with sensory planting and seating",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Lake and access",
+    "description": "The lake, its views, and getting there by MRT, bus or car",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

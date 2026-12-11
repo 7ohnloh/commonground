@@ -440,7 +440,7 @@ export function initArtifact() {
     RD.b = b;
     $('svName').textContent = b.name;
     const yr = b.year ? (/Park|Zoo|Gardens/.test(b.type+b.name) ? 'Opened ' : 'Completed ')+b.year : '';
-    $('svSub').textContent = [title(b.area), b.type, yr, fmt(b.P)+' public comments · '+fmt(b.E)+' expert sources'+(b.P < THIN || b.E < 3 ? ' (thin evidence)' : '')].filter(Boolean).join(' · ');
+    $('svSub').textContent = [title(b.area), b.type, yr, fmt(b.P)+' public comments · '+fmt(b.E)+' expert sources'].filter(Boolean).join(' · ');
     const I = INFO[b.id] || ['—','—','—','—','—','—','—'];
     $('svStory').textContent = I[6] || ''; $('svPhoto').innerHTML = photoHTML(b); $('svAwards').innerHTML = awardsHTML(b);
     const ph = s => `<span class="ph">[${s}]</span>`;
@@ -491,7 +491,7 @@ export function initArtifact() {
     const col = (h, rows) => `<div><div class="mono" style="color:var(--ink)">${h}</div><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
     const mrt = c.mrt ? esc(c.mrt.name)+(c.mrt.code?' ('+esc(c.mrt.code)+')':'')+' · '+c.mrt.m+' m, ~'+c.mrt.min+' min walk' : null;
     const bus = c.bus ? esc(c.bus.name)+' · '+c.bus.m+' m, ~'+c.bus.min+' min walk' : null;
-    const near = c.near ? c.near.mrt+' MRT/LRT stations within 800 m; '+c.near.bus+' bus stops within 400 m' : null;
+    const near = c.near ? c.near.mrt+' MRT/LRT '+(c.near.mrt===1?'station':'stations')+' within 800 m; '+c.near.bus+' bus '+(c.near.bus===1?'stop':'stops')+' within 400 m' : null;
     $('svCtx').innerHTML =
       col('Where', [['Area', esc(title(b.area))+' <span style="color:var(--muted)">(URA)</span>'], ['MRT', mrt||dash()], ['Bus', bus||dash()], ['Catchment', near||dash()]]) +
       col('What', [['Type', esc(b.type)], ['Programme', dash(c.programme)], ['Size', dash(c.size)]]) +
@@ -609,7 +609,10 @@ export function initArtifact() {
   MBS.cache = {};
   const mbsData = (id = 'mbs') => (MBS.cache[id] || (MBS.cache[id] = CASE_FILES[id]().then(([t,f,c,m,x,kf,xp,tr,pk]) =>
     ({ tags:t.default, features:f.default, comments:c.default, meta:m.default, findings:x.default, keyfindings:kf.default,
-       explorer:xp ? xp.default : null, tier:tr ? tr.default : null, picks:pk ? pk.default : null })))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
+       explorer:xp ? xp.default : null, tier:tr ? tr.default : null, picks:pk ? pk.default : null })).then(D=>{
+      // The sheet's "Not enough data" (fewer than 3 public comments and no expert text) reads as "Rarely mentioned".
+      ['values','features','parts'].forEach(k=>(D.findings[k]||[]).forEach(f=>{ if (f.category==='not_enough_data') f.label = 'Rarely mentioned'; }));
+      return D; }))); // explorer.json: drawing made from the 3D model by pipeline/case_draw_explorer.py (not MBS)
   // "Sources behind this" on a case-study page lists every comment in the sheet (data/<id>-case-study/comments.json),
   // not only the few excerpts in quotes.json. Other buildings keep the quotes.json list.
   const _renderQuotes = renderResources;
@@ -667,7 +670,7 @@ export function initArtifact() {
     return f && Object.assign({}, f, { part:id, features:[{ feature:n, category:f.category }] }); };
   const MBSCAT = { common_ground:'Common ground', contrasting:'Contrasting', public_mainly:'Mainly public', expert_mainly:'Mainly experts', thin:'Thin evidence', none:'No tagged comments',
     // Current categories from pipeline/mbs_export_sheet.py (the sheet's Key findings rules); the ones above are kept as fallbacks.
-    mostly_public:'Mostly public', mostly_expert:'Mostly expert', public_only:'Public only', expert_only:'Expert only', agree_negative:'Agree (negative)', shared:'Shared', not_enough_data:'Not enough data' };
+    mostly_public:'Mostly public', mostly_expert:'Mostly expert', public_only:'Public only', expert_only:'Expert only', agree_negative:'Agree (negative)', shared:'Shared', not_enough_data:'Rarely mentioned' };
   // Value findings from the sheet: labels, gaps and thin flags from findings.json "values", in the order and with the
   // hand-written "What the data shows" text of keyfindings.json. Used by the Key findings box, the Summary and the chart tips.
   const MBSVG = [
@@ -676,7 +679,7 @@ export function initArtifact() {
     { k:'exp', tag:'Mostly expert', cats:['mostly_expert','expert_only'], c:'var(--exp)', tc:'var(--exp-d)', note:'Experts raise it far more than the public (40+ points), or only experts do.' },
     { k:'contrast', tag:'Contrasting', cats:['contrasting'], c:'#141414', tc:'#141414', note:'Both raise it, but one side is positive overall and the other negative.' },
     { k:'neg', tag:'Agree (negative)', cats:['agree_negative'], c:'#141414', tc:'#141414', note:'Both raise it, and both are negative overall.' },
-    { k:'none', tag:'Not enough data', cats:['not_enough_data'], c:'#8A8375', tc:'#5F5A50', note:'Too few comments on either side to compare.' }
+    { k:'none', tag:'Rarely mentioned', cats:['not_enough_data'], c:'#8A8375', tc:'#5F5A50', note:'In fewer than 3 comments.' }
   ];
   function mbsValues(){
     const F = MBS.data.findings.values, kf = (MBS.data.keyfindings && MBS.data.keyfindings.values) || [];
@@ -684,9 +687,9 @@ export function initArtifact() {
     return order.map(v=>{ const f = F.find(o=>o.value===v), t = kf.find(o=>o.value===v); return f && Object.assign({}, f, { text:t ? t.text : '' }); }).filter(Boolean);
   }
   const mbsGroup = f => MBSVG.find(g=>g.cats.includes(f.category)) || MBSVG[MBSVG.length-1];
-  // A value's name with the thin flag, e.g. "Technical (thin)". Public-only / expert-only values sit in the "Mostly" column
-  // without a qualifier; the chart tip still gives their exact label.
-  const mbsValName = f => f.value + (f.thin ? ' (thin)' : '');
+  // A value's name as listed in the Key findings columns. The sheet's thin flag (under 20 comments on a value) is not shown:
+  // tiers already keep places with too few comments off the deep dive. The chart tip still gives the exact label.
+  const mbsValName = f => f.value;
   // Biggest gap = the widest "mostly public / mostly expert" value, preferring ones that are not thin.
   const mbsGap = vals => { const m = vals.filter(f=>f.category==='mostly_public' || f.category==='mostly_expert');
     return (m.filter(f=>!f.thin).length ? m.filter(f=>!f.thin) : m).sort((a,b)=>b.gap-a.gap)[0] || null; };
@@ -725,7 +728,7 @@ export function initArtifact() {
     return (MXP[id] = { f, tags, feats, pub, exp, p:f.public ? f.public.share_of_all : 0, e:f.expert ? f.expert.share_of_all : 0 });
   }
   const mbsTop = (s, k=2) => s.ranked.slice(0,k).map(o=>o.v);
-  const mbsSay = (s, who) => { const u = who==='expert' ? ['text','texts'] : ['comment','comments']; return !s.n ? `No ${who} ${u[1]} are tagged to this part yet.` :
+  const mbsSay = (s, who) => { const u = who==='expert' ? ['text','texts'] : ['comment','comments']; return !s.n ? `No ${who} ${u[1]} are about this part.` :
     `${s.n} ${who} ${u[s.n===1?0:1]}, most often about ${mbsTop(s,2).join(' and ')}` + (s.ranked[0] ? ` (${s.ranked[0].pos} positive, ${s.ranked[0].neg} negative on ${s.ranked[0].v}).` : '.'); };
   const clip = (s, n) => s.length > n ? s.slice(0, s.lastIndexOf(' ', n-1)).replace(/[,;:(\s]+$/,'')+'…' : s;
   const firstSentence = s => { const m = String(s||'').match(/^.*?[.;](\s|$)/); return (m ? m[0] : String(s||'')).replace(/[;.]\s*$/,'.').trim(); };
@@ -738,7 +741,7 @@ export function initArtifact() {
     // The line under the name uses the same case-study counts, so it matches the fingerprint and findings.
     const P = RD.b.P, E = RD.b.E;
     $('svSub').textContent = $('svSub').textContent.replace(/[\d,]+ public comments · [\d,]+ expert sources( \(thin evidence\))?/,
-      fmt(P)+' public comments · '+fmt(E)+' expert texts'+(P < THIN || E < 3 ? ' (thin evidence)' : ''));
+      fmt(P)+' public comments · '+fmt(E)+' expert texts');
     const pb = document.querySelector('#rdToggles [data-k=peer]'); pb.textContent = 'Combined'; pb.style.setProperty('--c', '#F05628');
     drawRadar(); mbsSummary(RD.b);
   }
@@ -759,9 +762,9 @@ export function initArtifact() {
       <p class="mvo-intro">Ranked by combined share: the average of the public % and expert % for each value.</p>
       <ol class="mvo-list">${ranked.map((f,n)=>{ const g = mbsGroup(f);
         return `<li><button type="button" class="mvo-row" data-v="${esc(f.value)}" aria-label="${esc(f.value)}: combined ${Math.round(avg(f))}%, public ${f.public.share}%, expert ${f.expert.share}%, ${esc(f.label)}. Open details">
-          ${mbsSplash(f.value)}<span class="nm">${esc(f.value)}<em style="--c:${g.c}">${esc(f.label)}${f.thin ? ' · thin' : ''}</em></span>
+          ${mbsSplash(f.value)}<span class="nm">${esc(f.value)}<em style="--c:${g.c}">${esc(f.label)}</em></span>
           <span class="bs">${bar(f.public.share,'var(--pub)')}${bar(f.expert.share,'var(--exp)')}</span><span class="cb" title="Combined share: (public ${f.public.share}% + expert ${f.expert.share}%) ÷ 2">${Math.round(avg(f))}%</span><span class="go" aria-hidden="true">›</span></button></li>`; }).join('')}</ol>
-      <p class="mvd-foot">Click a value here or on the chart for its detail. Thin = fewer than 20 comments in all on that value. Only ${b.E} expert texts, so one text moves an expert share by about ${Math.round(100/(b.E||1))} points.</p>`;
+      <p class="mvd-foot">Click a value here or on the chart for its detail. Only ${b.E} expert texts, so one text moves an expert share by about ${Math.round(100/(b.E||1))} points.</p>`;
     $('svSum').querySelectorAll('.mvo-row').forEach(btn=>btn.addEventListener('click',()=>{ MBS.sel = btn.dataset.v; mbsSummary(b); }));
     mbsMarkSel();
   }
@@ -794,14 +797,14 @@ export function initArtifact() {
     const gapLine = f.category==='mostly_public' || f.category==='mostly_expert' ? `${f.gap} points more from ${f.category==='mostly_public'?'the public':'experts'}`
       : f.public.comments && f.expert.comments ? `${f.gap}-point gap` : '';
     $('svSum').innerHTML = `<button type="button" class="mvd-back"><span aria-hidden="true">←</span> All values</button>
-      <div class="mvd-head">${mbsSplash(v)}<span class="nm">${esc(v)}</span><span class="tag" style="--c:${g.c};--tc:var(--ink)">${esc(f.label)}${f.thin ? ' · thin' : ''}</span></div>
+      <div class="mvd-head">${mbsSplash(v)}<span class="nm">${esc(v)}</span><span class="tag" style="--c:${g.c};--tc:var(--ink)">${esc(f.label)}</span></div>
       ${gapLine ? `<p class="mvd-gap">${esc(gapLine)}${v===(gap&&gap.value) ? ' · the biggest gap on this building' : ''}</p>` : ''}
       <div class="mvd-rows">${row('Public', f.public, b.P, 'comments', 'var(--pub)')}${row('Expert', f.expert, b.E, 'texts', 'var(--exp)')}</div>
       ${f.text ? `<div class="mvd-sec"><div class="k">What the data shows</div><p>${esc(f.text)}</p></div>` : ''}
       <div class="mvd-sec"><div class="k">In their words</div>
         <div class="ex"><i style="background:var(--pub);border-radius:50%"></i><span data-q="Public" aria-live="polite">${quote('Public')}</span></div>
         <div class="ex"><i style="background:var(--exp);transform:rotate(45deg)"></i><span data-q="Expert" aria-live="polite">${quote('Expert')}</span></div></div>
-      <p class="mvd-foot">Click any value on the chart to see it here. Thin = fewer than 20 comments in all on that value. Only ${b.E} expert texts, so one text moves an expert share by about ${Math.round(100/(b.E||1))} points.</p>`;
+      <p class="mvd-foot">Click any value on the chart to see it here. Only ${b.E} expert texts, so one text moves an expert share by about ${Math.round(100/(b.E||1))} points.</p>`;
     $('svSum').querySelector('.mvd-back').addEventListener('click',()=>{ MBS.sel = null; mbsSummary(b); });
     $('svSum').querySelectorAll('[data-q]').forEach(el=>el.addEventListener('click', ev=>{ const bt = ev.target.closest('.qnav button'); if (!bt) return;
       const w = bt.dataset.w, n = Q[w].length; qi[w] = (qi[w] + Number(bt.dataset.d) + n) % n;
@@ -848,9 +851,9 @@ export function initArtifact() {
     if (say) say.innerHTML = side('public','Public','var(--pub)', M.counts.public_comments, 'comments') + side('expert','Expert','var(--exp)', M.counts.expert_texts, 'texts');
     const s = pct(b,i), oldC = $('rtip').querySelector('.comb'); if (oldC) oldC.remove();
     if (say) say.insertAdjacentHTML('afterend', `<div class="comb mv-comb"><span class="h">Combined</span><span class="mv-big">${Math.round((s.p+s.e)/2)}%</span><span class="th">public and expert averaged</span></div><p class="comb" style="margin:8px 0 0;font-size:12px;color:#8C877D">Click for the full detail beside the chart.</p>`);
-    // Category label = the sheet's finding for this value (findings.json values), e.g. "Mostly expert (thin)".
+    // Category label = the sheet's finding for this value (findings.json values), e.g. "Mostly expert".
     const fv = MBS.data.findings.values.find(o=>o.value===v), cat = $('rtip').querySelector('.cat');
-    if (cat && fv){ const g = mbsGroup(fv); cat.textContent = fv.label + (fv.thin ? ' (thin)' : ''); cat.style.setProperty('--c', g.c); } // dot in the Key findings card's colour, text stays dark
+    if (cat && fv){ const g = mbsGroup(fv); cat.textContent = fv.label; cat.style.setProperty('--c', g.c); } // dot in the Key findings card's colour, text stays dark
     const tip = $('rtip'), card = tip.parentElement.getBoundingClientRect(), r = node.getBoundingClientRect();
     let x = r.left - card.left + 16, y = r.top - card.top - tip.offsetHeight/2;
     if (x + tip.offsetWidth > card.width - 10) x = r.left - card.left - tip.offsetWidth - 10;
@@ -862,21 +865,24 @@ export function initArtifact() {
   // expert shares as one 20-number vector, compared by cosine similarity ("% shape match"); only buildings with both sides.
   // Like that page it reads cg.json, so for MBS it uses cg.json's numbers, not the case-study sheet (to be aligned later).
   // Returns { similar, different }, each { id, name, match (0–100), sample, shape: combined share per value, 0–100 }.
+  // A place with no expert texts (e.g. Fort Canning) is matched on its public shares alone, against places with 15+
+  // public comments (enough for a deep dive), so the box always has a real comparison.
   function mbsTwins(b){
+    const one = !b.E;
     const share = (x, k) => x[k].map(v => x[k==='pub'?'P':'E'] ? v / x[k==='pub'?'P':'E'] : 0);
     const unit = v => { const n = Math.hypot(...v) || 1; return v.map(x => x / n); };
-    const vec = x => unit([...share(x,'pub'), ...share(x,'exp')]);
-    const L = CG.buildings.filter(x => x.P > 0 && x.E > 0), me = L.find(x => x.id === b.id);
+    const vec = x => unit(one ? share(x,'pub') : [...share(x,'pub'), ...share(x,'exp')]);
+    const L = CG.buildings.filter(x => one ? x.P >= 15 : x.P > 0 && x.E > 0), me = L.find(x => x.id === b.id);
     if (!me || L.length < 3) return null;
     const u = vec(me), ranked = L.filter(x => x !== me).map(x => { const w = vec(x); return [x, u.reduce((s,v,i)=>s+v*w[i],0)]; }).sort((a,c)=>c[1]-a[1]);
     const out = ([x, sim]) => ({ id:x.id, name:x.name, match:Math.round(sim*100), sample:(x.P && !x.pubReal) || (x.E && !x.expReal),
-      shape: DIMS.map((_,i)=>((x.P?x.pub[i]/x.P:0)+(x.E?x.exp[i]/x.E:0))/2*100) });
-    return { similar: out(ranked[0]), different: out(ranked[ranked.length-1]), basis: me };
+      shape: DIMS.map((_,i)=>one ? (x.P?x.pub[i]/x.P*100:0) : ((x.P?x.pub[i]/x.P:0)+(x.E?x.exp[i]/x.E:0))/2*100) });
+    return { similar: out(ranked[0]), different: out(ranked[ranked.length-1]), basis: me, one };
   }
   function mbsTwinsDraw(){
     const b = RD.b, m = !!(b && b.mbsCase), sec = document.querySelector('#sentimentView section.radar');
     let box = $('rdTwin');
-    if (!m){ if (box) box.hidden = true; return; }
+    if (!m || !mbsTwins(b)){ if (box) box.hidden = true; return; } // no match to show: no box, not a placeholder
     if (!box){ box = document.createElement('div'); box.id = 'rdTwin'; box.className = 'twin'; sec.querySelector('.rtip').before(box); }
     box.hidden = false;
     const tw = mbsTwins(b) || {}, fit = v => { const mx = Math.max(...v, .0001); return v.map(x => x/mx*100); }; // each shape scaled to its own largest value, as on Value shapes
@@ -890,7 +896,7 @@ export function initArtifact() {
       <div class="tx"><span class="k">${title}</span><span class="nm">${t && t.name ? `<a href="#sentiment-${esc(t.id)}">${esc(t.name)}</a>` : 'Coming soon'}</span><span class="sub">${t && t.name ? `${t.match}% shape match${t.sample ? ' (sample)' : ''}` : sub}</span></div></div>`;
     box.innerHTML = `<div class="tw-hd"><span class="k">Closest and furthest match</span>${mbsTwins(b) ? '' : '<span class="ph">Placeholder</span>'}</div>
       <div class="tw-row">${card('sim','Most similar', 'Closest spiderchart shape', tw.similar)}${card('dif','Most different', 'Furthest spiderchart shape', tw.different)}</div>
-      <p class="tw-note"><span class="tw-sw"></span>${esc(b.name || 'This building')} (combined public and expert)${tw.basis ? ` <span class="tw-sw tw-b"></span>The other building. Matched as on the <a href="#value-shapes">Value shapes</a> page, which still uses ${esc(b.name)}'s earlier numbers (${tw.basis.P} public, ${tw.basis.E} expert).` : '. The comparison will come from the building comparison page, still in progress.'}</p>`;
+      <p class="tw-note"><span class="tw-sw"></span>${esc(b.name || 'This building')} (${tw.one ? 'public comments' : 'combined public and expert'})${tw.one && tw.basis ? ` <span class="tw-sw tw-b"></span>The other building. No expert texts were found for this place, so it is matched on public comments only, against places with 15+ public comments.` : tw.basis ? ` <span class="tw-sw tw-b"></span>The other building. Matched as on the <a href="#value-shapes">Value shapes</a> page, which still uses ${esc(b.name)}'s earlier numbers (${tw.basis.P} public, ${tw.basis.E} expert).` : '. The comparison will come from the building comparison page, still in progress.'}</p>`;
   }
   { const _dr = drawRadar; drawRadar = function(){ _dr(); mbsTwinsDraw(); }; }
 
@@ -911,7 +917,7 @@ export function initArtifact() {
     // Key findings sentence for one side: its top values by share, which ones are almost all positive, which is most mixed.
     function mbsOneLead(vals, side, and){
       const u = side==='public' ? 'comments' : 'texts', who = side==='public' ? 'The public' : 'Experts';
-      const rows = vals.map(f=>({ v:f.value, thin:f.thin, ...f[side] })).filter(o=>o.comments && !o.thin);
+      const rows = vals.map(f=>({ v:f.value, cat:f.category, ...f[side] })).filter(o=>o.comments && o.cat!=='not_enough_data');
       if (!rows.length) return `Only a few ${side} ${u} are tagged so far: too few to read a pattern.`;
       const top = rows.slice().sort((a,b)=>b.share-a.share).slice(0,3);
       const pos = rows.filter(o=>o.comments>=5 && o.negative/o.comments<=.1).sort((a,b)=>b.comments-a.comments).slice(0,2).map(o=>o.v);
@@ -920,7 +926,7 @@ export function initArtifact() {
         mix ? `${esc(mix.v)} is the most mixed (${mix.negative} of ${mix.comments} negative)` : ''].filter(Boolean).join('; ');
       return `${who} mostly raise <b>${esc(and(top.map(o=>o.v)))}</b> (in ${and(top.map(o=>o.share+'%'))} of ${u}).` +
         (tone ? ` ${tone.charAt(0).toUpperCase()+tone.slice(1)}.` : '') +
-        ` No ${side==='public' ? 'expert texts' : 'public comments'} yet, so this can't be compared with ${side==='public' ? 'experts' : 'the public'}.`;
+        ` No ${side==='public' ? 'expert texts' : 'public comments'} were found for this place, so this shows ${side==='public' ? 'the public’s' : 'experts’'} view only.`;
     }
     function topFind(){
       const b = RD.b;
@@ -928,7 +934,7 @@ export function initArtifact() {
       // Groups, order and gap come from the MBS sheet (findings.json values, keyfindings.json order).
       const vals = mbsValues(), inG = k => vals.filter(f=>mbsGroup(f).k===k), gap = mbsGap(vals);
       const and = a => a.length < 2 ? a.join('') : a.slice(0,-1).join(', ')+' and '+a[a.length-1];
-      const both = inG('shared').filter(f=>!f.thin).map(f=>f.value);
+      const both = inG('shared').map(f=>f.value);
       // One side only (e.g. Fortune Centre: public comments, no expert texts): nothing to compare, so the sentence
       // describes what that side raises and how, and the columns that need both sides (Shared, the other side's) drop out.
       const C = MBS.data.meta.counts, one = !C.expert_texts && C.public_comments ? 'public' : !C.public_comments && C.expert_texts ? 'expert' : null;
@@ -1041,7 +1047,7 @@ export function initArtifact() {
     const base = renderSentiment;
     // Deep-dive tiers (pipeline/run_case.py): 30+ public comments get the explorer, 15-29 a deep dive without it
     // (a line says why), fewer than 15 keep the general page with a note under the name.
-    const TIER2 = 15, OWN_DEEP_DIVE = ['touching-eden-house']; // a deep dive of its own (3D viewer), not a tier-3 page
+    const TIER2 = 15, OWN_DEEP_DIVE = []; // ids with a deep dive of their own instead of a tier-3 page: none now
     const note = (id, cls, place) => { let e = $(id); if (!e){ e = document.createElement('p'); e.id = id; e.className = cls; e.hidden = true; place(e); } return e; };
     const tierNote = note('svTierNote', 'sv-tier-note', e=>$('svSub').after(e));
     const mxNone = note('mxNone', 'mx-none', e=>$('mx').before(e));
@@ -1062,7 +1068,7 @@ export function initArtifact() {
       topFind(); topCtx(b); topCrumb(b); setTop();
       // The building explorer: MBS's hand-drawn axonometric, or the drawing made from the building's 3D model (explorer.json).
       mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer){ const t = d.tier;
-        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : `Not enough comments for a part-by-part view: ${fmt(t.public)} public comments (needs ${t.tier1_min}+).`; mxNone.hidden = false; }
+        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : t.reason === 'parts' ? `No part-by-part view: the comments single out ${t.parts} ${t.parts===1?'part':'parts'} with ${t.part_min}+ comments each (needs ${t.parts_min}).` : `Not enough comments for a part-by-part view: ${fmt(t.public)} public comments (needs ${t.tier1_min}+).`; mxNone.hidden = false; }
         return; } mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
     };
   })();
@@ -1100,10 +1106,10 @@ export function initArtifact() {
     STEPS.forEach(id=>{ const x = mxPart(id), main = x.feats[0];
       D[id] = { name:NAME[id][0], short:NAME[id][1], x,
         kick:`${x.pub.n} public ${x.pub.n===1?'comment':'comments'} · ${x.exp.n} expert ${x.exp.n===1?'text':'texts'}`,
-        ctx: main ? main.description : 'No feature description in the case-study sheet yet.',
+        ctx: main ? main.description : id === 'access' ? 'The paths, roads and open ground around the place, where people arrive.' : 'Part of the place as drawn.',
         fn: x.feats.map(f=>f.name),
-        hp: x.pub.n ? `${x.pub.n} ${x.pub.n===1?'comment':'comments'} · mostly ${mbsTop(x.pub,2).join(', ')}` : 'No comments tagged yet',
-        he: x.exp.n ? `${x.exp.n} ${x.exp.n===1?'text':'texts'} · mostly ${mbsTop(x.exp,2).join(', ')}` : 'No expert texts tagged yet',
+        hp: x.pub.n ? `${x.pub.n} ${x.pub.n===1?'comment':'comments'} · mostly ${mbsTop(x.pub,2).join(', ')}` : 'No public comments about this part',
+        he: x.exp.n ? `${x.exp.n} ${x.exp.n===1?'text':'texts'} · mostly ${mbsTop(x.exp,2).join(', ')}` : 'No expert texts about this part',
         pub:[mbsSay(x.pub,'public'), x.pub.quotes.slice(0,3)],
         exp:[mbsSay(x.exp,'expert'), x.exp.quotes.slice(0,3)] };
     });
@@ -1166,7 +1172,7 @@ export function initArtifact() {
     }
 
     const NOTE = `From the ${XP ? esc(XP.building) : 'MBS'} case-study sheet (exported ${esc(MBS.data.meta.exported)}): comments tagged to this part by feature. One comment can touch several parts and values.`;
-    const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)}${t.thin ? ' · thin evidence' : ''} <small>${t.p}% of public comments · ${t.e}% of expert texts</small></span>`; };
+    const pill = id => { const t = T[id], TY = TYPES[t.t]; return `<span class="mxb-type${TY.split ? ' split' : ''}${t.thin || t.t==='thin' ? ' thin' : ''}" style="--tc:${TY.c}">${esc(t.label || TY.label)} <small>${t.p}% of public comments · ${t.e}% of expert texts</small></span>`; };
     const kk = id => `Part ${String(STEPS.indexOf(id)+1).padStart(2,'0')} of ${String(STEPS.length).padStart(2,'0')}`;
     const qli = (q, src) => `<li>“${esc(q)}”${src ? `<span>${esc(src)}</span>` : ''}</li>`;
     function showCard(id, stepMode){
@@ -1306,7 +1312,7 @@ export function initArtifact() {
     const V = MBS.data.meta.values, vcol = v => DCOL[DIMS.indexOf(v)] || '#999';
     function cardB(id, stepMode){
       const d = D[id], x = d.x, k = STEPS.indexOf(id)+1, t = T[id], TY = TYPES[t.t];
-      const top2 = s => mbsTop(s,2).join(' & ') || 'nothing yet';
+      const top2 = s => mbsTop(s,2).join(' & ') || 'no one value';
       const lensOne = w => {
         const pub = w==='pub', s = pub ? x.pub : x.exp, col = pub ? 'var(--pub)' : 'var(--exp)', colT = pub ? 'var(--pub-t)' : 'var(--exp-t)';
         const ranked = s.ranked.slice(0,5);
@@ -1329,7 +1335,7 @@ export function initArtifact() {
         const ranked = s.ranked.slice(0,5);
         return `<div class="mxb-one mxb-v2" style="--bc:${col}">
           <p class="mxb-lead2">${s.n===1 ? `The values the 1 ${unit} mentions.` : `How many of the ${s.n} ${unit} mention each value. One can mention several.`}</p>
-          <p class="mxb-sum">Most often about ${mbsTop(s,2).map(v=>`<b>${esc(v)}</b>`).join(' and ') || 'nothing yet'}.</p>
+          <p class="mxb-sum">Most often about ${mbsTop(s,2).map(v=>`<b>${esc(v)}</b>`).join(' and ') || 'no one value'}.</p>
           <div class="mxb-vt">${ranked.map(o=>{ const neu = Math.max(0, o.n - o.pos - o.neg), w = k => (k/s.n*100).toFixed(1);
             return `<div class="r"><span class="v" style="--c:${vcol(o.v)}">${esc(o.v)}</span><span class="tr"><i class="ps" style="width:${w(o.pos)}%"></i><i class="ng" style="width:${w(o.neg)}%"></i><i class="nu" style="width:${w(neu)}%"></i></span><b>${o.n} of ${s.n}</b><em>${o.pos} positive · ${o.neg} negative${neu ? ` · ${neu} neutral` : ''}</em></div>`; }).join('')}</div>
           <div class="mxb-key"><span class="ps">positive</span><span class="ng">negative</span></div>
@@ -1342,8 +1348,8 @@ export function initArtifact() {
         public:`The public carry the conversation here, mostly about ${esc(top2(x.pub))}; experts say ${x.exp.n ? 'comparatively little' : 'nothing about it in the texts collected'}.`,
         experts:`Experts carry the conversation here, mostly about ${esc(top2(x.exp))}; the public mention it ${x.pub.n ? 'far less' : 'nowhere in the comments collected'}.`,
         contrast:`Both groups raise it but differ on ${esc(x.f.differ_values.slice(0,2).map(o=>o.value+' ('+o.reason+')').join(' and '))}.`,
-        thin:`Only ${x.pub.n} public ${x.pub.n===1?'comment':'comments'} and no expert texts: too little to read a pattern.`,
-        none:'No comments in the case-study sheet are tagged to this part yet.',
+        thin:`Only ${x.pub.n} public ${x.pub.n===1?'comment mentions':'comments mention'} this part.`,
+        none:'No comment is about this part on its own: it is drawn to show the setting.',
         negative:`Both groups raise this part and both lean negative overall${t.agree.length ? ', on '+esc(t.agree.slice(0,3).join(', ')) : ''}.`
       }[t.t];
       const rows = V.map((v,i)=>({v, i, p:x.pub.per[i].n, e:x.exp.per[i].n})).filter(o=>o.p+o.e>0).sort((a,b)=>(x.pub.share[b.i]+x.exp.share[b.i])-(x.pub.share[a.i]+x.exp.share[a.i]));

@@ -1,0 +1,644 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "it's small and quite hilly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "yay to having a dog run in woodlands!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there's a wash area near the entrance too",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "No bench in the dog run. Nearest rubbish bin is across the playground.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There is a water source in the run itself. Adequate space for dogs to run.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "amazing place to watch the sun rise and set /w family and friends!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there are many amenities located at the waterfront",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "its a great place to cycle or go for a jog",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the atmosphere here is very relaxing and calm, letting u unwind and relax",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "do watch out for the monkeys here tho!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "A nice place for a morning walk, and to see Malaysia up close!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "there are many warning signs to report suspicious swimming activities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "the place is quiet with only a few joggers which is very good to have brisk walk or longer walk through Admiralty Park nearby as well",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It's accessible by bus and the place is walkable from the bus stop.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are plenty of seating as well for those who just want to hang around",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "there is not much facility",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "a gentlely sloped and double gated green lawn",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Residents staying nearby can bring their pet dog here and enjoy quality off-leash time together.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "Plenty of pay parking lots, including having EV charging station next to the parks entrance.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There is a bus from the Woodlands interchange and then a small walk up to the Jetty.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "If it rains hard with wind, the jetty might not be a safe place to visit.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "There is parking, toilet and even EV charging available here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Woodlands Waterfront originally had 5 jetties. Today, only this Jetty remains.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "At the park entrance, there is an open carpark & public washrooms.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Environmental": "+"
+    },
+    "quote": "seating made from repurposed mooring anchors adds a touch of maritime heritage",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Environmental": "+"
+    },
+    "quote": "the original warehouse has been converted into a restaurant",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "A peaceful & scenic park in the north with beautiful views across the Johor Strait.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The waterfront promenade is great for walks or just relaxing with the sea breeze.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There’s also a long jetty that’s popular with anglers",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "It’s a bit out of the way without a car",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "food options are limited to just one main restaurant",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there’s a public toilet & drinks vending machines at its entrance",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great park for dogs.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Looks small but is spacious enough for zoomies.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "It is generally clean as pet owners pick up their dogs’ poo",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Dog run",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The place can be improved by having a dustbin outside the dog run",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Woodlands Jetty is a peaceful and quiet place to visit with family and friends, perfect for a calm evening.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "From here, you can enjoy a clear view of Malaysia, making it a great spot for photography.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "It's a beautiful place we can see Singapore and Malaysia at that same time.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Beautiful silent area. We will hear only Air sound, Water sound.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It faces the Straits of Johor, so visitors can actually see Malaysia across the water.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a great place for walking, jogging, or cycling while enjoying the sea breeze",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the 400-metre Woodlands Waterfront Jetty, which is the northernmost point of mainland Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Walking along the jetty is a really nice experience because you get a wide view of the sea and the coastline.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "In the evening, the sunset from the jetty is especially beautiful and creates a calm atmosphere.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There are also open spaces where families can have picnics, as well as a playground where children can play and climb.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it is usually less crowded compared to many other parks in Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "The jetty, which is the centerpiece of the park, was a mooring location for the Malayan/Malaysian Navy when Singapore was still within the federation.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "The bollards at the jetty point out to the place's not-so-distant past.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "it has been pretty popular place for the locals to take selfie, with the backdrop of the viaduct",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "in spite of advisory against fishing at the jetty (posted all over), seems this is just a live and let live policy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Short walking distance from carpark.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Tho not big it's terrain is good not up slope",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "i cycled here yesterday and had a great time! views were amazing and it was super windy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Waterfront promenade",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the park is somewhat connected to admiralty park so you can cycle or walk there",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Woodlands Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "i also saw lots of people fishing at the bridge",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "I do my gardening volunteer work at woodlands waterfront parks",
+    "tagged_by": "Claude (classify.py)"
+  }
+]
