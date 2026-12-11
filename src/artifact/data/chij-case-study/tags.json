@@ -1,0 +1,101 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "beautifully restored colonial buildings, charming courtyards",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "peaceful atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "It becomes very crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "walking distance of City Hall MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "majestic and at the same time beautifully elegant architecture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "houses few dining places",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The location was beautiful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "pleasing aesthetic",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "catching up with friends",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

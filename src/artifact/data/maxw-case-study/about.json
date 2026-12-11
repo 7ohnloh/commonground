@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built as a municipal market on a former Chinese burial ground. Early take-up was poor because licences could not be transferred and unlicensed hawkers traded nearby, so rent-free periods were offered.",
+ "why": [
+  [
+   "Client",
+   "National Environment Agency (landlord, public)"
+  ],
+  [
+   "Designers",
+   "ID Architects (2001 renovation)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hawker centre"
+  ],
+  [
+   "Size",
+   "103 stalls; floor area 3,365 m²"
+  ],
+  [
+   "Features",
+   "Hawker centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1928"
+  ]
+ ],
+ "awards": [
+  "Michelin Bib Gourmand 2016 (Tian Tian stall)"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Maxwell_Food_Centre"
+}

@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Created following a proposal for specialised schools, including an arts school. WOHA fitted many uses on a dense site with a covered, breezy public podium below teaching blocks.",
+ "why": [
+  [
+   "Client",
+   "Ministry of Culture, Community and Youth (public)"
+  ],
+  [
+   "Designers",
+   "WOHA"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Education"
+  ],
+  [
+   "Size",
+   "Campus 5.3 ha (13 acres)"
+  ],
+  [
+   "Features",
+   "Arts school, theatres, retail, public podium"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Students admitted via Direct School Admission"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2009"
+  ]
+ ],
+ "awards": [
+  "Jorn Utzon Award for International Architecture 2011 (Australian Institute of Architects)"
+ ],
+ "sources": "context card (data/context.json), https://wikiwand.com/en/articles/School_of_the_Arts,_Singapore, https://architectureau.com/articles/school-of-the-arts-singapore/"
+}

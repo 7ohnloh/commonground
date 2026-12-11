@@ -1,0 +1,212 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Spacious & very conducive place to study",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "located near to the Admiralty Park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "many food stalls closed down",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Generally prices are very reasonable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "a convenient place for those with night classes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Location is very noticeable and accessible from the bus stop",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The stage is beautifully designed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It is spacious",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The location is next to Woodlands North MRT TEL",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "aircon at most areas",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Well maintained landscapes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "it has 1,111 seats",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "hygiene could be way better improved",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Facilities are relatively new",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "carpark driveway and main admin building is not connected",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The structure is quite grand and beautiful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "my daughter’s graduation ceremony",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Watched RAF 2026 Within, amazing show",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "brings order and high execution to institutional design",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

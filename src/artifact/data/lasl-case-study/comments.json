@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Lovely place for art enthusiasts. The blocks are arranged opposite each other with an open space in the centre for a myriad of activities including musical performances, etc. An awesome place to chill out yet protected from the sun and the rain. Ample parking lots in the basement and a stone throw away from eating outlets. Convenient.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNROTduN1N3EAE!2m1!1s0x31da19bbe54abb45:0xed0ecef2d74379c",
+    "date": "2018-02-15",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-6b17f4141216",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "I passed by this amazing looking building very frequently whenever I am at bugis area. Glad that today I have the opportunity to walk around and admire the building. It's is a Sunday and happy that it's not crowded, it's almost empty and I can easily capture the photo of the building. It's not as big as I expected and maybe if I have the opportunity to visit this place again during weekdays, I will like to see the arts activities taught in this college.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURnMjkteWVBEAE!2m1!1s0x31da19bbe54abb45:0xed0ecef2d74379c",
+    "date": "2018-03-25",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-bd0d72c89efc",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "As a visitor to Singapore, I found LASALLE College of the Arts by chance and was captivated by its architecture. I explored the exterior and took a number of photos, but could not explore inside. Designed by Singapore-based RSP Architects, the campus is an ingenious exercise of reworking space. From the outside, visitors are confronted by a black monolithic exterior of stone and aluminium punctuated with irregularly-shaped windows. This illusion of continuity disappears when visitors enter the building, with its six seven-storey-high buildings, linked by an atrium and sky bridges. In contrast to its exterior, the buildings here are stunningly graphic, with faceted glass walls and individual panels framed in black, each tilting at different angles.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM1MWF2dHRRRRAB!2m1!1s0x31da19bbe54abb45:0xed0ecef2d74379c",
+    "date": "2023-10-16",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-3282f52973e4",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Beautiful and artistic building. Nice place for some IG pictures. Its a ART school but open to public. Love the open Lift concept. Interesting place. Easy access via Rochor MRT.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURkcDZ5TTRRRRAB!2m1!1s0x31da19bbe54abb45:0xed0ecef2d74379c",
+    "date": "2024-02-28",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-93043662b48b",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "It's open to the public during opening hours; anyone can visit and read books on site. You just can't borrow them. I called and confirmed this with the librarian.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURvMnNucm5nRRAB!2m1!1s0x31da19bbe3b83b4f:0x3201a24444d64b77",
+    "date": "2025-04-24",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-dd22fe2c1bb1",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The LASALLE College of the Arts makes a bold and courageous statement by creating a powerful place within the city.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2008/laselle-college-of-the-arts/",
+    "date": "2008",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2008-1",
+    "voice_type": null
+  }
+]

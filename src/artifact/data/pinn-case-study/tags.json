@@ -1,0 +1,146 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Mesmerizing spot for viewing the singapore skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Worth the money spent",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The view is breathtaking",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "flagship social housing project",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "flagship HDB (public housing) development",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Comfortable and windy",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "really calm up there",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The entrance might be hard to find",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "really cheap compared to other rooftop skyline views",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "senior citizen fitness corner, outdoor gym, children playground, community plaza",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "linked together by 2 skybridges",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "stunning views of sunrise",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Technical": "+"
+    },
+    "quote": "represents an experiment in high-rise, high-density public housing that gives a new dynamic to a familiar residential form",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

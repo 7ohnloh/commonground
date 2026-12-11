@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Nice Tower but just know you cannot sit on the open public space benches with a beverage like cold coffee even though the sign doesn’t mention it ( it just mentions no smoking) and I was told to move and leave.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5QlZUQktUVjlGUzFwcFJVTmxMV3hqTWt0NGQyYxAB!2m1!1s0x31da19e8a7379a8d:0x837c0a91a3ff6639",
+    "date": "2026-02-24",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-ef0a0fac944b",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "The sheltered drop-off area & basement carpark are located along the central driveway between the office tower block & retail podium. Vehicles can access the development via both Kee Seng Street & Hoe Chiang Road, making arrivals & exits more convenient from different directions around the Tanjong Pagar / Keppel area.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oUmRFazRYMFY0VFhvek9HZEdlUzEyY3pKTGMwRRAB!2m1!1s0x31da19e8a7379a8d:0x837c0a91a3ff6639",
+    "date": "2026-05-15",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-dd4905b80f65",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Brand new building with easy access to public transport and F&B options within minutes walk. Hotels for corporate function and overseas guests. Polite concierge at main entrance",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tRMloydzRVbVJPWlVkTWVWbzNVa3RYUVhReE4xRRAB!2m1!1s0x31da19e8a7379a8d:0x837c0a91a3ff6639",
+    "date": "2026-09-04",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-be652625d488",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Nice and very professional office building",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KdFdGYzVhRzlOT1VwR1IxRTNhMWxMUm5wdmNVRRAB!2m1!1s0x31da19e8a7379a8d:0x837c0a91a3ff6639",
+    "date": "2026-11-01",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-6edf0f921c51",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Vibrant, bright and well laid out facility with lots of space to breathe and get outside on the higher floors. Lots of well designed office space. Decent temperature and a strong focus on sustainability and energy management",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1bFRqTkNhMUZ5ZUdkR00wWXRXSEpCTFV4R09YYxAB!2m1!1s0x31da19e8a7379a8d:0x837c0a91a3ff6639",
+    "date": "2026-11-18",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-a5a7a9017691",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "Located at the intersection of three diverse Singapore neighbourhoods, the 33-story Keppel South Central serves as a vertical village, with a large public plaza at its heart.",
+    "source": "SIA Architectural Design Awards: Merit Award",
+    "link": "https://singaporearchitect.sg/awards/projects/keppel-south-central",
+    "date": "2025",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2025-1",
+    "voice_type": null
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "serene escape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Nestled beside a quaint lake",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "proximity to the MRT station",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "encountering dirty water upon arrival",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "known as Little Guilin 小桂林 because of the majestic rock formation",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "a convenient and serene retreat for the residents living nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "The last time I visited here was during a school geography field trip a few decades ago",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Frequently visited this place to keep my sanity",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Thankful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the dramatic rock formations reflect beautifully on the water",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "the water was green",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "the overall view was not that great",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Took the MRT to Bukit Gombak",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "peaceful little place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "peaceful hidden gem",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "lake view with the huge granite rocks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "perfect for a picnic with friends or family",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "some people behave inappropriately here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Everyone deserves to feel safe",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "a nice, rewarding view",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

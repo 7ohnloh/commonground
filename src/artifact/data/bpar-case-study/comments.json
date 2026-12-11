@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "The new bird paradise at Mandai is fantastic for family outing and short visit. The route is well planned, you can visit all the sites just following one direction, there are air-conditioned indoor exhibitions between every two sites so you can cool down in a sunny day. There are plenty of food places, water refill points and toilets around the route, so no worries at all. Just Relax and enjoy.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25aQ04wdEdhMUJIVG1OVWRDMVlhbUpKYlVNNVJYYxAB!2m1!1s0x31da136791a92093:0x8423ce9bd125dbd4",
+    "date": "2026-09-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-0db4d32b4a48",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Had a great time walking through and meeting all the different birds. There are many opportunities to get close to the birds and see them fly or move around. The enclosures are also nicely designed and make the different enclosures feel unique. A fun and enjoyable experience that lasts ~1.5hrs to 2 hrs, though do be careful of the heat as most enclosures are not sheltered.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25FdFNVMHdRMHBNWTFaSlJYaHVWVEpZYUc4d1ZFRRAB!2m1!1s0x31da136791a92093:0x8423ce9bd125dbd4",
+    "date": "2026-10-27",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-dd9a142a4372",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "⭐⭐⭐⭐⭐ Amazing Experience at Bird Paradise Singapore! 🦜🦩 An absolutely wonderful place to visit in Singapore! Bird Paradise offers an amazing experience with a stunning variety of beautiful and exotic birds from around the world. The park is beautifully designed, with lush greenery, spacious aviaries, and natural-looking habitats that allow visitors to observe birds up close. It is both entertaining and educational, especially for families with children. The environment is clean, well-maintained, and visitor-friendly, making it a great place to explore, relax, and appreciate the beauty of nature. Definitely one of the must-visit attractions in Singapore! A fantastic experience and a perfect place to create unforgettable family memories. Highly recommended! Worth every visit! 🇸🇬🦜🌿",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kamJuQm1hRzF5YURWWE4zUk1SM2h6V2tKMVlrRRAB!2m1!1s0x31da136791a92093:0x8423ce9bd125dbd4",
+    "date": "2026-10-28",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-780e643d30c3",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "the best way to enjoy bringing my bird loving parents there! it was the sweetest memories to bring them to a place where they can closely see and reach out to the birds (no touching of course) and they truly enjoyed the experience! food is great too because that red bean penguin bao is such a fun and delicious way to enjoy food~",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2swNWRIaE1aMEV3WDFScWVXbGZUVk5uZVdSUE5rRRAB!2m1!1s0x31da136791a92093:0x8423ce9bd125dbd4",
+    "date": "2026-11-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-3850f92c5fed",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Start from the penguin cove and keep going into each section of continental birds. You will see them in front of you instead of in cages, and the sight is truly breathtaking. Highly recommended for a family trip!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pVeU0zUjRkRE15UkdVdFgyOTRkMVJhVjJaZmVXYxAB!2m1!1s0x31da136791a92093:0x8423ce9bd125dbd4",
+    "date": "2026-11-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-755e4da40e60",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "Bird Paradise offers a world-class, immersive experience that redefines urban zoos and animal conservation.",
+    "source": "President's Design Award: Design of the Year · Experience Design",
+    "link": "https://pda.designsingapore.org/award-recipients/2025/bird-paradise/",
+    "date": "2025",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2025-1",
+    "voice_type": null
+  }
+]

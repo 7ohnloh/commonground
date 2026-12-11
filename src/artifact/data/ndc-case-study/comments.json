@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Love the design center. Always an experience. They have the Desa Potato exhibition but on the last week already. A cool showcase of how to reduce waste and uplift.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNldV9lb2FREAE!2m1!1s0x31da19bad62a795f:0xebd6bcfaf5795f03",
+    "date": "2022-09-25",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-f177854300ae",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Thoroughly enjoyed the exhibition — unnatural history museum of Singapore where you can catch glimpse of a Merlion skeleton and other quirks and potentially used technology and designs of the future. Wonderful time here. Free entry too",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twUGNXeE5hMHhDYXpsc2VISjVWMlI1YVUwd2FWRRAB!2m1!1s0x31da19bad62a795f:0xebd6bcfaf5795f03",
+    "date": "2025-09-28",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-a49028435ccd",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Check in yixia tis Unnatural History Museum of Singapore to gap gap my bro's research work display....surprisingly quite interesting even thought it's just a small exhibition 😊😊😊",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21aeVZ6TnJPV0ZLY2paQmJGUjVTSE5SUzBOeFpGRRAB!2m1!1s0x31da19bad62a795f:0xebd6bcfaf5795f03",
+    "date": "2025-10-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-c2bc650bd850",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Came for the last day of the pop-up Unnatural History Museum of Singapore. It was very interesting even though it's not a big scale pop-up.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCNU9WQnZSa3BMVEZCNU4wbFZlR1J0ZUhwSmFWRRAB!2m1!1s0x31da19bad62a795f:0xebd6bcfaf5795f03",
+    "date": "2025-10-28",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e0c141cadb6d",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The National Design Centre is a study of transformation and adaptive reuse. Its design is noteworthy for its restrained intervention that allows light to be the defining element of the spaces.",
+    "source": "President's Design Award: Design of the Year · Interior Design",
+    "link": "https://pda.designsingapore.org/award-recipients/2016/national-design-centre/",
+    "date": "2016",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2016-1",
+    "voice_type": null
+  }
+]

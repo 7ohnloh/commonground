@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "It's super cool place, great architecture outside and inside. Inside - every floor - its lecture class or auditorium as I understood, if I were student, I would spent the time at such classes. On the first floor there is some small food court, not so many people so you can enjoy the atmosphere, walk around, go to the roof top",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oNVFWUjNTRGhSUjI5NVFWWlZkR1pRV0ZWNlFXYxAB!2m1!1s0x31da0f7573762f55:0xb0ddd7656013b71b",
+    "date": "2025-08-31",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-af67aaf350a4",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "This building is something else — first thought was whether it’s a building or some kind of modern art 😄 “ithu entha design!” The structure is very unique, and the whole campus feels super clean and peaceful. Students studying here are really lucky — compared to what we had, this is next level 🥲 Good place to just walk around and take some cool photos.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKR09VeDBaRTFqYW5CWk4xaHpURmc0Ylcxd1ZuYxAB!2m1!1s0x31da0f7573762f55:0xb0ddd7656013b71b",
+    "date": "2026-04-30",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-4b2471bad4ae",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "NTU The Hive is one of Nanyang Technological University’s most iconic buildings. Designed by Heatherwick Studio, its distinctive honeycomb-like structure houses classrooms and collaborative learning spaces. The open, flexible design encourages students to interact, discuss and learn together, making The Hive a symbol of NTU’s innovative approach to education.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xNMmNtOTRNVWhDVkhoTGRHaFNTekZ2Y0dWME1HYxAB!2m1!1s0x31da0f7573762f55:0xb0ddd7656013b71b",
+    "date": "2026-08-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b50bb6f216e4",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Lovely building design. A landmark in Singapore, especially for photographers who love shooting architectural. Do take note the upper level in the building are out of bounds.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2paS2J5MVRVV3cxVG1rNExWbEhZekpXYWpadmRtYxAB!2m1!1s0x31da0f7573762f55:0xb0ddd7656013b71b",
+    "date": "2026-09-01",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-bfa9dc632dcb",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Exploring The Hive at NTU-Singapore's most iconic green building!💚 Love the beehive architecture, the colorful sustainability stairs inside, and the beautiful green walkways around campus. Stunning even on a rainy day. A must-visit spot in Singapore! 🌱📚",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205amF6VjVSamxLZG5reWJVZFNUa1ZpT1VKMFlXYxAB!2m1!1s0x31da0f7573762f55:0xb0ddd7656013b71b",
+    "date": "2026-10-29",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-5469e9301e2f",
+    "voice_type": null
+  }
+]

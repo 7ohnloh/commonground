@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "HortPark is a gardening hub that combines learning, research and public recreation. It connects by elevated walkways to neighbouring ridge parks.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "9 ha"
+  ],
+  [
+   "Features",
+   "Gardening hub, research, workshops, retail, Southern Ridges link"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2007 (opened Dec 2007; launched May 2008)"
+  ]
+ ],
+ "awards": [
+  "International Architecture Award 2008 – Best New Global Design (HortCentre)",
+  "ULI Awards for Excellence 2009 finalist (HortCentre)"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/HortPark"
+}

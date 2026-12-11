@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built under a 1980 water supply scheme on a former sand quarry. Today it also serves as a park for sport and recreation.",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "88 ha reservoir"
+  ],
+  [
+   "Features",
+   "Water sports, jogging track, playground, treetop adventure park"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1985"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Bedok_Reservoir"
+}

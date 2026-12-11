@@ -1,0 +1,35 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "They invite me and my friends from Indonesia Marvel Community while we at Singapore and they take us look around this awesome building. Thank you for the opportunity!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNpaTR5WWF3EAE!2m1!1s0x31da3c50080e6cb9:0x58ba6cbad14e319b",
+    "date": "2020-11-15",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2094b99566f5",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Disney has quit a cool office.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM1Z1p5cXpRRRAB!2m1!1s0x31da3c50080e6cb9:0x58ba6cbad14e319b",
+    "date": "2023-10-14",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-d4c601c9f54e",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The Sandcrawler skilfully weaves together an elegant office building and a public garden that relate well to their environment.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2014/sandcrawler/",
+    "date": "2014",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2014-1",
+    "voice_type": null
+  }
+]

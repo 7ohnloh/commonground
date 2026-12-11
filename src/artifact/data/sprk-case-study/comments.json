@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "I would like to kudos recommend this PCF school here!! We moved our child to the N2 class at PCF Sparkletots @ Punggol Shore last year, and surprisingly, they settled in quickly, thanks to the caring teachers. My child enjoys going to school everyday and also shares what they’ve learned excitedly. Can tell that our child is in good hands. The school environment is spacious, with both fun and educational facilities. The teachers are not only professional, but also patient, kind, and truly care about the children. They’re always attentive and provide regular updates. Highly recommend this center to other parents in Punggol!!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUR2ekxxRlRBEAE!2m1!1s0x31da15fe112abf3b:0xce40a78df08b37b",
+    "date": "2024-12-18",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-122865d99e52",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "Sparkletots Large Preschool at Punggol reinvents the notion of a conventional childcare centre in Singapore by providing safety, security and inclusiveness through the inventive use of a circular form.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2020/sparkletots-large-preschool-at-punggol/",
+    "date": "2020",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2020-1",
+    "voice_type": null
+  }
+]

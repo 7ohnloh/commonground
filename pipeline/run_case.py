@@ -5,11 +5,12 @@
     python3 pipeline/run_case.py <building id> --refetch  # parks: fetch OpenStreetMap again
 
 Tiers, from the number of public comments the map counts for the place:
-    tier 1 (30+)    full deep dive, with the part-by-part explorer drawn from OpenStreetMap (or a hand-made model);
+    tier 1 (30+)    full page, with the part-by-part view (explorer) drawn from OpenStreetMap (or a hand-made model);
                     it also needs 5+ drawn parts (not counting the whole place) with 3+ public comments each,
                     so the comments really do pick out parts; otherwise, or if no drawing can be made, it becomes tier 2
-    tier 2 (15-29)  basic deep dive: the same page without the explorer, at most 6 features
-    tier 3 (<15)    no deep dive: the place keeps its general page, and the runner stops
+    tier 2 (15-29)  the same page without the part-by-part view, at most 6 features
+    tier 3 (1-14)   the same page with one feature, the whole place: the public comments reuse classify.py's tags
+                    (case_reuse_tags.py), so only the expert texts are tagged by Claude; no public comments: general page
 --tier N overrides it for one run.
 
 Manual deep dives ("manual": true in the settings: MBS, Fortune Centre, Bishan-AMK) were made by hand to shape
@@ -53,7 +54,7 @@ WAIT = 2  # exit code: waiting for Claude's answers
 
 T1, T2 = 30, 15  # public comments for a full deep dive (tier 1) and a basic one (tier 2)
 PARTS_MIN, PART_MIN = 5, 3  # tier 1 also needs PARTS_MIN drawn parts (not the whole place) with PART_MIN+ public comments each
-TIERS = {1: "full deep dive with explorer", 2: "basic deep dive, no explorer", 3: "general page only"}
+TIERS = {1: "with the part-by-part view", 2: "without the part-by-part view", 3: "one feature, the whole place; tags reused"}
 
 
 def busy_parts(explorer_parts, tags):
@@ -61,6 +62,17 @@ def busy_parts(explorer_parts, tags):
     n = {pid: len({t["comment_id"] for t in tags if str(t.get("side", "")).lower() == "public" and t.get("feature") in feats})
          for pid, feats in (explorer_parts or {}).items() if pid != "site"}
     return {pid: k for pid, k in n.items() if k >= PART_MIN}
+
+
+FEATURES_MAX = {1: 10, 2: 6, 3: 1}  # tier 3 has only the general feature (the whole place)
+
+
+def needs_redraft(settings, tier):
+    """True when a place's features were drafted for a lower tier than it now has by its comment count: a tier 2 list
+    (at most 6) could never show the 5 parts tier 1 needs, and a tier 3 place has only the whole place. They are drafted
+    again with the new tier's cap. Places drafted before features_max was recorded count as drafted for their tier."""
+    drafted_max = settings.get("features_max", 6 if settings.get("tier") == 2 else None)
+    return bool(settings.get("features")) and drafted_max is not None and drafted_max < FEATURES_MAX[tier]
 
 
 def tier_for(n_public):
@@ -126,12 +138,30 @@ def main(argv=None):
         return 0
     tier = a.tier or tier_for(n_pub)
     print(f"{bid}: {n_pub} public comments -> tier {tier} ({TIERS[tier]})")
-    if tier == 3:
-        print(f"Tier 3: too few comments for a deep dive (needs {T2}+). The building keeps its general page; nothing to run.")
+    if n_pub == 0:
+        print("No public comments: the building keeps its general page; nothing to run.")
         return 3
 
     # 0. Settings and features
+    if settings_path.exists() and needs_redraft(load(), tier):
+        s0 = load()
+        s0["features_tier2"] = s0.pop("features")  # kept for reference; the comments are tagged again against the new list
+        save(s0)
+        (RAW / f"case_{bid}_features" / "answer.json").unlink(missing_ok=True)
+        print(f"{bid} now has {n_pub} public comments: its features were drafted for a lower tier, so they are drafted "
+              f"again (up to {FEATURES_MAX[tier]}) and its comments re-tagged.")
+    drafted = False
+    if tier == 3 and (not settings_path.exists() or not load().get("features")):
+        # Tier 3: one feature, the whole place, from the template; no Claude drafting.
+        tpl = json.loads((P / "case_templates.json").read_text(encoding="utf-8"))
+        s0 = load() if settings_path.exists() else cdf.init_settings(bid, comments=cdf.counted(bid))
+        t0 = tpl[s0.get("type", "building")]
+        s0["features"] = [{"name": t0["general"], "kind": "aspect", "source": "Template (tier 3: the whole place only)",
+                           "description": next(f["description"] for f in t0["features"] if f["name"] == t0["general"])}]
+        save(s0)
+        drafted = True
     if not settings_path.exists() or not load().get("features"):
+        drafted = True
         fd = RAW / f"case_{bid}_features"
         if not (fd / "answer.json").exists():
             if not a.no_pull and (RAW / ".git").exists():
@@ -140,6 +170,9 @@ def main(argv=None):
             wait(f"read {fd.relative_to(ROOT)}/rules.md and comments.json, write answer.json there.")
         run(P / "case_draft_features.py", bid, "--import", *(["--max", "6"] if tier == 2 else []))
     s = load()
+    if drafted:  # remember the cap the features were drafted with (see needs_redraft)
+        s["features_max"] = FEATURES_MAX[tier]
+        save(s)
     name, slug = s["building"], bid
 
     # 1. Sheet
@@ -161,6 +194,13 @@ def main(argv=None):
             for f in exp.glob("*_*.json") if exp.exists() else []:
                 f.unlink()  # answers to an older sheet would not match
             run(P / "classify.py", "--case", sheet, "--building", name, "--slug", slug, "--export", exp)
+        if tier == 3 and not answers_done(exp):  # public comments: classify.py's tags reused; expert texts: Claude
+            print(f"\n$ python3 pipeline/case_reuse_tags.py {slug} {exp.relative_to(ROOT)}", flush=True)
+            r = subprocess.run([sys.executable, str(P / "case_reuse_tags.py"), slug, str(exp)], cwd=ROOT)
+            if r.returncode == WAIT:
+                wait(f"tag the expert texts in {exp.relative_to(ROOT)}/experts.json by rules.md into experts_answer.json there.")
+            if r.returncode:
+                sys.exit(f"Stopped: case_reuse_tags.py failed (exit {r.returncode}).")
         if not answers_done(exp):
             wait(f"tag each batch_NN.json in {exp.relative_to(ROOT)} by rules.md into answer_NN.json.")
         run(P / "classify.py", "--case", sheet, "--building", name, "--slug", slug, "--import", exp)
@@ -170,7 +210,7 @@ def main(argv=None):
     #    A hand-made model (Fortune Centre) is kept. If no model can be made, the place drops to tier 2.
     site = ROOT / "src" / "artifact" / "data" / "sites" / f"{bid}.json"
     out = ROOT / s["out_dir"]
-    reason = "comments" if tier == 2 else None
+    reason = "comments" if tier in (2, 3) else None
     if tier == 1:
         hand = "explorer" in s and site.exists() and s["explorer"].get("drawn_from") != "osm"
         if not hand:
@@ -188,7 +228,7 @@ def main(argv=None):
         s["explorer_parts"] = {"site": [f["name"] for f in s["features"]]}
         if (out / "explorer.json").exists():
             (out / "explorer.json").unlink()
-    if tier == 2:
+    if tier in (2, 3):
         no_explorer(s)
     s["tier"] = tier
     save(s)
@@ -261,7 +301,7 @@ def main(argv=None):
     photos = json.loads((ROOT / "src/artifact/data/photos.json").read_text(encoding="utf-8")).get(bid, {})
     pics = [photos, *photos.get("gallery", [])] if photos.get("src") else []
     n_flag = flagged(tagged)
-    print(f"\nDONE: {name} deep dive, tier {tier} ({TIERS[tier]}). Open http://localhost:5173/#sentiment-{bid}\n\nReview list (nothing here blocks the page):")
+    print(f"\nDONE: {name}, tier {tier} ({TIERS[tier]}). Open http://localhost:5173/#sentiment-{bid}\n\nReview list (nothing here blocks the page):")
     for r in s.get("_review", []):
         print("  - " + r)
     if tier == 2 and len(s["features"]) > 6:  # features drafted before the place was tier 2 are not cut

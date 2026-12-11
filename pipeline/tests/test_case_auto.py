@@ -267,6 +267,17 @@ class Runner(unittest.TestCase):
     def test_tiers(self):
         self.assertEqual([run_case.tier_for(n) for n in (0, 14, 15, 29, 30, 116)], [3, 3, 2, 2, 1, 1])
 
+    def test_needs_redraft(self):
+        f = [{"name": "Whole place (general)"}]
+        self.assertTrue(run_case.needs_redraft({"features": f, "tier": 2}, 1))          # drafted at tier 2, now 30+
+        self.assertTrue(run_case.needs_redraft({"features": f, "features_max": 6}, 1))
+        self.assertFalse(run_case.needs_redraft({"features": f, "features_max": 10, "tier": 2}, 1))  # fell to tier 2 on parts
+        self.assertFalse(run_case.needs_redraft({"features": f, "tier": 2}, 2))
+        self.assertFalse(run_case.needs_redraft({"features": f, "tier": 1}, 1))
+        self.assertFalse(run_case.needs_redraft({"tier": 2}, 1))                         # nothing drafted yet
+        self.assertTrue(run_case.needs_redraft({"features": f, "features_max": 1, "tier": 3}, 2))   # tier 3 grew to 15+
+        self.assertFalse(run_case.needs_redraft({"features": f, "features_max": 1, "tier": 3}, 3))
+
     def test_busy_parts(self):
         # Parts count distinct public comments on their features; the whole place ("site") and expert texts do not count
         tags = [{"side": "Public", "comment_id": f"P-0{i}", "feature": "Roof"} for i in range(1, 4)] + \

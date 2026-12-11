@@ -1,0 +1,49 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Meant to anchor URA's plan for Marina South as a global business hub and bring the 'City in a Garden' idea into the central business district.",
+ "why": [
+  [
+   "Client",
+   "M+S Pte Ltd, Khazanah/Temasek JV (public-linked investors)"
+  ],
+  [
+   "Designers",
+   "Ingenhoven Architects with Architects 61; landscape Gustafson Porter, ICN Design"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "~3.67m sq ft GFA; two 34-storey residential and two 30-storey office towers"
+  ],
+  [
+   "Features",
+   "Offices, residences, retail, green civic space"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2018"
+  ]
+ ],
+ "awards": [
+  "CTBUH 2018 Award of Excellence, Best Tall Building Asia & Australasia",
+  "MIPIM 2018 Best Innovative Green Building",
+  "FIABCI World Prix d'Excellence 2020 World Gold, Sustainable Development",
+  "LEED Platinum (offices)",
+  "BCA Green Mark Platinum",
+  "Singapore Landscape Architecture Awards 2019 Gold"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Marina_One"
+}

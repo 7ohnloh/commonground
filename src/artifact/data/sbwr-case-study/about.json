@@ -1,0 +1,46 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "In 1986 the Malayan Nature Society called for the area's protection because of its rich bird life, including migrants. The government gave it nature park status in 1989 and opened it in 1993.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Nature reserve"
+  ],
+  [
+   "Size",
+   "202 ha (NParks); 130 ha when gazetted 2002"
+  ],
+  [
+   "Features",
+   "Wetland conservation, nature education, bird watching"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1993 (opened as Nature Park); gazetted reserve 2002"
+  ]
+ ],
+ "awards": [
+  "ASEAN Heritage Park 2003",
+  "East Asian-Australasian Flyway Site Network",
+  "Kranji-Mandai Important Bird Area"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve, https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features"
+}

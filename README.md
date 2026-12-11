@@ -7,9 +7,9 @@ What experts write and what the public says about buildings in Singapore, compar
 This site shows what the product should do. It is not the finished product. If SIA wants a live, always-updated version, developers can build it from this.
 
 - **Map.** The award-winning buildings from our original prototype, with real names, locations and award details, coloured by the tagged comment data.
-- **Deep dives in tiers**, made by one pipeline command (`pipeline/run_case.py`): places with 30+ public comments whose comments single out at least 5 drawn parts (3+ comments each) get a full deep dive with a part-by-part explorer drawing; other places with 15+ get a basic deep dive; fewer than 15 a general page with a note.
+- **Building pages in tiers**, made by one pipeline command (`pipeline/run_case.py`): tier 1 is places with 30+ public comments whose comments single out at least 5 drawn parts (3+ comments each); they get the part-by-part view with an explorer drawing. Tier 2 (other places with 15+) is shown without it. Tier 3 (1–14 public comments) gets the same page with one feature, the whole place: its public comments reuse the value tags from `classify.py` (`pipeline/case_reuse_tags.py`), so only its expert texts are tagged by Claude, and Key findings gives comment counts instead of percentages. Places with no public comments keep the general page. Every page uses the same colours (pink public, yellow expert).
 - **Three manual deep dives**: Marina Bay Sands, Fortune Centre and Bishan-Ang Mo Kio Park were made by hand to shape the pipeline for different kinds of place (a landmark, a mall, a park). They sit outside the tiers and the pipeline leaves them as they are.
-- **Touching Eden House** is a private home, so the site never shows its address or exact location. With no public comments it is tier 3: a general page only.
+- **Touching Eden House** is a private home, so the site never shows its address or exact location. With no public comments it keeps the general page; the pipeline never makes a page for it.
 - **Award trends.** Which of the 10 values SIA Design Award and President's Design Award juries focus on over the years, based on the real award write-ups.
 
 Data is collected once and tagged once. We are not building a scraper that runs on a schedule.

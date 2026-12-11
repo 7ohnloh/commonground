@@ -1,0 +1,26 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The school environment is spacious, with both fun and educational facilities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "providing safety, security and inclusiveness through the inventive use of a circular form",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

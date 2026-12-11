@@ -1,0 +1,79 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "I really enjoyed visiting Temasek Shophouse. The building has a beautiful blend of Singapore’s heritage and modern design. The architecture and atmosphere were really nice, and it was a great place to explore and take a few pictures. Definitely worth visiting if you’re interested in Singapore’s culture and architecture.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOaVp6aGxlVWx3WkVsbk9GcFVPVmxQVm1oMmNtYxAB!2m1!1s0x31da195bc0054a03:0xcc520bd082f5033f",
+    "date": "2026-08-09",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e519786a18c9",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Sunday... full of life! Walked into the Green House Festival 2026 at the Temasek Shophouse. Great variety of pop-ups. My wife and I just signed up for an Everfresh potting course. Complete with coffee places and Bibik Violet's delectable kuehs. Throughly enjoyed the experience!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKaU0xZDVVbTVrVW5nNFNtbHVhRWRWYm5WeU4xRRAB!2m1!1s0x31da195bc0054a03:0xcc520bd082f5033f",
+    "date": "2026-08-30",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-34f0e962bc70",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Temasek Shophouse is an interesting space along Orchard Road that feels quite different from the surrounding malls. The restored building is complemented by a surprisingly lush outdoor garden, while the interior has been turned into a community-oriented space It was activity-packed on the weekend when I visited, with a fair-like event going on, many small booths and quite a good crowd. There are also displays, seating areas and spaces for community activities Nice to see an older building being given a new purpose rather than simply becoming another commercial development. Worth dropping by if you are in the Dhoby Ghaut area, especially on a weekend when there may be events happening",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsWGRHcDJjV1ZGWkZBNVQxZExWSEZvTkRsbGJHYxAB!2m1!1s0x31da195bc0054a03:0xcc520bd082f5033f",
+    "date": "2026-10-03",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-73a508e25c20",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Great discovery after dining at Bibik Violet. Temasek Shophouse has been beautifully refreshed! The recent renovations have brought new life to the space, especially with the lovely outdoor garden areas that add a touch of greenery and tranquillity. What makes it even more appealing is the wonderful mix of art, culture and dining options, making it more than just a place to eat or shop. A charming space to explore, unwind and soak in the creative atmosphere. Not forgetting also a great co-working space. Definitely worth a visit!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sYU9WVnRZbFUwYkU1dE0yUXdSMUJPVUROMWJYYxAB!2m1!1s0x31da195bc0054a03:0xcc520bd082f5033f",
+    "date": "2026-11-16",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-db10087ec4b1",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Great cafe for getting work done. The atmosphere is calm and quiet, with plenty of seating and a comfortable environment to study or work for a few hours. Really love the interior and overall vibe.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xvd2QwMTBZbmRvUWpjdGVrMVdka1ZVTURKVVZWRRAB!2m1!1s0x31da195bc0054a03:0xcc520bd082f5033f",
+    "date": "2026-11-29",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-4cfcd60408ef",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The Jury commends Temasek Shophouse for transforming a historic building into an active and inclusive urban gathering place.",
+    "source": "SIA Architectural Design Awards: Design Award",
+    "link": "https://singaporearchitect.sg/awards/projects/temasek-shophouse",
+    "date": "2026",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2026-1",
+    "voice_type": null
+  },
+  {
+    "id": "E-02",
+    "side": "Expert",
+    "text": "The Jury commends the Team’s effort to reinstate the former glory of The Temasek Shophouse, through this conservation project.",
+    "source": "SIA Architectural Design Awards: Merit Award",
+    "link": "https://singaporearchitect.sg/awards/projects/the-temasek-shophouse",
+    "date": "2022",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2022-2",
+    "voice_type": null
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Amazing architecture but no vending machines. Bad. Will not visit again.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURtamNyR25nRRAB!2m1!1s0x31da1b9e571b96fb:0x70556868ea8c9aed",
+    "date": "2022-02-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-257e741b8dd2",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "It's quite cooling but not near many amenities. Very inconvenient",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMyc2RUblN3EAE!2m1!1s0x31da1b9e571b96fb:0x70556868ea8c9aed",
+    "date": "2022-04-23",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-6f28716bf95c",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Driving up to SDE4 is a breeze for me. Signage is clear. Didn’t know it was WELL certified. Good 👍",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQtaWRhSjJnRRAB!2m1!1s0x31da1b9e571b96fb:0x70556868ea8c9aed",
+    "date": "2022-12-03",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-01c9cc8e86cc",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Beautiful building and a lot of chickens but no liho or vending machine. Sometimes the aircon isn’t on too",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURial9LaTh3RRAB!2m1!1s0x31da1b9e571b96fb:0x70556868ea8c9aed",
+    "date": "2024-08-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-8a6243cb9f44",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "The places is really great, and there are something wrong with the postal code, not sure if it is right but it leads to another place in NUS; so use street name to locate it, 8 Architecture Drive",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tORE5WcElPRGhhY2pocldqRnhZakJVYkVwTVUyYxAB!2m1!1s0x31da1b9e571b96fb:0x70556868ea8c9aed",
+    "date": "2025-08-19",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-f5a566ebdf81",
+    "voice_type": null
+  }
+]

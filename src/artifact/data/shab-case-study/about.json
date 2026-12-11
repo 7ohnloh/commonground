@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Two staggered towers with terraces and sky bridges bring gardens and neighbour interaction into a high-rise. The design draws on Safdie's Habitat 67 and gives homes cross-ventilation.",
+ "why": [
+  [
+   "Client",
+   "CapitaLand (private)"
+  ],
+  [
+   "Designers",
+   "Moshe Safdie (Safdie Architects)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Residential"
+  ],
+  [
+   "Size",
+   "~30 storeys; two towers linked by 3 sky bridges"
+  ],
+  [
+   "Features",
+   "Condominium residences, sky bridges, roof terraces"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Private residents' condominium"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Sky_Habitat, https://www.homeanddecor.com.sg/property/condominium/sky-habitat-review"
+}

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The gallery joins the former Supreme Court and City Hall into one national art museum. It exists to present Singapore and Southeast Asian art and its links to wider Asia and the world.",
+ "why": [
+  [
+   "Client",
+   "Singapore national museum (public institution)"
+  ],
+  [
+   "Designers",
+   "studioMilou Singapore with CPG Consultants"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Museum"
+  ],
+  [
+   "Size",
+   "Combined floor area 64,000 m²"
+  ],
+  [
+   "Features",
+   "Art galleries in two national monuments; restaurants; roof garden; art education centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Daily 10am-7pm; free for Singaporeans/PRs (general admission), S$20 others; some areas free to all"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/National_Gallery_Singapore, https://nationalgallery.sg/visit"
+}

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built to give street hawkers from Bukit Timah Road a place with proper hygiene facilities. It opened with 56 hawkers, was extended in 1976 and renovated in 2006.",
+ "why": [
+  [
+   "Client",
+   "National Environment Agency (landlord, public)"
+  ],
+  [
+   "Designers",
+   "CPG Consultants (2006 renovation)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hawker centre"
+  ],
+  [
+   "Size",
+   "83 stalls; floor area 3,130.53 m²"
+  ],
+  [
+   "Features",
+   "Hawker centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1971 (renovated 2006)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Newton_Food_Centre"
+}

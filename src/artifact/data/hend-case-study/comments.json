@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "A pedestrian walkway that connects Mount Faber and Telok Blangah Hill. It is the highest pedestrian walkway in Singapore, standing 36m above Henderson Road. It has a unique, interesting architecture and is beautifully illuminated at night. The view from it is very beautiful.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGQlJuZDBTV2xmVlVOc2FtTldVSHAwV1haSFdVRRAB!2m1!1s0x31da1b17bcc07a79:0xb1d00a0d8c2e6085",
+    "date": "2025-11-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b575d956df4c",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Henderson Waves is a beautifully designed wooden pedestrian bridge crossing Henderson Road, known for its distinctive wave-like architectural structure. The bridge sits high above the road, offering nice views toward the sea and surrounding greenery. The atmosphere is calm and relaxing, making it a great spot for a morning or evening walk, light jogging, or simply enjoying the breeze and scenery. A pleasant stop along the Southern Ridges trail.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xnME5tZFBTekpMWjJOaE16SndaV2h4YzJKb1RFRRAB!2m1!1s0x31da1b17bcc07a79:0xb1d00a0d8c2e6085",
+    "date": "2026-03-08",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-9ab97897ea99",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Easy to access from the bus stop below then up the long staggered staircase. The whole area is beautiful and full of greenery and nature, including Mt Fabre park, Henderson Waves and Forest Walk. Peaceful enough to hear the birds, grasshoppers and even the cockerel in the morning. Plenty of signs around so not easy to get lost. Lush trees with cooler climate compared to urban concrete areas.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205V1RXUTFkMmhrZDFwZlZsOXFSazE2UWtnMlZHYxAB!2m1!1s0x31da1b17bcc07a79:0xb1d00a0d8c2e6085",
+    "date": "2026-04-30",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-a553a3ad9010",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Henderson Waves is one of Singapore’s most iconic and rewarding walking destinations. Rising above Henderson Road and linking the Southern Ridges trail, this architectural masterpiece combines stunning design, lush rainforest scenery and panoramic views into a truly memorable experience The bridge itself is impressive. Its distinctive wave-like wooden deck and curved steel ribs create a striking structure that looks beautiful from every angle. Walking through the undulating “waves” feels almost like moving through a modern art installation set within nature. The sheltered alcoves also provide welcome shade and great spots to pause and take in the surroundings What makes Henderson Waves special is the setting. From the bridge, you are treated to a sea of greenery stretching across the forest canopy, with glimpses of the city skyline and even the harbour in the distance",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xacmMwUmpkVTlFV2pGQlkxUlhUVU5ZU0hGV2JrRRAB!2m1!1s0x31da1b17bcc07a79:0xb1d00a0d8c2e6085",
+    "date": "2026-06-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e998e349aacc",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Bridge length: Approximately 274 meters long and 36 meters above Henderson Road, making it Singapore’s highest pedestrian bridge. 📍 Location: Henderson Road, Singapore 🕐 Opening hours: Open 24 hours 🚇 How to get there: • MRT: Take the MRT to HarbourFront Station (CC29/NE1), then walk through Mount Faber Park toward Henderson Waves. • You can also take a bus or taxi/Grab directly to Henderson Waves. • It is easy to combine with the Southern Ridges, Mount Faber Park, and Forest Walk. My tip: Visit in the morning or late afternoon when the weather is cooler. The bridge is especially beautiful around sunset and in the evening when the city lights begin to shine.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WVVdrNUtSRFppYjA5M01XMXNNMUZtVVRWSFIxRRAB!2m1!1s0x31da1b17bcc07a79:0xb1d00a0d8c2e6085",
+    "date": "2026-09-01",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-057c25c9c74c",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The Henderson Waves is Singapore’s highest pedestrian bridge. Standing at 36 metres above ground, it spans across Henderson Road in an iconic, sculptural leap.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2009/henderson-waves/",
+    "date": "2009",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2009-1",
+    "voice_type": null
+  }
+]

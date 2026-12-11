@@ -47,5 +47,5 @@ Run with `npm run dev` (http://localhost:5173). Check `npm run build` passes bef
 
 - Never commit `.env`, API keys or `pipeline/raw/`.
 - Never store reviewer names. Keep personal names inside comments blanked (`pipeline/filter_basic.py` does this). This is required by PDPA.
-- **Touching Eden House is a private home.** Never add its street address, exact coordinates, real footprint, real neighbouring buildings or photos of the house that show where it is. It has no public comments, so it is tier 3 (general page, no deep dive), and on the map it sits at planning-area level only.
+- **Touching Eden House is a private home.** Never add its street address, exact coordinates, real footprint, real neighbouring buildings or photos of the house that show where it is. It has no public comments, so it keeps the general page (the pipeline makes no page for it), and on the map it sits at planning-area level only.
 - Don't present placeholder numbers as real. If you add sample data, mark it as sample.

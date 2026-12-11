@@ -3497,8 +3497,6 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 #sentimentView section.res{padding-left:48px;padding-right:32px}
 @media (max-width:760px){#sentimentView section.res{padding-left:0;padding-right:0}}
 /* ==== Building page: deep-dive tier notes (no explorer, too few comments) ==== */
-#sentimentView .mx-none { max-width: 1100px; margin: 40px auto 8px; padding: 14px 18px; border: 1px dashed #CFC9BD; border-radius: 10px; color: #6B665C; font-size: 14px; }
-#sentimentView .sv-tier-note { margin: 6px 0 0; color: #8C877D; font-size: 13px; }
 
 /* ==== Building page: "Sources behind this" in pages ==== */
 #sentimentView #resL > li[hidden]{display:none}
@@ -3555,3 +3553,6 @@ header.mast .logo img{display:block;height:16px;width:auto}
 #mapSec #pop a.explore span{transition:background-color .15s ease}
 #mapSec #pop a.explore:hover span,#mapSec #pop a.explore:focus-visible span{transform:none;background:#D9461C}
 #mapSec #pop .meta.src{margin-top:12px}
+
+/* ==== Building page: one palette on every tier (pink = public, yellow = expert), as on the pipeline pages (.has-vis) ==== */
+#sentimentView{--pub:#D45A7A;--pub-t:#D45A7A;--pub-d:#8A2E4A;--pub-p:#FBE8ED;--exp:#F5C64F;--exp-t:#E0A714;--exp-d:#7A5A08;--exp-p:#FDF5DE;--mid:#F05628}

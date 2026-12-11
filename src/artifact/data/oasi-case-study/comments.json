@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Simply an awesome hotel! We love that the building is completely coated in plants! The open air lobby on the 12th floor is a great place to hang out and the pools up on the 27th floor are similarly wonderful. We found the beds very comfy, and the room had everything we needed. We highly recommend staying here if you are spending any time in Singapore. Very reasonably priced to compared to other places in our opinion. Thanks so much for the great stay!!!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1NmJsVm9TRVkyTVZabmJGRjJUbXBIU0hkQ1UxRRAB!2m1!1s0x31da196b556291df:0xbc35f64ca2eb9d54",
+    "date": "2026-09-27",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-623157576a06",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Location of the hotel is excellent, very close to public transport. The staff have all been courteous and accommodating, and we were particularly pleased with [name] who went out of his way to ensure we had cool drinks when we came in from the heat, and called the elevator for us. The rooftop pool is clean and just what we needed to cool off. The housekeeping was excellent. The Marmalade Pantry gave us a good breakfast to start each morning and we enjoyed several dinners there as well. The only suggestion we have is that there is a lack of comfortable seating in the room - a comfy armchair would really complete the room. Overall, we have been very pleased to stay and would definitely stay again and recommend to anyone visiting Singapore.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xNelJXTllibUV3YW01eVpFSTNNak0xZFdNd05uYxAB!2m1!1s0x31da196b556291df:0xbc35f64ca2eb9d54",
+    "date": "2026-10-11",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-ec1ceeebe1ad",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Our stay at Oasia Hotel Downtown, Singapore, was truly exceptional. It’s hard to put into words just how wonderful the experience was! The service in the Club Room area was absolutely outstanding. Every member of the team was so helpful, attentive, and welcoming, making us feel genuinely cared for throughout our stay. The food was amazing, the massage was fantastic, and the overall experience was beyond our expectations. Everything was thoughtfully taken care of, and the staff made our time here truly special. This is genuinely one of the best hotels I have ever stayed in. The combination of excellent service, comfort, delicious food, and such a relaxing atmosphere made it an unforgettable experience. A huge thank you to the entire team, especially the wonderful Club Room staff, for making our stay so memorable. We would absolutely love to come back!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SRlZVZHZYMDFUVEVweFNYbElSVTFyYzFaelJWRRAB!2m1!1s0x31da196b556291df:0xbc35f64ca2eb9d54",
+    "date": "2026-10-15",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-17fafcfb1aa7",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Our stay has been fantastic, the service has been exceptional from all the staff , the club floor is amazing with peace and tranquillity, and private club floor pool, great selection of foods and very good drinks and cocktails. Breakfast was excellent too. Room is on the small side but well maintained and cleaned very well, My birthday treat was a surprise and gratefully received. I would definitely recommend the hotel as you really are made to feel special.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRU0wVnJiMDF2ZUdwRlltRlBhMEZRTTFCT05GRRAB!2m1!1s0x31da196b556291df:0xbc35f64ca2eb9d54",
+    "date": "2026-10-28",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-667cab413e1e",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "⭐⭐⭐⭐⭐ I had a fantastic stay at Oasia Hotel Singapore! Everything was wonderful. The room service was excellent, and I absolutely loved the great selection of cocktails. The pool was always at a very pleasant temperature, and there was always someone around to help whenever needed. The staff were incredibly friendly, kind, and helpful. Everything was spotlessly clean, too. Overall, a fantastic experience – I would definitely stay here again and highly recommend this hotel!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCcU1saHNTWEEyVG01UWMzWkJWMDlYWjNSWFgxRRAB!2m1!1s0x31da196b556291df:0xbc35f64ca2eb9d54",
+    "date": "2026-11-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-1c204d35e1a2",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "Oasia Hotel Downtown is a mixed-use hotel and commercial development that envisions what a tropical skyscraper could be.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2018/oasia-hotel-downtown/",
+    "date": "2018",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2018-1",
+    "voice_type": null
+  }
+]

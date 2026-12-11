@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Part of HDB's 1970s playgrounds using local symbols to encourage imaginative play, redesigned from an earlier hard-to-build dragon at Toa Payoh Town Garden.",
+ "why": [
+  [
+   "Client",
+   "HDB (public)"
+  ],
+  [
+   "Designers",
+   "Khor Ean Ghee (HDB)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Playground"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "Children's playground"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public outdoor playground"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1979"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Toa_Payoh_Dragon_Playground, https://www.roots.gov.sg/places/places-landing/Places/landmarks/Toa-Payoh-Heritage-Trail/Toa-Payoh-Dragon-Playground"
+}

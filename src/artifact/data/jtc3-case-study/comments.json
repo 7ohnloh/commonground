@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "It's new, though a bit far. The downside is the unclear signage. Even though it's just a few buildings, it took me ages to find a place to get breakfast. It was really difficult to figure it out on my first day. There were no signs indicating which company was upstairs and which was downstairs. Unless the owner tells you which building it is, even their enemy wouldn't be able to find it.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR0OTRMdXh3RRAB!2m1!1s0x31da0f5fed0346bd:0x74fa5db1839d06da",
+    "date": "2024-02-08",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b9286b125ca8",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "At its core, the project reveals a simple plan of linear buildings, yet it manages to surprise and engage visitors with unexpected elements thoughtfully interspersed throughout the space.",
+    "source": "SIA Architectural Design Awards: Merit Award",
+    "link": "https://singaporearchitect.sg/awards/projects/jtc-cleantech-three",
+    "date": "2023",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2023-1",
+    "voice_type": null
+  }
+]

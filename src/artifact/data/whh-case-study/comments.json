@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "We celebrated our Solemnization at the hotel. The staff were incredibly warm and friendly and took good care of us during our stay. Their coffee, in-house beer and cocktails are top notch! My wife and I are also really grateful to have had [name] as our ROM coordinator! He was so patient, understanding and accommodating throughout the whole process. He took the time to listen to what we wanted and even gave us some really helpful suggestions on how to plan the event flow which made things so much easier for us. We never felt rushed or pressured at any point. He was always so understanding and willing to work around our needs, which meant a lot to us. He’s also such a bubbly and fun person, which made the whole experience feel really comfortable and enjoyable. Thank you for making our ROM day so smooth and stress free! We’re truly thankful and would definitely recommend him to anyone looking for a coordinator who genuinely cares. Thank you to all the staff at The Warehouse Hotel for such a pleasant and wonderful time, we hope to be back for drinks next time! Nav & Soph",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4Tk1tTnBPREZxY0ZCRFluUnJVelZsVGs0MmJtYxAB!2m1!1s0x31da197620c11ddf:0x3fcc1c7a544aa568",
+    "date": "2026-09-04",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-6663120539ad",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "This is a great, quaint hotel in Singapore, decently located. The vibes are high, the bar has great drinks, the music is loud. I did get a very loud room, but they graciously switched me as there was no way I was sleeping through the bass. If you are sound sensitive, it could be a gamble. I love their toiletries - Ashley and Co. - and they also have cute pour over coffee sachets. I’ve stayed twice, I will hopefully get a third in the future.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sR1ZHUjRiRVpoU1hSdFUyNDFXbkJtWVdkYWVrRRAB!2m1!1s0x31da197620c11ddf:0x3fcc1c7a544aa568",
+    "date": "2026-09-04",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-70a142f1e77d",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "As a local I must say I was really impressed to the max! From the moment I came in the bar was already calling out to me 🤣 it’s so inviting and never had I (and my guests) stayed at a hotel lobby bar for 5 hours or more! Drinks are so good and the rooms are so unique. Love the layout of the rooms and they’re super cozy! We really enjoyed our stay there!! The hotel itself is so rich in history and there’s a story to every single detail in the hotel! The staff and management are really friendly and warm too!!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5eWNHUTBTa290VUcxNVRteDRVamQwVDBGYWJHYxAB!2m1!1s0x31da197620c11ddf:0x3fcc1c7a544aa568",
+    "date": "2026-09-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-d4e673e12b6f",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "We loved staying here and would come back every time. The hotel is small, quiet, beautiful and in a great walking location with the hop on/off buss stop right here. Better still is the staff. [name], [name], and [name] all provide great service and suggested wonderful meals. [name] at the front desk took extra time to find their signature robe in my size before we left so I could bring it home. The staff really made this stay stand out.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5bE5uZHFYMDlGYkVGNFdsWkRXRTQxVlhOUlRVRRAB!2m1!1s0x31da197620c11ddf:0x3fcc1c7a544aa568",
+    "date": "2026-09-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-78c82ef3aeda",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "This is an amazingly designed and new hotel in Singapore. Love factors: 1. High celing of the room: you can fit another room 2. Open design & architecture: everything is so easily accessible. Walk down to the lobby 3. PO restaurant is a favorite spot to taste local local Singapore food in finest format & quality!!!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRVEzcE1NVWc0UzFCMFFWVkRPSGw1TUc1S0xWRRAB!2m1!1s0x31da197620c11ddf:0x3fcc1c7a544aa568",
+    "date": "2026-11-12",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-58a06b6ee23c",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The Warehouse Hotel has set the benchmark for a Singaporean boutique hotel.",
+    "source": "President's Design Award: Design of the Year · Interior Design",
+    "link": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/",
+    "date": "2018",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2018-1",
+    "voice_type": null
+  }
+]

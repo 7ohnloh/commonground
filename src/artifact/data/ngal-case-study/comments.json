@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Had a wonderful visit to the National Gallery Singapore. The building itself is stunning, and the art collections are beautifully curated and inspiring. The exhibitions are well presented, and there is plenty to see and explore. A great place to spend a few hours appreciating art, history, and culture. Highly recommended for both locals and visitors alike.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGcVl6VjZibWd4VFhoc01XOXpVekZ5YUc5VlRWRRAB!2m1!1s0x31da19a747de0c15:0xe5639e25fabece80",
+    "date": "2026-07-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-7aba3de1dea2",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "This is a huge complex with various galleries. The venue is so big that I tend to think it’s a conference centre. It has a huge collection of local and South Eastern Asian artists. There is also an area dedicated to art education which is ready great. Their free brochures and booklets are made in high quality. There is also a gift shop plus a cafe here.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGM2JGZ3phRFozWkdKU1JITnRkVEpWYkRWS1FYYxAB!2m1!1s0x31da19a747de0c15:0xe5639e25fabece80",
+    "date": "2026-08-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-67f88e12a1c9",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "They offer free tours. You just have to sign up after purchasing or redeeming your vouchers. It's a very good place to get to know the history of singapore and its culture. Near the Parliament and Supreme Court building.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taYWFHZ3pUR2xLTFVjd1JHOU9iREJsYTNWNWRtYxAB!2m1!1s0x31da19a747de0c15:0xe5639e25fabece80",
+    "date": "2026-08-30",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-cc1f17ba746a",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Pretty solid and long lasting temporary exhibitions. Really enjoy the appearance of Amanda heng's work in so many areas. Appreciate that it's very ASEAN and locally focused. Appreciate how they showcase the beauty of vintage/older works, acknowledging artistry and the political viewpoints of past artists that built the foundation for different mediums of art",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSUVRHRnZTRWhRVWtwSU9EUmlUMk5OWDJkUVFsRRAB!2m1!1s0x31da19a747de0c15:0xe5639e25fabece80",
+    "date": "2026-09-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2c915e3c9eed",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "The Lai Foong Moi exhibit was excellent. First time seeing her works and they were worth seeing. I don’t think I was directed to permanent collections so missed seeing some things on offer.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oMlJHb3dNbWxEZDFobGEzSTFOMjVOYjBScE1tYxAB!2m1!1s0x31da19a747de0c15:0xe5639e25fabece80",
+    "date": "2026-09-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-eac6ff124c3e classify.py left it untagged: no value tagged by classify.py",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The transformation of the former Supreme Court and the adjacent City Hall to become the National Gallery Singapore demonstrates great sensitivity and respect for the historical architecture, while meeting the exacting…",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2015/national-gallery-singapore/",
+    "date": "2015",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2015-1",
+    "voice_type": null
+  }
+]

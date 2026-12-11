@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The Duxton Plain site was redeveloped to mark the first ten-storey HDB blocks in Tanjong Pagar. The design had to fit in the adjacent community club, extend the park and stay affordable as subsidised housing. The answer was seven linked towers with sky gardens.",
+ "why": [
+  [
+   "Client",
+   "Housing and Development Board (public)"
+  ],
+  [
+   "Designers",
+   "ARC Studio Architecture + Urbanism with RSP Architects Planners & Engineers"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Public housing"
+  ],
+  [
+   "Size",
+   "50 storeys, 156 m roof height; seven towers"
+  ],
+  [
+   "Features",
+   "Public housing, community club, sky gardens, food centre, childcare"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "50th-floor sky garden public 9am-9pm, S$6, 150 visitors/day quota; 26th floor residents only"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2009"
+  ]
+ ],
+ "awards": [
+  "CTBUH Best Tall Building Asia & Australasia 2010",
+  "Urban Land Institute Global Award for Excellence 2011"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/The_Pinnacle@Duxton"
+}

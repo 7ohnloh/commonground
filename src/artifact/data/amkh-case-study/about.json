@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Replaced the old bus interchange and Oriental Emporium site. The original mixed-use plan stalled when the contractor went bankrupt, so the Singapore Labour Foundation changed it to a retail mall with the interchange.",
+ "why": [
+  [
+   "Client",
+   "Mercatus Co-operative (private/co-operative); managed by Link REIT"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "GFA 48,250 m²; 7 storeys; 201 stores"
+  ],
+  [
+   "Features",
+   "Shopping mall, bus interchange, community services"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2007"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/AMK_Hub"
+}

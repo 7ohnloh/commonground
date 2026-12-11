@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "For anyone who's experienced the thrill of a National Stadium event – be it an electrifying concert or a nail-biting sports match – Stadium MRT Station (CC6) is your gateway to the events held at the Singapore National Stadium. Located within minutes walk from the stadium, convenience is just the beginning. This station consistently stands out for its well maintenance, cleanliness, spacious, and excellent ventilation, ensuring a comfortable experience even on the busiest event nights. What truly sets Stadium MRT apart is its unwavering efficiency. You'll always find additional staff on hand, guiding foot traffic and managing crowds with a seamless flow. They even go the extra mile, posting last train schedules upon your arrival, so you can plan your exit with peace of mind. And then there's the \"mini after-party\" – a unique and brilliant crowd control strategy implemented after concerts. It transforms what could be a chaotic rush into a surprisingly organized and even enjoyable experience. BIG KUDOS to the station management team for the commitment to a smooth and pleasant journey for every event-goer.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSVFlrTXdXR0YxY1ZCSVFraEZPVTh6YTBGeVVVRRAB!2m1!1s0x31da184eca90efd7:0xb31e2bd1922776a8",
+    "date": "2025-07-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e4b73792942d",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The dramatic volume the architects have delivered makes this a landmark station appropriate to the importance of the new stadium facility that it will serve.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2010/stadium-mrt-station/",
+    "date": "2010",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2010-1",
+    "voice_type": null
+  }
+]

@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The SIT could not build fast enough, about 100 units a year pre-war, to ease the housing shortage. Tiong Bahru was started as a test case for public housing.",
+ "why": [
+  [
+   "Client",
+   "Singapore Improvement Trust (public, colonial)"
+  ],
+  [
+   "Designers",
+   "Alfred G. Church (pre-war flats)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Public housing"
+  ],
+  [
+   "Size",
+   "~70 acres acquired 1927; 54 pre-war blocks, 900+ units"
+  ],
+  [
+   "Features",
+   "Public housing flats, shops"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Residential estate; public streets, nearby MRT"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1936 (first block); post-war flats 1948-1954"
+  ]
+ ],
+ "awards": [
+  "20 pre-war blocks gazetted for conservation by URA 2003"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Tiong_Bahru"
+}

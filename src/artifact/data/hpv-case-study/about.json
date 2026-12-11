@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The Aw brothers of Tiger Balm built it on a feng shui hillside site, with statues and dioramas meant to teach traditional Chinese values.",
+ "why": [
+  [
+   "Client",
+   "Singapore Tourism Board (public)"
+  ],
+  [
+   "Designers",
+   "Ho Kwong Yew (villa); Aw Boon Haw commissioned statues"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "8.5 ha"
+  ],
+  [
+   "Features",
+   "Theme park of statues and dioramas, Hell's Museum, events"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1937"
+  ]
+ ],
+ "awards": [
+  "Tripadvisor Travellers' Choice 2023"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Haw_Par_Villa"
+}

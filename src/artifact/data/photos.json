@@ -30,11 +30,39 @@
   },
   "gmc": {
     "src": "photos/gmc.jpg",
-    "credit": "Team-supplied photo (source to confirm)"
+    "credit": "Team-supplied photo (source to confirm)",
+    "gallery": [
+      {
+        "src": "photos/gmc-2.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Mile_Complex_-_Singapore_City_Gallery_%22Central_Area_Model%22_(2025)_-_img_09.jpg",
+        "cap": "Golden Mile Complex Model, Central Area Model of Singapore City Gallery"
+      },
+      {
+        "src": "photos/gmc-3.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Mile_Complex_-_Singapore_City_Gallery_%22Central_Area_Model%22_(2025)_-_img_10.jpg",
+        "cap": "Golden Mile Complex Model, Central Area Model of Singapore City Gallery"
+      }
+    ]
   },
   "sota": {
     "src": "photos/sota.jpg",
-    "credit": "Team-supplied photo (source to confirm)"
+    "credit": "Team-supplied photo (source to confirm)",
+    "gallery": [
+      {
+        "src": "photos/sota-2.jpg",
+        "credit": "Photo: Erwin Soo from Singapore, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:School_of_the_Arts,_Singapore_-_20130412.jpg",
+        "cap": "School of the Arts, Singapore."
+      },
+      {
+        "src": "photos/sota-3.jpg",
+        "credit": "Photo: Andy Mitchell from Glasgow, UK, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bras_Basah_Road,_School_of_the_Arts_and_Rendezvous_Hotel,_Singapore_-_20100316.jpg",
+        "cap": "A view of Bras Basah Road, Singapore, near its junction with Prinsep Street. On the left is the School of the Arts, and "
+      }
+    ]
   },
   "tbe": {
     "src": "photos/tbe.jpg",
@@ -50,11 +78,33 @@
   },
   "oasi": {
     "src": "photos/oasi.jpg",
-    "credit": "Photo: Wikipedia"
+    "credit": "Photo: Wikipedia",
+    "gallery": [
+      {
+        "src": "photos/oasi-2.jpg",
+        "credit": "Photo: 100pss, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Oasia_Hotel_Downtown,_Singapore_-_Facade_A_(2019).jpg",
+        "cap": "Day view of Oasia Hotel Downtown."
+      },
+      {
+        "src": "photos/oasi-3.jpg",
+        "credit": "Photo: 100pss, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Oasia_Hotel_Downtown,_Singapore_-_Facade_B_(2019).jpg",
+        "cap": "Day view of Oasia Hotel Downtown."
+      }
+    ]
   },
   "fusi": {
     "src": "photos/fusi.jpg",
-    "credit": "Photo: Play Facto School"
+    "credit": "Photo: Play Facto School",
+    "gallery": [
+      {
+        "src": "photos/fusi-3.jpg",
+        "credit": "Photo: yeowatzup, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Fusionopolis,_One-North,_Singapore_(3321960431).jpg",
+        "cap": "In Apr/May 2009, I took 15 days to walk all the way from Tokyo to Kyoto, roughly following the 546km long, ancient highw"
+      }
+    ]
   },
   "sbg": {
     "src": "photos/sbg.jpg",
@@ -76,20 +126,76 @@
   },
   "pinn": {
     "src": "photos/pinn.jpg",
-    "credit": "Photo: Heritage Collection"
+    "credit": "Photo: Heritage Collection",
+    "gallery": [
+      {
+        "src": "photos/pinn-2.jpg",
+        "credit": "Photo: Teojincheng, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Police_Cantonment_Complex,_Pinnacle_@_Duxton_and_shophouses._Singapore.jpg",
+        "cap": "Police Cantonment Complex, Pinnacle @ Duxton and shophouses. Photo taken while standing on Kampong Bahru Road. Singapore"
+      },
+      {
+        "src": "photos/pinn-3.jpg",
+        "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Central_Business_District_viewed_from_The_Pinnacle@Duxton_18.jpg",
+        "cap": "View from The Pinnacle@Duxton to the Central Business District, Singapore"
+      }
+    ]
   },
   "zoo": {
     "src": "photos/zoo.jpg",
-    "credit": "Photo: Singapore Zoo"
+    "credit": "Photo: Singapore Zoo",
+    "gallery": [
+      {
+        "src": "photos/zoo-2.jpg",
+        "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:White_tiger_at_Singapore_Zoo,_20240206_0831_6134.jpg",
+        "cap": "White tiger at Singapore Zoo"
+      },
+      {
+        "src": "photos/zoo-3.jpg",
+        "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Two_white_tigers_playing_in_the_water_at_Singapore_Zoo.jpg",
+        "cap": "Two white tigers playing in the water, at Singapore Zoo."
+      }
+    ]
   },
   "hive": {
     "src": "photos/hive.jpg",
-    "credit": "Photo: NTU"
+    "credit": "Photo: NTU",
+    "gallery": [
+      {
+        "src": "photos/hive-2.jpg",
+        "credit": "Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Hive,_NTU_(II).jpg",
+        "cap": "The Hive, also known as the Learning Hub, is a building located in Nanyang Technological University, Singapore. The S$45"
+      },
+      {
+        "src": "photos/hive-3.jpg",
+        "credit": "Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Hive,_NTU_(I).jpg",
+        "cap": "The Hive, also known as the Learning Hub, is a building located in Nanyang Technological University, Singapore. The S$45"
+      }
+    ]
   },
   "intl": {
     "src": "photos/intl.jpg",
     "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Interlace_Singapore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Interlace_Singapore.jpg",
+    "gallery": [
+      {
+        "src": "photos/intl-2.jpg",
+        "credit": "Photo: Jérémy Binard, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Interlace,_Singapore_2.jpg",
+        "cap": "Singapore / 2014"
+      },
+      {
+        "src": "photos/intl-3.jpg",
+        "credit": "Photo: Asalover2004, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Photo_of_The_Interlace,_Singapore.jpg",
+        "cap": "Photo of The Interlace, located in Singapore, from the highway"
+      }
+    ]
   },
   "gbtb": {
     "src": "photos/gbtb.jpg",
@@ -132,7 +238,21 @@
   "ngal": {
     "src": "photos/ngal.jpg",
     "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+    "gallery": [
+      {
+        "src": "photos/ngal-2.jpg",
+        "credit": "Photo: Laliv g, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_national_Gallery_Singapore,_wikimania_2023_photo_walk.jpg",
+        "cap": "The National Gallery Singapore, often known exonymously as the National Gallery, is a public institution and national mu"
+      },
+      {
+        "src": "photos/ngal-3.jpg",
+        "credit": "Photo: cattan2011, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:National_gallery_Singapore,_Singapore_-_49503595196.jpg",
+        "cap": "national gallery Singapore, Singapore"
+      }
+    ]
   },
   "espl": {
     "src": "photos/espl.jpg",
@@ -168,7 +288,21 @@
   "hend": {
     "src": "photos/hend.jpg",
     "credit": "Photo: Kok Leng Yeo, CC BY 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:HendersonWaves-Singapore-externalview-20090220.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:HendersonWaves-Singapore-externalview-20090220.jpg",
+    "gallery": [
+      {
+        "src": "photos/hend-2.jpg",
+        "credit": "Photo: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Utsikt_fr%C3%A5n_Henderson_Waves.jpg",
+        "cap": "View from Henderson Waves, Singapore."
+      },
+      {
+        "src": "photos/hend-3.jpg",
+        "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Henderson_Waves_Singapore_2.jpg",
+        "cap": "Henderson Waves, a pedestrian bridge crossing Henderson Road in the Southern Ridges in Singapore"
+      }
+    ]
   },
   "blib": {
     "src": "photos/blib.jpg",
@@ -205,7 +339,21 @@
   "mpcb": {
     "src": "photos/mpcb.jpg",
     "credit": "Photo: Sengkang, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Marine_Parade_Community_Building,_Sep_07.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Marine_Parade_Community_Building,_Sep_07.JPG",
+    "gallery": [
+      {
+        "src": "photos/mpcb-2.jpg",
+        "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marine_Parade_Community_Building,_Singapore,_at_night_-_20081030.jpg",
+        "cap": "Marine Parade Community Building, Singapore, at night."
+      },
+      {
+        "src": "photos/mpcb-3.jpg",
+        "credit": "Photo: ThatQuirkyBall, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Site_of_the_former_Marine_Parade_Community_Building.jpg",
+        "cap": "The site of the former Marine Parade Community Building. Image taken from a double-decker bus travelling along Marine Pa"
+      }
+    ]
   },
   "tphub": {
     "src": "photos/tphub.jpg",
@@ -229,12 +377,34 @@
   "srp": {
     "src": "photos/srp.jpg",
     "credit": "Photo: Nigos, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sengkang_Riverside_Park,_16_Dec_2021_-_1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sengkang_Riverside_Park,_16_Dec_2021_-_1.jpg",
+    "gallery": [
+      {
+        "src": "photos/srp-2.jpg",
+        "credit": "Photo: Nigos, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sengkang_Riverside_Park,_16_Dec_2021_-_5.jpg",
+        "cap": "View from the top of a hill at Sengkang Riverside Park."
+      }
+    ]
   },
   "lgl": {
     "src": "photos/lgl.jpg",
     "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Little_Guilin_Park,_Singapore_(3823573035).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Guilin_Park,_Singapore_(3823573035).jpg",
+    "gallery": [
+      {
+        "src": "photos/lgl-2.jpg",
+        "credit": "Photo: Withyoutiao, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_Guilin_at_Bukit_Batok_Town_Park.jpg",
+        "cap": "Picture of a quarry, known as Little Guilin, at Bukit Batok Town Park"
+      },
+      {
+        "src": "photos/lgl-3.jpg",
+        "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_Guilin,_Singapore_(3823571839).jpg",
+        "cap": "Also known as Xiao Guilin among the locals, the Little Guilin looks similar to that of Guilin in China - a granite rock "
+      }
+    ]
   },
   "mbar": {
     "src": "photos/mbar.jpg",
@@ -265,37 +435,129 @@
   "prpk": {
     "src": "photos/prpk.jpg",
     "credit": "Photo: Erwin Soo, CC BY 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Parkroyal_on_Pickering_(8579805153).crop.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Parkroyal_on_Pickering_(8579805153).crop.jpg",
+    "gallery": [
+      {
+        "src": "photos/prpk-2.jpg",
+        "credit": "Photo: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Parkroyal_Collection_Pickering,_Singapore_(junction_of_South_Bridge_Road_and_Upp_Hokien_Road,_2023).jpg",
+        "cap": "Parkroyal Collection Pickering, hotel in Singapore."
+      }
+    ]
   },
   "raff": {
     "src": "photos/raff.jpg",
     "credit": "Photo: Anthere, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg",
+    "gallery": [
+      {
+        "src": "photos/raff-2.jpg",
+        "credit": "Photo: Ulli 2mecs, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Raffles_Hotel_Singapur_1986.jpg",
+        "cap": "das Raffles Hotel in Singapur im Jahr 1986 (vor der Renovierung)"
+      },
+      {
+        "src": "photos/raff-3.jpg",
+        "credit": "Photo: Paul2520, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Sling_and_peanuts_at_the_Raffles_Hotel_Long_Bar_in_Singapore.jpg",
+        "cap": "Singapore Sling and bag of peanuts at the Raffles Hotel Long Bar in Singapore"
+      }
+    ]
   },
   "flyr": {
     "src": "photos/flyr.jpg",
     "credit": "Photo: DvTor8303, CC0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Flyer_20250903.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Flyer_20250903.jpg",
+    "gallery": [
+      {
+        "src": "photos/flyr-2.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_View_from_Marina_Bay_Sands,_Singapore_Flyer_--_2019_--_4720.jpg",
+        "cap": "Singapore Flyer, SingaporeNote: The photo was taken from the observation deck „Marina Bay Sands SkyPark“ of the Marina B"
+      },
+      {
+        "src": "photos/flyr-3.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Singapore_Flyer_--_2019_--_4474.jpg",
+        "cap": "Singapore Flyer, Singapore"
+      }
+    ]
   },
   "merl": {
     "src": "photos/merl.jpg",
     "credit": "Photo: Bjørn Christian Tørrissen, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg",
+    "gallery": [
+      {
+        "src": "photos/merl-2.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4692.jpg",
+        "cap": "Merlion, Singapore"
+      },
+      {
+        "src": "photos/merl-3.jpg",
+        "credit": "Photo: Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Merlion_Statue_at_Merlion_Park,_Singapore_(Ank_Kumar_)_01.jpg",
+        "cap": "Merlion Statue at Merlion Park, Singapore"
+      }
+    ]
   },
   "full": {
     "src": "photos/full.jpg",
     "credit": "Photo: Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Hotel_Fullerton_(01).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Hotel_Fullerton_(01).jpg",
+    "gallery": [
+      {
+        "src": "photos/full-2.jpg",
+        "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg",
+        "cap": "Photographs of The Fullerton Hotel of Singapore at night with colorful lights reflecting in the water (view from the Mar"
+      },
+      {
+        "src": "photos/full-3.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_The_Fullerton_Hotel_--_2019_--_4708.jpg",
+        "cap": "The Fullerton Hotel, SingaporeNote: The photo was taken from the observation deck „Marina Bay Sands SkyPark“ of the Mari"
+      }
+    ]
   },
   "capi": {
     "src": "photos/capi.jpg",
     "credit": "Photo: Jacklee, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Plaza,_Capitol_Piazza,_Singapore_-_20150610.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Plaza,_Capitol_Piazza,_Singapore_-_20150610.jpg",
+    "gallery": [
+      {
+        "src": "photos/capi-2.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Capitol_Theatre_--_2019_--_193711.jpg",
+        "cap": "Capitol Theatre, Singapore"
+      },
+      {
+        "src": "photos/capi-3.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Capitol_Theatre_--_2019_--_194029.jpg",
+        "cap": "Capitol Theatre, Singapore"
+      }
+    ]
   },
   "rcty": {
     "src": "photos/rcty.jpg",
     "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Swiss_Hotel_The_Stamford_viewed_from_UOB_Plaza_1_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Swiss_Hotel_The_Stamford_viewed_from_UOB_Plaza_1_(cropped).jpg",
+    "gallery": [
+      {
+        "src": "photos/rcty-2.jpg",
+        "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Raffles-City-01.jpg",
+        "cap": "Singapore: Raffles City"
+      },
+      {
+        "src": "photos/rcty-3.jpg",
+        "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Merlion_statue_at_Merlion_Park_with_Raffles_City_and_Esplanade_%E2%80%93_Theatres_on_the_Bay_in_the_background,_Singapore_-_20080110.jpg",
+        "cap": "The Merlion in Merlion Park, with Raffles City (left) and Esplanade – Theatres on the Bay (right) in the background."
+      }
+    ]
   },
   "sunt": {
     "src": "photos/sunt.jpg",
@@ -319,12 +581,40 @@
   "ion": {
     "src": "photos/ion.jpg",
     "credit": "Photo: chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:1_ion_orchard_road_singapore_2012.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:1_ion_orchard_road_singapore_2012.jpg",
+    "gallery": [
+      {
+        "src": "photos/ion-2.jpg",
+        "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_view_from_ION_Orchard_6.jpg",
+        "cap": "Cityscape of Singapore seen from the top of ION Orchard"
+      },
+      {
+        "src": "photos/ion-3.jpg",
+        "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_view_from_ION_Orchard_2.jpg",
+        "cap": "Cityscape of Singapore seen from the top of ION Orchard"
+      }
+    ]
   },
   "ngac": {
     "src": "photos/ngac.jpg",
     "credit": "Photo: Nicolas Lannuzel, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Ngee_Ann_City,_2009.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ngee_Ann_City,_2009.jpg",
+    "gallery": [
+      {
+        "src": "photos/ngac-2.jpg",
+        "credit": "Photo: Hullie at Dutch Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngee_Ann_City_and_Orchard_Road_panorama,_Singapore.jpg",
+        "cap": "Orchard Road in Singapore, with the shopping and commercial centre Ngee Ann City on the far side of the road."
+      },
+      {
+        "src": "photos/ngac-3.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngee_Ann_City_-_Singapore_City_Gallery_%22Central_Area_Model%22_(2025)_-_img_22.jpg",
+        "cap": "Central Area Model of Singapore City Gallery"
+      }
+    ]
   },
   "cspr": {
     "src": "photos/cspr.jpg",
@@ -348,7 +638,21 @@
   "mar1": {
     "src": "photos/mar1.jpg",
     "credit": "Photo: LittleT889, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Marina_One.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_One.jpg",
+    "gallery": [
+      {
+        "src": "photos/mar1-2.jpg",
+        "credit": "Photo: Nicolas Lannuzel from Singapore, Singapore, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marina_One_project_(20917246304).jpg",
+        "cap": "Marina One project"
+      },
+      {
+        "src": "photos/mar1-3.jpg",
+        "credit": "Photo: M. Adrian Jurhami, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marina_One_Surau_interior_with_library.jpg",
+        "cap": "Interior of the Marina One Surau, this is a view of the rear end that has a library."
+      }
+    ]
   },
   "ecp": {
     "src": "photos/ecp.jpg",
@@ -391,27 +695,97 @@
   "smos": {
     "src": "photos/smos.jpg",
     "credit": "Photo: Chainwit, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_07.jpg",
+    "gallery": [
+      {
+        "src": "photos/smos-2.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sultan_Mosque_-_Singapore_City_Gallery_%22Central_Area_Model%22_(2025)_-_img_14.jpg",
+        "cap": "Sultan Mosque, Central Area Model of Singapore City Gallery"
+      },
+      {
+        "src": "photos/smos-3.jpg",
+        "credit": "Photo: Bernard Spragg. NZ from Christchurch, New Zealand, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sultan_Mosque,_Singapore_(8069656640).jpg",
+        "cap": "The Sultan Mosque is located at 3 Muscat Street, where it is the focal point of the historic Kampong Glam area. Also kno"
+      }
+    ]
   },
   "btrt": {
     "src": "photos/btrt.jpg",
     "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg",
+    "gallery": [
+      {
+        "src": "photos/btrt-2.jpg",
+        "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Buddha_Tooth_Relic_Temple_05.jpg",
+        "cap": "Buddha Tooth Relic Temple & Museum, Singapore"
+      },
+      {
+        "src": "photos/btrt-3.jpg",
+        "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+        "cap": "Praying monks and nuns in the Buddha Tooth Relic Temple of Singapore."
+      }
+    ]
   },
   "thk": {
     "src": "photos/thk.jpg",
     "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg",
+    "gallery": [
+      {
+        "src": "photos/thk-2.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_China_Town,_Thian_Hock_Keng_--_2019_--_4532.jpg",
+        "cap": "Thian Hock Keng, Chinatown, Singapore"
+      },
+      {
+        "src": "photos/thk-3.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_China_Town,_Thian_Hock_Keng_--_2019_--_4528.jpg",
+        "cap": "Thian Hock Keng, Chinatown, Singapore"
+      }
+    ]
   },
   "lps": {
     "src": "photos/lps.jpg",
     "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_2.jpg",
+    "gallery": [
+      {
+        "src": "photos/lps-2.jpg",
+        "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_1.jpg",
+        "cap": "Lau Pa Sat, Singapore"
+      },
+      {
+        "src": "photos/lps-3.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Prime_Taxi_SHD2069Z(Singapore_Taxi)(Rear)_in_Lau_Pa_Sat_taxi_stand_10-08-2025.jpg",
+        "cap": "​這張照片在老巴剎拍攝。"
+      }
+    ]
   },
   "acm": {
     "src": "photos/acm.jpg",
     "credit": "Photo: Alexey Komarov, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Empress_Place_Building_2023-03-22.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Empress_Place_Building_2023-03-22.jpg",
+    "gallery": [
+      {
+        "src": "photos/acm-2.jpg",
+        "credit": "Photo: Adoc, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Jar_with_Augustinian_Emblem,_Porcelaine_China,_Jingdezhen_a.1590-1640,_Asian_Civilisations_Museum,_Singapore.jpg",
+        "cap": "Jarre à l'emblème augustinien, Porcelaine Chine, Jingdezhen a.1590-1640, Asian Civilisations Museum, Singapour"
+      },
+      {
+        "src": "photos/acm-3.jpg",
+        "credit": "Photo: Jacklee, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Civil_Defence_Force_uniform_and_helmet,_Asian_Civilisations_Museum,_Singapore_-_20150807.jpg",
+        "cap": "The Singapore Civil Defence Force uniform and helmet (c. 1990) which were placed in a time capsule buried in front of th"
+      }
+    ]
   },
   "vtc": {
     "src": "photos/vtc.jpg",
@@ -421,22 +795,78 @@
   "arth": {
     "src": "photos/arth.jpg",
     "credit": "Photo: Balon Greyjoy, CC0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:20190819_The_Arts_House-1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:20190819_The_Arts_House-1.jpg",
+    "gallery": [
+      {
+        "src": "photos/arth-2.jpg",
+        "credit": "Photo: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Arts_House,_Singapore_(2023)-L1003662.jpg",
+        "cap": "The Arts House, Singapore, formerly known as Old Parliament House on August 15, 2023"
+      },
+      {
+        "src": "photos/arth-3.jpg",
+        "credit": "Photo: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Arts_House_during_blue_hour_(2023)-L1003783.jpg",
+        "cap": "Exterior of the Arts House, Singapore, during blue hour on August 18, 2023. The Arts House (formerly the Old Parliament "
+      }
+    ]
   },
   "chij": {
     "src": "photos/chij.jpg",
     "credit": "Photo: Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:CHIJMES_3,_Jan_06.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:CHIJMES_3,_Jan_06.JPG",
+    "gallery": [
+      {
+        "src": "photos/chij-2.jpg",
+        "credit": "Photo: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:CHIJMES,_Singapore,_at_night_(2023)-L1003732.jpg",
+        "cap": "Northwestern Entrance of CHIJMES (Convent of the Holy Infant Jesus Middle Education School), a historic building complex"
+      },
+      {
+        "src": "photos/chij-3.jpg",
+        "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_CHIJMES-in-30-Victoria-Street-01.jpg",
+        "cap": "Singapore: CHIJNES, the first site of the Child of the Holy Infant Jesus Missionary English Schools in Singapore"
+      }
+    ]
   },
   "cath": {
     "src": "photos/cath.jpg",
     "credit": "Photo: Calvin Teo, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Cathay_Building.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Cathay_Building.jpg",
+    "gallery": [
+      {
+        "src": "photos/cath-2.jpg",
+        "credit": "Photo: Unknown author, Public domain, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Cathay_Theatre_in_Singapore_1945.jpg",
+        "cap": "AWM Caption: The Cathay Theatre in Singapore."
+      },
+      {
+        "src": "photos/cath-3.jpg",
+        "credit": "Photo: IAMLIAHEHE, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_-_cathay.jpg",
+        "cap": "one of Singapore's iconic places, were singers does busking every night and made great views"
+      }
+    ]
   },
   "pmus": {
     "src": "photos/pmus.jpg",
     "credit": "Photo: GoAheadFan95, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Peranakan_Museum_(Old_Tao_Nan_School),_August_2024.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Peranakan_Museum_(Old_Tao_Nan_School),_August_2024.jpg",
+    "gallery": [
+      {
+        "src": "photos/pmus-2.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Artefact_in_the_Peranakan_Museum,_Singapore_02.jpg",
+        "cap": "An artefact in the Peranakan Museum, Singapore."
+      },
+      {
+        "src": "photos/pmus-3.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Peranakan_Museum,_Singapore_02.jpg",
+        "cap": "A view of the interior of the Peranakan Museum, Singapore."
+      }
+    ]
   },
   "scs": {
     "src": "photos/scs.jpg",
@@ -465,17 +895,53 @@
   "dxp": {
     "src": "photos/dxp.jpg",
     "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Duxton_Plain_Park.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Duxton_Plain_Park.JPG",
+    "gallery": [
+      {
+        "src": "photos/dxp-2.jpg",
+        "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Neil_Road_looking_northeast_from_bridge_over_Duxton_Plain_Park_-_2022-08-13.jpg",
+        "cap": "Neil Road looking northeast from bridge over Duxton Plain Park, with the Raffles Place skyline in the distance. Near Pin"
+      }
+    ]
   },
   "krp": {
     "src": "photos/krp.jpg",
     "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Canopy_Walk_Kent_Ridge_Park_Singapore_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Canopy_Walk_Kent_Ridge_Park_Singapore_2.jpg",
+    "gallery": [
+      {
+        "src": "photos/krp-2.jpg",
+        "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_container_terminal_Singapore_Kent_Ridge_Park.jpg",
+        "cap": "Container terminals, Port of Singapore, seen from Kent Ridge Park"
+      },
+      {
+        "src": "photos/krp-3.jpg",
+        "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Canopy_Walk_Kent_Ridge_Park_Singapore_1.jpg",
+        "cap": "Canopy Walk in Kent Ridge Park, Southern Ridges, Singapore"
+      }
+    ]
   },
   "ccx": {
     "src": "photos/ccx.jpg",
     "credit": "Photo: Kbseah, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Complex_Market_and_Food_Centre,_exterior.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Complex_Market_and_Food_Centre,_exterior.jpg",
+    "gallery": [
+      {
+        "src": "photos/ccx-2.jpg",
+        "credit": "Photo: Aaaatu, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Complex_food_Centre_downstairs_during_the_Chinese_New_Year.jpg",
+        "cap": "Chinatown Complex food Centre during Chinese New Year. Food centre is closed for few days during Chinese New Years celeb"
+      },
+      {
+        "src": "photos/ccx-3.jpg",
+        "credit": "Photo: Aaaatu, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Complex_food_Centre_during_the_Chinese_New_Year.jpg",
+        "cap": "Chinatown Complex food Centre during the Chinese New Year"
+      }
+    ]
   },
   "npc": {
     "src": "photos/npc.jpg",
@@ -499,47 +965,155 @@
   "shab": {
     "src": "photos/shab.jpg",
     "credit": "Photo: MTCKSG, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sky_Habitat_at_Dawn.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sky_Habitat_at_Dawn.jpg",
+    "gallery": [
+      {
+        "src": "photos/shab-2.jpg",
+        "credit": "Photo: MTCKSG, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sky_Habitat_in_Evening.jpg",
+        "cap": "Full moon over Sky Habitat"
+      },
+      {
+        "src": "photos/shab-3.jpg",
+        "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sky_habitat_in_construction.jpg",
+        "cap": "Sky Habitat is a condo at Bishan, Singapore"
+      }
+    ]
   },
   "drag": {
     "src": "photos/drag.jpg",
     "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Original_%22Toa_Payoh_Dragon_Playground%22,_Singapore_(2025)_-_img_09.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Original_%22Toa_Payoh_Dragon_Playground%22,_Singapore_(2025)_-_img_09.jpg",
+    "gallery": [
+      {
+        "src": "photos/drag-2.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Original_%22Toa_Payoh_Dragon_Playground%22,_Singapore_(2025)_-_img_11.jpg",
+        "cap": "Toa Payoh Dragon Playground"
+      },
+      {
+        "src": "photos/drag-3.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Original_%22Toa_Payoh_Dragon_Playground%22,_Singapore_(2025)_-_img_01.jpg",
+        "cap": "Toa Payoh Dragon Playground"
+      }
+    ]
   },
   "amkh": {
     "src": "photos/amkh.jpg",
     "credit": "Photo: Derekcsy, Public domain, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Amkhub1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Amkhub1.jpg",
+    "gallery": [
+      {
+        "src": "photos/amkh-2.jpg",
+        "credit": "Photo: Orderinchaos, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Ang_Mo_Kio_Hub_from_intersection.jpg",
+        "cap": "Ang Mo Kio Hub as seen from Ang Mo Kio Avenues 3 and 8 intersection, Singapore."
+      },
+      {
+        "src": "photos/amkh-3.jpg",
+        "credit": "Photo: Razerby96, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:New_Ang_Mo_Kio_Public_Library_hoarding_at_AMK_Hub.jpg",
+        "cap": "Hoarding for the new Ang Mo Kio Public Library at AMK Hub. It takes over the majority of the space formerly vacated by C"
+      }
+    ]
   },
   "bedr": {
     "src": "photos/bedr.jpg",
     "credit": "Photo: chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:1_bedok_reservoir_panorama_2010.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:1_bedok_reservoir_panorama_2010.jpg",
+    "gallery": [
+      {
+        "src": "photos/bedr-2.jpg",
+        "credit": "Photo: Ajarina, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore-Bedok-Reservoir.jpg",
+        "cap": "Bedok Reservoir during the Northeast moonsoon."
+      }
+    ]
   },
   "admp": {
     "src": "photos/admp.jpg",
     "credit": "Photo: Gemsdare, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Admiralty_Park_South.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Admiralty_Park_South.jpg",
+    "gallery": [
+      {
+        "src": "photos/admp-2.jpg",
+        "credit": "Photo: Fff9152004, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Oriental_magpie_robin_at_admiralty_park.jpg",
+        "cap": "An oriental magpie Robin perched on a no-entry sign at the admiralty park"
+      }
+    ]
   },
   "wrl": {
     "src": "photos/wrl.jpg",
     "credit": "Photo: GoAheadFan95, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Regional_Library.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Regional_Library.jpg",
+    "gallery": [
+      {
+        "src": "photos/wrl-2.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Regional_Library_plaque_15-05-2024.jpg",
+        "cap": "​這張照片在兀蘭拍攝。"
+      },
+      {
+        "src": "photos/wrl-3.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Regional_Library_15-05-2024(16).jpg",
+        "cap": "​這張照片在兀蘭拍攝。"
+      }
+    ]
   },
   "wayp": {
     "src": "photos/wayp.jpg",
     "credit": "Photo: Deoma12, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Watertown_Night_View.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Watertown_Night_View.jpg",
+    "gallery": [
+      {
+        "src": "photos/wayp-2.jpg",
+        "credit": "Photo: Deoma12, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterway_Point_Night_View.jpg",
+        "cap": "Taken at Waterway Point, with Xperia Z3"
+      },
+      {
+        "src": "photos/wayp-3.jpg",
+        "credit": "Photo: Deoma12, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaw_IMAX_Theaters_at_Waterway_Point.jpg",
+        "cap": "Shaw IMAX Theaters at Waterway Point and the 3rd in Singapore. Taken with Xperia Z3"
+      }
+    ]
   },
   "pwp": {
     "src": "photos/pwp.jpg",
     "credit": "Photo: Erwin Soo, CC BY 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Punggol_Waterway_Park_2013.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Punggol_Waterway_Park_2013.jpg",
+    "gallery": [
+      {
+        "src": "photos/pwp-2.jpg",
+        "credit": "Photo: Alvin Wong, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Eastern_end_of_Punggol_Waterway,_Singapore_-_Jul_22,_2012_(2).jpg",
+        "cap": "Eastern end of Punggol Waterway overlooking Lorong Halus Wetlands bridge"
+      },
+      {
+        "src": "photos/pwp-3.jpg",
+        "credit": "Photo: Alvin Wong, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Eastern_end_of_Punggol_Waterway,_Singapore_-_Jul_22,_2012_(1).jpg",
+        "cap": "Eastern end of Punggol Waterway overlooking Lorong Halus Wetlands bridge"
+      }
+    ]
   },
   "maxw": {
     "src": "photos/maxw.jpg",
     "credit": "Photo: Aaaatu, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre.jpg",
+    "gallery": [
+      {
+        "src": "photos/maxw-3.jpg",
+        "credit": "Photo: S5A-0043, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Maxwell_Food_Centre_2025-09-12.jpg",
+        "cap": "Maxwell Food Centre"
+      }
+    ]
   },
   "btnr": {
     "src": "photos/btnr.jpg",
@@ -564,12 +1138,34 @@
   "hpv": {
     "src": "photos/hpv.jpg",
     "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_(2025)_-_img_15.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_(2025)_-_img_15.jpg",
+    "gallery": [
+      {
+        "src": "photos/hpv-3.jpg",
+        "credit": "Photo: S Pakhrin from DC, USA, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Haw_Par_Villa_Singapore_2017_(24387755337).jpg",
+        "cap": "Haw Par Villa Singapore 2017"
+      }
+    ]
   },
   "bbc": {
     "src": "photos/bbc.jpg",
     "credit": "Photo: *angys*, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Bras_Basah_Complex_(230819).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bras_Basah_Complex_(230819).jpg",
+    "gallery": [
+      {
+        "src": "photos/bbc-2.jpg",
+        "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bras_Basah_Complex_and_National_Library_at_Singapore.jpg",
+        "cap": "The National Library and Bras Basah Complex, Singapore. (The tall blue and white building is Block 232 Bain Street, whic"
+      },
+      {
+        "src": "photos/bbc-3.jpg",
+        "credit": "Photo: Jacklee, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Hungry_Ghost_Festival_offering_table,_Bras_Basah_Complex,_Singapore_-_20150903.jpg",
+        "cap": "An offering table set up in Bras Basah Complex, Singapore, during the Hungry Ghost Festival."
+      }
+    ]
   },
   "labp": {
     "src": "photos/labp.jpg",
@@ -593,22 +1189,78 @@
   "hort": {
     "src": "photos/hort.jpg",
     "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Silver_Garden_HortPark_Singapore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Silver_Garden_HortPark_Singapore.jpg",
+    "gallery": [
+      {
+        "src": "photos/hort-2.jpg",
+        "credit": "Photo: yeowatzup, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephant_creeper_(Argyreia_nervosa),_HortPark,_Singapore_-_20090228.jpg",
+        "cap": "A flower of an elephant creeper (Argyreia nervosa) in HortPark, Singapore."
+      },
+      {
+        "src": "photos/hort-3.jpg",
+        "credit": "Photo: yeowatzup, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Crown_flower_(Calotropis_gigantea),_HortPark,_Singapore_-_20090228-01.jpg",
+        "cap": "A crown flower (Calotropis gigantea) at HortPark, Singapore."
+      }
+    ]
   },
   "jun8": {
     "src": "photos/jun8.jpg",
     "credit": "Photo: Russianroulette2004, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Junction_8_at_dusk.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Junction_8_at_dusk.jpg",
+    "gallery": [
+      {
+        "src": "photos/jun8-2.jpg",
+        "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Check-in_counter_at_Singapore_Junction_8_for_contact_tracing.jpg",
+        "cap": "Check in"
+      },
+      {
+        "src": "photos/jun8-3.jpg",
+        "credit": "Photo: Banej, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:MINISO_Junction_8_Branch,_Singapore_2016.jpg",
+        "cap": "MINISO branch located at Bishan Junction 8 Shopping Centre, Singapore"
+      }
+    ]
   },
   "clem": {
     "src": "photos/clem.jpg",
     "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Clementi_Mall,_Singapore,_March_2026.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Clementi_Mall,_Singapore,_March_2026.jpg",
+    "gallery": [
+      {
+        "src": "photos/clem-2.jpg",
+        "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Clementi_Mall_Atrium,_Level_3,_Singapore,_March_2026.jpg",
+        "cap": "The Clementi Mall Atrium at Level 3, Singapore, photographed March 2026"
+      },
+      {
+        "src": "photos/clem-3.jpg",
+        "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Clementi_Mall_Level_3,_Singapore,_March_2026.jpg",
+        "cap": "The Clementi Mall Level 3, photographed March 2026"
+      }
+    ]
   },
   "tyne": {
     "src": "photos/tyne.jpg",
     "credit": "Photo: Robert Sim, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:House_of_Tan_Yeok_Nee_-_20250719_-_RSKY_-_02.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:House_of_Tan_Yeok_Nee_-_20250719_-_RSKY_-_02.jpg",
+    "gallery": [
+      {
+        "src": "photos/tyne-2.jpg",
+        "credit": "Photo: Robert Sim, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:House_of_Tan_Yeok_Nee_-_20250719_-_RSKY_-_01.jpg",
+        "cap": "House of Tan Yeok Nee facade"
+      },
+      {
+        "src": "photos/tyne-3.jpg",
+        "credit": "Photo: Robert Sim, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:House_of_Tan_Yeok_Nee_-_20250719_-_RSKY_-_03.jpg",
+        "cap": "House of Tan Yeok Nee facade"
+      }
+    ]
   },
   "pdd": {
     "src": "photos/pdd.jpg",
@@ -618,12 +1270,40 @@
   "tmsk": {
     "src": "photos/tmsk.jpg",
     "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Temasek_Shophouse_20251115_134729.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Temasek_Shophouse_20251115_134729.jpg",
+    "gallery": [
+      {
+        "src": "photos/tmsk-2.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Temasek_Shophouse,_Singapore_-_04.jpg",
+        "cap": "Temasek Shophouse at 28 Orchard Road, Singapore 238832, houses the philanthropic organizations of Temasek Holdings: Stew"
+      },
+      {
+        "src": "photos/tmsk-3.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Temasek_Shophouse,_Singapore_-_02.jpg",
+        "cap": "Temasek Shophouse at 28 Orchard Road, Singapore 238832, houses the philanthropic organizations of Temasek Holdings: Stew"
+      }
+    ]
   },
   "bpar": {
     "src": "photos/bpar.jpg",
     "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Bird_Paradise_entrance.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bird_Paradise_entrance.jpg",
+    "gallery": [
+      {
+        "src": "photos/bpar-2.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Wings_of_the_World_show,_Sky_Amphitheatre,_Bird_Paradise,_Singapore_-_01.jpg",
+        "cap": "The Wings of the World show at the Sky Amphitheatre in Bird Paradise, Singapore."
+      },
+      {
+        "src": "photos/bpar-3.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Wings_of_the_World_show,_Sky_Amphitheatre,_Bird_Paradise,_Singapore_-_02.jpg",
+        "cap": "The Wings of the World show at the Sky Amphitheatre in Bird Paradise, Singapore."
+      }
+    ]
   },
   "dlta": {
     "src": "photos/dlta.jpg",
@@ -647,37 +1327,123 @@
   "btrs": {
     "src": "photos/btrs.jpg",
     "credit": "Photo: Kok Ah Pek, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:BukitTimahRailwayStation3.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:BukitTimahRailwayStation3.jpg",
+    "gallery": [
+      {
+        "src": "photos/btrs-2.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Railway_bridge,_Old_Bukit_Timah_Railway_Station,_Singapore_-_02.jpg",
+        "cap": "The railway bridge near the Old Bukit Timah Railway Station, Singapore."
+      },
+      {
+        "src": "photos/btrs-3.jpg",
+        "credit": "Photo: Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Railway_bridge,_Old_Bukit_Timah_Railway_Station,_Singapore_-_04.jpg",
+        "cap": "The railway bridge near the Old Bukit Timah Railway Station, Singapore."
+      }
+    ]
   },
   "sccci": {
     "src": "photos/sccci.jpg",
     "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Chinese_Chamber_of_Commerce_and_Industry_(SCCC)_2023_img_02.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Chinese_Chamber_of_Commerce_and_Industry_(SCCC)_2023_img_02.jpg",
+    "gallery": [
+      {
+        "src": "photos/sccci-2.jpg",
+        "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Chinese-Chamber_-Commerce-and-Industry-Building-01.jpg",
+        "cap": "Singapore: Chinese Chamber of Commerce & Industry (SCCCI) Building"
+      },
+      {
+        "src": "photos/sccci-3.jpg",
+        "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Chinese_Chamber_of_Commerce_and_Industry_(SCCC)_2023_img_01.jpg",
+        "cap": "Singapore Chinese Chamber of Commerce and Industry (SCCC)"
+      }
+    ]
   },
   "sjps": {
     "src": "photos/sjps.jpg",
     "credit": "Photo: Westliche, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:SJPSDay.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:SJPSDay.jpg",
+    "gallery": [
+      {
+        "src": "photos/sjps-2.jpg",
+        "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:St_James_Power_Station,_Singapore_-_20090926.jpg",
+        "cap": "This Power Station will blast your night away. One of the hottest night entertainment centre in Singapore! The red dome "
+      },
+      {
+        "src": "photos/sjps-3.jpg",
+        "credit": "Photo: alex.ch, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:St_James_Power_Station,_Singapore,_at_night_-_20070127-01.jpg",
+        "cap": "St James Power Station, Singapore, at night."
+      }
+    ]
   },
   "whh": {
     "src": "photos/whh.jpg",
     "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Warehouse_boutique_hotel,_Robertson_Quay_-_2022-08-14.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Warehouse_boutique_hotel,_Robertson_Quay_-_2022-08-14.jpg",
+    "gallery": [
+      {
+        "src": "photos/whh-2.jpg",
+        "credit": "Photo: Photographer: Mosbatho, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Warehouse_Hotel,_Singapore.jpg",
+        "cap": "The Warehouse Hotel in Singapore in 2024."
+      }
+    ]
   },
   "ndc": {
     "src": "photos/ndc.jpg",
     "credit": "Photo: ScribblingGeek, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:National_Design_Centre,_Singapore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:National_Design_Centre,_Singapore.jpg",
+    "gallery": [
+      {
+        "src": "photos/ndc-2.jpg",
+        "credit": "Photo: Smuconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Kapok,_National_Design_Centre,_Singapore_-_20150411.jpg",
+        "cap": "Café Kapok in the courtyard of the National Design Centre, Singapore."
+      },
+      {
+        "src": "photos/ndc-3.jpg",
+        "credit": "Photo: Smuconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Balcony_in_the_atrium_of_the_National_Design_Centre,_Singapore_-_20150411.jpg",
+        "cap": "A balcony in the atrium of the National Design Centre, Singapore, with a relief of the sedes sapientiae (Seat of Wisdom)"
+      }
+    ]
   },
   "lorc": {
     "src": "photos/lorc.jpg",
     "credit": "Photo: Banej, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Library@Orchard,_Singapore,_July_2017.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Library@Orchard,_Singapore,_July_2017.jpg",
+    "gallery": [
+      {
+        "src": "photos/lorc-2.jpg",
+        "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_library@orchard,_Singapore,_Oct_2024.jpg",
+        "cap": "The entrance to library@orchard at Orchard Gateway, Oct 2024"
+      },
+      {
+        "src": "photos/lorc-3.jpg",
+        "credit": "Photo: Leongyy02, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Library@orchard,_Singapore,_October_2024.jpg",
+        "cap": "The interior of Library@orchard at Orchard Gateway shot in October 2024, prior to its renovation."
+      }
+    ]
   },
   "stmr": {
     "src": "photos/stmr.jpg",
     "credit": "Photo: zhenkang, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:CC6_Stadium_MRT_Exit_A_20201007_143331.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:CC6_Stadium_MRT_Exit_A_20201007_143331.jpg",
+    "gallery": [
+      {
+        "src": "photos/stmr-2.jpg",
+        "credit": "Photo: Honymand, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Stadium_MRT_Station.jpg",
+        "cap": "Stadium MRT Station on the SIngapore MRT Metro network"
+      }
+    ]
   },
   "smota": {
     "src": "photos/smota.jpg",
@@ -706,7 +1472,15 @@
   "demp": {
     "src": "photos/demp.jpg",
     "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Highwood,_Tanglin_Village.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Highwood,_Tanglin_Village.JPG",
+    "gallery": [
+      {
+        "src": "photos/demp-2.jpg",
+        "credit": "Photo: yeowatzup, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Carpet_Loom,_Dempsey_Hill,_Singapore_(4597497561).jpg",
+        "cap": "Carpet Loom, Dempsey Hill, Singapore"
+      }
+    ]
   },
   "jlg": {
     "src": "photos/jlg.jpg",
@@ -730,7 +1504,21 @@
   "lasl": {
     "src": "photos/lasl.jpg",
     "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:LASALLE_College_of_the_Arts_City_Campus_(2025)_-_img_02.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:LASALLE_College_of_the_Arts_City_Campus_(2025)_-_img_02.jpg",
+    "gallery": [
+      {
+        "src": "photos/lasl-2.jpg",
+        "credit": "Photo: User:Mithril CloudUser talk:Mithril Cloud at en.wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:City_Campus_of_LASALLE_College_of_the_Arts,_Singapore_-_20080620.jpg",
+        "cap": "The City Campus of LASALLE College of the Arts at Rochor, Singapore. (The photograph was retouched with a faux HDR effec"
+      },
+      {
+        "src": "photos/lasl-3.jpg",
+        "credit": "Photo: Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:LASALLE_College_of_the_Arts,_Singapore_-_new_campus,_interior.JPG",
+        "cap": "LASALLE College of the Arts, Singapore - new campus, interior"
+      }
+    ]
   },
   "mdcp": {
     "src": "photos/mdcp.jpg",
@@ -759,7 +1547,21 @@
   "newt": {
     "src": "photos/newt.jpg",
     "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre-temp.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre-temp.JPG",
+    "gallery": [
+      {
+        "src": "photos/newt-2.jpg",
+        "credit": "Photo: Terence (Terence Ong), CC BY 2.5, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Temporary_Newton_Food_Centre,_Singapore_-_20060305.jpg",
+        "cap": "The temporary Newton Food Centre in Singapore that operated while the original food centre was undergoing renovations."
+      },
+      {
+        "src": "photos/newt-3.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre_06-08-2025(21).jpg",
+        "cap": "​這張照片在紐頓熟食中心拍攝。"
+      }
+    ]
   },
   "ppor": {
     "src": "photos/ppor.jpg",
@@ -769,12 +1571,34 @@
   "refl": {
     "src": "photos/refl.jpg",
     "credit": "Photo: Stankn, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Reflections_at_Keppel_Bay_(dawn).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Reflections_at_Keppel_Bay_(dawn).jpg",
+    "gallery": [
+      {
+        "src": "photos/refl-2.jpg",
+        "credit": "Photo: RM Bulseco from Davao City, Philippines, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Marina_at_Keppel_Bay,_Keppel_Bay_Bridge_and_Reflections_at_Keppel_Bay,_Singapore_-_20140213.jpg",
+        "cap": "An aerial view of Marina at Keppel Bay, Keppel Bay Bridge and Reflections at Keppel Bay, Singapore."
+      },
+      {
+        "src": "photos/refl-3.jpg",
+        "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Reflections_at_keppel_bay,_Singapore.jpg",
+        "cap": "condo is at the right. photo taken from Henderson Wave bridge"
+      }
+    ]
   },
   "rp": {
     "src": "photos/rp.jpg",
     "credit": "Photo: Republic Polytechnic, public domain, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:RepublicPolytechnic-reflectingpool-20061129.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:RepublicPolytechnic-reflectingpool-20061129.jpg",
+    "gallery": [
+      {
+        "src": "photos/rp-3.jpg",
+        "credit": "Photo: Bob T, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Republic_Polytechnic%27s_former_Tanglin_Campus.jpg",
+        "cap": "Aerial perspective ofRepublic Polytechnic's former Tanglin Campus"
+      }
+    ]
   },
   "sutd": {
     "src": "photos/sutd.jpg",
@@ -798,12 +1622,40 @@
   "sand": {
     "src": "photos/sand.jpg",
     "credit": "Photo: Aedas, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sandcrawler_CX2-1_Singapore,_2_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sandcrawler_CX2-1_Singapore,_2_(cropped).jpg",
+    "gallery": [
+      {
+        "src": "photos/sand-2.jpg",
+        "credit": "Photo: Aedas, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandcrawler_CX2-1_Singapore,_2.jpg",
+        "cap": "Sandcrawler (Site named CX2-1) is an eight storey building owned by Lucas Real Estate Singapore and home to Lucasfilm Si"
+      },
+      {
+        "src": "photos/sand-3.jpg",
+        "credit": "Photo: Aedas, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandcrawler_CX2-1_Singapore.jpg",
+        "cap": "Sandcrawler (Site named CX2-1) is an eight storey building owned by Lucas Real Estate Singapore and home to Lucasfilm Si"
+      }
+    ]
   },
   "satb": {
     "src": "photos/satb.jpg",
     "credit": "Photo: Kbseah, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Satay_by_the_Bay_(94410).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Satay_by_the_Bay_(94410).jpg",
+    "gallery": [
+      {
+        "src": "photos/satb-2.jpg",
+        "credit": "Photo: Kbseah, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Satay_by_the_Bay_(14314).jpg",
+        "cap": "Satay by the Bay (Food-Court in Singapore, Singapore)"
+      },
+      {
+        "src": "photos/satb-3.jpg",
+        "credit": "Photo: Kbseah, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Satay_by_the_Bay_(75490).jpg",
+        "cap": "Satay by the Bay (Food-Court in Singapore, Singapore)"
+      }
+    ]
   },
   "sitp": {
     "src": "photos/sitp.jpg",
@@ -832,7 +1684,21 @@
   "sjch": {
     "src": "photos/sjch.jpg",
     "credit": "Photo: Gnoeee, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:St_Joseph%27s_Church_Victoria_street_Singapore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:St_Joseph%27s_Church_Victoria_street_Singapore.jpg",
+    "gallery": [
+      {
+        "src": "photos/sjch-2.jpg",
+        "credit": "Photo: Someformofhuman, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Church_Singapore_2008-03-21.jpg",
+        "cap": "St. Joseph's Church on Victoria Street in Singapore."
+      },
+      {
+        "src": "photos/sjch-3.jpg",
+        "credit": "Photo: St. Joseph's Chruch Singapore.jpg: Someformofhuman. derivati, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Church_Singapore_2008-03-21_stretched.jpg",
+        "cap": "St. Joseph's Church on Victoria Street in Singapore."
+      }
+    ]
   },
   "stct": {
     "src": "photos/stct.jpg",
@@ -847,7 +1713,21 @@
   "tek": {
     "src": "photos/tek.jpg",
     "credit": "Photo: Kari.Shouur, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Tekka_Centre_Wet_Market.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Tekka_Centre_Wet_Market.jpg",
+    "gallery": [
+      {
+        "src": "photos/tek-2.jpg",
+        "credit": "Photo: Daibo Taku, CC BY 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Tekka_Ctr,_Singapore_-_panoramio_(11).jpg",
+        "cap": "Tekka Ctr, Singapore"
+      },
+      {
+        "src": "photos/tek-3.jpg",
+        "credit": "Photo: Daibo Taku, CC BY 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Tekka_Ctr,_Singapore_-_panoramio_(14).jpg",
+        "cap": "Tekka Ctr, Singapore"
+      }
+    ]
   },
   "cbs": {
     "src": "photos/cbs.jpg",
@@ -857,7 +1737,15 @@
   "cnbvm": {
     "src": "photos/cnbvm.jpg",
     "credit": "Photo: Alveolate, public domain, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_of_the_Blessed_Virgin_Mary,_Dec_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_of_the_Blessed_Virgin_Mary,_Dec_07.jpg",
+    "gallery": [
+      {
+        "src": "photos/cnbvm-2.jpg",
+        "credit": "Photo: GoAheadFan95, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_of_the_Blessed_Virgin_Mary,_October_2025.jpg",
+        "cap": "Church of the Nativity of the Blessed Virgin Mary at Upper Serangoon Road in Hougang, Singapore. Photo taken in October "
+      }
+    ]
   },
   "enab": {
     "src": "photos/enab.jpg",
@@ -867,12 +1755,40 @@
   "lia": {
     "src": "photos/lia.jpg",
     "credit": "Photo: alex.ch, CC BY 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Singapore_-_20070108.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Singapore_-_20070108.jpg",
+    "gallery": [
+      {
+        "src": "photos/lia-2.jpg",
+        "credit": "Photo: Maksym Kozlenko, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Campbell_Lane,_Singapore.jpg",
+        "cap": "Little India Arcade, Campbell Lane, Singapore"
+      },
+      {
+        "src": "photos/lia-3.jpg",
+        "credit": "Photo: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_2023_(03).jpg",
+        "cap": "View of Little India Arcade, Singapore (at right)"
+      }
+    ]
   },
   "nex": {
     "src": "photos/nex.jpg",
     "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Nex_4.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Nex_4.jpg",
+    "gallery": [
+      {
+        "src": "photos/nex-2.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:NEX_Singapore_04-12-2024.jpg",
+        "cap": "​這張照片在實龍崗拍攝。"
+      },
+      {
+        "src": "photos/nex-3.jpg",
+        "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Escalators_at_Nex,_Singapore_-_20140513.jpg",
+        "cap": "Escalators in Nex, Singapore."
+      }
+    ]
   },
   "sde13": {
     "src": "photos/sde13.jpg",
@@ -911,12 +1827,40 @@
   "prp": {
     "src": "photos/prp.jpg",
     "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Field_ringed_by_trees_at_Pasir_Ris_Park,_with_sea_in_the_distance.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Field_ringed_by_trees_at_Pasir_Ris_Park,_with_sea_in_the_distance.jpg",
+    "gallery": [
+      {
+        "src": "photos/prp-2.jpg",
+        "credit": "Photo: cattan2011, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Pasir_Ris_Park,_Singapore_-_49734872643.jpg",
+        "cap": "Pasir Ris Park sunrise, Singapore"
+      },
+      {
+        "src": "photos/prp-3.jpg",
+        "credit": "Photo: cattan2011, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Pasir_Ris_Park,_Singapore_-_49735916396.jpg",
+        "cap": "Pasir Ris Park, Singapore"
+      }
+    ]
   },
   "ppc": {
     "src": "photos/ppc.jpg",
     "credit": "Photo: W. Bulach, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:.00_3556_People%27s_Park_Complex_in_Singapore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:.00_3556_People%27s_Park_Complex_in_Singapore.jpg",
+    "gallery": [
+      {
+        "src": "photos/ppc-2.jpg",
+        "credit": "Photo: Eggjeezprata, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Outside_People%E2%80%99s_Park_Complex.jpg",
+        "cap": "Passerby at Chinatown"
+      },
+      {
+        "src": "photos/ppc-3.jpg",
+        "credit": "Photo: Rikoshots, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Saying_goodbye_to_People%E2%80%99s_Park_Complex_soon.jpg",
+        "cap": "Back in the early 1970s, featuring Singapore’s first atrium in a shopping centre, People’s Park Complex was a place wher"
+      }
+    ]
   },
   "pwt": {
     "src": "photos/pwt.jpg",
@@ -951,7 +1895,21 @@
   "sbwr": {
     "src": "photos/sbwr.jpg",
     "credit": "Photo: FN-082, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_202408_9.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_202408_9.jpg",
+    "gallery": [
+      {
+        "src": "photos/sbwr-2.jpg",
+        "credit": "Photo: FN-082, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_202408.jpg",
+        "cap": "Sungei Buloh Wetland Reserve 202408"
+      },
+      {
+        "src": "photos/sbwr-3.jpg",
+        "credit": "Photo: FN-082, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_202408_3.jpg",
+        "cap": "Sungei Buloh Wetland Reserve 202408"
+      }
+    ]
   },
   "tmal": {
     "src": "photos/tmal.jpg",
@@ -961,7 +1919,21 @@
   "wcc": {
     "src": "photos/wcc.jpg",
     "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Civic_Centre_15-05-2024(2).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Civic_Centre_15-05-2024(2).jpg",
+    "gallery": [
+      {
+        "src": "photos/wcc-2.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Civic_Centre_bus_stop_15-05-2024.jpg",
+        "cap": "​這張照片在兀蘭拍攝。"
+      },
+      {
+        "src": "photos/wcc-3.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Civic_Centre_McDonald%27s_food_and_drinks_02-12-2024.jpg",
+        "cap": "​這張照片在Woodlands拍攝。"
+      }
+    ]
   },
   "wwp": {
     "src": "photos/wwp.jpg",
@@ -1044,12 +2016,40 @@
   "nlib": {
     "src": "photos/nlib.jpg",
     "credit": "Photo via NLB, used for non-commercial academic purposes",
-    "source": "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations"
+    "source": "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations",
+    "gallery": [
+      {
+        "src": "photos/nlib-2.jpg",
+        "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Nterior_of_Central_Arts_Library_at_the_National_Library_Building,_Singapore,_6_December_2025.jpg",
+        "cap": "The interior of Central Arts Library, at the National Library Building, Singapore. Photographed 6 December 2025."
+      },
+      {
+        "src": "photos/nlib-3.jpg",
+        "credit": "Photo: Nlannuzel, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_National_Library-2009-06-12.jpg",
+        "cap": "The new National Library building around Bugis."
+      }
+    ]
   },
   "nmus": {
     "src": "photos/nmus.jpg",
     "credit": "Photo via Ocula, used for non-commercial academic purposes",
-    "source": "https://ocula.com/institutions/national-museum-of-singapore/"
+    "source": "https://ocula.com/institutions/national-museum-of-singapore/",
+    "gallery": [
+      {
+        "src": "photos/nmus-2.jpg",
+        "credit": "Photo: Smuconlaw, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Republic_of_Singapore_Navy_Protector_Unmanned_Surface_Vehicle_on_display_at_the_National_Museum_of_Singapore_-_20140223.jpg",
+        "cap": "A Republic of Singapore Navy Protector Unmanned Surface Vehicle on display at the National Museum of Singapore as part o"
+      },
+      {
+        "src": "photos/nmus-3.jpg",
+        "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_National_Museum_of_Singapore.jpg",
+        "cap": "Discover Singapore's political and social history in this museum that was once known as the Raffles Library and Museum. "
+      }
+    ]
   },
   "hbb": {
     "src": "photos/hbb.jpg",
@@ -1066,7 +2066,15 @@
   },
   "jeg": {
     "src": "photos/jeg.jpg",
-    "credit": "Photo via Henning Larsen, used for non-commercial academic purposes"
+    "credit": "Photo via Henning Larsen, used for non-commercial academic purposes",
+    "gallery": [
+      {
+        "src": "photos/jeg-2.jpg",
+        "credit": "Photo: JJ Harrison, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Lutrogale_perspicillata_-_Jurong_Eco_Garden.jpg",
+        "cap": "Smooth-coated Otter (Lutrogale perspicillata), Jurong Eco Garden, Singapore"
+      }
+    ]
   },
   "utown": {
     "src": "photos/utown.jpg",
@@ -1119,6 +2127,70 @@
         "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
         "source": "https://commons.wikimedia.org/wiki/File:Fortune_Centre_2.JPG",
         "cap": "Looking up at the tower through the entrance frame, with the name sign and globe"
+      }
+    ]
+  },
+  "t3": {
+    "src": "photos/t3.jpg",
+    "credit": "Photo: Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_3_(113212).jpg",
+    "cap": "Singapore Changi Airport Terminal 3",
+    "gallery": [
+      {
+        "src": "photos/t3-2.jpg",
+        "credit": "Photo: Heidi Meudt, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Changi_Airport_Terminal_3_entrance_Singapore_May_2026.jpg",
+        "cap": "Changi Airport Terminal 3 entrance Singapore May 2026"
+      },
+      {
+        "src": "photos/t3-3.jpg",
+        "credit": "Photo: Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_3_(113201).jpg",
+        "cap": "Singapore Changi Airport Terminal 3"
+      },
+      {
+        "src": "photos/t3-4.jpg",
+        "credit": "Photo: Sharon Hahn Darlin, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Terminal_3_Skytrain_Station,_Changi_Airport,_Singapore.jpg",
+        "cap": "Terminal 3 Skytrain Station, Changi Airport, Singapore"
+      },
+      {
+        "src": "photos/t3-5.jpg",
+        "credit": "Photo: Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_3_(145001).jpg",
+        "cap": "Singapore Changi Airport Terminal 3"
+      }
+    ]
+  },
+  "t4": {
+    "src": "photos/t4.jpg",
+    "credit": "Photo: Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_(165259).jpg",
+    "cap": "Singapore Changi Airport Terminal 3",
+    "gallery": [
+      {
+        "src": "photos/t4-2.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_13-11-2023(108).jpg",
+        "cap": "​這張照片在新加坡樟宜機場拍攝。"
+      },
+      {
+        "src": "photos/t4-3.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_13-11-2023(125).jpg",
+        "cap": "​這張照片在新加坡樟宜機場拍攝。"
+      },
+      {
+        "src": "photos/t4-4.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_08-11-2023(13).jpg",
+        "cap": "​這張照片在樟宜機場拍攝。"
+      },
+      {
+        "src": "photos/t4-5.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_08-11-2023(7).jpg",
+        "cap": "​這張照片在樟宜機場拍攝。"
       }
     ]
   }

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A conserved shophouse at 10 Ann Siang Hill in the Telok Ayer Conservation Area, now housing a Thai grill and bar that opened in June 2024.",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Heritage shophouse"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "Thai grill and bar"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Tuesday to Saturday, from 6pm"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2024 (restaurant opened)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/tkay-00220/, https://littlebigreddot.com/a-new-thai-grill-and-bar-that-serves-pretty-awesome-food-jungle-thai-at-ann-siang-hill"
+}

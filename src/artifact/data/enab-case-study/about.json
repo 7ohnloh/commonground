@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "People with disabilities struggled to get around and to find suitable work. The government wanted one hub offering information, training and jobs, built as an open, inclusive space rather than a closed enclave. The former school grounds were redesigned with ramps and barrier-free routes to do this.",
+ "why": [
+  [
+   "Client",
+   "SG Enable and Ministry of Social and Family Development (public)"
+  ],
+  [
+   "Designers",
+   "WOHA"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Community"
+  ],
+  [
+   "Size",
+   "~30,000 m² site area"
+  ],
+  [
+   "Features",
+   "Training, jobs and career centre, retail, F&B, gym, preschool, assistive-tech centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Barrier-free public space; ramps, lifts, Braille signage, sheltered link to MRT, free shuttle"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://development.asia/case-study/shared-space-bring-together-people-and-without-disabilities"
+}
