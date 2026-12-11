@@ -542,7 +542,7 @@ const MARKUP = `
   
 </div>
 <div class="fp-bar" role="group" aria-label="Value shapes controls">
-  <div class="fp-grp" id="fpSortG"><span class="fp-lab">Group by</span><div class="fp-seg" id="fpSort"><button type="button" data-v="sim">Shape</button><button type="button" data-v="tier">Profile</button><button type="button" data-v="type">Type</button><button type="button" data-v="az">A–Z</button></div></div>
+  <div class="fp-grp" id="fpSortG"><span class="fp-lab">Group by</span><div class="fp-seg" id="fpSort"><button type="button" data-v="sim">Shape</button><button type="button" data-v="tier">Popularity</button><button type="button" data-v="type">Use</button><button type="button" data-v="az">A–Z</button></div></div>
   <button type="button" class="fp-mode fp-maptg" id="fpMapTg" aria-pressed="false"><span class="t"><svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true"><circle cx="4" cy="5" r="1.8" fill="currentColor"/><circle cx="10.5" cy="3.5" r="1.8" fill="currentColor"/><circle cx="7" cy="10" r="1.8" fill="currentColor"/><circle cx="12.5" cy="11.5" r="1.8" fill="currentColor"/></svg><b>Shape map view</b></span></button>
 </div>
 </div>
