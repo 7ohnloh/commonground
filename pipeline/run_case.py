@@ -24,7 +24,7 @@ tagged again) only when the feature list changes; delete reference/<id>-sheet.xl
        case_sync_map.py         the deep dive's counts into cg.json, so the map shows the same numbers
     5  case_draw_explorer.py    explorer drawing (explorer.json), when there is a model
        case_picks.py            Claude picks each part card's description, key values and quotes (picks.json)
-    6  case_fetch_photos.py     free-licence photos from Wikimedia Commons
+    6  case_fetch_photos.py     free-licence photos from Wikimedia Commons (at least 3; keeps team photos, adds to them)
 
 Drafting (0), tagging (2) and the card picks (5) are done by Claude. With no API key they run in a Claude Code session: the
 script writes the texts and rules, stops with exit code 2 and says where; Claude writes the answers; run the
@@ -220,7 +220,8 @@ def main(argv=None):
         print("  - " + r)
     print(f"  - Tag rows flagged for a person: {n_flag if n_flag is not None else '?'} (column \"Check (classify.py)\" in {tagged.relative_to(ROOT)})")
     print(f"  - Fact sheet values not found: {gaps} (add them to the sheet's Building facts tab, then run case_build_about.py --force)")
-    print(f"  - Photos: {len(pics)}" + (f", {sum(1 for p in pics if not p.get('cap'))} without a caption" if pics else " (none with a free licence found)"))
+    print(f"  - Photos: {len(pics)}" + (f", {sum(1 for p in pics if not p.get('cap'))} without a caption" if pics else " (none with a free licence found)")
+          + (" - fewer than 3: list Commons files under \"photos\" in the settings and run again" if len(pics) < 3 else ""))
     print(f"  - Drawing: {drawing}")
     print("  - Summary 'What the data shows' text: the team's own words (optional)")
 

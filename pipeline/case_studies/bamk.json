@@ -70,7 +70,22 @@
  "feature_parts": {},
  "photos": {
   "search": "\"Bishan-Ang Mo Kio Park\" Singapore",
-  "max": 5
+  "max": 5,
+  "_note": "Read by pipeline/case_fetch_photos.py. The team photo already in photos.json stays first; these Commons files (picked by looking at them) are added to its gallery.",
+  "files": [
+   "Looking_north_up_Kallang_River_at_Bishan-Ang_Mo_Kio_Park.jpg",
+   "Bishan_Park_vor_und_nach_renaturierung.jpg",
+   "Bishan-AMK_park_-_54384018810.jpg"
+  ],
+  "captions": {
+   "Looking_north_up_Kallang_River_at_Bishan-Ang_Mo_Kio_Park.jpg": "The Kallang River winding through the park between planted banks, looking north",
+   "Bishan_Park_vor_und_nach_renaturierung.jpg": "The same stretch before (top: the concrete canal) and after it was turned back into a river (bottom)",
+   "Bishan-AMK_park_-_54384018810.jpg": "A footbridge over the river, with flats beyond the park"
+  },
+  "credits": {
+   "Bishan_Park_vor_und_nach_renaturierung.jpg": "Photo: Atelier Dreiseitl, CC BY-SA 3.0, via Wikimedia Commons",
+   "Bishan-AMK_park_-_54384018810.jpg": "Photo: GeorgeTan#5, CC0, via Wikimedia Commons"
+  }
  },
  "_review": [
   "Drafted features: Whole park (general), Kallang River and ponds, Wildlife and nature, Trees, lawns and gardens, Paths for walking, running and cycling, Food and facilities, Naturalised river and flood design, Playgrounds and dog run, Location and access"
