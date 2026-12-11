@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Newton Food Centre – A Great Late-Night Food Experience in Singapore We visited Newton Food Centre at around 1 a.m., and honestly, we were pleasantly surprised to see so many food stalls still open. The place was lively, with families, friends, couples, and plenty of tourists enjoying food and drinks together. Some people were having a sip of beer with their food, but the atmosphere was relaxed, friendly, and respectful. We tried the barbecue chicken from K&B Express, which was really good and definitely worth trying. We also had lemon iced tea and fresh coconut water, which went perfectly with the food. Apart from K&B Express, Newton Food Centre has plenty of options, including Hainanese chicken rice, seafood, satay, noodles, local dishes, juice centres, and various other hawker favourites. What I particularly liked was that people were simply enjoying themselves—some in groups, some with family, and some privately as couples. The atmosphere felt safe, comfortable, and genuinely local, even late at night. Newton Food Centre is also very easy to reach. Newton MRT Station is only around 500–600 metres away, so you can easily walk there. You can also take a Grab/taxi, or even cycle if you're staying nearby. If you're looking for a place to eat late at night in Singapore, especially after midnight, I would highly recommend giving Newton Food Centre a visit. Good food, a lively atmosphere, friendly people, and plenty of choices make it a must-visit hawker centre.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SUk5uaFZhMUZmVVV4d1oyOXJTbDl1ZW5JM1kwRRAB!2m1!1s0x31da19ebfc0b8c7b:0xd484e5a893032ac9",
+    "date": "2026-08-30",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-5c57c70791f8",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Ordered at Store No. 43. The uncle was very friendly, and I really enjoyed the food — the sambal stingray and cereal prawns were my favourites. The fried rice had excellent wok hei, and it paired perfectly with an ice-cold beer.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4RlVESm5iMGhHWTJSNFdVWnpVVTlIWjFWMk4xRRAB!2m1!1s0x31da19ebfc0b8c7b:0xd484e5a893032ac9",
+    "date": "2026-09-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-578392635d93",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "This is a fairly touristy hawker center in Singapore. There is alot of vendors, but not much variety. There was plenty of available tables when we visited on a Friday evening. We were surprised to find out that there was no vendors offering laksa. You can order from multiple vendors and either let them know your table number or get a buzzer, so you know when your food is ready.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pWdE9IaFdiMUJZYVRsVWMyRmxZVWRFTVc1VmJGRRAB!2m1!1s0x31da19ebfc0b8c7b:0xd484e5a893032ac9",
+    "date": "2026-10-18",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-33c02906621b",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "This hawker is quite far from our place and some stalls closed early. I tasted the best chicken wings, grilled stingray and prawn noodle soup here. They also serve ice zero tsingtao beer here. The place is good for drinking while munching some pulutan",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5ak5YQjVVRlpXVjE5cU1VRjFWa2RrTXpVMlpVRRAB!2m1!1s0x31da19ebfc0b8c7b:0xd484e5a893032ac9",
+    "date": "2026-10-20",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-9c8432b952f2",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Best Hawker in Singapore city. I would give 5 stars if we could get napkins as well, so bring your own, or it's a tissue ⭐",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSQ2FDMVVTemxZUTBFd1QyTldNV1p4ZUdaemRFRRAB!2m1!1s0x31da19ebfc0b8c7b:0xd484e5a893032ac9",
+    "date": "2026-11-09",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-92aa307abc3a classify.py left it untagged: no value tagged by classify.py",
+    "voice_type": null
+  }
+]

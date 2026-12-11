@@ -1,0 +1,134 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "perfect for kids to run around",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "greenery feels mature and well-established",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "quietly grows on you",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "themed gardens are thoughtfully curated",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Beautifully-arranged park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "extra serene vibe",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "floral scent",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place for walking dog",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "walking beneath the trees",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "beautiful and peaceful green space",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Quality function rooms",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "hiking trail to Kent Ridge park",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

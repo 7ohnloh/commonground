@@ -1,0 +1,46 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The school wanted to show that a very energy-efficient building need not be closed and sealed. It is open and naturally ventilated, with a replaceable double-skin facade so it also works as a living lab for green building technology.",
+ "why": [
+  [
+   "Client",
+   "National University of Singapore (public)"
+  ],
+  [
+   "Designers",
+   "Serie + Multiply Architects (design architect); Surbana Jurong (architect/engineering); Transsolar (climate engineering)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Education"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "Design studios, workshops, research centres, library, open plaza"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2019"
+  ]
+ ],
+ "awards": [
+  "Green Mark Platinum (Zero Energy)",
+  "WELL Gold certification",
+  "World Architecture Festival 2019 shortlist (Higher Education and Research)"
+ ],
+ "sources": "context card (data/context.json), https://www.designboom.com/architecture/serie-multiply-architects-nus-singapore-02-23-19/, https://www.sgbc.sg/wp-content/uploads/2024/05/Awards2022_NUSSDE4.pdf"
+}

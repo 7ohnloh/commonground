@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "GuocoLand (private)"
+  ],
+  [
+   "Designers",
+   "Architects 61 and Skidmore, Owings & Merrill"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "65 storeys; 290 m; GFA 158,000 m²"
+  ],
+  [
+   "Features",
+   "Offices, residences, hotel, mall, rooftop park"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2016"
+  ]
+ ],
+ "awards": [
+  "World Architecture News Mixed-Use Award 2014 (Future Projects)",
+  "World Architecture Festival 2015 – shortlisted, Commercial Mixed-Use (Future Projects)"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Guoco_Tower"
+}

@@ -1,0 +1,46 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "Keppel Land / Keppel Corp (private)"
+  ],
+  [
+   "Designers",
+   "Daniel Libeskind; DCA Architects (local architect)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Residential"
+  ],
+  [
+   "Size",
+   "41, 24 and 11 storeys; 1,129 units; ~84,000 m² floor area"
+  ],
+  [
+   "Features",
+   "Residential, six curved towers"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Residents (private condominium)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2011"
+  ]
+ ],
+ "awards": [
+  "FIABCI Prix d'Excellence, Residential High-Rise 2013",
+  "Chicago Athenaeum International Architecture Award 2012",
+  "BCA Universal Design Mark Platinum 2013"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Reflections_at_Keppel_Bay"
+}

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Civic"
+  ],
+  [
+   "Size",
+   "GFA 38,011 m²; land 12,398 m²"
+  ],
+  [
+   "Features",
+   "Civic centre, regional library, HDB branch office, auditorium"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2001 (opened 28 Apr 2001)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.edgeprop.sg/commercial/woodlands-civic-centre, https://en.wikipedia.org/wiki/Woodlands_Regional_Library, https://www.nas.gov.sg/archivesonline/photographs/record-details/1e55cf5b-01a9-11e4-a330-0050568939ad"
+}

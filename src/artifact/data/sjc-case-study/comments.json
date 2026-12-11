@@ -1,0 +1,79 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "It’s a nice environment. Not too bad as a conference venue as everything is new and nice. The only thing is the distance. Took a video of drive to the carpark and also how it looks holding a conference or sorts.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNuOE9icWdBRRAB!2m1!1s0x31da1bd168379ed9:0x37c8a1c32969e19f",
+    "date": "2024-09-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-bc9aa53cb413",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Had the opportunity to come by and view from various angles. Lets dive in! Location: This is considered as one of us farthest places in SG. We dont really have the opportunity to travel here as the main road leads up to the cemeteries. This place has a road that leads for itself, and making it looking exclusive actually. Amenities: There are some food options that are avail, even prata! We enjoyed the food here though, dont forget the kopi! 🥳. And not forgetting the gym right at Level 1. Fuyoooo!!!! Attraction: The whole place is designed with lots in mind.AC is blown up instead of blown down. Greeneries all over the place. Huge walk ways and a park to walk around. Carpark: Huge layout with dedicated motorcycle lots. Even loading bay is planned well. Basically there have been alot being considered while designing this building. A building where we think could last a long way, in view of sustainability. So ya, cheers!!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUN3djhtLVRREAE!2m1!1s0x31da1bd168379ed9:0x37c8a1c32969e19f",
+    "date": "2025-03-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-eeb41d0deb88",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Spectacular… what a piece of architectural beauty! Thank you for creating such a stunning building and environment.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURJOU5EanFBRRAB!2m1!1s0x31da1bd168379ed9:0x37c8a1c32969e19f",
+    "date": "2025-04-07",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-4aeb31cd9e9d",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "The SJ campus is really cool place as you can see and feel the Greenlife, less crowd as well.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKaGRITkVSRVEzYVdGVFVrZFViRGh2UlUxMmFVRRAB!2m1!1s0x31da1bd168379ed9:0x37c8a1c32969e19f",
+    "date": "2026-06-07",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b7078af17fad",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "I had a great experience visiting SJ Group. The place gave me a good insight into Singapore’s approach to architecture, engineering, and sustainable development. As someone interested in the built environment, I really appreciated the creativity, professionalism, and attention to detail. It was a valuable and inspiring visit.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21JdFkxVlhiM1l3YjNkc2JqbHhORkZaTFhRMGNIYxAB!2m1!1s0x31da1bd168379ed9:0x37c8a1c32969e19f",
+    "date": "2026-08-09",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-748ae70543bb",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The project displays exceptional clarity and architectural character for a large and complex workplace programme.",
+    "source": "SIA Architectural Design Awards: Design Award",
+    "link": "https://singaporearchitect.sg/awards/projects/surbana-jurong-campus",
+    "date": "2026",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2026-1",
+    "voice_type": null
+  },
+  {
+    "id": "E-02",
+    "side": "Expert",
+    "text": "SJ Campus reconceives the traditional corporate headquarters as a campus that integrates harmoniously with the public realm.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2025/surbana-jurong-campus/",
+    "date": "2025",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2025-2",
+    "voice_type": null
+  }
+]

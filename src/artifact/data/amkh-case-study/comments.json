@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "AMK Hub is a really convenient neighbourhood mall, especially since it’s directly connected to Ang Mo Kio MRT and the bus interchange. It’s super easy to get to, which makes it a popular stop for quick meals or shopping. There’s a wide range of food options here—from food courts with local and international dishes to plenty of fast-food and restaurant chains. It’s not as exciting as the bigger malls, but it’s great for everyday needs and casual dining.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sZk5Yb3lZV2RPUkdsak5FazNjamRuUW5sUWVFRRAB!2m1!1s0x31da16e6c224cd4f:0x6e7cb495e1278886",
+    "date": "2025-10-24",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-b67452aebeec",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Lots of shops and less shopping shops.only essential shops are available like daily use stuffs. More favorite thing attracted me it the play area next to jollie bee food court",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRk9UWmhkek5LTUV0RmNqbFVhRXhRTFdVd1dtYxAB!2m1!1s0x31da16e6c224cd4f:0x6e7cb495e1278886",
+    "date": "2025-12-11",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-97d5d070a495",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "AMK Hub is the go-to heartland mall for anyone in Ang Mo Kio and the surrounding neighborhoods, and it does a great job of being both convenient and lively. Connected directly to the MRT and bus interchange, it’s super accessible and always bustling with families, students, and working adults throughout the day. The mall has a solid mix of everything you need — from groceries and pharmacies to fashion, electronics, and a wide range of food options across all budgets, including a big food court and plenty of casual dining spots. The layout is straightforward and easy to navigate, and the open design with lots of natural light makes it feel bright and airy despite the crowds. While it’s not as flashy or new as some of the bigger malls in the city, AMK Hub wins on practicality and variety, serving as a true community hub where you can shop, eat, and run errands all in one place without hassle.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5S1NWOUhOWGx6UTFwek0wSjBRbmxLVjJkWk0yYxAB!2m1!1s0x31da16e6c224cd4f:0x6e7cb495e1278886",
+    "date": "2026-09-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-8ed8cae92219",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Major transportation hub bus & mrt and food centre mainly chain F&B operators for commuters and residents of Amk. Lots of food but nothing locally special and designed like a maze. Very heavy traffic. Authentic local hot food have to exit the mall to the nearest food court and hawker centre. For grab n taxi pickup spaciously located just outside BBQ box & Swee Choon express.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pWdmVGTjVTMDFvWVVNMk9HMVhiVkF6VWpaclVVRRAB!2m1!1s0x31da16e6c224cd4f:0x6e7cb495e1278886",
+    "date": "2026-09-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-148c664793b1",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Serving both commuters and Ang Mo Kio residents, this major transportation hub seamlessly integrates the bus interchange and MRT station. The mall offers a wide array of dining options, though it is dominated by standard F&B chains rather than unique local gems. Its labyrinthine layout can be tricky to navigate, and foot traffic is consistently heavy. Those seeking authentic local hot food will need to head outside to nearby food courts and hawker centres. Conveniently, spacious Grab and taxi pick-up points are located right outside Swee Choon Express and BBQ Box.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4MGQzUjBXVEU0TUZvMlN6aE5TWE42TTNSeGNYYxAB!2m1!1s0x31da16e6c224cd4f:0x6e7cb495e1278886",
+    "date": "2026-11-04",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-4003c802a56a",
+    "voice_type": null
+  }
+]

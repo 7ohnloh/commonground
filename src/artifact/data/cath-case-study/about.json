@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The original 1939 Cathay Building closed in 2000 and was partly demolished for redevelopment. Its Art Deco cinema facade was conserved and built into the new mixed-use scheme.",
+ "why": [
+  [
+   "Client",
+   "Cathay Organisation (private)"
+  ],
+  [
+   "Designers",
+   "Paul Tange (Tange Associates) and RDC Architects"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "17 floors; floor area 15,600 m²"
+  ],
+  [
+   "Features",
+   "Retail podium and residential tower (76 units)"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2006"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/The_Cathay"
+}

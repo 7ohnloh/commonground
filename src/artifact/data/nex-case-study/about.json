@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "Gold Ridge Pte Ltd (private)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "~56,000 m² floor area (type not specified); 7 floors"
+  ],
+  [
+   "Features",
+   "Shopping mall, cinema, library, bus interchange, food courts"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Integrated with Serangoon MRT and bus interchange (hours not stated)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2010 (soft opening Nov 2010; official opening Apr 2011)"
+  ]
+ ],
+ "awards": [
+  "BCA Green Mark 2018"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Nex,_Singapore"
+}

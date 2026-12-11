@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The site was a public park and market area whose People's Market burned in 1966. HDB sold it to redevelop a dense Chinatown-edge enclave as a 'people's shopping centre' and a new nucleus in the city core.",
+ "why": [
+  [
+   "Client",
+   "People's Park Development; HDB Urban Renewal Dept Sale of Sites programme (public land sale to private)"
+  ],
+  [
+   "Designers",
+   "Design Partnership (now DP Architects): William Lim, Tay Kheng Soon, Koh Seow Chuan"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "31 storeys; ~103 m; 78,500 m² floor area"
+  ],
+  [
+   "Features",
+   "Shopping podium, offices, apartments, food centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public mall; residential block accessed separately"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1973 (shopping centre 1970)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/People%27s_Park_Complex"
+}

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A wartime ridge, site of the 1942 Battle of Bukit Chandu, renamed Kent Ridge in 1952 after a royal visit and kept as a public park.",
+ "why": [
+  [
+   "Client",
+   "NParks (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "~47 ha"
+  ],
+  [
+   "Features",
+   "Trails, canopy walk, lookouts, biking, war museum"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open daily, free (museum excepted)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "—"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Kent_Ridge_Park, https://eresources.nlb.gov.sg/infopedia/articles/SIP_1587_2009-10-26.html"
+}

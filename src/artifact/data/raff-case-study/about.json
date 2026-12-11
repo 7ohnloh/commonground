@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The Sarkies Brothers leased a former beach house in 1887 to open a high-end hotel for wealthy travellers. A new main building followed in 1899.",
+ "why": [
+  [
+   "Client",
+   "Katara Hospitality (private, state-owned Qatari); operated by Accor"
+  ],
+  [
+   "Designers",
+   "Regent Alfred John Bidwell (Swan and Maclaren); developers Sarkies Brothers"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hotel"
+  ],
+  [
+   "Size",
+   "115 suites, 3 floors"
+  ],
+  [
+   "Features",
+   "Luxury hotel, restaurants, ballroom, shopping arcade"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1887"
+  ]
+ ],
+ "awards": [
+  "National Monument 1987 (designation)"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Raffles_Hotel"
+}

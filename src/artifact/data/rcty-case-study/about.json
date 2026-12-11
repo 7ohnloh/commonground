@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Announced in 1969 as a larger Raffles International Centre, it was delayed by rising costs and skill shortages, then scaled to the former Raffles Institution site and opened in 1986.",
+ "why": [
+  [
+   "Client",
+   "CapitaCommercial Trust 60% / CapitaMall Trust 40% (private); developer Tincel Properties"
+  ],
+  [
+   "Designers",
+   "I. M. Pei & Partners / Architects 61"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "42 office storeys, 158 m roof; ~39,179 m² retail, ~35,390 m² office"
+  ],
+  [
+   "Features",
+   "Two hotels, office tower, mall, convention centre"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1986"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Raffles_City_Singapore"
+}

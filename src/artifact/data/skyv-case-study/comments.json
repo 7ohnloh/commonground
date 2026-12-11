@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Love the view on level 47 roof garden. Ample seatings for those who wish to spend more time there. To read, do some study, chess or chat with friends. But hope visitors can be more responsible in Cleaning up their rubbish. No washing area or toilet so may not be as convenient for some. Open to public for free 7am to 10pm daily.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURPOWVPdTlRRRAB!2m1!1s0x31da1a2e2956bae3:0x7378d380f8df7da2",
+    "date": "2022-07-11",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-d0b02630d918",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Free for the public to visit! The sky garden is located on the 47th floor of the 3 HDB blocks 86, 87 and 88 that are linked together at Skyville which is about 10 mins walk from Queenstown MRT station. It offers an open 360 degree, breathtaking and panoramic view of the Singapore skyline. It would be best to visit in the evening so you can catch the view of the city both during daylight and night time. Do note that this place will be closed after 10pm.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VLV0kwdW1uaUtEbk93EAE!2m1!1s0x31da1a2e2956bae3:0x7378d380f8df7da2",
+    "date": "2025-06-06",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-5a5e5d9d0957",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "This sky view oversees the whole of Queenstown area. Very impressive! Nearby is the park connector which I enjoyed passing by every weekend. It just makes me feel revitalizing and vigorous. The Rain Garden built within the park allows one to feel relaxed, glancing around the greens and insects along the path. No wonder so many families come along with their babies in prams, children riding bicycles, grandparents with helpers, joggers together with partners, come to let their hair down, for a day of great bonding and relaxation.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxd1VFUldTazg0Y2t0NGVtWTRWVGxGVXpSTGRFRRAB!2m1!1s0x31da1a2e2956bae3:0x7378d380f8df7da2",
+    "date": "2025-07-16",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-a354676458ec",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Level 47 Rooftop Garden 🌿✨ A windy and peaceful spot at the top of Singapore with stunning views. Best of all, it’s completely free to visit. Exit from Queenstown MRT to access Dawson. The sky garden is open to the public until 10:00 PM and gives you a full 360-degree panoramic view of the city and the ocean. I could even see the greenery stretching all the way to Bukit Timah Hill. There is a food court and supermarket just in front of the building, you could have some meals while enjoying your time.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taU2RrZDZXVk4yVWpGVmRrUnRjM2RRYlVodlFrRRAB!2m1!1s0x31da1a2e2956bae3:0x7378d380f8df7da2",
+    "date": "2026-07-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2f5c8cb66a10",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "One of the tallest HDB housing complexes in Singapore. Three towers with nearly 50 floors each. Beautiful vista levels as high as the 47th floor. Great view of the Singapore skyline and surrounding areas. Lots of good green space provided to reduce heat reflection and provide more oxygen.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5NWNUTjZaSFZVWWxjMmNGUnNjRlJRTUc4NVMzYxAB!2m1!1s0x31da1a2e2956bae3:0x7378d380f8df7da2",
+    "date": "2026-09-22",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2e0db163cd84",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "SkyVille @ Dawson envisions a new typology for public housing in high-density urban areas.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2016/skyville-at-dawson/",
+    "date": "2016",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2016-1",
+    "voice_type": null
+  }
+]

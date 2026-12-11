@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Redevelopment of the site of the former Ngee Ann Building, demolished in 1985, planned in the late 1980s. The design aimed to express the strength and dignity of the Ngee Ann Kongsi.",
+ "why": [
+  [
+   "Client",
+   "Ngee Ann Development (private)"
+  ],
+  [
+   "Designers",
+   "Raymond Woo and Associates"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "Floor area 110,450 m²; 29 floors"
+  ],
+  [
+   "Features",
+   "Retail (Takashimaya, Kinokuniya), offices, civic plaza"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1993"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Ngee_Ann_City"
+}

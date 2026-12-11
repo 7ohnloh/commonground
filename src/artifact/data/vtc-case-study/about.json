@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The Town Hall was a civic building paid for with government and public funds. The Memorial Hall was added to honour Queen Victoria after 1901, and the Town Hall was later remodelled into a proper theatre.",
+ "why": [
+  [
+   "Client",
+   "Managed by Arts House Limited; National Monument"
+  ],
+  [
+   "Designers",
+   "John Bennett (Town Hall); A.J. Bidwell of Swan & Maclaren (Memorial Hall, theatre remodel)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Performing arts"
+  ],
+  [
+   "Size",
+   "Clock tower 54 m high"
+  ],
+  [
+   "Features",
+   "Theatre, concert hall, home of Singapore Symphony Orchestra"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public venue at 9 Empress Place (ticketed performances; hours not stated)"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "Town Hall 1862; Memorial Hall 1905; Theatre 1909; restored 2014"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/Victoria_Theatre_and_Concert_Hall, https://www.roots.gov.sg/places/places-landing/places/national-monuments/victoria-theatre-and-concert-hall"
+}

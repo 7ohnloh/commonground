@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Visiting the National Museum of Singapore was a fascinating experience. It beautifully showcases Singapore’s rich history, culture, and transformation. The architecture is stunning, blending a historic colonial building with modern design, which made the visit even more memorable. I especially enjoyed learning about Singapore’s journey from its early days to becoming a modern global city. The exhibits are well-organized, informative, and engaging for visitors of all ages. Whether you’re interested in history, art, or culture, this museum is definitely worth visiting.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4Mk1YZDNiR2xtV1hVMlJFSTFVV1JJU1hWVlpuYxAB!2m1!1s0x31da19a311be5b0f:0x92e311597c4db868",
+    "date": "2026-09-03",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-1b928d0b77fa",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "National Museum of Singapore The National Museum of Singapore is a fascinating place to explore the country’s history, culture, and heritage. The museum showcases a wide range of historical artifacts, exhibitions, and stories about Singapore’s development over the years. It’s a great place to learn about how Singapore has evolved from its early history into the modern city it is today. The beautiful architecture and well-designed exhibition spaces also make the visit enjoyable and memorable. Admission costs about SGD 20, depending on the exhibition or ticket type.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201RFQxOHliVGhWUW5wVGRpMVZhbWwwVWxoUWJYYxAB!2m1!1s0x31da19a311be5b0f:0x92e311597c4db868",
+    "date": "2026-09-19",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-11e6dd04233f",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "I visited on the day the Singapore History Gallery reopened and I enjoyed the renovated Gallery. Personally, I was most interested in the 1930s-1960s section of the Gallery and there were many interesting items and artefacts on display. As an aside, there were plenty of toilets available for just this newly renovated Singapore History Gallery alone, complete with a nursing room as well (and even bidet spray guns). A good place to learn about the history of this country.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21Od1lqQndRVmhVU1ZKVE1sUXlTWEZVYkhvdFVHYxAB!2m1!1s0x31da19a311be5b0f:0x92e311597c4db868",
+    "date": "2026-10-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-7bdcf42ed616",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "This museum is definitely worth visiting! The history gallery especially is very cool and has a lot of knowledge to learn about Singapore’s history. It’s very interesting and interactive. The museum inside is cool and well organised, with clean toilets and water fountains available. It’s well worth the ticket price.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xadGVUaDBaR04wUW1WMWFVUmxkamRaVkRCNlVuYxAB!2m1!1s0x31da19a311be5b0f:0x92e311597c4db868",
+    "date": "2026-10-24",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-a7d12587e766",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "We stopped by the National Museum on our walk through Singapore and took some time to admire it from the outside. The white façade and the dome were what stood out to me. It’s worth stepping back to take in the whole building and get a few photos. I’m glad we made the stop, even though we only had time to see the exterior.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCbFJGZEdZVkZFWm5aT1QxcERielZyZW5GTmRGRRAB!2m1!1s0x31da19a311be5b0f:0x92e311597c4db868",
+    "date": "2026-11-09",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-624c0efedd01",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The National Museum of Singapore is a building of national significance and iconic value.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2008/national-museum-of-singapore/",
+    "date": "2008",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2008-1",
+    "voice_type": null
+  }
+]

@@ -1,0 +1,46 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The Public Utilities Board chose to use reservoir-side land for parks and open recreation. Its chairman set aside land for a zoological garden, with a Sri Lankan zoo director advising on tropical zoo issues.",
+ "why": [
+  [
+   "Client",
+   "Public Utilities Board land, now Mandai Wildlife Group (Temasek-linked)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Zoo"
+  ],
+  [
+   "Size",
+   "28 ha (Wikipedia)"
+  ],
+  [
+   "Features",
+   "Naturalistic animal exhibits, shows, animal encounters, events"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Daily 8:30am-6pm, last entry 5pm; ticketed"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1973"
+  ]
+ ],
+ "awards": [
+  "Travellers' Choice Top 3 Zoos in the World 2018",
+  "Most Popular Wildlife Park, Asian Attractions Awards 2011",
+  "TripAdvisor Travelers' Choice 2023"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Singapore_Zoo, https://www.mandai.com/en/singapore-zoo/"
+}

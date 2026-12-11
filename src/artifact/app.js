@@ -419,8 +419,8 @@ export function initArtifact() {
   // ---- Shared classification ----
   const CAT = {
     shared:{tag:'Shared value', c:'#191817', tc:'#191817', note:'Raised by both groups. Strongest evidence.', tip:'Public and experts both raise this. Safe to cite.'},
-    pub:{tag:'Public only', c:'#E0482E', tc:'#C23A22', note:'Raised often by the public, rarely by experts.', tip:'The public raise this far more than experts. The profession may not be documenting this value.'},
-    exp:{tag:'Expert only', c:'#2B3FE0', tc:'#2B3FE0', note:'Raised often by experts, rarely by the public.', tip:'Experts raise this, but the public rarely does. It may need explaining to users.'},
+    pub:{tag:'Public only', c:'var(--pub,#E0482E)', tc:'var(--pub-d,#C23A22)', note:'Raised often by the public, rarely by experts.', tip:'The public raise this far more than experts. The profession may not be documenting this value.'},
+    exp:{tag:'Expert only', c:'var(--exp,#2B3FE0)', tc:'var(--exp-d,#2B3FE0)', note:'Raised often by experts, rarely by the public.', tip:'Experts raise this, but the public rarely does. It may need explaining to users.'},
     thin:{tag:'Thin evidence', c:'#8A8375', tc:'#5F5A50', note:'Fewer than 10 public voices. Inconclusive.', tip:'Too few public voices to draw a conclusion.'},
     quiet:{tag:'Quiet', c:'#7A766C', tc:'#CFC8B8', note:'', tip:'Low mention from both groups. No signal either way.'}
   };
@@ -447,7 +447,7 @@ export function initArtifact() {
     const age = b.year ? (2026 - +b.year)+' years' : '—';
     const col = (h, rows) => `<div><div class="mono" style="color:var(--ink)">${h}</div><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
     $('svCtx').innerHTML =
-      col('Where', [['Area', esc(title(b.area))], ['MRT', esc(I[0])+' · '+esc(I[1])+(I[1]==='Linked'?'':' walk')], ['Bus', 'Stop within 3 min walk'], ['Catchment', '~'+(8+(b.P%9))+'k residents in 10 min']]) +
+      col('Where', [['Area', esc(title(b.area))], ['MRT', esc(I[0])+' · '+esc(I[1])+(I[1]==='Linked'?'':' walk')], ['Bus', '—'], ['Catchment', '—']]) +
       col('What', [['Type', esc(b.type)], ['Programme', esc(I[2])], ['Size', esc(I[3])]]) +
       col('Who it serves', [['Client', esc(I[4])], ['Designers', b.arch ? esc(b.arch) : 'Public agency in-house team'], ['Access', esc(I[5])]]) +
       col('When', [['Year', b.year ? esc(yr) : '—'], ['Age', age], ['Awards', [...new Set((b.real||[]).map(o=>o.level+' '+o.y))].slice(0,3).concat(b.award ? [b.award] : []).map(esc).join(' · ') || 'None recorded']]);
@@ -916,16 +916,18 @@ export function initArtifact() {
     // Key findings from the same case-study counts as the fingerprint below (RD.b is the case-study copy once loaded).
     // Key findings sentence for one side: its top values by share, which ones are almost all positive, which is most mixed.
     // few = the number of expert texts when there are some, but only 1-2: too few to compare shares with.
-    function mbsOneLead(vals, side, and, few){
+    function mbsOneLead(vals, side, and, few, T3){
       const u = side==='public' ? 'comments' : 'texts', who = side==='public' ? 'The public' : 'Experts';
-      const rows = vals.map(f=>({ v:f.value, cat:f.category, ...f[side] })).filter(o=>o.comments && (few || o.cat!=='not_enough_data'));
+      const rows = vals.map(f=>({ v:f.value, cat:f.category, ...f[side] })).filter(o=>o.comments && (few || T3 || o.cat!=='not_enough_data'));
       if (!rows.length) return `Each value is raised in fewer than 3 ${side} ${u}.`;
       const top = rows.slice().sort((a,b)=>b.share-a.share).slice(0,3);
       const pos = rows.filter(o=>o.comments>=5 && o.negative/o.comments<=.1).sort((a,b)=>b.comments-a.comments).slice(0,2).map(o=>o.v);
       const mix = rows.filter(o=>o.comments>=5 && o.negative/o.comments>=.3).sort((a,b)=>b.negative/b.comments-a.negative/a.comments)[0];
       const tone = [pos.length ? `${esc(and(pos))} ${pos.length>1?'are':'is'} almost all positive` : '',
         mix ? `${esc(mix.v)} is the most mixed (${mix.negative} of ${mix.comments} negative)` : ''].filter(Boolean).join('; ');
-      return `${who} mostly raise <b>${esc(and(top.map(o=>o.v)))}</b> (in ${and(top.map(o=>o.share+'%'))} of ${u}).` +
+      // Tier 3 (1-14 comments): counts, not percentages (one comment can be 20 points or more).
+      const n = MBS.data.meta.counts[side==='public' ? 'public_comments' : 'expert_texts'];
+      return `${who} mostly raise <b>${esc(and(top.map(o=>o.v)))}</b> (in ${T3 ? and(top.map(o=>String(o.comments)))+' of '+n : and(top.map(o=>o.share+'%'))+' of'} ${u}).` +
         (tone ? ` ${tone.charAt(0).toUpperCase()+tone.slice(1)}.` : '') +
         (few ? (() => { const ex = vals.filter(f=>f.expert && f.expert.comments).sort((a,b)=>b.expert.comments-a.expert.comments).slice(0,2).map(f=>f.value);
           return ` ${few===1 ? 'One expert text was' : few+' expert texts were'} found, so shares are not compared with the public` +
@@ -943,21 +945,23 @@ export function initArtifact() {
       // describes what that side raises and how, and the columns that need both sides (Shared, the other side's) drop out.
       // Any deep dive with 1-2 expert texts (tier 2, and the manual Bishan-AMK): one text moves an expert share by 50-100 points,
       // so shares are not compared (no "biggest gap"); the sentence reads as the public's view and says what those texts raise.
-      const C = MBS.data.meta.counts, T2 = !!(MBS.data.tier && MBS.data.tier.tier === 2);
-      const few = C.public_comments && C.expert_texts && C.expert_texts < 3 ? C.expert_texts : 0;
+      const C = MBS.data.meta.counts, T2 = !!(MBS.data.tier && MBS.data.tier.tier === 2), T3 = !!(MBS.data.tier && MBS.data.tier.tier === 3);
+      // Tier 3 never compares shares: with under 15 public comments any expert texts count as few.
+      const few = C.public_comments && C.expert_texts && (C.expert_texts < 3 || T3) ? C.expert_texts : 0;
       const one = (!C.expert_texts || few) && C.public_comments ? 'public' : !C.public_comments && C.expert_texts ? 'expert' : null;
-      const lead = !C.public_comments && !C.expert_texts ? 'No comments have been tagged for this place.' : one ? mbsOneLead(vals, one, and, few) :
+      const lead = !C.public_comments && !C.expert_texts ? 'No comments have been tagged for this place.' : one ? mbsOneLead(vals, one, and, few, T3) :
         (both.length ? `Experts and the public both raise <b>${esc(and(both))}</b>.` : 'Experts and the public do not single out the same values.') +
         (gap ? ` The biggest gap is <b>${esc(gap.value)}</b>: ${gap.gap} points more from ${gap.category==='mostly_public'?'the public':'experts'}.` : '');
       const col = g => `<div class="fc" style="--c:${g.c};--tc:${g.k==='exp'?'var(--exp-t)':g.c}"><span>${g.tag}</span><b>${inG(g.k).length ? esc(inG(g.k).map(mbsValName).join(', ')) : 'None'}</b></div>`;
       const keep = one ? [one==='public' ? 'pub' : 'exp'] : ['shared','pub','exp'];
       // With few expert texts the sheet's groups lean on them, so the one column lists what the public raise (3+ comments).
-      const fewCol = () => { const v = vals.filter(f=>f.public && f.public.comments >= 3).sort((a,b)=>b.public.share-a.public.share).map(f=>f.value);
+      // Tier 3: every value the public raise, with its number of comments.
+      const fewCol = () => { const v = vals.filter(f=>f.public && f.public.comments >= (T3 ? 1 : 3)).sort((a,b)=>b.public.comments-a.public.comments).map(f=>T3 ? `${f.value} (${f.public.comments})` : f.value);
         return `<div class="fc" style="--c:var(--pub);--tc:var(--pub)"><span>Raised by the public</span><b>${v.length ? esc(v.join(', ')) : 'None'}</b></div>`; };
       // Tier 2: no "Rarely mentioned" column; with 15-29 comments several values fall under 3 by chance (they stay in the value list).
-      const extra = g => g.k!=='shared' && g.k!=='pub' && g.k!=='exp' && inG(g.k).length && !(T2 && g.k==='none') && !few;
+      const extra = g => g.k!=='shared' && g.k!=='pub' && g.k!=='exp' && inG(g.k).length && !((T2 || T3) && g.k==='none') && !few;
       findBox.innerHTML = `<div class="k">Key findings</div><p class="lead">${lead}</p>
-        <div class="fcols">${few ? fewCol() : MBSVG.filter(g=>keep.includes(g.k) || extra(g)).map(col).join('')}</div>`;
+        <div class="fcols">${few || (T3 && one==='public') ? fewCol() : MBSVG.filter(g=>keep.includes(g.k) || extra(g)).map(col).join('')}</div>`;
     }
     // "More details" as five columns (Why, What, Who, Where, When) from the case-study fact sheet; Where and the
     // card's awards are read back from the fact sheet the page has just rendered. Buildings without one keep the old sheet.
@@ -1058,31 +1062,23 @@ export function initArtifact() {
       cr.textContent = photos[0].credit || ''; if (th[0]) th[0].setAttribute('aria-current','true');
     }
     const base = renderSentiment;
-    // Deep-dive tiers (pipeline/run_case.py): 30+ public comments get the explorer, 15-29 a deep dive without it
-    // (a line says why), fewer than 15 keep the general page with a note under the name.
-    const TIER2 = 15, OWN_DEEP_DIVE = []; // ids with a deep dive of their own instead of a tier-3 page: none now
-    const note = (id, cls, place) => { let e = $(id); if (!e){ e = document.createElement('p'); e.id = id; e.className = cls; e.hidden = true; place(e); } return e; };
-    const tierNote = note('svTierNote', 'sv-tier-note', e=>$('svSub').after(e));
-    const mxNone = note('mxNone', 'mx-none', e=>$('mx').before(e));
+    // Tiers (pipeline/run_case.py): tier 1 gets the part-by-part view (explorer); tiers 2 and 3 are shown without it and
+    // without a note (the reason stays in tier.json). Tier 3 (fewer than 15 public comments) still uses the general page.
     renderSentiment = function(b){
       const v = VIS[b.id];
       $('sentimentView').classList.toggle('has-vis', !!v);
       const pb = document.querySelector('#rdToggles [data-k=peer]'); pb.textContent = 'Peer average'; pb.style.setProperty('--c', '#8C877D'); // MBS relabels it "Combined" once its data loads
       base(b);
       $('svVis').hidden = !v;
-      $('mx').hidden = true; mxNone.hidden = true;
+      $('mx').hidden = true;
       if ($('rdSrc')) $('rdSrc').hidden = true;
-      const t3 = !v && b.P < TIER2 && !OWN_DEEP_DIVE.includes(b.id);
-      tierNote.hidden = !t3;
-      if (t3) tierNote.textContent = `${fmt(b.P)} public comment${b.P === 1 ? '' : 's'}: too few for a deep dive (needs ${TIER2}+).`;
       if (!v) return;
       const ph = photosData[b.id], photos = ph && ph.src ? [ph, ...(ph.gallery||[])].filter(p=>p && p.src) : [];
       if (photos.length) vpGallery(photos, b); else $('vpGrid').innerHTML = vpEmpty;
       topFind(); topCtx(b); topCrumb(b); setTop();
       // The building explorer: MBS's hand-drawn axonometric, or the drawing made from the building's 3D model (explorer.json).
-      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer){ const t = d.tier;
-        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : t.reason === 'parts' ? `No part-by-part view: the comments single out ${t.parts} ${t.parts===1?'part':'parts'} with ${t.part_min}+ comments each (needs ${t.parts_min}).` : `No part-by-part view: that needs ${t.tier1_min}+ public comments and ${t.parts_min || 5}+ parts with ${t.part_min || 3}+ comments each; this place has ${fmt(t.public)} public comments.`; mxNone.hidden = false; }
-        return; } mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
+      mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer) return; // tier 2: no explorer, no note
+        mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
     };
   })();
 

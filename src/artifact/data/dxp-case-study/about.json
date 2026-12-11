@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The park sits on a former railway reserve whose line was removed after noise complaints. A linear park was announced in 1955 and opened in 1961, keeping the route as green space.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "1.8 ha"
+  ],
+  [
+   "Features",
+   "Linear park, heritage trees, sundial, memorial tree"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open 24 hours; wheelchair accessible"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1961 (opened May 1961)"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Duxton_Plain_Park, https://www.nparks.gov.sg/visit/parks/park-detail/duxton-plain-park, https://stateofbuildings.sg/places/duxton-plain-park"
+}

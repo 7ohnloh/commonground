@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built on the old Clementi bus interchange site as an integrated hub combining transport, retail and community facilities.",
+ "why": [
+  [
+   "Client",
+   "Elegant Group (agreed 2025 purchase; ownership unclear on page) (private)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "6 storeys; ~17,700 m² retail space"
+  ],
+  [
+   "Features",
+   "135 stores, library, town council office, bus interchange"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Not stated; linked to Clementi MRT"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2011"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Clementi_Mall"
+}

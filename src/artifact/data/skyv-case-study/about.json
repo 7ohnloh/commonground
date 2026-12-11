@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A very large public housing estate on a central site risked feeling like an anonymous mass. WOHA split it into stacked sky villages with shared gardens and covered balconies to build neighbourly community, and used passive tropical design to cut air-conditioning.",
+ "why": [
+  [
+   "Client",
+   "Housing & Development Board (public)"
+  ],
+  [
+   "Designers",
+   "WOHA (Wong Mun Summ, Richard Hassell); LBW Consultants; ICN Design International (landscape)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Public housing"
+  ],
+  [
+   "Size",
+   "GFA ~113,960 m²; 960 units; 3 towers of 44 storeys (4 x 11-storey sky villages); ~147.8 m high"
+  ],
+  [
+   "Features",
+   "Public housing, sky gardens, retail and parking podium"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015"
+  ]
+ ],
+ "awards": [
+  "HDB Design Award 2016 (Completed Project, Housing)",
+  "President's Design Award 2016"
+ ],
+ "sources": "context card (data/context.json), https://www.architecturalrecord.com/articles/7925-skyvilledawson, https://www.hdb.gov.sg/about-us/achievements-and-accolades/awards-for-business-partners/Past-HDB-Award-Winners/hdb-design-award-winners, https://www.stackedhomes.com/editorial/skyville-dawson-review/"
+}

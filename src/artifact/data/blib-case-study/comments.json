@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "I see a few primary school kids don't queue up for computer use to search for books. Some even tried hog the computer while they went looking for their books. There should be librarian around to educate them since the parents couldn't or didn't.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOa1JtMXpNRnBNV21SU2J6UkVOMlIxUldsWmNFRRAB!2m1!1s0x31da1714214820ff:0x8516e1a5f5f340bc",
+    "date": "2026-09-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-8547b93609a9 classify.py left it untagged: no value tagged by classify.py",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "You need to scan IC to enter the public library. If you are a child and don't have a mobile phone or financially challenged and don't have mobile data, you are not allowed into the library. In this economy, gov is spending tons of money to create these uncessary IC collecting barriers across all libraries. Why? Staff said it's because they are moving their opening hours from 10am to 9am, so they need these IC barriers in all libraries across SG every day forward no matter what time you enter. Clearly a poor lie to hide the unnecessary spending. Why not spending to improve library infrastructure and books available, make space for more tables for students (always lacking seats) yet want to spend thousands to collect IC?",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5T1VrRkJTRzFaVmpGR1kzbEVVVXhITWtOMFRIYxAB!2m1!1s0x31da1714214820ff:0x8516e1a5f5f340bc",
+    "date": "2026-10-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-175d403e6499",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "One of the worst national libraries to do your work or study. Desks are small and compact. Full of teenagers and students who are very noisy and inconsiderate, especially at the level 4. Unlike the librarians from other libraries, the ones here do not control the noise level and do the basic work, instead, just walk around and do nothing. I booked a seat at 1pm and the person using my seat was nowhere to be found. He left his stuffs on the table and there aren’t any librarians at sight to attend to.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OVFRVVmxhbkZTU3psTU1EVTFkR0ppWDNSbWExRRAB!2m1!1s0x31da1714214820ff:0x8516e1a5f5f340bc",
+    "date": "2026-10-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-0eab5757700a",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "A truly awesome experience! Bishan Library is a peaceful place where you can relax and enjoy reading. With a wide variety of books, it’s the perfect place to unwind, gain knowledge, and discover the joy of reading. The library staff are also so friendly, welcoming, and always ready to help with a smile, making every visit even more enjoyable. A wonderful place for all book lovers! 📚❤️",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGcmNsbHRXblZUU1RWTGRuUkRWa0ZUY1ZVMlgzYxAB!2m1!1s0x31da1714214820ff:0x8516e1a5f5f340bc",
+    "date": "2026-11-05",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-0b1bf62fb11c",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "It was a good place to take the kids to read and study. Sometimes, parents just can't stop kids from making loud noises or when their kid is crying.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGU1JYTnVSbkphVUVWeFlXY3RNVFJpT1ZkRE1uYxAB!2m1!1s0x31da1714214820ff:0x8516e1a5f5f340bc",
+    "date": "2026-11-11",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-ae4642191887",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "As a recent addition to a public housing estate, Bishan Community Library has rapidly grown to become a symbolic centre of the community, and has impacted positively on local life and the streetscape.",
+    "source": "President's Design Award: Design of the Year · Architecture",
+    "link": "https://pda.designsingapore.org/award-recipients/2007/bishan-community-library/",
+    "date": "2007",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2007-1",
+    "voice_type": null
+  }
+]

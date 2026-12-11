@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "By 1924 the century-old original mosque needed major repairs. The trustees chose to replace it with a larger building on the same site, funded by donations from Singapore's Muslim communities.",
+ "why": [
+  [
+   "Client",
+   "Mosque trustees, funded by community donations; now under MUIS"
+  ],
+  [
+   "Designers",
+   "Denis Santry of Swan & Maclaren"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mosque"
+  ],
+  [
+   "Size",
+   "Main prayer hall holds up to 5,000 worshippers"
+  ],
+  [
+   "Features",
+   "Mosque, prayer hall"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1932"
+  ]
+ ],
+ "awards": [
+  "Gazetted National Monument 1975"
+ ],
+ "sources": "context card (data/context.json), https://www.roots.gov.sg/places/places-landing/places/national-monuments/sultan-mosque, https://www.wikiwand.com/en/articles/Sultan_Mosque, https://en.wikipedia.org/wiki/Sultan_Mosque"
+}

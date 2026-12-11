@@ -1,0 +1,47 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The college moved in 2007 from earlier premises to a purpose-built city campus in the arts district. Six organically shaped buildings inspired by geological formations are linked by an atrium, sky bridges and one roof so that disciplines mix.",
+ "why": [
+  [
+   "Client",
+   "LASALLE College of the Arts (publicly funded)"
+  ],
+  [
+   "Designers",
+   "RSP Architects"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Education"
+  ],
+  [
+   "Size",
+   "McNally Campus: 1,500 m² exhibition/gallery space (Winstedt campus adds 5,000 m² studios); six seven-storey buildings"
+  ],
+  [
+   "Features",
+   "Arts and design teaching, studios, galleries, atrium"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Gateless campus; visitors invited to explore the grounds"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2007 (college moved to McNally campus)"
+  ]
+ ],
+ "awards": [
+  "Building of the Year Award 2008, 9th Singapore Institute of Architects Design Awards",
+  "President's Design Award 2008",
+  "PUSH Award 2009",
+  "Singapore representation, architecture section, Venice Biennale 2004"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Lasalle_College_of_the_Arts, https://www.lasalle.edu.sg/study/mcnally-campus/"
+}

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Began in 1824 as a waterfront fish market and was rebuilt in 1838, then moved and rebuilt on its present site in 1894. Its prefabricated cast-iron structure is among the oldest Victorian structures in Southeast Asia.",
+ "why": [
+  [
+   "Client",
+   "National Heritage Board (governing body, public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Hawker centre"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "Food court with local cuisine stalls"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1894"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Lau_Pa_Sat"
+}

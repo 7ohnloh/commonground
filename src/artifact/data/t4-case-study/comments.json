@@ -1,0 +1,46 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "The atmosphere at the eatery is actually quite okay and comfortable. However, the food was a major disappointment. For a dish costing over SGD 10, the portion of roasted pork was tiny, hard, and not crispy at all. Unfortunately, the main dish itself was also not nice. I really hope the team can review their food standards and improve the execution, as the environment has good potential.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4U2JIZ3dZekJLVUhFeWVIaHJORkpPVFZwTlRWRRAB!2m1!1s0x31da3cc79bb9a6f5:0x5473c202941cb44a",
+    "date": "2026-10-19",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-d30ab718c1a5",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Loved our experience at Terminal 4! Such a nice, clean and well-designed airport. We also ate at the food hall (can’t remember the restaurant’s name), but the food was really good!",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4U05FYzRjWEZwYVRaUWRXSlJhRzluVVVndE0xRRAB!2m1!1s0x31da3cc75e905be7:0xdddc91a9bdbacfb",
+    "date": "2026-11-02",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-cabfa1113358",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "We came here for breakfast before our flight. There is a pretty long queue for the kopi kiosk store, including both tourists and airport staff. I like the menu selection, which includes other breakfast set options besides kaya butter toast. There were yuan yang toast, french toast, steamed baos and also ham and cheese croissant. It is an affordable food option in terminal 4! There are many big tables in the food court.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwMVkzVkJjVTlrUzBORmVTMW9lRlV5UXpKd1JIYxAB!2m1!1s0x31da3cc79bb9a6f5:0x5473c202941cb44a",
+    "date": "2026-11-07",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-6d7f86c43992",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "Singapore Changi Airport Terminal 4 (T4) is a study in the design of user experiences. We all travel and fly, and airports are often one of the biggest pain points of the journey.",
+    "source": "President's Design Award: Design of the Year · Design Strategy & Management",
+    "link": "https://pda.designsingapore.org/award-recipients/2018/singapore-changi-airport-terminal-4/",
+    "date": "2018",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-pda-2018-1",
+    "voice_type": null
+  }
+]

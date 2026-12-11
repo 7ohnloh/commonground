@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Nice park with a nice canal. This is the best place in Punggol for walks, jogs and runs. It is a beautiful park filled with people young and old. View of the canal is very nice and the natural wind by the canal is pleasing. This park is good for chilling out, working out and family bonding.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNZd2RhekdBEAE!2m1!1s0x31da15f1a3415505:0x49a9ba7cdc9132fa",
+    "date": "2019-04-12",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-8bbd2f808e3d",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Great place for couples to jog, young families to have an afternoon walk, small kids to play sand / water, elders to walk and relax, relatives and friends to picnic and fly kites! Just be careful when you bring young kids as there are lots of bicycles & scooters with quite high speed.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNzcnFfaXVRRRAB!2m1!1s0x31da15f1a3415505:0x49a9ba7cdc9132fa",
+    "date": "2020-02-02",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-c1d180172934",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "This is my 3rd time here. Although I stay in Jurong West. Took over an hour travel I still miss this place. I hike from Punggol MRT to Lorong Halus Wetland Centre. On the way we by passed lot of nice place like One Punggol we ate at hawker Center and proceed to waterway park. Along the way u can see few bridge it connecting both side. Easy walk path. Please see photo enclosed.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURvM1lmYjlBRRAB!2m1!1s0x31da15f1a3415505:0x49a9ba7cdc9132fa",
+    "date": "2025-04-28",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-977d73a3b677",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "The park itself is fine if you don't intend to go onto the other side of the waterway because the number of bridges linking the two sides are few and far apart. I am not sure why it is designed like that. We happened to be on the opposite side of the \"main attractions\" like Waterway Point, SAFRA, etc and we just could not get over easily. I guess if you are aiming to have lots of steps, this is the place to be.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210RUxXTk9ialJYZEZJMWVXbFliV2RIUzBkaFkzYxAB!2m1!1s0x31da15f1a3415505:0x49a9ba7cdc9132fa",
+    "date": "2026-05-17",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-4094e9604655",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "For dog run, crowded during weekend.. for all kind of doggie to socialize",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pJNVVVUm9lVmhhTUU5UVJVdGhNV0l3YWxsS2JtYxAB!2m1!1s0x31da15f1a3415505:0x49a9ba7cdc9132fa",
+    "date": "2026-10-12",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-703bf79e11dd",
+    "voice_type": null
+  }
+]

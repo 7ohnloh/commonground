@@ -1,0 +1,45 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A mixed retail and residential development on a former park site above Orchard MRT station. The page gives no stated rationale.",
+ "why": [
+  [
+   "Client",
+   "Orchard Turn Developments (CapitaLand and Sun Hung Kai JV) (private)"
+  ],
+  [
+   "Designers",
+   "RSP Architects Planners & Engineers with Benoy"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "12 floors; GFA 87,490 m²; retail 61,600 m²"
+  ],
+  [
+   "Features",
+   "Retail mall, dining, art gallery, observation deck, residences above"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Not stated; linked to Orchard MRT"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2009"
+  ]
+ ],
+ "awards": [
+  "MAPIC 2006 EG Retail Award, Best Architectural Entry",
+  "MAPIC 2006 EG Retail Award, Best Retail Development over 20,000 m²"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/ION_Orchard"
+}

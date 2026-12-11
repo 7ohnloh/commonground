@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "A beautiful Catholic Church that is finally reopened after being closed for 2 years due to restoration works. The Church is conveniently located just 2 bus stops away from Commonwealth mrt station. I love the beautiful and unique design of the building's architecture. The Church hall is also quite large with plenty of seats to support a large congregation.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNsNGRuNTNBRRAB!2m1!1s0x31da1a47f2f655f9:0xccbe30c40a5521e5",
+    "date": "2023-11-21",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-f7189e09910e",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Blessed Sacrament Church in Clementi area is a beautiful Catholic Church. The brick layers give it a classic look. The stained glass windows inside are beautiful. A quiet place for Mass and contemplation. Wonderful and calming Mother Mary grotto just outside. There is also a Little Shepherd’s Schoolhouse. God bless 🙏🏻",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNJblBhd2VREAE!2m1!1s0x31da1a47f2f655f9:0xccbe30c40a5521e5",
+    "date": "2025-03-31",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e4469eafe6ac",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "A beautiful and peaceful place of worship with a very welcoming atmosphere. The architecture is unique and eye-catching, with a design that feels both grand and welcoming. Inside, the calm and serene atmosphere creates a perfect setting for prayer, reflection, or simply spending a quiet moment. The community here is very warm and inviting. Whether you are a regular parishioner or a first-time visitor, you are greeted with kindness and made to feel at home. Blessed Sacrament Church is not just a place of worship, but also a place where you can feel a deep sense of peace, connection, and belonging. It’s a wonderful spot for anyone looking to attend Mass or simply appreciate beautiful sacred architecture.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURvNWNuaHVRRRAB!2m1!1s0x31da1a47f2f655f9:0xccbe30c40a5521e5",
+    "date": "2025-06-08",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-4d0943f297a4",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Solemn church and also have schedules for different languages. If you want to attend English mass earliest starts at 9am.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWUmFESjBlbFZQWkdkQlVGTXlkbk5HTTJwd1dYYxAB!2m1!1s0x31da1a47f2f655f9:0xccbe30c40a5521e5",
+    "date": "2026-03-23",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-52cb9c9181c9",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "Beautiful church with tent shaped roof as a representation of Moses’ meeting.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KNExWVkNiRVpGYXpOR2JWRlpaakF0Y0VSZlVtYxAB!2m1!1s0x31da1a47f2f655f9:0xccbe30c40a5521e5",
+    "date": "2026-07-26",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-c9415eec9735",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The Church of The Blessed Sacrament at 1 Commonwealth Drive opened in 1965 by Archbishop Michael Olcomendy, Iversen & Van Sitteren Partners as the Architects.",
+    "source": "SIA Architectural Design Awards: Design Award",
+    "link": "https://singaporearchitect.sg/awards/projects/church-of-the-blessed-sacrament",
+    "date": "2024",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2024-1 classify.py left it untagged: facts only, no judgement of the building",
+    "voice_type": null
+  }
+]

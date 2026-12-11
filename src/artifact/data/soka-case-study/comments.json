@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "Very well design green to earth building.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQtdDVUNnJ3RRAB!2m1!1s0x31da156a0b538a6d:0xc650f17a0c1a25fe",
+    "date": "2022-12-12",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-ed45ab67edcf",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "Yeah! Finally the new Soka centre is up! It will surely provide more convenience to the members or new members who are staying near this area. Congratulations to your new centre opening! 👏 ❤️",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNCemFyTzl3RRAB!2m1!1s0x31da156a0b538a6d:0xc650f17a0c1a25fe",
+    "date": "2023-01-01",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-1301ca7d82dd",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "Plenty of green open spaces interspersed at each level to facilitate dialogues amidst the serene air of Punggol and contribute to the town in a garden character. Prayer hall and activity room interiors have a rather understated and calming finishing palette - enabling the focus on the practice than the formalities.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURCeGJlN0xnEAE!2m1!1s0x31da156a0b538a6d:0xc650f17a0c1a25fe",
+    "date": "2023-01-24",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-18e4db9ca235",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "Spacious, air conditioned but not very nearby punggol mrt. Hard to find and tedious to travel",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNadHF2OXFBRRAB!2m1!1s0x31da156a0b538a6d:0xc650f17a0c1a25fe",
+    "date": "2023-09-10",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-5731c1e3b5e7",
+    "voice_type": null
+  },
+  {
+    "id": "P-05",
+    "side": "Public",
+    "text": "I love the orchid garden on top because I love to admire flowers. I just wish that Kaneko Garden is bigger and there are seats right around it, so that people can sit down and have a chat. Preferably, those sitting areas should have shelter. It would also be a nice touch to have a little pond or mini waterfall to enhance the peaceful surrounding. There is a spiral staircase right in front of the lift. The first time I used the staircase to go down, I felt super dizzy because the staircase was very narrow and was going round and round. And not only that, the steps on one side was very narrow. And if you're not careful, you can just trip and fall and drag all the other people down along with you.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGcmVqVk9aMkV0Y2pSWU16Vlplalo1TVRaUk5uYxAB!2m1!1s0x31da156a0b538a6d:0xc650f17a0c1a25fe",
+    "date": "2025-10-24",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-e6ebc4ed0718",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The Punggol Soka Centre presents a sophisticated urban response to a challenging corner site.",
+    "source": "SIA Architectural Design Awards: Design Award",
+    "link": "https://singaporearchitect.sg/awards/projects/punggol-soka-centre",
+    "date": "2023",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2023-1",
+    "voice_type": null
+  }
+]

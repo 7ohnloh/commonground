@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Retail part of Punggol Watertown, an integrated waterfront development, serving as the main mall for Punggol New Town.",
+ "why": [
+  [
+   "Client",
+   "Frasers Centrepoint Malls (private); developed by Far East Organization and Sekisui House"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Retail"
+  ],
+  [
+   "Size",
+   "GFA 50,399 m²; retail 34,451 m²"
+  ],
+  [
+   "Features",
+   "Shops, F&B, cinema, supermarket, playground"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "24-hour Boardwalk link; mall hours not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2016"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Waterway_Point"
+}

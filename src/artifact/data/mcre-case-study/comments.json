@@ -1,0 +1,57 @@
+[
+  {
+    "id": "P-01",
+    "side": "Public",
+    "text": "The casket on the auto roller is simply too high for majority of attendees. We could not have our last view of our loved ones. Using a step stool is also not practical nor safe especially with more elderly people. Need to rectify this asap. Bigger signage on Mandai Ave is needed as many drivers missed the entrance and ended at the old site.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OWE1HMTBkekV3Y0VRME1taHFhRlphYjFWNmMwRRAB!2m1!1s0x31da130023b38987:0x2793add70eec4c4c",
+    "date": "2026-06-12",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-d62ae4a751fc",
+    "voice_type": null
+  },
+  {
+    "id": "P-02",
+    "side": "Public",
+    "text": "The crematorium is really new and high tech. There are no steps in the crematorium hall, which is good for old folks and the viewing gallery is right behind the memorial hall, but it fully reflects the pragmatism of Singapore. The timeslots are too short. 30 mins makes everything rushed. Everything felt very robotic. There was little to no space for emotions and grief, especially when the coffin was moving into the incinerator. It only took 40s from start of the coffin moving to the incinerator gate closing. The distance looked like it was barely 1m from the position of the coffin to the incinerator. Wouldn't recommend the new hall if your family wishes to have more space to grieve and say good bye",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGbFJYaG9jMVl5YWpGTFNscHpjSFV3YW0wMWJsRRAB!2m1!1s0x31da130023b38987:0x2793add70eec4c4c",
+    "date": "2026-07-03",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-bc7ae42f04e6",
+    "voice_type": null
+  },
+  {
+    "id": "P-03",
+    "side": "Public",
+    "text": "My bad review is regards to the staff service provided by this venue. Everything is more electronic in this new crematorium which already reduces the human element to the overall service. It does make the casket moving process smoother as the casket seamlessly goes through without being roughly handled. However, the part that left me with a very bad impression was the service staff who are very robotic by barking around instructions with no explanation as to what would happen at the next location we are going to. They expect us to know the whole process as though it is common sense. The final straw was after the casket goes into the furnace, it’s presumably the end of the service but the staff just kept saying “go to B1/B2 (I cant remember exactly)”, so of-course we are thinking that maybe there is a another room at B1/B2 where we all gather so the host can thank the attendees for coming. We had to specifically ask “What is there at B1/B2?” Which the staff just rudely replied “to Go home ah”. I was mind blown by the type of attitude and rudeness. Is it so hard to tell the host “this is the end of the service, you can proceed to B1/B2 to go home” or “there are rooms at B1/B2 where you can use to say your final thank you’s to the attendees”. (The rooms are locked by the way we have no idea if you need to book in advance). I feel like the people who work there need to understand that the people coming to them may be first timers and may have no idea what is going to happen next. It is already a solemn occasion, dont have to make it an unhappy one. On the bright side, each floor is very wheelchair friendly and navigable with proper signage. The rooms and air conditioned and bright. We did not look for drinks but I didnt see any vending machines around. No wifi in the basements.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOUFlVNDJNalJCU1VOZlVUWmFVRU5NU2pSWVJIYxAB!2m1!1s0x31da130023b38987:0x2793add70eec4c4c",
+    "date": "2026-07-21",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-415f41f5cd69",
+    "voice_type": null
+  },
+  {
+    "id": "P-04",
+    "side": "Public",
+    "text": "The entrances between the service hall and the viewing gallery should be locked off or accessible only by staff pass. I attended my uncle's service and latecomers were able to enter from the front of the hall from the outside lift/escalator lobby area which happened during the service. Anyone can easily enter any hall from that side (the front!) so imagine if somebody entered the wrong hall for another service(?!) This is very appalling... And very poorly designed. If this is a fire safety exit thing then there should be funeral home staff or crematorium staff stationed there to prevent this from happening during every service. Staff also not very knowledgeable about the building layout. Couldn't answer my questions. Or can just put up a rope or barricade to that whole area? Very shocked that this happened and families are grieving, they shouldn't have to experience such an disruption like that, especially when it is easily avoidable.",
+    "source": "Google Reviews",
+    "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOZmQyWnFXVkJKUzFkeVRqRk9WMVZ1ZUZFelpGRRAB!2m1!1s0x31da130023b38987:0x2793add70eec4c4c",
+    "date": "2026-09-19",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id google-2ac714aae320",
+    "voice_type": null
+  },
+  {
+    "id": "E-01",
+    "side": "Expert",
+    "text": "The New Mandai Crematorium is the fourth generation of public crematoria built in Singapore over the past 62 years.",
+    "source": "SIA Architectural Design Awards: Merit Award",
+    "link": "https://singaporearchitect.sg/awards/projects/new-mandai-crematorium",
+    "date": "2025",
+    "added_by": "export_comments.py (map scrape)",
+    "notes": "map id award-sia-2025-1 classify.py left it untagged: facts only, no judgement of the building",
+    "voice_type": null
+  }
+]
