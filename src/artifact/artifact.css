@@ -3533,3 +3533,7 @@ body.cg-hdr-hide:has(#homeView:not([hidden])) header.mast,body.cg-hdr-hide:has(#
 
 /* ==== Award trends: Browse winners year filter is multi-select, with a scrolling list ==== */
 #awardsView .dir #dYear .yopts{max-height:264px;overflow-y:auto}
+
+/* ==== Header: CommonGround logo (public/logo/commonground-logo.svg) in place of the text wordmark ==== */
+header.mast .logo{display:inline-flex;align-items:center;line-height:0}
+header.mast .logo img{display:block;height:16px;width:auto}
