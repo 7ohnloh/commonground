@@ -63,6 +63,14 @@ def busy_parts(explorer_parts, tags):
     return {pid: k for pid, k in n.items() if k >= PART_MIN}
 
 
+def needs_redraft(settings, tier):
+    """True when a place's features were drafted for tier 2 (at most 6) but it now qualifies for tier 1 by its comment
+    count: with 6 features it could never show the 5 parts tier 1 needs, so they are drafted again with the full list.
+    Places drafted before features_max was recorded count as drafted for the tier they were made at."""
+    drafted_max = settings.get("features_max", 6 if settings.get("tier") == 2 else None)
+    return tier == 1 and bool(settings.get("features")) and drafted_max == 6
+
+
 def tier_for(n_public):
     return 1 if n_public >= T1 else 2 if n_public >= T2 else 3
 
@@ -131,7 +139,16 @@ def main(argv=None):
         return 3
 
     # 0. Settings and features
+    if settings_path.exists() and needs_redraft(load(), tier):
+        s0 = load()
+        s0["features_tier2"] = s0.pop("features")  # kept for reference; the comments are tagged again against the new list
+        save(s0)
+        (RAW / f"case_{bid}_features" / "answer.json").unlink(missing_ok=True)
+        print(f"{bid} now has {n_pub} public comments: its features were drafted for tier 2 (at most 6), so they are drafted "
+              "again with the full list and its comments re-tagged.")
+    drafted = False
     if not settings_path.exists() or not load().get("features"):
+        drafted = True
         fd = RAW / f"case_{bid}_features"
         if not (fd / "answer.json").exists():
             if not a.no_pull and (RAW / ".git").exists():
@@ -140,6 +157,9 @@ def main(argv=None):
             wait(f"read {fd.relative_to(ROOT)}/rules.md and comments.json, write answer.json there.")
         run(P / "case_draft_features.py", bid, "--import", *(["--max", "6"] if tier == 2 else []))
     s = load()
+    if drafted:  # remember the cap the features were drafted with (see needs_redraft)
+        s["features_max"] = 6 if tier == 2 else 10
+        save(s)
     name, slug = s["building"], bid
 
     # 1. Sheet
