@@ -1,0 +1,48 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Part of Singapore's shift from a 'Garden City' to a 'City in a Garden', it was meant to raise quality of life with greenery and give the country a premier urban outdoor space and national icon.",
+ "why": [
+  [
+   "Client",
+   "Gardens by the Bay (statutory board, public); operator formerly NParks"
+  ],
+  [
+   "Designers",
+   "Grant Associates (master plan, Supertrees); WilkinsonEyre (conservatories); Gustafson Porter (Bay East)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park & conservatories"
+  ],
+  [
+   "Size",
+   "105 ha"
+  ],
+  [
+   "Features",
+   "Gardens, conservatories, Supertrees, skyway, children's garden, events"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open daily; outdoor areas mostly free, conservatories ticketed"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2012"
+  ]
+ ],
+ "awards": [
+  "World Building of the Year 2012 (World Architecture Festival)",
+  "President's Design Award 2013",
+  "Themed Entertainment Association Outstanding Achievement Award 2014",
+  "Guinness World Records 2015 - largest glass greenhouse (Flower Dome)",
+  "TripAdvisor Travellers' Choice Best of the Best 2024"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Gardens_by_the_Bay, https://www.gardensbythebay.com.sg/en/the-gardens/our-story/introduction.html"
+}

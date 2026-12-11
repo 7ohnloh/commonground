@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about the Singapore Sports Hub as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "National Stadium",
+    "description": "The domed stadium with a retractable roof, used for matches and concerts",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "OCBC Arena",
+    "description": "The indoor arena with bookable air-conditioned courts",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "OCBC Aquatic Centre",
+    "description": "The covered competition and training pools and their changing rooms",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Kallang Wave Mall",
+    "description": "The mall at the hub, with shops, food, climbing and water play",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Running track and outdoor courts",
+    "description": "The covered running track and outdoor courts around the stadium",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

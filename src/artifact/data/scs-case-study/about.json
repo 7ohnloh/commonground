@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Split from the National Museum so the museum could concentrate on art and history collections. The Science Council proposed it in 1969 to promote science and technology education.",
+ "why": [
+  [
+   "Client",
+   "Government of Singapore / Science Centre Board (public)"
+  ],
+  [
+   "Designers",
+   "Raymond Woo Architects (original building)"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Museum"
+  ],
+  [
+   "Size",
+   "60,000 m² site; 8 galleries, 850+ exhibits"
+  ],
+  [
+   "Features",
+   "Exhibition galleries, Omni-Theatre, Snow City, observatory"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Ticketed; observatory Fridays 7:50-10pm"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1977"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Science_Centre_Singapore"
+}

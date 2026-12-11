@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about the HDB Hub at Toa Payoh as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "HDB Gallery and exhibitions",
+    "description": "The displays of BTO models, plans and HDB history, entered by appointment",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Basement food court",
+    "description": "The air-conditioned food court in the basement",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Shops and transport links",
+    "description": "The shops around the hub and its link to the MRT and bus interchange",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

@@ -1,0 +1,68 @@
+{
+ "_note": "Settings for the Heartbeat@Bedok case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Heartbeat@Bedok",
+ "building_id": "hbb",
+ "type": "building",
+ "out_dir": "src/artifact/data/hbb-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Heartbeat@Bedok as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Bedok Public Library",
+   "description": "The two-storey public library inside the hub",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Swimming complex and gym",
+   "description": "The pools on level 5 and the gym on level 6",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Food and shops",
+   "description": "The restaurants, supermarket and shops in and around the hub",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Community activities",
+   "description": "Classes, events and programmes for residents, held on the ground-floor podium and elsewhere",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Heartbeat@Bedok\" Singapore",
+  "max": 5,
+  "files": [
+   "Flame_of_the_Forest_performing_at_Heartbeat@Bedok.jpg"
+  ],
+  "captions": {
+   "Flame_of_the_Forest_performing_at_Heartbeat@Bedok.jpg": "A performance on the ground-floor event space at Heartbeat@Bedok"
+  },
+  "_note": "Read by pipeline/case_fetch_photos.py. Files picked by looking at them; first stays the main photo."
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Bedok Public Library, Swimming complex and gym, Food and shops, Community activities"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Bedok Public Library",
+   "Swimming complex and gym",
+   "Food and shops",
+   "Community activities"
+  ]
+ },
+ "tier": 2
+}

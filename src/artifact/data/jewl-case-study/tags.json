@@ -1,0 +1,649 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The Canopy Park is beautifully designed with lush greenery, fun attractions, and plenty of photo-worthy spots.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The atmosphere is relaxing and perfect for both families and adults",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "LEGO World was equally impressive, especially the detailed LEGO creations.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "beautiful lush greenery lush gardens nice art sculpture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The sky nets are just amazing great for the youth climbing bouncing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It's just exhilarating being that high and looking downwards from the top.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "If you have a layover of 4 hours or more at Changi, make time to see Jewel!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Rain Vortex is incredible",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Light and sound show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "seeing Jewel lit up at night was a completely different experience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Light and sound show",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Be sure to catch the light and sound show, it’s definitely worth seeing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Jewel is open to the general public and is outside the transit area, so you need to clear immigration to visit.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "if you are looking to kill some time between flights, or just want to have a great day out",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "pretty much half of what's up in the park requires separate tickets",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Very clean and well maintained.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Shops and dining",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Had plenty of restaurants ranging from street food to proper restaurants.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The rainfall Vortex can be seen from many locations",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Forest Valley",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The garden was very relaxing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Forest Valley",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Walking the stairs like a maze, going round to have a full view of the water fall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Forest Valley",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Would love to go back.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "It’s one of those places that makes you stop for a moment.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "You’ll see people everywhere taking pictures, enjoying the view, and just watching the waterfall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "the lighting changes colors, which makes it even more fun to watch",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "It can get really crowded around the waterfall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Light and sound show",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "if your flight schedule happens to match the Light & Music Showcase, I’d say go for it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "full clean easy accessible for alll type of ppl",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "very nice and clam place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "we tried free arcade games , butterfly garden and all other activities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "such a beautiful beautiful place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "this canopy park is like a mini zoo",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "there is also sitting area inside the canopy park for relaxation around the nice views",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Canopy Park",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I was happy with her friendly n helpful service",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Rain Vortex at Jewel Changi Airport is one of the most beautiful places I visited in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "the whole place feels magical, especially when you see it surrounded by the greenery and beautiful architecture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Such a memorable experience!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Economic": "+"
+    },
+    "quote": "Changi Airport is a perfect example of how an airport can become an attraction in its own right.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The waterfall is an incredible spectacle",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Forest Valley",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The lush green forest surrounding it makes the setting even more beautiful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Forest Valley",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "You feel as though you’re on a nature trail rather than inside an airport.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "one of the reason why the airport has got such an popularity for layover",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Light and sound show",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "try to visit it during those timings to witness the magic wall",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "hop on sky train from t1 to t3 to get some amazing view of the jewel",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Shops and dining",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "There are lot of food court around jewel as well",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The place is absolutely beautiful, clean, and well-maintained.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The iconic Rain Vortex is breathtaking",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Shops and dining",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "there are plenty of shops, restaurants, and attractions to explore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The atmosphere is relaxing, and everything is well-organized.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "The beautiful Christmas tree and stunning indoor waterfall made the place feel so magical.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Shops and dining",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "A wonderful place for family outings, shopping and dining.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The waterfall is stunning, especially with the train passing by",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Forest Valley",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "the cute little plants make the place even more charming",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "One of the most impressive things I have ever seen at an airport.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The scale, the architecture and the waterfall itself are incredible.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Rain Vortex",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Definitely an experience I will remember for a long time!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "Amazing testament of technology, harmony, great taste and nature representation into man-made structures.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Shops and dining",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "There are lots of shops and places to eat.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "You’ll find spots to sit and rest, you’ll easily move around even with your luggage.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "redefines the notion of an aviation transit hub by creating a public-centric facility accessible to transit passengers",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

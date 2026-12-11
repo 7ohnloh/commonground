@@ -1,0 +1,716 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "where you can walk along a field of tall grasses or rest on one of the \"artificial\" hills there",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Environmental": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "Originally meant to observe wildlife, I am doubtful if you can observe any wildlife there due to the crowd.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "Lalang field. If you have never seen lalang before, do visit here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "it tends to be very hot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Good for families cycling ,jogging, trekking walking bird watching and etc..",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The tall grasses, Lone Tree, and bird hides are good for Instagrams.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Very good 👍 place for play your kids",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Very good for kids and families",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Kids love it in the evening, brightly light.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "as part of a NUS study on Urban Farming and enjoying the environment here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The Garden House sits in the middle of the huge Jurong Lake and various gardens in the adjacent areas.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "the Garden House is a pit stop for the local shuttle as also a place for meetings and events!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The tall grasses at Grasslands serve as a habitat for small birds. Bird Hides let vistors bird-watch up close without alarming the birds.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "There are some grass-covered Mounds strategically located around the Grasslands providing one with an elevated view of the landscape.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "A bare Lone Tree sculpture stand out amongst the tall grass vegetation. Very picturesque",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the absence of trees around the area may make the Grasslands extremely hot in the afternoon",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Nice cool place for a pitstop. Toilets and drinking water coolers are available.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Rest benches are a plenty both indoors and outdoors.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "used for gardening workshops, nature appreciation talks and craft work for children",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Small, quiet and peaceful place within Jurong Lake Garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Had a pets’ event recently at the hall, indoor and sheltered.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Very nice and chill place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "But abit far from everything else. No eatery around",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "a calming, well-designed space that promotes rest and reflection through nature",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "it features accessible paths, sensory planting zones, and shaded seating areas, making it ideal for visitors of all ages, including seniors",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "a small display featuring traditional objects from children’s games of the past — a nostalgic touch that adds both cultural interest and quiet delight",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Set against the backdrop of lush greenery and lake views",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Great place for photography especially wedding outdoor shot, maternity photoshoot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "You never feel like this photos was taken in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Grasslands and Lone Tree",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Technical": "+"
+    },
+    "quote": "it was man made by iron rods. Lonely tree was very realistic.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "perfect for both the young and the young at heart",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "calm, thoughtfully designed areas where you can sit down, slow your pace, and admire the surrounding greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the Children Discovery Area brings energy and joy with plenty of room to run, explore, and play",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Therapeutic Garden",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Seniors can enjoy the peaceful paths and seating areas, while kids have the freedom to move",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The Heron, Butterfly, and Frog play zones are thoughtfully designed and blend beautifully with the surrounding greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "The layout is spacious, well maintained, and suitable for different ages",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Children's play areas",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s especially nice in the early evening when the area is cooler and gently lit",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Jurong Lake Gardens is one of the three national gardens in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Garden House",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "It has glass doors all around, allowing visitors to appreciate the trees outside.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I visit Jurong Lake Gardens quite frequently since I am staying nearby.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The walking tracks are well-maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Lake and access",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the view around the lake at anytime is just impressive",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s a wonderful place to clear your mind",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "start early as it gets hot quick!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "Beautiful gardens well looked after.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "free to enter",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Lake and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "looked like there were 2 MRT stations that had direct access to the park too",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "lots of toilets and water fountains everywhere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Lake and access",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "a very picturesque Starbucks overlooking the lake",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "wanting to escape from the concrete jungle of the city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Lake and access",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Jurong used to be perceived as a very faraway venue to commute to but with so many new MRT train lines it’s so much easier and faster to reach.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great for all activities, walking , strolling, jogging, cycling, picnics and there is even a skate park and dog run.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Lake and access",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the large lake with canoeing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "stunning replicas of historical Chinese and Japanese architecture and pagodas",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "this green oasis escapade rich in flora and fauna and water. It’s very tranquil and peaceful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "NParks really did a good job in revamping this park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "There's plenty of interesting plants and wildlife to spot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A beautiful, relaxing and vibrant place for walks, for taking a step back from the hectic pace.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "appreciating the fresh air, the manicured gardens, the lake and wonderful architecture, helped to destress and reset",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "This is a well thought planned park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "There is consideration for the wildlife. The ecosystem works.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "When I visiting my son I will come here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Cultural": "+"
+    },
+    "quote": "The development of Jurong Lake Gardens revitalises the historic Chinese and Japanese Gardens, thoughtfully preserving key heritage elements while integrating new amenities.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

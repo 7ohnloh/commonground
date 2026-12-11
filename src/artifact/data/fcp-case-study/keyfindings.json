@@ -1,0 +1,421 @@
+{
+  "note": "Order and 'text' are hand-written in the sheet's Summary tab (Key findings). Counts, shares, net polarity and labels are calculated by pipeline/mbs_export_sheet.py; rules are in findings.json.",
+  "totals": {
+    "public_comments": 41,
+    "expert_texts": 0
+  },
+  "features": [
+    {
+      "feature": "Whole park (general)",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 32,
+      "total": 13,
+      "public": {
+        "comments": 13,
+        "net": 38,
+        "share": 32
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Battlebox bunker",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 12,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Fort Canning Centre",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 13,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Heritage Gallery",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 11,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Fort Canning Green",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 13,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Pancur Larangan (Forbidden Spring)",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 8,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Hill, steps and escalators",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 2,
+        "share": 12
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Fort Gate",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "total": 4,
+      "public": {
+        "comments": 4,
+        "net": 9,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Tree Tunnel",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "total": 4,
+      "public": {
+        "comments": 4,
+        "net": 3,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Jubilee Park playground",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 7,
+      "total": 3,
+      "public": {
+        "comments": 3,
+        "net": 5,
+        "share": 7
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 34,
+      "public": {
+        "comments": 14,
+        "positive": 14,
+        "negative": 0,
+        "net": 14,
+        "share": 34
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 46,
+      "public": {
+        "comments": 19,
+        "positive": 12,
+        "negative": 9,
+        "net": 3,
+        "share": 46
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 2,
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 2
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 32,
+      "public": {
+        "comments": 13,
+        "positive": 13,
+        "negative": 0,
+        "net": 13,
+        "share": 32
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 68,
+      "public": {
+        "comments": 28,
+        "positive": 27,
+        "negative": 2,
+        "net": 25,
+        "share": 68
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 37,
+      "public": {
+        "comments": 15,
+        "positive": 15,
+        "negative": 0,
+        "net": 15,
+        "share": 37
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 5,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 5
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 4,
+        "positive": 3,
+        "negative": 2,
+        "net": 1,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 56,
+      "public": {
+        "comments": 23,
+        "positive": 21,
+        "negative": 3,
+        "net": 18,
+        "share": 56
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 32,
+      "public": {
+        "comments": 13,
+        "positive": 13,
+        "negative": 0,
+        "net": 13,
+        "share": 32
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}

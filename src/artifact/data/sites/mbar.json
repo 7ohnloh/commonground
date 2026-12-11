@@ -4,7 +4,7 @@
  "private": false,
  "attribution": "Buildings, heights and surroundings © OpenStreetMap contributors · drawn as a diagram",
  "license": "ODbL 1.0, https://www.openstreetmap.org/copyright",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "origin": {
   "lat": 1.28103,
   "lon": 103.8716
@@ -53,8 +53,8 @@
   },
   {
    "key": "facilities",
-   "label": "Food and facilities",
-   "description": "Food and facilities from OpenStreetMap.",
+   "label": "Buildings and facilities",
+   "description": "Buildings and facilities from OpenStreetMap.",
    "label_at": [
     -58.3,
     -91.4,

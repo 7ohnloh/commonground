@@ -1,0 +1,47 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Changi Airport needed more capacity and attractions to stay a major Asia-Pacific hub, as plans called for doubling capacity by the mid-2020s. Jewel was added beside Terminal 1 to expand the arrival hall and baggage reclaim while giving transit passengers gardens and shops. It was privately financed, with no government funds.",
+ "why": [
+  [
+   "Client",
+   "Jewel Changi Airport Trustee (Changi Airport Group / CapitaLand JV) (public-private)"
+  ],
+  [
+   "Designers",
+   "Safdie Architects (Moshe Safdie) with RSP (executive architect), PWP Landscape, Benoy, BuroHappold, WET Design"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Mixed-use"
+  ],
+  [
+   "Size",
+   "GFA 135,700 m², 10 storeys (5 above, 5 below ground)"
+  ],
+  [
+   "Features",
+   "Indoor gardens, Rain Vortex, retail, dining, Yotel hotel, airport check-in"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2019"
+  ]
+ ],
+ "awards": [
+  "2016 International Architecture Award, Chicago Athenaeum",
+  "Special Jury Award, Mapic Awards 2019",
+  "SRA Retail Awards 2024 – My Favourite Shopping Mall",
+  "Tripadvisor Travellers' Choice 2025"
+ ],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/articles/Jewel_Changi_Airport"
+}

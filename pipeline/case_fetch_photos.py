@@ -4,7 +4,8 @@ MBS's photos were picked by hand (photos.json "mbs": src, credit, gallery with c
 for any case study, using only freely licensed photos on Wikimedia Commons (CC BY, CC BY-SA, CC0, public
 domain), with the author and licence as the credit shown under each photo:
   1. the Commons files listed in the settings ("photos": {"files": [...]}), in that order (first = main photo), then
-  2. files found by a Commons search for the building ("photos": {"search": "..."}), until there are "max" photos.
+  2. files found by a Commons search for the building ("photos": {"search": "..."}), until there are "max" photos;
+     only hits whose file name has the place's distinctive name words in it (about_place).
 "captions" ({file: caption}) replaces Commons' description, which is often just the building's name.
 Each photo is saved as an 800 px JPEG in public/photos/<id>.jpg, <id>-2.jpg, ... and listed in
 src/artifact/data/photos.json under the building id (first = main photo, the rest = gallery).
@@ -88,6 +89,18 @@ def info(names):
     return out
 
 
+GENERIC = {"the", "of", "and", "singapore", "park", "centre", "center", "city", "hub", "building", "campus", "house", "@"}
+
+
+def about_place(file_name, building):
+    """True when a search hit's file name has every distinctive word of the place's name in it. Commons search
+    also returns photos that only mention the place in their description (Boat Quay for Fort Canning Park)."""
+    words = [w for w in re.findall(r"[a-z0-9]+", building["name"].lower()) if w not in GENERIC] or \
+            re.findall(r"[a-z0-9]+", building["name"].lower())
+    have = set(re.findall(r"[a-z0-9]+", file_name.lower()))
+    return all(w in have for w in words)
+
+
 def have_files(old):
     """Commons file names already used by a photos.json entry (from each photo's "source" link)."""
     items = [old, *old.get("gallery", [])] if old and old.get("src") else []
@@ -106,7 +119,8 @@ def pick(settings, building, old=None):
     names = list(listed)
     if not old or n_old + len(listed) < MIN:
         q = cfg.get("search") or f"\"{building['name']}\" Singapore"
-        names += [n.replace(" ", "_") for n in search(q) if n.replace(" ", "_") not in names and n.replace(" ", "_") not in (have_files(old) if old else ())]
+        names += [n.replace(" ", "_") for n in search(q) if n.replace(" ", "_") not in names
+                  and n.replace(" ", "_") not in (have_files(old) if old else ()) and about_place(n, building)]
     found = {}
     for i in range(0, len(names), 50):
         found.update(info(names[i:i + 50]))

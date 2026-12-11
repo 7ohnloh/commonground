@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "~11 ha"
+  ],
+  [
+   "Features",
+   "Playground, waterfront promenade, lawn, lookouts"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Open; hours and fees not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2010"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Woodlands_Waterfront_Park"
+}

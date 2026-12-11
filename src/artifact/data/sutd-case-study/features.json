@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about the SUTD campus as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Student hostel",
+    "description": "The student housing blocks next to the campus, with rooftop viewing decks",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Library",
+    "description": "The campus library with study space, iMacs and material samples",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Running track and field",
+    "description": "The sports field and running track, partly open to the public",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Teaching and learning",
+    "description": "The project-based education, labs and facilities",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

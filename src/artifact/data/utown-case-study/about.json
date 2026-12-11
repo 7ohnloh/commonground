@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "A former golf course on the Kent Ridge campus was turned into a pedestrian-focused residential and learning town. The aim was a modern campus with an intimate setting, aligned to diversity and sustainability.",
+ "why": [
+  [
+   "Client",
+   "National University of Singapore (public)"
+  ],
+  [
+   "Designers",
+   "DP Architects; master plan with Skidmore, Owings and Merrill"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Education"
+  ],
+  [
+   "Size",
+   "Residence towers house up to 1,700 residents (UTown Residence)"
+  ],
+  [
+   "Features",
+   "Residential colleges, academic buildings, research, retail, dining"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Within Kent Ridge campus, served by NUS shuttle bus"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2011"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.dpa.com.sg/projects/nus-university-town/, https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Facilities_of_the_National_University_of_Singapore, https://utr.nus.edu.sg/about-us/overview/"
+}

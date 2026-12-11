@@ -1,0 +1,794 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "Carpark is huge, also next to mrt station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Nice arena. Small and warm.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Great Courtside view.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Not much food and drinks options. The only F&B takeaway is the size of 2 apartment toliet.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "offering superior water quality compared to other public pools with barely any chlorine smell",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the female changing rooms closer to the competition pool are impressively spacious, equipped with ample lockers and shower rooms",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Economic": "+"
+    },
+    "quote": "the hair dryers could see some improvement, but considering the reasonable cost of less than $3",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Technical": "+"
+    },
+    "quote": "This place offers a vibrant atmosphere with modern facilities and impressive seating arrangements.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "navigating through crowds during peak times can be challenging",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "concessions might be pricey",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "50 meters of peace and quiet",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The pool was super clean",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "The changing room was spotless, and the lockers use combination locks, so no need for coins or tokens.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there is plenty of space to swim",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The pool's covered, so no risk of sunburn, which is a bonus.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The Asia 3x3 matches were amazing!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Got outside and saw an amazingly beautiful view.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "A nice, vibrant place with a good mix of shopping, dining, and activities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "It's conveniently located next to the Stadium MRT, making it easily accessible.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The mall has a relaxed and spacious atmosphere, and it’s never too crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There’s also Climb Central for indoor rock climbing and Splash-N-Surf for kids, making it great for families",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "The venue itself is massive, modern, and well-organized.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Even with tens of thousands of people, getting in and out was surprisingly smooth.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "The dome-style design also meant great sound and visibility, even from farther seats.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There were plenty of clean restrooms, food and drink stalls, and signs in English everywhere to help with directions.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "We paid extra for Pit Party access and walked into… a merch zone.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "the PA was muddy and unintelligible for interviews/commentary",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "our exit staircase had two failed lights",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Vibrant and sporty experience.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Check out the Sports museum, interesting history since 1950s.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Eateries abit expensive.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Very hot during this period Jun to Aug.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Direct transit to Stadium mrt station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Here for the badminton courts which were in good condition, and air conditioned.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Wide amount of space and water coolers, vending machines (of all variations) are available.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and outdoor courts",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Awesome running track with canopy!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and outdoor courts",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "No worry of raining.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and outdoor courts",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The colorful track also boost the feeling.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Running track and outdoor courts",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Although a lil bit “effort” to go here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Entry was seamless with efficient security checks and quick ticket scanning, even with the crowd.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The stadium offered excellent sightlines, great ventilation and a comfortable setup",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Clear signage, smooth crowd flow, and easy MRT access made the entire experience stress-free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I've seen BM's concert and my favourite BLACKPINK concert",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Also talking with friend Also social with beat friend Come to KALLANG WAVE",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the aqua aerobics class blasting loud music, it's an enclosed space",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The OCBC Arena features a very spacious hall with 12 bookable courts",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Because the entire area is fully air-conditioned, playing here is incredibly comfortable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the ample parking availability",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "The National Stadium is an outstanding world-class venue that has become the heart of many unforgettable moments in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the stadium offers excellent facilities, comfortable seating and an electrifying atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The venue is spacious, well-maintained and easily accessible via public transport",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The retractable roof and modern design also make it a comfortable experience regardless of the weather.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Having hosted countless international artists, major sporting events and national celebrations",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "This mall has the right ratio of eateries, groceries, enrichment and entertainment establishments.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Shops need to open earlier though!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the place is well maintained, spacious and really clean",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "The number lock is just too sensitive!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "After using it for a while, it was really hot to hold.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "National Stadium",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Great venue and experience, production and setup is spectacular.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Quite on weekday, more people on weekend.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Kallang Wave Mall",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "many shops closed down, including H&M",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Running track and outdoor courts",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Nice place, was there to see the OCBC GE pickleball open",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Running track and outdoor courts",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Economic": "-"
+    },
+    "quote": "there is no refund even if it is rained out",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Very clean, organized and accessible.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Safe at all time",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Very well maintained place. Has multiple courts for the different sports.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Courts have air conditioning which provides a comfortable experience with well located water points to allow users to refill water.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "OCBC Arena",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Plenty of parking spots making it a convenient to access.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "he repeatedly insisted that I was not allowed in the area because I was not there to swim",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "OCBC Aquatic Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The facilities look promising",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

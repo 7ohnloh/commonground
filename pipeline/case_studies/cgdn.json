@@ -1,0 +1,64 @@
+{
+ "_note": "Settings for the Chinese Garden case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Chinese Garden",
+ "building_id": "cgdn",
+ "type": "park",
+ "out_dir": "src/artifact/data/cgdn-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about the Chinese Garden as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Bonsai Garden",
+   "description": "The Suzhou-style walled garden of over 2,000 bonsai, with its air-conditioned gallery",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Cloud Pagoda",
+   "description": "The seven-storey pagoda on a mound, the garden's tallest landmark",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Stone Boat and Lotus Pond",
+   "description": "The stone boat pavilion and tea pavilion beside the lotus pond",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Bamboo Grove and Waterfall",
+   "description": "The bamboo-lined path leading to a man-made waterfall",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Chinese Garden\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Bonsai Garden, Cloud Pagoda, Stone Boat and Lotus Pond, Bamboo Grove and Waterfall",
+  "Lights and festivals: 1 evidence quote(s) not found in the comment, ignored",
+  "Lights and festivals: only 2 comment(s), dropped (below 3)"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Bonsai Garden",
+   "Cloud Pagoda",
+   "Stone Boat and Lotus Pond",
+   "Bamboo Grove and Waterfall"
+  ]
+ },
+ "tier": 2
+}

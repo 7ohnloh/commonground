@@ -1,0 +1,879 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Tranquil place with seats to rest! This is a scenic rest stop under the shade within the park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "you’ll spot little turtles, lizards and what it seems to me like snakes",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "Bonsai Garden was built in the Suzhou, China style 中国苏州. The entire place seems like somewhere in Suzhou.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "There is a sense of serenity and peacefulness surrounding the Bonsai Garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The bonsai pieces were well maintained.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "One of the room housed a Gallery display of sample Bonsai forms and the various tools used for the Bonsai cultivation.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Clean functioning toilets and drinking water coolers are available.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The Stone Boat and Tea Pavilion are landmarks of the northern Chinese imperial architectural style of the Song Dynasty.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Good location to have a break during the walk. Clean toilet is within the Stone Boat.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The bamboo grove together with the waterfall centrepiece make a great IG-worthy photo spot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "The bamboo trees are newly planted.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Bamboo Grove and Waterfall is a refreshing addition to the Garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The lighting around the bamboo trees creates a calm and relaxing atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The waterfall adds to the peaceful vibe with its gentle sounds, and the area is well-maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "a serene and well-designed feature that adds a refreshing touch to the surrounding landscape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it’s a quiet spot where the gentle rustle of bamboo and sound of cascading water create a calming atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "It felt like stepping into a quiet sanctuary, far removed from the city noise",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The layout is beautifully done, with rows of miniature trees, each shaped and sculpted with so much care.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "we as adults appreciated the sheer detail and artistry",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "a framed view of a pagoda in the distance",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It was easily the most tranquil part of our entire walk.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "a peaceful lakeside pavilion with traditional Chinese architecture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It is a perfect scenic spot to relax and enjoy the view.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Stoneboat is a very nicely designed pavilion and one of the more elegant structures in Jurong Lake Gardens.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The architecture is distinctive and photogenic, especially when viewed from across the water",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "the lotus pond around it was a little disappointing during this visit, as many of the lotus plants were withering",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "beautifully curated bonsai of different styles and ages, elegant Chinese garden architecture, and thoughtfully framed window views that feel like living paintings",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A serene, visually rich space",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the atmosphere felt especially calm and contemplative",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I’ve visited many times before",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "photographers with huge cameras patiently waiting for exotic birds in the surrounding greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The pagoda itself is beautiful and well-maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "the tall bamboo creating a natural tunnel that blocks out much of the surrounding city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The highlight is the waterfall at the end, which adds a soothing soundscape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The area is well-maintained, shaded, and peaceful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Bamboo Grove and Waterfall",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Water fall and approaching road with dense bamboo trees are amazing.After 3-4 kms walk they give a very refreshing feeling.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "it does not compare to how beautiful this garden is. And this garden is FREE!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Don’t miss the gallery within the garden (it’s air-conditioned to help you take a respite from the outdoor heat) to learn about the history of bonsai",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It is sorrounded by Lotus plants on the water.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Stone Boat and Lotus Pond",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It is also one of the mesmarising place for the kids adults both visitors and travellers.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "this beautiful Cloud Pagoda is the tallest and most iconic structure at the Garden",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Easily accessible coming from Chinese Garden MRT Station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A beautiful and peaceful place to relax, walk and enjoy nature.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "The Chinese Garden has lovely traditional architecture, pagodas, bridges and scenic views of the lake.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "It’s well maintained, family-friendly and a great escape from the busy city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The rejuvenated gardens look fantastic",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "First visit since garden was revamped, bring back a lot of memories.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "-"
+    },
+    "quote": "Missed the carp pond near main entrance of garden.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "A very pretty tower decorated with Chinese Zodiac signs around it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the stairs were locked when we last visited, so we could not go up",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A beautiful garden with traditional Chinese buildings, decorations, and a peaceful atmosphere.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "There are also many cultural elements to explore, making it a nice place to learn more about Chinese culture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The traditional Chinese architecture, pagodas, bridges, lush greenery and tranquil surroundings make it a wonderful place to relax and explore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "A lovely blend of nature and culture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Big & spacious with Chinese structures that depicts Chinese culture.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "there are \"yatai\"-like stalls under a big tentage selling different kinds of food and drinks. Love the atmosphere and ambience.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The lit displays have a storyline - the separation of two lovers - an immortal snake and a human man.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The tall pagoda was glittering with lights and sound.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place to be to stroll around with family and friends.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "one of the largest and most well-established bonsai displays in Southeast Asia",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "The garden reflects traditional Chinese landscape design, with its serene courtyards, ornamental rock arrangements, stone bridges, and tiled-roof pavilions that echo the aesthetics of classical Suzhou gardens.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The garden is also remarkably quiet and peaceful, even on weekends.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "A refreshing change to endless malls in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This very large park is part of a matrix of many different cultures from Chinese to Japanese gardens",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "its seven storeys a splendid tribute to the timeless beauty of traditional Chinese architecture",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "From its heights, a breathtaking panorama unfolds across the lush gardens and tranquil waters of Jurong Lake.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "offering a rare moment of serenity amidst the restless energy of modern Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Looking for a peaceful place to escape the busy city life?",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Simply alight at Chinese Garden MRT and take a relaxing walk towards the iconic Pagoda Tower.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Near the tower, beneath the shade of a magnificent old tree, you’ll find stones where you can sit, unwind and enjoy the peaceful surroundings.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Chinese Garden is connected to Jurong Lake Gardens, giving nature lovers even more to explore!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Chinese Garden is one of the most beautiful and peaceful parks in western Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Bonsai Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The impressive bonsai collection, traditional courtyards and beautifully framed views through its architectural windows are exceptional.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "some stone structures could benefit from cleaning, and signage around certain historical statues could be improved",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "One of my favourite green spaces in Singapore and a place I am always happy to revisit",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "A beautiful landmark",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Cloud Pagoda",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "you cannot enter or climb upstairs",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The hill was once the Malay 'Forbidden Hill', then a colonial government site and fort, later cleared for a reservoir and military use. By the 1950s it was a recreation area and it became a historical park in 1981.",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "Hill ~48 m high"
+  ],
+  [
+   "Features",
+   "Historic park, Battle Box, spice garden, concerts and events"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "Fort 1861; renamed Fort Canning Park 1981"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/articles/Fort_Canning, https://www.roots.gov.sg/places/places-landing/Places/landmarks/Civic-District-Heritage-Trail/Fort-Canning-Park"
+}

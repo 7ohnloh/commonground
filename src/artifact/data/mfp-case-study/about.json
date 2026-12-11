@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Formerly Telok Blangah Hill, it was landscaped into a scenic spot from a 1972 government project that renovated old bunkers, and is now a viewpoint over the downtown.",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Park"
+  ],
+  [
+   "Size",
+   "Hill ~94-106 m high (sources conflict); ~56 ha"
+  ],
+  [
+   "Features",
+   "Scenic viewpoint, cable car station, trails"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "—"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Mount_Faber"
+}

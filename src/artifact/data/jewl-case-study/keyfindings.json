@@ -1,0 +1,345 @@
+{
+  "note": "Order and 'text' are hand-written in the sheet's Summary tab (Key findings). Counts, shares, net polarity and labels are calculated by pipeline/mbs_export_sheet.py; rules are in findings.json.",
+  "totals": {
+    "public_comments": 17,
+    "expert_texts": 1
+  },
+  "features": [
+    {
+      "feature": "Rain Vortex",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 53,
+      "total": 9,
+      "public": {
+        "comments": 9,
+        "net": 15,
+        "share": 53
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Whole building (general)",
+      "text": null,
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 59,
+      "total": 8,
+      "public": {
+        "comments": 7,
+        "net": 15,
+        "share": 41
+      },
+      "expert": {
+        "comments": 1,
+        "net": 2,
+        "share": 100
+      }
+    },
+    {
+      "feature": "Shops and dining",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 6,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Canopy Park",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 24,
+      "total": 4,
+      "public": {
+        "comments": 4,
+        "net": 13,
+        "share": 24
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Forest Valley",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 18,
+      "total": 3,
+      "public": {
+        "comments": 3,
+        "net": 8,
+        "share": 18
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Light and sound show",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 18,
+      "total": 3,
+      "public": {
+        "comments": 3,
+        "net": 4,
+        "share": 18
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 71,
+      "public": {
+        "comments": 12,
+        "positive": 12,
+        "negative": 0,
+        "net": 12,
+        "share": 71
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "text": null,
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 65,
+      "public": {
+        "comments": 6,
+        "positive": 4,
+        "negative": 2,
+        "net": 2,
+        "share": 35
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 100
+      }
+    },
+    {
+      "value": "Place attachment",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 18,
+      "public": {
+        "comments": 3,
+        "positive": 3,
+        "negative": 0,
+        "net": 3,
+        "share": 18
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "text": null,
+      "category": "mostly_expert",
+      "label": "Mostly expert",
+      "thin": true,
+      "gap": 59,
+      "public": {
+        "comments": 7,
+        "positive": 7,
+        "negative": 0,
+        "net": 7,
+        "share": 41
+      },
+      "expert": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 100
+      }
+    },
+    {
+      "value": "Cultural",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "public": {
+        "comments": 5,
+        "positive": 5,
+        "negative": 0,
+        "net": 5,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 41,
+      "public": {
+        "comments": 7,
+        "positive": 7,
+        "negative": 0,
+        "net": 7,
+        "share": 41
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 47,
+      "public": {
+        "comments": 8,
+        "positive": 7,
+        "negative": 1,
+        "net": 6,
+        "share": 47
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 18,
+      "public": {
+        "comments": 3,
+        "positive": 3,
+        "negative": 0,
+        "net": 3,
+        "share": 18
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 41,
+      "public": {
+        "comments": 7,
+        "positive": 6,
+        "negative": 1,
+        "net": 5,
+        "share": 41
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 35,
+      "public": {
+        "comments": 6,
+        "positive": 6,
+        "negative": 0,
+        "net": 6,
+        "share": 35
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}

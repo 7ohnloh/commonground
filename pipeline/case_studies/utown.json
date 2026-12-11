@@ -1,0 +1,194 @@
+{
+ "_note": "Settings for the NUS University Town case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "NUS University Town",
+ "building_id": "utown",
+ "type": "building",
+ "out_dir": "src/artifact/data/utown-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about the place as a whole, not one part",
+   "kind": "aspect",
+   "source": "Template"
+  },
+  {
+   "name": "UTown Residence",
+   "description": "The student residence towers: rooms, pantries and how rooms are allocated",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof",
+   "osm_buildings": [
+    "UTown Residence"
+   ]
+  },
+  {
+   "name": "Study spaces",
+   "description": "Study rooms, lecture theatres and the Education Resource Centre",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main",
+   "osm_buildings": [
+    "Education Resource Centre"
+   ]
+  },
+  {
+   "name": "Food courts and eateries",
+   "description": "The two food courts, Starbucks and other places to eat",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground",
+   "osm_buildings": [
+    "Town Plaza"
+   ]
+  },
+  {
+   "name": "Sports and culture venues",
+   "description": "The Stephen Riady Centre (pool, gym and halls) and the Cultural Centre with its auditorium",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "sports",
+   "osm_buildings": [
+    "Stephen Riady Centre"
+   ]
+  },
+  {
+   "name": "Town Green",
+   "description": "The big lawn at the centre of UTown, used for games, study and rest",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"NUS University Town\" Singapore",
+  "max": 5,
+  "files": [
+   "National_University_of_Singapore_-_Education_Research_Centre_6Jul2026.jpg"
+  ],
+  "captions": {
+   "National_University_of_Singapore_-_Education_Research_Centre_6Jul2026.jpg": "The Education Resource Centre across the Town Green"
+  },
+  "_note": "Read by pipeline/case_fetch_photos.py. Files picked by looking at them; first stays the main photo."
+ },
+ "_review": [
+  "Drafted features: Whole building (general), UTown Residence, Study spaces, Food courts and eateries, Stephen Riady Centre (pool, gym and halls), Town Green, Cultural Centre and auditorium, Toilets and upkeep, Location and access",
+  "Whole campus (general): only 1 comment(s), dropped (below 3)",
+  "Drawing found by name “University Town”"
+ ],
+ "explorer_parts": {
+  "bldg1": [
+   "UTown Residence"
+  ],
+  "bldg2": [
+   "Study spaces"
+  ],
+  "bldg3": [
+   "Food courts and eateries"
+  ],
+  "bldg4": [
+   "Sports and culture venues"
+  ],
+  "green": [
+   "Town Green"
+  ],
+  "access": [],
+  "site": [
+   "Whole building (general)"
+  ]
+ },
+ "tier": 1,
+ "explorer": {
+  "_note": "Written by pipeline/case_site_model.py from OpenStreetMap and the features. Read by case_draw_explorer.py. Edit and re-run case_draw_explorer.py, or re-run case_site_model.py to start again.",
+  "drawn_from": "osm",
+  "short": "NUS University Town",
+  "order": [
+   "bldg1",
+   "bldg2",
+   "bldg3",
+   "bldg4",
+   "green",
+   "access"
+  ],
+  "model_parts": {
+   "bldg1": [
+    "bldg1"
+   ],
+   "bldg2": [
+    "bldg2"
+   ],
+   "bldg3": [
+    "bldg3"
+   ],
+   "bldg4": [
+    "bldg4"
+   ],
+   "green": [
+    "green"
+   ],
+   "access": [
+    "boundary",
+    "facilities",
+    "structures",
+    "sports",
+    "paths",
+    "water"
+   ]
+  },
+  "scale": 0.41,
+  "names": {
+   "bldg1": [
+    "UTown Residence",
+    "UTown Residence"
+   ],
+   "bldg2": [
+    "Study spaces",
+    "Study spaces"
+   ],
+   "bldg3": [
+    "Food courts and eateries",
+    "Food courts and eateries"
+   ],
+   "bldg4": [
+    "Sports and culture venues",
+    "Sports and culture venues"
+   ],
+   "green": [
+    "Town Green",
+    "Town Green"
+   ],
+   "access": [
+    "Location & access",
+    "Location & access"
+   ],
+   "site": [
+    "The whole place",
+    "Whole place"
+   ]
+  },
+  "offsets_m": {
+   "bldg1": -312.2,
+   "bldg2": -248.8,
+   "bldg3": -185.4,
+   "bldg4": -122.0,
+   "green": -58.5,
+   "access": 97.6
+  },
+  "sides": {
+   "bldg1": "l",
+   "bldg2": "r",
+   "bldg3": "l",
+   "bldg4": "r",
+   "green": "l",
+   "access": "r"
+  },
+  "context_m": 1164,
+  "view": {
+   "eps_deg": 40
+  },
+  "labels": [],
+  "site_note": "Comments about the place as a whole, are counted here, not under one part.",
+  "foot": "NUS University Town case-study data · drawing made from OpenStreetMap (© OpenStreetMap contributors), a diagram not to scale."
+ }
+}

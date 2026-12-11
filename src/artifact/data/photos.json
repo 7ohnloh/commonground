@@ -58,7 +58,21 @@
   },
   "sbg": {
     "src": "photos/sbg.jpg",
-    "credit": "Photo: Singapore Botanic Gardens (Facebook)"
+    "credit": "Photo: Singapore Botanic Gardens (Facebook)",
+    "gallery": [
+      {
+        "src": "photos/sbg-2.jpg",
+        "credit": "Photo: 阿橋 HQ, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8E%E6%A2%94%E5%AD%90%E5%B1%AC_Rothmannia_longiflora_-%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%A4%8D%E7%89%A9%E5%9C%92_Singapore_Botanic_Gardens-_(14912743164).jpg",
+        "cap": "野梔子屬 Rothmannia longiflora [新加坡植物園 Singapore Botanic Gardens]"
+      },
+      {
+        "src": "photos/sbg-3.jpg",
+        "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandstand_and_green_trees_a_sunny_afternoon_with_blue_sky_at_Singapore_Botanic_Gardens.jpg",
+        "cap": "Bandstand and green trees a sunny afternoon with blue sky at Singapore Botanic Gardens."
+      }
+    ]
   },
   "pinn": {
     "src": "photos/pinn.jpg",
@@ -80,12 +94,40 @@
   "gbtb": {
     "src": "photos/gbtb.jpg",
     "credit": "Photo: Shiny Things, CC BY 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
+    "gallery": [
+      {
+        "src": "photos/gbtb-2.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Gardens_By_The_Bay_--_2019_--_4759.jpg",
+        "cap": "Gardens By The Bay, Singapore"
+      },
+      {
+        "src": "photos/gbtb-3.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_View_from_Marina_Bay_Sands,_Gardens_by_the_Bay_--_2019_--_4722.jpg",
+        "cap": "Cloud Forest and Flower Dome, Gardens by the Bay, SingaporeNote: The photo was taken from the observation deck „Marina B"
+      }
+    ]
   },
   "jewl": {
     "src": "photos/jewl.jpg",
     "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Jewel_Changi_Airport_13-11-2023(1).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jewel_Changi_Airport_13-11-2023(1).jpg",
+    "gallery": [
+      {
+        "src": "photos/jewl-2.jpg",
+        "credit": "Photo: George Tan from Singapore, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_with_Jewel_in_the_background.jpg",
+        "cap": "Singapore Changi Airport"
+      },
+      {
+        "src": "photos/jewl-3.jpg",
+        "credit": "Photo: Sam Hidayat, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:HSBC_Rain_Vortex_in_Jewel_Changi_Airport.jpg",
+        "cap": "HSBC Rain Vortex in Jewel Changi Airport"
+      }
+    ]
   },
   "ngal": {
     "src": "photos/ngal.jpg",
@@ -168,7 +210,21 @@
   "tphub": {
     "src": "photos/tphub.jpg",
     "credit": "Photo: Hydroxpert, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:2023-07-10-L1000712_-_HDB_Hub_cropped.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:2023-07-10-L1000712_-_HDB_Hub_cropped.jpg",
+    "gallery": [
+      {
+        "src": "photos/tphub-2.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:HDB_Hub_14-05-2024.jpg",
+        "cap": "The HDB Hub entrance from the concourse"
+      },
+      {
+        "src": "photos/tphub-3.jpg",
+        "credit": "Photo: Terence Ong, CC BY 2.5, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:TPinterchange_6.JPG",
+        "cap": "Toa Payoh bus interchange beside the HDB Hub"
+      }
+    ]
   },
   "srp": {
     "src": "photos/srp.jpg",
@@ -244,7 +300,21 @@
   "sunt": {
     "src": "photos/sunt.jpg",
     "credit": "Photo: Majush, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Suntec_city.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Suntec_city.JPG",
+    "gallery": [
+      {
+        "src": "photos/sunt-2.jpg",
+        "credit": "Photo: Akouete, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Wikimania_2023_Suntec_city_at_Singapore_02.jpg",
+        "cap": "Wikimania 2023_Suntec city at Singapore"
+      },
+      {
+        "src": "photos/sunt-3.jpg",
+        "credit": "Photo: Akouete, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Wikimania_2023_Suntec_city_at_Singapore_07.jpg",
+        "cap": "Wikimania 2023_Suntec city at Singapore"
+      }
+    ]
   },
   "ion": {
     "src": "photos/ion.jpg",
@@ -259,7 +329,21 @@
   "cspr": {
     "src": "photos/cspr.jpg",
     "credit": "Photo: Koronowo, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:CapitaSpring1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:CapitaSpring1.jpg",
+    "gallery": [
+      {
+        "src": "photos/cspr-2.jpg",
+        "credit": "Photo: Mustang Joe, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_CapitaSpring_Building,_Singapore_(54410104486).jpg",
+        "cap": "The CapitaSpring Building, Singapore"
+      },
+      {
+        "src": "photos/cspr-3.jpg",
+        "credit": "Photo: Koronowo, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:CapitaSpring2.jpg",
+        "cap": "The landscaped sky garden levels inside the CapitaSpring tower"
+      }
+    ]
   },
   "mar1": {
     "src": "photos/mar1.jpg",
@@ -269,12 +353,40 @@
   "ecp": {
     "src": "photos/ecp.jpg",
     "credit": "Photo: S5A-0043, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_East_Coast_Park_Zone_B_2026-01-25.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_East_Coast_Park_Zone_B_2026-01-25.jpg",
+    "gallery": [
+      {
+        "src": "photos/ecp-2.jpg",
+        "credit": "Photo: BriYYZ from Toronto, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_east_coast_of_Singapore_-_20130225.jpg",
+        "cap": "An aerial view of the east coat of Singapore."
+      },
+      {
+        "src": "photos/ecp-3.jpg",
+        "credit": "Photo: ---=XEON=---, CC BY 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:East_Coast_Park,_Singapore,_from_the_sea_-_20141106.jpg",
+        "cap": "A view of East Coast Park, Singapore, from the sea."
+      }
+    ]
   },
   "fcp": {
     "src": "photos/fcp.jpg",
     "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Fort_Canning_Park_09-11-2023(1).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Canning_Park_09-11-2023(1).jpg",
+    "gallery": [
+      {
+        "src": "photos/fcp-2.jpg",
+        "credit": "Photo: The National Archives UK – Flickr account, Public domain, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Canning_from_the_Singapore_River_-_1860%E2%80%931900.jpg",
+        "cap": "A view of Fort Canning from the Singapore River (CO 1069-484-047)."
+      },
+      {
+        "src": "photos/fcp-3.jpg",
+        "credit": "Photo: Krista, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Protected_place_sign,_Fort_Canning_Park,_Singapore_-_20081203.jpg",
+        "cap": "A protected place sign in Fort Canning Park, Singapore."
+      }
+    ]
   },
   "smos": {
     "src": "photos/smos.jpg",
@@ -329,7 +441,21 @@
   "scs": {
     "src": "photos/scs.jpg",
     "credit": "Photo: Actuall7, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Science_Centre_Singapore,_2025.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Science_Centre_Singapore,_2025.jpg",
+    "gallery": [
+      {
+        "src": "photos/scs-2.jpg",
+        "credit": "Photo: Actuall7, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterworks,_Science_Centre_Singapore,_2025.jpg",
+        "cap": "The Waterworks attraction at Science Centre Singapore, 2025"
+      },
+      {
+        "src": "photos/scs-3.jpg",
+        "credit": "Photo: Actuall7, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Kinetic_Garden,_Science_Centre_Singapore,_2025.jpg",
+        "cap": "The Kinetic Garden at the Science Centre Singapore, 2025"
+      }
+    ]
   },
   "jth": {
     "src": "photos/jth.jpg",
@@ -354,7 +480,21 @@
   "npc": {
     "src": "photos/npc.jpg",
     "credit": "Photo: ILoveYishun, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Northpoint_Link_Entrance.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Northpoint_Link_Entrance.jpg",
+    "gallery": [
+      {
+        "src": "photos/npc-2.jpg",
+        "credit": "Photo: Hrzn64, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Northpoint_City_from_MRT_train.jpg",
+        "cap": "An image of the Northpoint City mall in Yishun, Singapore. Taken with an iPhone 16 from an MRT train."
+      },
+      {
+        "src": "photos/npc-3.jpg",
+        "credit": "Photo: SingaporePoly, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Northpoint_City.jpg",
+        "cap": "Own work."
+      }
+    ]
   },
   "shab": {
     "src": "photos/shab.jpg",
@@ -404,7 +544,22 @@
   "btnr": {
     "src": "photos/btnr.jpg",
     "credit": "Photo: Chainwit, CC BY 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:A_hike_to_the_Bukit_Timah_Summit_(2025)_-_img_12.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:A_hike_to_the_Bukit_Timah_Summit_(2025)_-_img_12.jpg",
+    "cap": "Photos along the hike to the Bukit Timah Summit. The summit located some structures.",
+    "gallery": [
+      {
+        "src": "photos/btnr-2.jpg",
+        "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukit_Timah_Nature_Reserve_-_Bukit_Timah_Summit_09-08-2025(11).jpg",
+        "cap": "The summit stone at 163.63 m, the highest point in Singapore"
+      },
+      {
+        "src": "photos/btnr-3.jpg",
+        "credit": "Photo: Mx. Granger, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukit_Timah_Nature_Reserve_Visitor_Centre.jpg",
+        "cap": "The visitor centre at the foot of the hill"
+      }
+    ]
   },
   "hpv": {
     "src": "photos/hpv.jpg",
@@ -419,7 +574,21 @@
   "labp": {
     "src": "photos/labp.jpg",
     "credit": "Photo: Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Labrador_Park_20060419.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Labrador_Park_20060419.jpg",
+    "gallery": [
+      {
+        "src": "photos/labp-2.jpg",
+        "credit": "Photo: Kimchi.sg, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Olive_Ristorante_@_Labrador_Park,_Labrador_Nature_Reserve,_Singapore_-_20060419.jpg",
+        "cap": "The Olive Ristorante @ Labrador Park, a restaurant in the Labrador Nature Reserve, Singapore."
+      },
+      {
+        "src": "photos/labp-3.jpg",
+        "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Jetty_at_Labrador_Nature_Reserve,_Singapore,_at_dusk_blue_hour_-_20091220.jpg",
+        "cap": "One of the two jetties at Labrador Nature Reserve, Singapore, during the dusk blue hour."
+      }
+    ]
   },
   "hort": {
     "src": "photos/hort.jpg",
@@ -459,7 +628,21 @@
   "dlta": {
     "src": "photos/dlta.jpg",
     "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Delta_Sport_Centre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Delta_Sport_Centre.jpg",
+    "gallery": [
+      {
+        "src": "photos/dlta-2.jpg",
+        "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Converted_pickleball_courts,_futsal_court_and_hockey_pitch_at_Delta_Sport_Centre.jpg",
+        "cap": "Converted pickleball courts at far left, futsal court in the foreground and hockey pitch in the background"
+      },
+      {
+        "src": "photos/dlta-3.jpg",
+        "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Swimming_pool_at_Delta_Sport_Centre.jpg",
+        "cap": "Overview of the swimming pools at Delta Sport Centre"
+      }
+    ]
   },
   "btrs": {
     "src": "photos/btrs.jpg",
@@ -504,7 +687,21 @@
   "cgdn": {
     "src": "photos/cgdn.jpg",
     "credit": "Photo: Roisingeorginabrown21, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chinese_Garden,_Singapore_-_20151026.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chinese_Garden,_Singapore_-_20151026.jpg",
+    "gallery": [
+      {
+        "src": "photos/cgdn-2.jpg",
+        "credit": "Photo: FN-082, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Guan_Yu_Statue,_Chinese_Garden_Singapore_202408.jpg",
+        "cap": "Guan Yu Statue, Chinese Garden Singapore 202408"
+      },
+      {
+        "src": "photos/cgdn-3.jpg",
+        "credit": "Photo: MayZamora, CC BY 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinese_Garden_Bridge.jpg",
+        "cap": "The bridge connecting the Japanese and Chinese Gardens in Jurong, Singapore. Chinese Garden is locally known as Jurong G"
+      }
+    ]
   },
   "demp": {
     "src": "photos/demp.jpg",
@@ -514,7 +711,21 @@
   "jlg": {
     "src": "photos/jlg.jpg",
     "credit": "Photo: Stefan Fussan, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Jurong_Lake_Gardens_Stoneboat_0005.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jurong_Lake_Gardens_Stoneboat_0005.jpg",
+    "gallery": [
+      {
+        "src": "photos/jlg-2.jpg",
+        "credit": "Photo: Tan Jun An, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Otters_in_Jurong_Lake_Gardens,_Singapore.jpg",
+        "cap": "Otters coming on land in Jurong Lake Gardens."
+      },
+      {
+        "src": "photos/jlg-3.jpg",
+        "credit": "Photo: FN-082, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Twin_Pagodas,_Jurong_Lake_Gardens,_Singapore_202409.jpg",
+        "cap": "Twin Pagodas, Jurong Lake Gardens, Singapore 202409"
+      }
+    ]
   },
   "lasl": {
     "src": "photos/lasl.jpg",
@@ -529,7 +740,21 @@
   "mfp": {
     "src": "photos/mfp.jpg",
     "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Forest_Walk_Telok_Blangah_Hill_Park.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_Walk_Telok_Blangah_Hill_Park.jpg",
+    "gallery": [
+      {
+        "src": "photos/mfp-2.jpg",
+        "credit": "Photo: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Utsikt_%C3%B6ver_Singapore_fr%C3%A5n_Mount_Faber_Park.jpg",
+        "cap": "View of Singapore from Mount Faber Park."
+      },
+      {
+        "src": "photos/mfp-3.jpg",
+        "credit": "Photo: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Utsikt_%C3%B6ver_Singapore,_fr%C3%A5n_Mount_Faber_Park.jpg",
+        "cap": "View of Singapore from Mount Faber Park."
+      }
+    ]
   },
   "newt": {
     "src": "photos/newt.jpg",
@@ -554,7 +779,21 @@
   "sutd": {
     "src": "photos/sutd.jpg",
     "credit": "Photo: Smuconlaw, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_University_of_Technology_and_Design_-_20150602-04.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_University_of_Technology_and_Design_-_20150602-04.jpg",
+    "gallery": [
+      {
+        "src": "photos/sutd-2.jpg",
+        "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_University_of_Technology_and_Design_(SUTD)_campus.jpg",
+        "cap": "Singapore University of Technology and Design (SUTD) campus photographed from near junction of Somapah Road and Changi S"
+      },
+      {
+        "src": "photos/sutd-3.jpg",
+        "credit": "Photo: Smuconlaw, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:SUTD_Library,_Singapore_University_of_Technology_and_Design_-_20150602-02.jpg",
+        "cap": "Inside the SUTD library"
+      }
+    ]
   },
   "sand": {
     "src": "photos/sand.jpg",
@@ -574,7 +813,21 @@
   "shub": {
     "src": "photos/shub.jpg",
     "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg",
+    "gallery": [
+      {
+        "src": "photos/shub-2.jpg",
+        "credit": "Photo: Zexsen Xie, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Blessing_with_burning_sunset_sky_at_Singapore_Sports_Hub.jpg",
+        "cap": "Blessing with burning sunset sky at Singapore Sports Hub by Zexsen"
+      },
+      {
+        "src": "photos/shub-3.jpg",
+        "credit": "Photo: ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Stadium_at_the_Singapore_Sports_Hub_under_construction_-_20131201.jpg",
+        "cap": "Work in progress at the National Stadium, which is part of the Singapore Sports Hub."
+      }
+    ]
   },
   "sjch": {
     "src": "photos/sjch.jpg",
@@ -639,7 +892,21 @@
   "otah": {
     "src": "photos/otah.jpg",
     "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Our_Tampines_Hub_Singapore_April_2026.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Our_Tampines_Hub_Singapore_April_2026.jpg",
+    "gallery": [
+      {
+        "src": "photos/otah-2.jpg",
+        "credit": "Photo: Leongyy02, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Our_Tampines_Hub,_Singapore,_May_2025.jpg",
+        "cap": "The interior of Our Tampines Hub, Singapore. Photographed May 2025."
+      },
+      {
+        "src": "photos/otah-3.jpg",
+        "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Armed_Forces_Passing_Out_Parade_at_Our_Tampines_Hub_20230304_185838.jpg",
+        "cap": "Singapore Armed Forces Passing Out Parade at Our Tampines Hub"
+      }
+    ]
   },
   "prp": {
     "src": "photos/prp.jpg",
@@ -658,8 +925,23 @@
   },
   "sbp": {
     "src": "photos/sbp.jpg",
-    "credit": "Photo: MapStaringEnthusiast, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sembawang_Hot_Spring_02.jpg"
+    "credit": "Photo: BYKIDO, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Battleship_Playground_at_Sembawang_Park_-_BYKIDO.jpg",
+    "cap": "The sand-filled Battleship Playground, a nod to the old naval base",
+    "gallery": [
+      {
+        "src": "photos/sbp-2.jpg",
+        "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Beaulieu_House_(31992491072).jpg",
+        "cap": "Beaulieu House, the colonial-era house by the sea in Sembawang Park"
+      },
+      {
+        "src": "photos/sbp-3.jpg",
+        "credit": "Photo: wanderingchina, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sembawang_Beach_-_panoramio.jpg",
+        "cap": "The beach at Sembawang Park, looking across the Johor Strait"
+      }
+    ]
   },
   "sprk": {
     "src": "photos/sprk.jpg",
@@ -684,7 +966,21 @@
   "wwp": {
     "src": "photos/wwp.jpg",
     "credit": "Photo: LN9267, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Waterfront_Park_15-05-2024(31).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Woodlands_Waterfront_Park_15-05-2024(31).jpg",
+    "gallery": [
+      {
+        "src": "photos/wwp-2.jpg",
+        "credit": "Photo: Sjenghai, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_-_Woodlands_Waterfront_Park_view_of_the_jetty_-_2022-12-14.jpg",
+        "cap": "View of the jetty in Woodlands Waterfront Park, Singapore. The park and jetty are on the Straits of Johor and provide a "
+      },
+      {
+        "src": "photos/wwp-3.jpg",
+        "credit": "Photo: Sjenghai, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_-_Woodlands_Waterfront_Park_jetty_with_view_on_Johor_Bahru_-_2022-12-14.jpg",
+        "cap": "View while entering the jetty in Woodlands Waterfront Park, Singapore. The park and jetty are on the Straits of Johor. T"
+      }
+    ]
   },
   "kscn": {
     "src": "photos/kscn.jpg",
@@ -758,7 +1054,15 @@
   "hbb": {
     "src": "photos/hbb.jpg",
     "credit": "Photo via ArchDaily, used for non-commercial academic purposes",
-    "source": "https://www.archdaily.com/897347/heartbeat-at-bedok-ong-and-ong-pte-ltd/5b368adaf197cc616c00003c-heartbeat-at-bedok-ong-and-ong-pte-ltd-image"
+    "source": "https://www.archdaily.com/897347/heartbeat-at-bedok-ong-and-ong-pte-ltd/5b368adaf197cc616c00003c-heartbeat-at-bedok-ong-and-ong-pte-ltd-image",
+    "gallery": [
+      {
+        "src": "photos/hbb-2.jpg",
+        "credit": "Photo: Justanothersgwikieditor, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Flame_of_the_Forest_performing_at_Heartbeat@Bedok.jpg",
+        "cap": "A performance on the ground-floor event space at Heartbeat@Bedok"
+      }
+    ]
   },
   "jeg": {
     "src": "photos/jeg.jpg",
@@ -767,7 +1071,21 @@
   "utown": {
     "src": "photos/utown.jpg",
     "credit": "Photo: Rory Daniel, via DP Architects, used for non-commercial academic purposes",
-    "source": "https://www.dpa.com.sg/projects/nus-university-town/"
+    "source": "https://www.dpa.com.sg/projects/nus-university-town/",
+    "gallery": [
+      {
+        "src": "photos/utown-2.jpg",
+        "credit": "Photo: ZKang123, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Pastamania_food_truck_in_NUS_University_Town_20251024_113552.jpg",
+        "cap": "Pastamania food truck"
+      },
+      {
+        "src": "photos/utown-3.jpg",
+        "credit": "Photo: RFNirmala, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:National_University_of_Singapore_-_Education_Research_Centre_6Jul2026.jpg",
+        "cap": "The Education Resource Centre across the Town Green"
+      }
+    ]
   },
   "sktr": {
     "src": "photos/sktr.jpg",

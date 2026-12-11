@@ -34,13 +34,19 @@ class PhotosTest(unittest.TestCase):
 
     def test_pick_adds_listed_files_only_when_enough(self):
         old = {"src": "photos/x.jpg"}
-        found = {n: {"credit": "c", "page": "p", "cap": n, "thumb": "t", "licence": "CC0"} for n in ("a.jpg", "b.jpg", "s.jpg")}
-        with mock.patch.object(fp, "search", lambda q, n=20: ["s.jpg"]), \
+        found = {n: {"credit": "c", "page": "p", "cap": n, "thumb": "t", "licence": "CC0"} for n in ("a.jpg", "b.jpg", "X_s.jpg")}
+        with mock.patch.object(fp, "search", lambda q, n=20: ["X_s.jpg"]), \
              mock.patch.object(fp, "info", lambda names: {n: dict(found[n]) for n in names if n in found}):
             two = fp.pick({"photos": {"files": ["a.jpg", "b.jpg"]}}, {"name": "X"}, old)
             one = fp.pick({"photos": {"files": ["a.jpg"]}}, {"name": "X"}, old)
         self.assertEqual([n for n, _ in two], ["a.jpg", "b.jpg"])          # 1 + 2 = 3: no search hits added
-        self.assertEqual([n for n, _ in one], ["a.jpg", "s.jpg"])          # topped up to 3 from the search
+        self.assertEqual([n for n, _ in one], ["a.jpg", "X_s.jpg"])          # topped up to 3 from the search
+
+    def test_about_place(self):
+        fc = {"name": "Fort Canning Park"}
+        self.assertTrue(fp.about_place("Fort_Canning_Park_09-11-2023(1).jpg", fc))
+        self.assertFalse(fp.about_place("Boat_Quay_aan_de_Singaporerivier_in_Singapore.jpg", fc))
+        self.assertTrue(fp.about_place("Singapore Esplanade-Theatres-on-the-Bay-02.jpg", {"name": "Esplanade"}))
 
     def test_free_licences_only(self):
         for ok in ("CC BY 2.5", "CC BY-SA 4.0", "CC0", "Public domain"):

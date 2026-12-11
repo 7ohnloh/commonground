@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built from feedback of about 15,000 residents to bring scattered town facilities into one place. It replaced the old Tampines Stadium, sports hall, swimming complex, HDB branch office and library, and anchors the Tampines Regional Centre.",
+ "why": [
+  [
+   "Client",
+   "People's Association (public)"
+  ],
+  [
+   "Designers",
+   "DP Architects"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Community hub"
+  ],
+  [
+   "Size",
+   "7 floors; 5.3 ha site"
+  ],
+  [
+   "Features",
+   "Library, pools, stadium, sports hall, public services, community spaces"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "E-service lobby open 24/7; other hours not stated"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2017"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Our_Tampines_Hub"
+}

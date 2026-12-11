@@ -1,0 +1,839 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "This is really a cool place for neighborhood resident to get together to play.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There are aunties and uncles dancing ard the stage area. School students can sit and discuss projects here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "-"
+    },
+    "quote": "Beside the boring shopping area",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "this community hub is awesome. This is SG no. integrated community hub.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Amazing place with a sleek and minimal design.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Nice timber strip flooring adequate for badminton shoes that require good friction to spruce around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "Love the round air-conditioning outlet and the foldable chairs that be stashed to the four sides.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Ambience is good and once inside one can hardly hear the sound from the shopping mall.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "have excellent facilities while the costs are minimal",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Football field and running track",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Great place for community events and soccer matches and even basic military training passing out parades",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Suggest to hang out at the library so can watch in aircon comfort.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Football field and running track",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Running track along L5 also, convenient!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "This Integrated place is much bigger than I expected.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Football field and running track",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "They have a nice soccer field which looks like it shaded in the morning and late afternoon.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "they separate the learning / coaching lanes with the swimming lanes!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "recently their pool tiles have been under maintenance. was a bit concerned for the safety of the kids swimming here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "toilet generally clean but can get quite crowded at times",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it feel safe here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Spacious, air-conditioned, a really nice place to play badminton and table tennis.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The only downside is the difficulty in securing the slots during peak hours.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The Tampines Library isn’t just a building of books—it’s an inviting haven designed to spark learning",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "was amazed at how thoughtfully each level has been designed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Whether you’re here for study, inspiration, or a quiet escape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "It’s a modern, air-conditioned, state-of-the-art setup that works brilliantly as both a sports venue and an event space.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the layout feels spacious, clean, and thoughtfully planned",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Environmental": "+"
+    },
+    "quote": "the convertible seating is smart, practical, and even feels like a sustainable design choice rather than a compromise",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The atmosphere is lively and welcoming, which makes it feel like a true community hub rather than just another sports complex.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "getting a court can be quite challenging because so many people want to use the facilities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "designed to welcome everyone from young children to seniors",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "The sports facilities are modern, spacious, and well maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the Festival Plaza, which brings a fun, community vibe to the whole place",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Hawker centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Just steps away is the indoor hawker centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Hawker centre",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "The layout is impressively inclusive, making it a go-to for mixed groups and families.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Hawker centre",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It’s a popular hangout for the \"post-workout\" crowd from the OTH gym and residents catching a late dinner.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Hawker centre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the high ceilings and fans keep it ventilated",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Hawker centre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "finding a table can still be a bit of a hunt during these peak evening hours",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "the library is quite spacious, spanning five levels from the 2nd to the 6th floor, and providing services for residents of all ages",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The library features numerous chairs and tables, ensuring ample seating at all times.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Technical": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It is an exceptionally quiet environment, making sounds from the children's section barely noticeable. The indoor kids' playground is soundproof",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "The residents of Tampines are indeed fortunate to have access to such a large, immensely popular library that is not only widely used but also deeply cherished.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "is often very crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "It costs an adult $1.30 to enter",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "there is an inadequate number of benches and chairs for you to lay your stuff while you swim",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "The pool is very very hot even as early as 9:30 am & sun is very glaring.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "Shower room is damp and musty, moldy everywhere and very smelly.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "Used to participate in their 2023 edition OTH Inclusive Sports Festival - Wheelchair Basketball friendlies.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "was built to address Tampines' specific problem, namely land constraint and little to no prospect of expansion in the face of population pressure",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "an entire *football stadium* inside a single building. Yes, it's a building, not a compound.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the atrium is often used for free movie screening",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Great memories here. Organised an event here in 2019, brought my kids for multiple occasions.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There is a outdoor but well sheltered children playground on 2nd floor.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Alot of screens but no info on pool. Can I suggest, at every corner have an intro what can one find.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "It offers great facilities for the price",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "including a fun outdoor kids' water play area, outdoor pool and an indoor competition pool for serious swimmers",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the jacuzzi seems to be always closed for maintenance",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Hawker centre",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "I would get the curry chicken rice plate for $3.50 at the zi char stall - it used to be $2.80 but it’s still pretty reasonable.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Sports hall and auditorium",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "at least 10 lights blown",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Six level of library with many seat.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There's also indoor playground for kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "You can say it's reading with a view",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "I will go back to relax and read here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Tampines Regional Library is a great place to spend some quiet time, especially with the family.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The library is spacious, clean and well organised",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I especially like the family-friendly facilities and the different spaces available for both adults and children.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "A really useful and welcoming community space in Tampines.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "I like the Library's spaces like the singapore collection and the children's section, which was beautifully and nicely designed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "it is very convenient from Tampines mrt station (DT32/EW2) and bus interchange",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Our Tampines Hub can be seen from the Mrt stations and Bus interchange",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The jacuzzi is pretty good with strong enough water jets for massage.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Rooftop swimming complex",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the shower pressure is not good",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "This spacious library offers a lovely view of the field",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "I truly appreciate the thoughtful design for families.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "I have seen young kids turned away because they didn't have their ID with them. Come on! It's public library! You should welcome all!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Tampines Regional Library",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The amenities are good.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Labrador Park and Nature Reserve as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Labrador Jetty",
+    "description": "The jetty with sea and sunset views, popular for fishing",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Gun emplacements and WWII sites",
+    "description": "The wartime gun emplacements, bunkers and memorial along the hill",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Coastal boardwalk",
+    "description": "The new elevated coastal boardwalk and the Keppel Coastal Trail",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Sea views and breeze",
+    "description": "The coastline, sea breeze, passing ships and sunsets",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "",
+ "why": [
+  [
+   "Client",
+   "Singapore University of Technology and Design (public autonomous university)"
+  ],
+  [
+   "Designers",
+   "UNStudio with DP Architects"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Education"
+  ],
+  [
+   "Size",
+   "—"
+  ],
+  [
+   "Features",
+   "University teaching, library, laboratories, research centres"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2015"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.wikiwand.com/en/articles/Singapore_University_of_Technology_and_Design, https://dbpedia.org/page/Singapore_University_of_Technology_and_Design"
+}

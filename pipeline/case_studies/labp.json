@@ -1,0 +1,62 @@
+{
+ "_note": "Settings for the Labrador Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Labrador Park",
+ "building_id": "labp",
+ "type": "park",
+ "out_dir": "src/artifact/data/labp-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Labrador Park and Nature Reserve as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Labrador Jetty",
+   "description": "The jetty with sea and sunset views, popular for fishing",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "structures"
+  },
+  {
+   "name": "Gun emplacements and WWII sites",
+   "description": "The wartime gun emplacements, bunkers and memorial along the hill",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Coastal boardwalk",
+   "description": "The new elevated coastal boardwalk and the Keppel Coastal Trail",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Sea views and breeze",
+   "description": "The coastline, sea breeze, passing ships and sunsets",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Labrador Park\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Labrador Jetty, Gun emplacements and WWII sites, Coastal boardwalk, Sea views and breeze"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Labrador Jetty",
+   "Gun emplacements and WWII sites",
+   "Coastal boardwalk",
+   "Sea views and breeze"
+  ]
+ },
+ "tier": 2
+}

@@ -1,0 +1,133 @@
+{
+ "_note": "Written by pipeline/case_picks.py from Claude's answer.json (checked against tags.json). The explorer's part cards read it; a part left out uses the page's fallback.",
+ "parts": {
+  "bldg1": {
+   "about": "The UTown Residence towers, student housing for up to 1,700 residents with rooms, pantries and lounges. Comments cover daily life there and how rooms are allocated.",
+   "keys": [
+    "Social",
+    "Wellbeing",
+    "Functional"
+   ],
+   "q": [
+    [
+     "P-20",
+     "students paying exactly the same"
+    ],
+    [
+     "P-10",
+     "Staying in UTown Residence (UTR)"
+    ],
+    [
+     "P-10",
+     "it is very difficult for"
+    ]
+   ]
+  },
+  "bldg2": {
+   "about": "Study rooms, lecture theatres and the Education Resource Centre, where students study, often in groups and until late.",
+   "keys": [
+    "Functional",
+    "Social",
+    "Place attachment"
+   ],
+   "q": [
+    [
+     "P-10",
+     "to study at Education Resource"
+    ],
+    [
+     "P-02",
+     "Sometimes I group study here"
+    ]
+   ]
+  },
+  "bldg3": {
+   "about": "UTown's two food courts, a Starbucks and other places to eat, used by students and visitors.",
+   "keys": [
+    "Economic",
+    "Functional",
+    "Place attachment"
+   ],
+   "q": [
+    [
+     "P-22",
+     "2 Foodcourts here with a"
+    ],
+    [
+     "P-16",
+     "Food options are decent and"
+    ],
+    [
+     "P-21",
+     "The foodcourt is really the"
+    ]
+   ]
+  },
+  "bldg4": {
+   "about": "The Stephen Riady Centre, with a pool, gym, sports halls and rooms to practise the arts, and the auditoriums used for events and lectures.",
+   "keys": [
+    "Social",
+    "Functional",
+    "Wellbeing"
+   ],
+   "q": [
+    [
+     "P-27",
+     "The Stephen Riady Centre is"
+    ],
+    [
+     "P-08",
+     "The UTown auditorium is a"
+    ],
+    [
+     "P-29",
+     "The place to be for"
+    ]
+   ]
+  },
+  "green": {
+   "about": "The big lawn at the centre of UTown, used for games, study and rest.",
+   "keys": [
+    "Social",
+    "Environmental",
+    "Aesthetic"
+   ],
+   "q": [
+    [
+     "P-07",
+     "Watching frisbee games for the"
+    ],
+    [
+     "P-09",
+     "It looks like it doesn't"
+    ],
+    [
+     "P-06",
+     "Beautiful green field"
+    ]
+   ]
+  },
+  "site": {
+   "about": "A residential and learning town on NUS's Kent Ridge campus, built on a former golf course and opened in 2011. These comments are about UTown as a whole, not one part.",
+   "keys": [
+    "Functional",
+    "Wellbeing",
+    "Place attachment"
+   ],
+   "q": [
+    [
+     "P-19",
+     "Like a big town on"
+    ],
+    [
+     "P-16",
+     "the toilet condition needs attention."
+    ],
+    [
+     "P-28",
+     "Noisy and hot place situated"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "_note": "Settings for the Our Tampines Hub case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Our Tampines Hub",
+ "building_id": "otah",
+ "type": "building",
+ "out_dir": "src/artifact/data/otah-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Our Tampines Hub as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Tampines Regional Library",
+   "description": "The public library on levels 2 to 6, with its children's floor and reading spaces",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Rooftop swimming complex",
+   "description": "The ActiveSG pools, kids' water play and jacuzzi on level 6",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Sports hall and auditorium",
+   "description": "The community auditorium that doubles as a badminton and table tennis hall",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "sports"
+  },
+  {
+   "name": "Football field and running track",
+   "description": "The open football field at the centre and the running track around it",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "green"
+  },
+  {
+   "name": "Hawker centre",
+   "description": "The hawker centre and food stalls on the ground floor",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "ground"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Our Tampines Hub\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Tampines Regional Library, Rooftop swimming complex, Sports hall and auditorium, Football field and running track, Hawker centre"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Tampines Regional Library",
+   "Rooftop swimming complex",
+   "Sports hall and auditorium",
+   "Football field and running track",
+   "Hawker centre"
+  ]
+ },
+ "tier": 2
+}

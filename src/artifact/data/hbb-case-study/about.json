@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "Built as a civic and community hub for Bedok residents, especially seniors, putting several services under one roof to bring people together and strengthen community ties.",
+ "why": [
+  [
+   "Client",
+   "—"
+  ],
+  [
+   "Designers",
+   "ONG&ONG"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Community hub"
+  ],
+  [
+   "Size",
+   "GFA 45,000 m²; 7 storeys"
+  ],
+  [
+   "Features",
+   "Sports centre, library, clinic, senior centre, community club"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2017"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://www.archdaily.com/897347/heartbeat-at-bedok-ong-and-ong-pte-ltd/{{img}}"
+}

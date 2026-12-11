@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Jewel Changi Airport as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Rain Vortex",
+    "description": "The indoor waterfall falling from the glass dome",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Forest Valley",
+    "description": "The terraced indoor garden and stair walks around the waterfall",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Canopy Park",
+    "description": "The paid attractions on level 5: nets, mazes, slides and gardens",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Light and sound show",
+    "description": "The nightly light and music show on the waterfall",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Shops and dining",
+    "description": "The shops, restaurants and food courts",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

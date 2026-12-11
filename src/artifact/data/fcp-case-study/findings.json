@@ -1,0 +1,1411 @@
+{
+  "rules": {
+    "common_ground": "public >= 3 and experts >= 1, and none of the rules below applies (features and parts)",
+    "shared": "public >= 3 and experts >= 1, and none of the rules below applies (values)",
+    "contrasting": "public >= 3 and experts >= 1, and public and expert net polarity (+ minus -) have opposite signs",
+    "agree_negative": "public >= 3 and experts >= 1, and both net polarities are negative",
+    "mostly_public": "public >= 3 and experts >= 1, and the public's share is 40+ points higher",
+    "mostly_expert": "public >= 3 and experts >= 1, and the experts' share is 40+ points higher; or experts >= 1 with 1-2 public comments",
+    "public_only": "public >= 3, experts 0",
+    "expert_only": "values only: experts >= 1, public 0 (a feature in this case is mostly_expert)",
+    "not_enough_data": "none of the above",
+    "thin": "flag: fewer than 10 comments (public + expert) on a feature or part, fewer than 20 on a value",
+    "share": "share for labels = % of that side's total comments on the building; each comment counts once per feature and once per value",
+    "caveat": "Expert texts are few, so one text moves an expert share a lot."
+  },
+  "features": [
+    {
+      "feature": "Whole park (general)",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 32,
+      "public": {
+        "comments": 13,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-13",
+          "P-14",
+          "P-17",
+          "P-23",
+          "P-24",
+          "P-26",
+          "P-30",
+          "P-35",
+          "P-38",
+          "P-39"
+        ],
+        "net": 38,
+        "values": {
+          "Aesthetic": {
+            "comments": 4,
+            "share": 31,
+            "positive": 4,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 3,
+            "share": 23,
+            "positive": 3,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 4,
+            "share": 31,
+            "positive": 4,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 8,
+            "share": 62,
+            "positive": 7,
+            "negative": 1
+          },
+          "Environmental": {
+            "comments": 9,
+            "share": 69,
+            "positive": 9,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 8,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 8,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 9,
+            "share": 69,
+            "positive": 8,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 5,
+            "share": 38,
+            "positive": 5,
+            "negative": 0
+          }
+        },
+        "share_of_all": 32
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Battlebox bunker",
+      "part": "facilities",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-28",
+          "P-29",
+          "P-37",
+          "P-40",
+          "P-41"
+        ],
+        "net": 12,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 3,
+            "share": 60,
+            "positive": 2,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 5,
+            "share": 100,
+            "positive": 5,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Fort Canning Centre",
+      "part": "facilities",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-12",
+          "P-14",
+          "P-18",
+          "P-31",
+          "P-32"
+        ],
+        "net": 13,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 3,
+            "share": 60,
+            "positive": 2,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Heritage Gallery",
+      "part": "facilities",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-01",
+          "P-06",
+          "P-10",
+          "P-27",
+          "P-33"
+        ],
+        "net": 11,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 20,
+            "positive": 0,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 5,
+            "share": 100,
+            "positive": 5,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Fort Gate",
+      "part": "facilities",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-09",
+          "P-15",
+          "P-19",
+          "P-38"
+        ],
+        "net": 9,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 25,
+            "positive": 0,
+            "negative": 1
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 4,
+            "share": 100,
+            "positive": 4,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 10
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Tree Tunnel",
+      "part": "paths",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-17",
+          "P-23",
+          "P-30",
+          "P-38"
+        ],
+        "net": 3,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 75,
+            "positive": 3,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 25,
+            "positive": 0,
+            "negative": 1
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 10
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Fort Canning Green",
+      "part": "green",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-04",
+          "P-05",
+          "P-07",
+          "P-12",
+          "P-21"
+        ],
+        "net": 13,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 4,
+            "share": 80,
+            "positive": 4,
+            "negative": 0
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Jubilee Park playground",
+      "part": "play",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 7,
+      "public": {
+        "comments": 3,
+        "ids": [
+          "P-08",
+          "P-16",
+          "P-20"
+        ],
+        "net": 5,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 2,
+            "share": 67,
+            "positive": 2,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 2,
+            "share": 67,
+            "positive": 2,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 33,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 7
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Pancur Larangan (Forbidden Spring)",
+      "part": "water",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-11",
+          "P-22",
+          "P-25",
+          "P-34",
+          "P-36"
+        ],
+        "net": 8,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 20,
+            "positive": 0,
+            "negative": 1
+          },
+          "Cultural": {
+            "comments": 5,
+            "share": 100,
+            "positive": 5,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 2,
+            "negative": 1
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Hill, steps and escalators",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-13",
+          "P-23",
+          "P-24",
+          "P-34",
+          "P-36"
+        ],
+        "net": 2,
+        "values": {
+          "Functional": {
+            "comments": 5,
+            "share": 100,
+            "positive": 3,
+            "negative": 3
+          },
+          "Social": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    }
+  ],
+  "parts": [
+    {
+      "part": "facilities",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 46,
+      "public": {
+        "comments": 19,
+        "ids": [
+          "P-01",
+          "P-06",
+          "P-09",
+          "P-10",
+          "P-12",
+          "P-14",
+          "P-15",
+          "P-18",
+          "P-19",
+          "P-27",
+          "P-28",
+          "P-29",
+          "P-31",
+          "P-32",
+          "P-33",
+          "P-37",
+          "P-38",
+          "P-40",
+          "P-41"
+        ],
+        "net": 45,
+        "values": {
+          "Aesthetic": {
+            "comments": 4,
+            "share": 21,
+            "positive": 4,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 8,
+            "share": 42,
+            "positive": 4,
+            "negative": 4
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 5,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 5,
+            "share": 26,
+            "positive": 5,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 17,
+            "share": 89,
+            "positive": 17,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 4,
+            "share": 21,
+            "positive": 4,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 5,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 3,
+            "share": 16,
+            "positive": 3,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 8,
+            "share": 42,
+            "positive": 8,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 4,
+            "share": 21,
+            "positive": 4,
+            "negative": 0
+          }
+        },
+        "share_of_all": 46
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Battlebox bunker",
+          "category": "public_only"
+        },
+        {
+          "feature": "Fort Canning Centre",
+          "category": "public_only"
+        },
+        {
+          "feature": "Heritage Gallery",
+          "category": "public_only"
+        },
+        {
+          "feature": "Fort Gate",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "play",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 7,
+      "public": {
+        "comments": 3,
+        "ids": [
+          "P-08",
+          "P-16",
+          "P-20"
+        ],
+        "net": 5,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 2,
+            "share": 67,
+            "positive": 2,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 2,
+            "share": 67,
+            "positive": 2,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 33,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 33,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 7
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Jubilee Park playground",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "paths",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-17",
+          "P-23",
+          "P-30",
+          "P-38"
+        ],
+        "net": 3,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 75,
+            "positive": 3,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 25,
+            "positive": 0,
+            "negative": 1
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 10
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Tree Tunnel",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "green",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-04",
+          "P-05",
+          "P-07",
+          "P-12",
+          "P-21"
+        ],
+        "net": 13,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 2,
+            "share": 40,
+            "positive": 2,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 4,
+            "share": 80,
+            "positive": 4,
+            "negative": 0
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Fort Canning Green",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "water",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 12,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-11",
+          "P-22",
+          "P-25",
+          "P-34",
+          "P-36"
+        ],
+        "net": 8,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 1,
+            "share": 20,
+            "positive": 0,
+            "negative": 1
+          },
+          "Cultural": {
+            "comments": 5,
+            "share": 100,
+            "positive": 5,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 2,
+            "negative": 1
+          }
+        },
+        "share_of_all": 12
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Pancur Larangan (Forbidden Spring)",
+          "category": "public_only"
+        }
+      ]
+    },
+    {
+      "part": "access",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": []
+    },
+    {
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 37,
+      "public": {
+        "comments": 15,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-13",
+          "P-14",
+          "P-17",
+          "P-23",
+          "P-24",
+          "P-26",
+          "P-30",
+          "P-34",
+          "P-35",
+          "P-36",
+          "P-38",
+          "P-39"
+        ],
+        "net": 40,
+        "values": {
+          "Aesthetic": {
+            "comments": 4,
+            "share": 27,
+            "positive": 4,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 8,
+            "share": 53,
+            "positive": 6,
+            "negative": 3
+          },
+          "Social": {
+            "comments": 5,
+            "share": 33,
+            "positive": 5,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 8,
+            "share": 53,
+            "positive": 7,
+            "negative": 1
+          },
+          "Environmental": {
+            "comments": 9,
+            "share": 60,
+            "positive": 9,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 7,
+            "positive": 1,
+            "negative": 0
+          },
+          "Technical": {
+            "comments": 1,
+            "share": 7,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 10,
+            "share": 67,
+            "positive": 9,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 5,
+            "share": 33,
+            "positive": 5,
+            "negative": 0
+          }
+        },
+        "share_of_all": 37
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Whole park (general)",
+          "category": "public_only"
+        },
+        {
+          "feature": "Hill, steps and escalators",
+          "category": "public_only"
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 34,
+      "public": {
+        "comments": 14,
+        "positive": 14,
+        "negative": 0,
+        "net": 14,
+        "share": 34
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 46,
+      "public": {
+        "comments": 19,
+        "positive": 12,
+        "negative": 9,
+        "net": 3,
+        "share": 46
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 2,
+      "public": {
+        "comments": 1,
+        "positive": 1,
+        "negative": 0,
+        "net": 1,
+        "share": 2
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 32,
+      "public": {
+        "comments": 13,
+        "positive": 13,
+        "negative": 0,
+        "net": 13,
+        "share": 32
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 68,
+      "public": {
+        "comments": 28,
+        "positive": 27,
+        "negative": 2,
+        "net": 25,
+        "share": 68
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 37,
+      "public": {
+        "comments": 15,
+        "positive": 15,
+        "negative": 0,
+        "net": 15,
+        "share": 37
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 5,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 5
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 4,
+        "positive": 3,
+        "negative": 2,
+        "net": 1,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 56,
+      "public": {
+        "comments": 23,
+        "positive": 21,
+        "negative": 3,
+        "net": 18,
+        "share": 56
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 32,
+      "public": {
+        "comments": 13,
+        "positive": 13,
+        "negative": 0,
+        "net": 13,
+        "share": 32
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}

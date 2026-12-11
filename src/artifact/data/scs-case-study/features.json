@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Science Centre Singapore as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Exhibits and galleries",
+    "description": "The hands-on science exhibits and themed exhibitions inside the centre",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Omni-Theatre",
+    "description": "The IMAX dome theatre and its films and planetarium shows",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "KidsSTOP",
+    "description": "The paid indoor play and learning area for young children",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Kinetic Garden",
+    "description": "The free outdoor garden of interactive swings, sound and water play",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Observatory and stargazing",
+    "description": "The observatory and the Friday night stargazing sessions",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

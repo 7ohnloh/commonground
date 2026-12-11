@@ -1,0 +1,626 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Ring the Poland’s bells of happiness for peace and harmony at Mount Faber peak.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The view from this place is just amazing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There is a fence with people’s wish bells.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "What a serene, tranquil place!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the view, and the vibrant summer colors, gave us the energy to start the hectic routine ahead",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Ringing the bells and hearing their chimes blessing in the wind",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Mount Faber Park, which is one of the oldest parks in Singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "it has many viewing spots that look out on the southern coastline and Southern Islands",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "If you love nature and hiking, this is the place!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "we walked up while chatting and catching up",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It's a great place for work out, walking exercise",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "not too suitable for people with mobility issue because it's steep with stairs",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "it would good to have more vending machines along the way for drinks",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Most of the tracks have shades (from the sun, not rain)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "As a Pole of course I had to visit Poland's Bells of Happiness",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the entrance was closed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "a charming and lesser-known landmark worth visiting",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "offers a unique experience amidst the lush greenery of Mount Faber Park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "this mini Merlion is surrounded by scenic views of Singapore’s skyline and Sentosa",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "it’s a great spot to learn about Singapore’s cultural icons while enjoying nature",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "from where one could take a cable car ride to Sentosa Island, or to have a panoramic view of Singapore from this vantage point",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "a fresher and tad cooler clime",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Lovely park over looking Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Merlion started at the top not too far from the cable car.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "this scenic lookout offers sweeping views of Sentosa and the harbor",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A calm, breezy escape with lush surroundings",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Has a great staired path, a bit steep in places but worth getting the heart rate up",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "You can choose to walk, cycle, or even drive up depending on your preference, which makes it accessible for everyone.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "There are plenty of areas to sit and chill, especially if you’re there to catch the sunrise or sunset—it’s peaceful and scenic.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The park is also connected to Henderson Waves",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Along the way, you’ll find restaurants, bars, a cable car station, and even gift shops",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "At night, the place is nicely lit",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "do be prepared for some insects",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Economic": "-"
+    },
+    "quote": "Mount Faber Peak felt like a pretty touristy stop",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the views made it worth it for me",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It’s a nice place to pause, take in the scenery, and start the cable car over to Sentosa.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "be prepared for the usual crowd",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This is one of the official Merlion statues in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "It is a nice spot to take photos.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The hilltop views and cable car scenery from up here are amazing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "stop by their washroom to freshen up after the walk, it's super clean, unique",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The colorful rainbow Happy Steps are gorgeous and make for lovely photos",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Bells of Happiness and Happy Steps",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the gate is locked",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A lovely, peaceful spot at Faber Point to see one of Singapore’s official Merlions away from the busy crowds",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Merlion at Faber Point",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The miniature Merlion statue looks great in photos and offers a wonderful hilltop vantage point.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Trails up the hill",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Best to use the Faber Trail for healthier option.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "If you’re with elders or kids better use the cable car",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "We chose Mount Faber Peak for our intimate wedding ceremony and solemnisation",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "from the beautiful glasshouse setting and stunning views to the delicious food",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "grateful to the team for making our wedding day such a memorable one",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "called the venue in advance to understand arrive info for handicapped",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Impressed, and this is sorely missing in most venues today.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "really enjoyed the hilltop atmosphere and panoramic views across the harbour and Sentosa",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Surrounded by lush greenery, it is a clean, breezy, and family-friendly spot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Faber Peak and cable car",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "convenient dining, and direct access to the cable car",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

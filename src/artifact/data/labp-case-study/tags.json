@@ -1,0 +1,750 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "This is a nice spot to take sunset photos with backdrop of the sea, ships and cranes from the ports.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "From the jetty, you can also see the view of the cliffs/forests/rocky beaches of labrador park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "A stroll along the jetty will show you how popular this place is as a fishing spot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "This is a good place to drop by for sea breeze and sunset view.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It's a nice historical site. Learn some history, see some cannons, and take some photos.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Sweat it out, climb the slopes and the steps.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "A short 90m-long elevated boardwalk along the coastal walk.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Newly planted trees and shrubs could be seen along the trail in effort to revive the native coastal species",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Better nature hiking trails are at the Labrador Nature Reserve.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "surrounded by the gentle sea breeze and the calming sound of waves",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "This spot offers stunning views of the coastline, with ships dotting the horizon and a beautiful sunset painting the sky.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s the perfect place to relax, reflect, or simply enjoy the scenic beauty.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "a powerful reminder of Singapore’s wartime history",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "Walking through the preserved bunkers and peering over the fortifications, I could almost feel the echoes of the past.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "Labrador Park beautifully preserves history amidst nature’s tranquility",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "This scenic trail meanders along the coastline, offering breathtaking views of the sea, lush greenery, and a refreshing sea breeze.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "surrounded by mangroves and rocky shores, I felt completely immersed in nature",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The trail beautifully combines coastal serenity with rich biodiversity",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "this is the only one that receives some preservations, using one of the exact gun barrels and spares of the original guns",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Some mannequins of the gun crews, as well as artillery shells, are also in display",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the maintenance could've been better (someone broke one of the gun crew's limbs)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Disappointed with the new additions.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "We live nearby and come to Labrador Park and do the walk to Harbourfront regularly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Contextual": "-"
+    },
+    "quote": "hoping it would link Labrador park to Pasir Panjang via the wild rocky coastline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Economic": "-"
+    },
+    "quote": "After all those months of construction, this is all they could do?",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The nearby walk along the coast from Harbourfront Ave to the Labrador Park Jetty is beautiful and well worth doing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "this underwhelming short, elevated walkway",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "The Jetty who hold not only a very good view to the open sea",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Contextual": "+"
+    },
+    "quote": "the open sea 🌊 will have multiple of vessels 🚢 waiting to enter or exit the port",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The jetty also a good spot for fishing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "it turned out to be a beautiful, peaceful escape from the bustle of the city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "As the sun began to set, the sky lit up with hues of orange and pink — absolutely stunning",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It added a nice, communal vibe to the space without feeling too crowded.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Labrador Jetty",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Economic": "+"
+    },
+    "quote": "It’s a simple place — no commercial distractions — just nature, sea, and sky.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The display is nicely set up with mannequins depicting the activities of the soldiers who operated the gun.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it’s much less crowded and the tree covering makes it a cooler hike",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This commemorative installation offers a vivid window into Singapore’s wartime coastal defence history",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "The tribute translates abstract history into something tangible, grounding the park’s natural calm in a sobering past.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Life-sized bronze figures capture a moment of coordinated action",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Cultural": "+"
+    },
+    "quote": "Clear heritage signage provides accessible context",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "Singapore’s ongoing transformation of its southern shoreline from industrial and military use into accessible public space",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The trail is relatively short and straightforward, making it more of a brief walk than a destination hike.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Boardwalk sections offer clear views of the sea, passing ships, and Sentosa",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It’s generally quiet and peaceful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Coastal boardwalk",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Best experienced as a connective path between Labrador Nature Reserve and the Keppel Bay area",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "a quiet, layered blend of rainforest, coastline, and history",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Environmental": "+"
+    },
+    "quote": "shaded boardwalks and paved paths wind through dense greenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the paths are well-maintained and easy to follow",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "There are remnants of old brick walls, WWII structures, and even preserved gun emplacements hidden among the trees",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The view of the sea with ships in the distance, paired with the striking red structure by the water",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A tranquil coastal haven where the rhythm of waves meets the whisper of the breeze",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The scenery here is absolutely beautiful, with peaceful sea views, fresh air, and plenty of greenery all around.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It’s a great place to slow down, relax, and spend quality time with family and loved ones.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The walking paths are well maintained and the atmosphere feels calm and refreshing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The quiet boardwalk and the cool sea breeze make the walk truly worthwhile.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "As you continue along Keppel Bay, you can spot several private yachts",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great place to escape the city and enjoy nature.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Social": "+"
+    },
+    "quote": "Alone or with family or small kids, this is a very nice place to be with beautiful sea and sunset view.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Windy most of the time and with lots of shades area hiding people from the strong sunshine",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Sea views and breeze",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Compare to other seaside in the east of SG this place is much quieter and I love it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "A wonderful walk rich in nature and World War II history!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Along the way, you can see historic sites like the Casemate, Gun Emplacement III",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Gun emplacements and WWII sites",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the underground tunnel is closed to the public",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "it gets pitch dark and a bit creepy after sunset",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It is also link by a bridge to Caribbean at Keppel Bay",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Currently the Nature walk to Labrador MRT is under repair/Make-over.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

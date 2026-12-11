@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Delta Sport Centre as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Swimming pools",
+    "description": "The 50 m lap pool, teaching pool and wading pool, with changing rooms",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Gym",
+    "description": "The gym on the 3rd floor above the pool",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Pickleball and outdoor courts",
+    "description": "The partly sheltered pickleball courts, futsal court and hockey pitch",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Badminton hall",
+    "description": "The indoor multi-purpose hall with badminton courts",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

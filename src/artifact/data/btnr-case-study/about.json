@@ -1,0 +1,44 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The forest reserve was set up in 1883 and spared from timber working, protecting one of Singapore's few remaining patches of primary rainforest. It has served as a botanical collecting ground for over a century.",
+ "why": [
+  [
+   "Client",
+   "National Parks Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Nature reserve"
+  ],
+  [
+   "Size",
+   "~2 km² (~200 ha)"
+  ],
+  [
+   "Features",
+   "Hiking, trail running, mountain biking, climbing, conservation"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "—"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "1883 (forest reserve)"
+  ]
+ ],
+ "awards": [
+  "ASEAN Heritage Park 2011"
+ ],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve, https://nparks.gov.sg/visit/parks/bukit-timah-nature-reserve/special-features/history"
+}

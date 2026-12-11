@@ -6,10 +6,14 @@
 
 Tiers, from the number of public comments the map counts for the place:
     tier 1 (30+)    full deep dive, with the part-by-part explorer drawn from OpenStreetMap (or a hand-made model);
-                    if no drawing model can be made it becomes tier 2
+                    it also needs 5+ drawn parts (not counting the whole place) with 3+ public comments each,
+                    so the comments really do pick out parts; otherwise, or if no drawing can be made, it becomes tier 2
     tier 2 (15-29)  basic deep dive: the same page without the explorer, at most 6 features
     tier 3 (<15)    no deep dive: the place keeps its general page, and the runner stops
---tier N overrides it.
+--tier N overrides it for one run.
+
+Manual deep dives ("manual": true in the settings: MBS, Fortune Centre, Bishan-AMK) were made by hand to shape
+the pipeline for different kinds of place. They sit outside the tiers and the runner leaves them as they are.
 
 Runs every step in order and skips the ones whose output is already up to date, so you can run it again
 at any point (after editing the settings, after Claude has written answers, ...). The sheet is rebuilt (and
@@ -35,6 +39,7 @@ At the end it prints a review list: drafted features, tag rows flagged for a per
 photos without captions. Nothing on it blocks the run; fix what is wrong and run again.
 """
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
@@ -47,7 +52,15 @@ WAIT = 2  # exit code: waiting for Claude's answers
 
 
 T1, T2 = 30, 15  # public comments for a full deep dive (tier 1) and a basic one (tier 2)
+PARTS_MIN, PART_MIN = 5, 3  # tier 1 also needs PARTS_MIN drawn parts (not the whole place) with PART_MIN+ public comments each
 TIERS = {1: "full deep dive with explorer", 2: "basic deep dive, no explorer", 3: "general page only"}
+
+
+def busy_parts(explorer_parts, tags):
+    """{part: public comments} for the drawn parts (not "site", the whole place) with at least PART_MIN public comments."""
+    n = {pid: len({t["comment_id"] for t in tags if str(t.get("side", "")).lower() == "public" and t.get("feature") in feats})
+         for pid, feats in (explorer_parts or {}).items() if pid != "site"}
+    return {pid: k for pid, k in n.items() if k >= PART_MIN}
 
 
 def tier_for(n_public):
@@ -107,6 +120,10 @@ def main(argv=None):
     sys.path.insert(0, str(P))
     import case_draft_features as cdf
     n_pub = sum(1 for c in cdf.counted(bid) if c["group"] == "public")
+    if settings_path.exists() and load().get("manual"):
+        print(f"{bid}: a manual deep dive (\"manual\": true in {settings_path.relative_to(ROOT)}), made by hand outside the tiers; "
+              "the runner leaves it as it is.")
+        return 0
     tier = a.tier or tier_for(n_pub)
     print(f"{bid}: {n_pub} public comments -> tier {tier} ({TIERS[tier]})")
     if tier == 3:
@@ -129,10 +146,13 @@ def main(argv=None):
     sheet = ROOT / "reference" / f"{slug}-sheet.xlsx"
     tagged = ROOT / "reference" / f"{slug}-sheet-tagged.xlsx"
     stamp = RAW / f"case_{slug}_features.stamp"  # the feature list the sheet was built with
-    feats = json.dumps(s["features"], sort_keys=True)
-    if not sheet.exists() or not stamp.exists() or stamp.read_text(encoding="utf-8") != feats:
+    # Only what the sheet and the tagging use: drawing settings (osm, osm_buildings) can change without re-tagging.
+    # A stamp written before this (the whole feature list) still counts, so existing places are not re-tagged.
+    feats = json.dumps([{k: f[k] for k in ("name", "description", "kind") if k in f} for f in s["features"]], sort_keys=True)
+    old = stamp.read_text(encoding="utf-8") if stamp.exists() else None
+    if not sheet.exists() or old not in (feats, json.dumps(s["features"], sort_keys=True)):
         run(P / "case_build_sheet.py", slug, *(["--no-pull"] if a.no_pull else []))
-        stamp.write_text(feats, encoding="utf-8")
+    stamp.write_text(feats, encoding="utf-8")
 
     # 2. Tagging
     exp = RAW / f"case_{slug}_export"
@@ -163,21 +183,35 @@ def main(argv=None):
             elif r.returncode:
                 sys.exit(f"Stopped: case_site_model.py failed (exit {r.returncode}). Fix the error above and run again.")
             s = load()
-    if tier == 2:  # no drawing: every feature belongs to the whole place
+    def no_explorer(s):  # tier 2: no drawing, every feature belongs to the whole place
         s.pop("explorer", None)
         s["explorer_parts"] = {"site": [f["name"] for f in s["features"]]}
         if (out / "explorer.json").exists():
             (out / "explorer.json").unlink()
+    if tier == 2:
+        no_explorer(s)
     s["tier"] = tier
     save(s)
 
     # 4. Page data and fact sheet
     run(P / "case_export_sheet.py", slug, tagged)
+    # 4a. Tier 1 needs the comments to pick out parts: PARTS_MIN drawn parts with PART_MIN+ public comments each.
+    busy = None
+    if tier == 1:
+        busy = busy_parts(s.get("explorer_parts"), json.loads((out / "tags.json").read_text(encoding="utf-8")))
+        print(f"Drawn parts with {PART_MIN}+ public comments: {len(busy)} " + json.dumps(busy))
+        if len(busy) < PARTS_MIN:
+            print(f"Fewer than {PARTS_MIN}: carrying on as tier 2 (no explorer).")
+            tier, reason = 2, "parts"
+            no_explorer(s); s["tier"] = tier; save(s)
+            run(P / "case_export_sheet.py", slug, tagged)
     run(P / "case_build_about.py", slug)
 
     out.mkdir(parents=True, exist_ok=True)
     (out / "tier.json").write_text(json.dumps({"_note": "Written by pipeline/run_case.py. The page reads it to say why there is no part-by-part view.",
-                                               "tier": tier, "reason": reason, "public": n_pub, "tier1_min": T1}, indent=1) + "\n", encoding="utf-8")
+                                               "tier": tier, "reason": reason, "public": n_pub, "tier1_min": T1,
+                                               "parts": len(busy) if busy is not None else None, "parts_min": PARTS_MIN, "part_min": PART_MIN},
+                                              indent=1) + "\n", encoding="utf-8")
 
     # 4b. Map: the heat map, the map popup and Value shapes show the deep dive's own counts
     run(P / "case_sync_map.py", slug)
@@ -188,17 +222,29 @@ def main(argv=None):
         drawing = "made"
     else:
         drawing = ("none: tier 2, fewer than %d public comments" % T1 if reason == "comments" else
+                   "none: tier 2, only %d drawn parts with %d+ public comments (needs %d)" % (len(busy or {}), PART_MIN, PARTS_MIN) if reason == "parts" else
                    "none: no drawing model could be made from OpenStreetMap (set \"osm_name\" in the settings to try another name)")
 
     # 5b. Card picks for the explorer's part cards (Claude): description, label, key values, quotes per part.
-    #     Asked again whenever the tags change; the page has a fallback for parts without picks.
+    #     Asked again whenever the tags or the explorer's parts change; the page has a fallback for parts without picks.
     if tier == 1 and (out / "explorer.json").exists():
+        # Step 4 rewrites tags.json on every run, so "changed" means its content, not its date.
         pk = RAW / f"case_{slug}_picks"
-        if not newer(out / "picks.json", out / "tags.json"):
-            if not newer(pk / "answer.json", out / "tags.json"):
+        tags = (out / "tags.json").read_bytes()
+        h = hashlib.sha1(tags + json.dumps(load().get("explorer_parts"), sort_keys=True).encode()).hexdigest()
+        st = pk / "tags.sha1"  # the tags and parts the exported parts (and so the answer) were made from
+        if (out / "picks.json").exists() and not st.exists():
+            pk.mkdir(parents=True, exist_ok=True); st.write_text(h)  # picks made before this check: take them as current
+        if st.exists() and st.read_text() == hashlib.sha1(tags).hexdigest() and (pk / "parts.json").exists() and \
+                {x["part"] if isinstance(x, dict) else x for x in json.loads((pk / "parts.json").read_text(encoding="utf-8"))} >= set(load().get("explorer_parts", {})):
+            st.write_text(h)  # a stamp of the tags only (before the parts were in it), and the parts still match: current
+        if not (out / "picks.json").exists() or st.read_text() != h:
+            if not st.exists() or st.read_text() != h:
                 if (pk / "answer.json").exists():
                     (pk / "answer.json").unlink()  # picks for older tags would point at quotes that may be gone
                 run(P / "case_picks.py", slug, "--export")
+                st.write_text(h)
+            if not (pk / "answer.json").exists():
                 wait(f"read {pk.relative_to(ROOT)}/rules.md, parts.json and facts.json, write answer.json there.")
             run(P / "case_picks.py", slug, "--import")
     elif (out / "picks.json").exists():
@@ -218,6 +264,8 @@ def main(argv=None):
     print(f"\nDONE: {name} deep dive, tier {tier} ({TIERS[tier]}). Open http://localhost:5173/#sentiment-{bid}\n\nReview list (nothing here blocks the page):")
     for r in s.get("_review", []):
         print("  - " + r)
+    if tier == 2 and len(s["features"]) > 6:  # features drafted before the place was tier 2 are not cut
+        print(f"  - Features: {len(s['features'])}, more than the 6 a tier 2 page has: merge some in the settings and run again")
     print(f"  - Tag rows flagged for a person: {n_flag if n_flag is not None else '?'} (column \"Check (classify.py)\" in {tagged.relative_to(ROOT)})")
     print(f"  - Fact sheet values not found: {gaps} (add them to the sheet's Building facts tab, then run case_build_about.py --force)")
     print(f"  - Photos: {len(pics)}" + (f", {sum(1 for p in pics if not p.get('cap'))} without a caption" if pics else " (none with a free licence found)")

@@ -1,0 +1,1405 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This place has so many interactive features that gives you a full picture of Singapore’s heritage",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Finally opened in 2022 and open to public for free!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "So grateful that this place is open to public instead of being a military base.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the location of this section is very convenient, close to the subway station MRT",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "there are many landscape and a variety of plants and flowers",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It's a great place to walk, take photos, play with kids",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "But if visit on the night, you should bring some friends, not only you.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "It's known for its lush greenery, historical landmarks, and recreational facilities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The park holds significant historical importance",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Today, it's a popular spot for picnics, concerts, cultural events, and leisurely strolls.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "you get a lovely grand view of the old colonial style building",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "The greenery is very lush and is a popular spot for picnics, leisurely strolls or to see , concerts/events.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Fort Canning Green is a peaceful and lush spot in the heart of Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The open space is surrounded by greenery, making it the perfect place to relax, unwind, and enjoy nature.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "it’s a great escape from the busy city life",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Walking through the exhibits, I was transported back in time",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The gallery’s displays of archaeological finds, historical artefacts, and interactive exhibits were incredibly engaging.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "Surrounded by the tranquil greenery of Fort Canning Park, it felt like the perfect blend of nature and heritage.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "A wide green park with a great view of the Fort Canning Centre to the front.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The place has been repurposed into an exciting sand-filled Playground for children",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "Slides that is built into the slopes of the hill terrain",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Cultural": "-"
+    },
+    "quote": "These recreational facilities had all been demolished.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The old time fort gate still standing till this very day. One can still feel the history by walking past the gate",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "climbing up side gate to top side of the gate to view the original place to hold the cannon use to guard the gate and feel the same view as old time soldiers",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This place displays and shows the history of this canning fort",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "+"
+    },
+    "quote": "The place was not big but was a nice place for history lovers chilling here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "A water themed Garden set in a traditional Javanese style landscape with an intricately crafted beautiful wall mural feature",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "Fort Canning Centre is a beautifully restored heritage building set within the lush greenery of Fort Canning Park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "The colonial-style facade is elegant and well preserved",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "the spacious lawn in front offers a stunning open view that’s great for photos, picnics, or simply relaxing under the trees",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Inside, the corridors are clean, airy, and thoughtfully maintained, giving the whole place a calm and refined atmosphere",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It’s also conveniently located near several attractions like the Battlebox and Fort Canning Tree Tunnel",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The walk through the park could be a bit of a challenge at some ponts",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there have been escalators been installed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "It is a beautiful park and one could easily forget that one is in a very large busy city because of its quietness.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "What a beautiful nature and plenty of history about the Fort and Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Well maintained historical spot with a small museum and historical exhibits.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Looks like it doubles as a space for events as well.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "also provides a cooling retreat for tourists not so used to Singapore weather",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "though it would be nice if there were sheltered walkways connecting it all",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "-",
+      "Technical": "-"
+    },
+    "quote": "Was endlessly amused by the repeated rebuilding of a fort on Fort Canning, to have it continuously rendered outdated.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Lovely historical gate and battlebox.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "A bit of a squeeze to get up, and the steps are high.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "The gate is super heavy.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Really nice playground with swings, slides, see saws, sandplay",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are open taps to wash feet and water coolers to drink/fill water bottles from.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Parking is limited at the small URA car park",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Tree Tunnel",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "once the heart of 14th-century Malay Kings and later a British military stronghold during WWII",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Today, it's a peaceful green sanctuary amidst Singapore's skyscrapers.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "History whispers through every colonial artifact and ancient tree.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The centre was clean and informative, with exhibitions that offered interesting insights into the park's history.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "A good place to start before exploring the rest of the park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It's a well-preserved historical landmark with informative signs explaining its significance.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "I visited Jubilee Park at Fort Canning and enjoyed its peaceful surroundings.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Jubilee Park playground",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The park is clean, well maintained, and has plenty of open space to relax.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Fort Canning Green is a spacious and well-maintained lawn surrounded by lush greenery.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Fort Canning Green",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It's a peaceful spot to relax, have a picnic, or enjoy outdoor events",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The historical site was peaceful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "the information boards provided interesting insights into its significance",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This amazing historical park is certainly worth the visit especially if you like history.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Be advised there are lots of steps.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It is beautiful and quiet.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Tree Tunnel",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Tree Tunnel is a highlight for social media pictures",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Tree Tunnel",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The pic with the line of people is the line to take pictures at the Tree Tunnel.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "it’s also really helpful for people who have difficulty walking uphill because of leg problems",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it’s such a supportive garden for everyone’s wellbeing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "if you want to walk around and enjoy nature, this place is really suitable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "BECAUSE IT GETS SO CROWDED HAHA, and people are constantly walking through here, so it can be a little difficult to take photos",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "it’s definitely beautiful and iconic",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "this was inspired by bathing places that you can still find in java or sumatra",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Great place for a walk amidst the concrete jungle of the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "You will find yourself relaxing with flora and if fortunate, some fauna.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "We spotted a monitor lizard near Fort Canning Centre and numerous birds and squirrels. The park is certainly home to many.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Very interesting and had some different details / focus compared to the National Museum of Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "The \"book\" exhibits where you hovered to turn the page were a bit finicky",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "but the concept is good from a contactless perspective",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The grounds and buildings are really nice",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "admission is free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "experience the defence planning within a bunker against the Japanese invasion",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The exhibits and mannequins are highly realistic that showcase authentic period clothing, armor, equipment and gears.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Much of the bunker are in its original condition with the exception of installing air-conditioned throughout the bunker.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The dim lighting and chilly air adds to the experience of being in a bunker.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-29",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "The audio guide was very informative and tapping the device against a green plaque in each room was very convenient.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "a beautiful green sanctuary surrounded by the city’s urban landscape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "this peaceful park is perfect for nature lovers, history enthusiasts, and anyone looking for a relaxing outdoor escape",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Tree Tunnel",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the famous Fort Canning Tree Tunnel, a spiral staircase surrounded by greenery that makes a unique photography spot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "enjoy the contrast between nature and Singapore’s modern skyline",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-30",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Fort Canning MRT Station (DT20) is a convenient access point.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-31",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There is a free exhibition currently on the creepy crawlies in singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-32",
+    "side": "Public",
+    "feature": "Fort Canning Centre",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "a nice and relaxing place to have a walk around the greenery surrounding the centre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-33",
+    "side": "Public",
+    "feature": "Heritage Gallery",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Great place to watch Singapore's history in the movie inside",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Very serene and quiet place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Outdoor escalator works sometimes...",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-34",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "it has been redone and gives you an impression of how the pool used to look like",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Amazing look into the history of Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Not busy during the week.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Nice morning out without any costs.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-35",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Beautiful place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Pancur Larangan (Forbidden Spring)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "This certain part of Fort Canning Park felt like BALI a lot.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-36",
+    "side": "Public",
+    "feature": "Hill, steps and escalators",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "They also pt elevator here. NICE!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The Battlebox is one of the most powerful history stops I have made on my travels",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "-"
+    },
+    "quote": "Walking through the low-ceilinged rooms, you get a real sense of how cramped and tense those final days must have been.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "It is a striking scene and it makes the history feel very personal.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The information panels are excellent too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "you enter through a heavy green bunker door marked Battlebox Visitor Centre, tucked into the hillside under big tropical leaves",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "admission is free, with donations welcome",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Inside it is fairly dim and some of the text is small",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-37",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Thoughtful, well presented and genuinely moving.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "you are surrounded by stunning, well-maintained grounds, lush greenery, and beautifully landscaped surroundings that make this an incredibly peaceful and enjoyable destination",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Cultural": "+"
+    },
+    "quote": "One of the highlights is the beautiful architecture of the old fort, which provides a fascinating glimpse into Singapore's historical past.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Cultural": "+"
+    },
+    "quote": "Knowing that this site once served as an important fortification for Singapore makes walking through the grounds even more meaningful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Fort Gate",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The historical information provided throughout the area is excellent",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Tree Tunnel",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Another wonderful feature is the famous Tunnel Tree. It is truly beautiful to see and makes for a fantastic photo opportunity.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "how the historical significance of the site blends so beautifully with the natural environment",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-38",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Fort Gate is definitely a place where you can slow down, take in the scenery",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "We saw so many beautiful plants and wildlife in this park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-39",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "You’ll find places to rest, appreciate the views and even vending machines when you need to hydrate.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "This well preserved and continuously maintained WWII Underground Bunker is something to experience in person.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Each room in the bunker tells its own story and what it was designed to do.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "These writings on the wall are well preserved with protective clear material in front of it.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "This room is spacious enough for few people to walk around and be in the moment.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-40",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The walls, the floors and every historical artifact inside is well preserved that it makes you be in the moment of February 1942 through September 1945.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-41",
+    "side": "Public",
+    "feature": "Battlebox bunker",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Love the fact that we just didn't get to read the history, we immersed ourselves in it.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

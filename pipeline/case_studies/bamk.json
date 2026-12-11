@@ -1,4 +1,5 @@
 {
+ "manual": true,
  "_note": "Settings for the Bishan-Ang Mo Kio Park case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
  "building": "Bishan-Ang Mo Kio Park",
  "building_id": "bamk",

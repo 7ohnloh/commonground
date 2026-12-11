@@ -1,4 +1,5 @@
 {
+  "manual": true,
   "_note": "Settings for pipeline/case_export_sheet.py. Copied from the lists in pipeline/mbs_export_sheet.py (Rebecca's), so both scripts give the same output.",
   "building": "Marina Bay Sands",
   "out_dir": "src/artifact/data/mbs-case-study",

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about Bukit Timah Nature Reserve as a whole, not one part",
+    "sources": "Template",
+    "parts": []
+  },
+  {
+    "name": "Hiking trails and summit",
+    "description": "The routes up Bukit Timah Hill: steep paths, steps and side trails",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Visitor Centre",
+    "description": "The visitor centre at the entrance, with exhibits, toilets and drinks",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Hindhede Nature Park and Quarry",
+    "description": "The small park next door and its lookout over the water-filled quarry",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Mountain bike trail",
+    "description": "The mountain bike trail and its technical sections",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Wildlife and forest",
+    "description": "The rainforest and the animals people see: monkeys, snakes, colugos and more",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

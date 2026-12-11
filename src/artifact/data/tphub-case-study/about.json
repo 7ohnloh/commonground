@@ -1,0 +1,42 @@
+{
+ "_note": "Short fact sheet for the 'More details' columns, written by pipeline/case_build_about.py from facts.json (the sheet's Building facts tab) and the context card in data/context.json. — = not recorded yet. Check it, then edit by hand if needed (re-running keeps it unless --force).",
+ "intro": "The building became HDB's headquarters in 2002, replacing the former Bukit Merah headquarters whose public counters closed. It combines HDB's offices with retail and transport links.",
+ "why": [
+  [
+   "Client",
+   "Housing and Development Board (public)"
+  ],
+  [
+   "Designers",
+   "—"
+  ]
+ ],
+ "what": [
+  [
+   "Type",
+   "Civic"
+  ],
+  [
+   "Size",
+   "33-storey office tower plus 4 retail levels"
+  ],
+  [
+   "Features",
+   "HDB headquarters, retail, offices, showroom"
+  ]
+ ],
+ "who": [
+  [
+   "Access",
+   "Public retail and services; linked to Toa Payoh MRT and bus interchange"
+  ]
+ ],
+ "when": [
+  [
+   "Opened",
+   "2002"
+  ]
+ ],
+ "awards": [],
+ "sources": "context card (data/context.json), https://en.wikipedia.org/wiki/HDB_Hub"
+}

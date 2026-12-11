@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole park (general)",
+    "description": "Comments about the Singapore Botanic Gardens as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "National Orchid Garden",
+    "description": "The paid orchid garden and its displays",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Cool House",
+    "description": "The cooled glasshouse in the Orchid Garden for high-altitude orchids",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Symphony Stage and lawn",
+    "description": "The shell-shaped Shaw Foundation Symphony Stage and its sloping lawn for concerts and picnics",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Lakes and ponds",
+    "description": "Swan Lake, Symphony Lake, the lily ponds and waterfalls",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Wildlife",
+    "description": "Otters, swans, snakes, squirrels and other animals people see",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

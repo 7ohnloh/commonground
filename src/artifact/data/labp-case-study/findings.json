@@ -1,0 +1,696 @@
+{
+  "rules": {
+    "common_ground": "public >= 3 and experts >= 1, and none of the rules below applies (features and parts)",
+    "shared": "public >= 3 and experts >= 1, and none of the rules below applies (values)",
+    "contrasting": "public >= 3 and experts >= 1, and public and expert net polarity (+ minus -) have opposite signs",
+    "agree_negative": "public >= 3 and experts >= 1, and both net polarities are negative",
+    "mostly_public": "public >= 3 and experts >= 1, and the public's share is 40+ points higher",
+    "mostly_expert": "public >= 3 and experts >= 1, and the experts' share is 40+ points higher; or experts >= 1 with 1-2 public comments",
+    "public_only": "public >= 3, experts 0",
+    "expert_only": "values only: experts >= 1, public 0 (a feature in this case is mostly_expert)",
+    "not_enough_data": "none of the above",
+    "thin": "flag: fewer than 10 comments (public + expert) on a feature or part, fewer than 20 on a value",
+    "share": "share for labels = % of that side's total comments on the building; each comment counts once per feature and once per value",
+    "caveat": "Expert texts are few, so one text moves an expert share a lot."
+  },
+  "features": [
+    {
+      "feature": "Whole park (general)",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "public": {
+        "comments": 6,
+        "ids": [
+          "P-05",
+          "P-14",
+          "P-16",
+          "P-18",
+          "P-20",
+          "P-21"
+        ],
+        "net": 12,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 17,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 3,
+            "share": 50,
+            "positive": 2,
+            "negative": 1
+          },
+          "Social": {
+            "comments": 1,
+            "share": 17,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 2,
+            "share": 33,
+            "positive": 2,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 5,
+            "share": 83,
+            "positive": 5,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 50,
+            "positive": 2,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 17,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 29
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Labrador Jetty",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 19,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-01",
+          "P-04",
+          "P-09",
+          "P-10"
+        ],
+        "net": 16,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 75,
+            "positive": 3,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 3,
+            "share": 75,
+            "positive": 3,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 2,
+            "share": 50,
+            "positive": 2,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 75,
+            "positive": 3,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 4,
+            "share": 100,
+            "positive": 4,
+            "negative": 0
+          }
+        },
+        "share_of_all": 19
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Gun emplacements and WWII sites",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 33,
+      "public": {
+        "comments": 7,
+        "ids": [
+          "P-02",
+          "P-05",
+          "P-07",
+          "P-11",
+          "P-12",
+          "P-14",
+          "P-20"
+        ],
+        "net": 9,
+        "values": {
+          "Aesthetic": {
+            "comments": 1,
+            "share": 14,
+            "positive": 1,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 4,
+            "share": 57,
+            "positive": 1,
+            "negative": 3
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 14,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 7,
+            "share": 100,
+            "positive": 7,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 1,
+            "share": 14,
+            "positive": 1,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 1,
+            "share": 14,
+            "positive": 1,
+            "negative": 0
+          }
+        },
+        "share_of_all": 33
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Coastal boardwalk",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 19,
+      "public": {
+        "comments": 4,
+        "ids": [
+          "P-03",
+          "P-06",
+          "P-08",
+          "P-13"
+        ],
+        "net": 5,
+        "values": {
+          "Functional": {
+            "comments": 3,
+            "share": 75,
+            "positive": 1,
+            "negative": 3
+          },
+          "Place attachment": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 1,
+            "share": 25,
+            "positive": 1,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 2,
+            "share": 50,
+            "positive": 2,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 1,
+            "share": 25,
+            "positive": 0,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 2,
+            "share": 50,
+            "positive": 2,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 3,
+            "share": 75,
+            "positive": 2,
+            "negative": 1
+          }
+        },
+        "share_of_all": 19
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    },
+    {
+      "feature": "Sea views and breeze",
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 24,
+      "public": {
+        "comments": 5,
+        "ids": [
+          "P-08",
+          "P-14",
+          "P-15",
+          "P-17",
+          "P-19"
+        ],
+        "net": 10,
+        "values": {
+          "Aesthetic": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 1,
+            "share": 20,
+            "positive": 1,
+            "negative": 0
+          },
+          "Wellbeing": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          },
+          "Contextual": {
+            "comments": 3,
+            "share": 60,
+            "positive": 3,
+            "negative": 0
+          }
+        },
+        "share_of_all": 24
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": []
+    }
+  ],
+  "parts": [
+    {
+      "part": "site",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": false,
+      "gap": 100,
+      "public": {
+        "comments": 21,
+        "ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06",
+          "P-07",
+          "P-08",
+          "P-09",
+          "P-10",
+          "P-11",
+          "P-12",
+          "P-13",
+          "P-14",
+          "P-15",
+          "P-16",
+          "P-17",
+          "P-18",
+          "P-19",
+          "P-20",
+          "P-21"
+        ],
+        "net": 50,
+        "values": {
+          "Aesthetic": {
+            "comments": 8,
+            "share": 38,
+            "positive": 8,
+            "negative": 0
+          },
+          "Functional": {
+            "comments": 10,
+            "share": 48,
+            "positive": 4,
+            "negative": 7
+          },
+          "Place attachment": {
+            "comments": 2,
+            "share": 10,
+            "positive": 2,
+            "negative": 0
+          },
+          "Social": {
+            "comments": 6,
+            "share": 29,
+            "positive": 6,
+            "negative": 0
+          },
+          "Cultural": {
+            "comments": 8,
+            "share": 38,
+            "positive": 8,
+            "negative": 0
+          },
+          "Environmental": {
+            "comments": 8,
+            "share": 38,
+            "positive": 8,
+            "negative": 0
+          },
+          "Economic": {
+            "comments": 3,
+            "share": 14,
+            "positive": 2,
+            "negative": 1
+          },
+          "Wellbeing": {
+            "comments": 12,
+            "share": 57,
+            "positive": 11,
+            "negative": 1
+          },
+          "Contextual": {
+            "comments": 11,
+            "share": 52,
+            "positive": 11,
+            "negative": 1
+          }
+        },
+        "share_of_all": 100
+      },
+      "expert": {
+        "comments": 0,
+        "ids": [],
+        "net": 0,
+        "values": {},
+        "share_of_all": 0
+      },
+      "agree_values": [],
+      "differ_values": [],
+      "features": [
+        {
+          "feature": "Whole park (general)",
+          "category": "public_only"
+        },
+        {
+          "feature": "Labrador Jetty",
+          "category": "public_only"
+        },
+        {
+          "feature": "Gun emplacements and WWII sites",
+          "category": "public_only"
+        },
+        {
+          "feature": "Coastal boardwalk",
+          "category": "public_only"
+        },
+        {
+          "feature": "Sea views and breeze",
+          "category": "public_only"
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 38,
+      "public": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 0,
+        "net": 8,
+        "share": 38
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 48,
+      "public": {
+        "comments": 10,
+        "positive": 4,
+        "negative": 7,
+        "net": -3,
+        "share": 48
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 10,
+      "public": {
+        "comments": 2,
+        "positive": 2,
+        "negative": 0,
+        "net": 2,
+        "share": 10
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "public": {
+        "comments": 6,
+        "positive": 6,
+        "negative": 0,
+        "net": 6,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 38,
+      "public": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 0,
+        "net": 8,
+        "share": 38
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 38,
+      "public": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 0,
+        "net": 8,
+        "share": 38
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 14,
+      "public": {
+        "comments": 3,
+        "positive": 2,
+        "negative": 1,
+        "net": 1,
+        "share": 14
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 57,
+      "public": {
+        "comments": 12,
+        "positive": 11,
+        "negative": 1,
+        "net": 10,
+        "share": 57
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 52,
+      "public": {
+        "comments": 11,
+        "positive": 11,
+        "negative": 1,
+        "net": 10,
+        "share": 52
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}

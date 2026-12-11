@@ -1,0 +1,326 @@
+{
+  "note": "Order and 'text' are hand-written in the sheet's Summary tab (Key findings). Counts, shares, net polarity and labels are calculated by pipeline/mbs_export_sheet.py; rules are in findings.json.",
+  "totals": {
+    "public_comments": 17,
+    "expert_texts": 0
+  },
+  "features": [
+    {
+      "feature": "Fountain of Wealth",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 41,
+      "total": 7,
+      "public": {
+        "comments": 7,
+        "net": 21,
+        "share": 41
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Shopping mall",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 41,
+      "total": 7,
+      "public": {
+        "comments": 7,
+        "net": 16,
+        "share": 41
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Convention centre and events",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 11,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Location and access",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "total": 5,
+      "public": {
+        "comments": 5,
+        "net": 7,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "feature": "Whole building (general)",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 18,
+      "total": 3,
+      "public": {
+        "comments": 3,
+        "net": 4,
+        "share": 18
+      },
+      "expert": {
+        "comments": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ],
+  "values": [
+    {
+      "value": "Aesthetic",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "public": {
+        "comments": 5,
+        "positive": 5,
+        "negative": 0,
+        "net": 5,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Functional",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 47,
+      "public": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 0,
+        "net": 8,
+        "share": 47
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Place attachment",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 18,
+      "public": {
+        "comments": 3,
+        "positive": 3,
+        "negative": 0,
+        "net": 3,
+        "share": 18
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Social",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 65,
+      "public": {
+        "comments": 11,
+        "positive": 11,
+        "negative": 0,
+        "net": 11,
+        "share": 65
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Cultural",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 47,
+      "public": {
+        "comments": 8,
+        "positive": 8,
+        "negative": 0,
+        "net": 8,
+        "share": 47
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Environmental",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Economic",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 71,
+      "public": {
+        "comments": 12,
+        "positive": 12,
+        "negative": 2,
+        "net": 10,
+        "share": 71
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Technical",
+      "text": null,
+      "category": "not_enough_data",
+      "label": "Not enough data",
+      "thin": true,
+      "gap": 0,
+      "public": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Wellbeing",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 29,
+      "public": {
+        "comments": 5,
+        "positive": 3,
+        "negative": 2,
+        "net": 1,
+        "share": 29
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    },
+    {
+      "value": "Contextual",
+      "text": null,
+      "category": "public_only",
+      "label": "Public only",
+      "thin": true,
+      "gap": 41,
+      "public": {
+        "comments": 7,
+        "positive": 7,
+        "negative": 0,
+        "net": 7,
+        "share": 41
+      },
+      "expert": {
+        "comments": 0,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "share": 0
+      }
+    }
+  ]
+}

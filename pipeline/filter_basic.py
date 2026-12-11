@@ -82,7 +82,7 @@ KNOWN_NAMES = ["Mark", "Hima", "Shawn", "Marvin", "Weylin", "Nicole", "Sophia", 
                "Ridzwan", "Choo Meng Foo", "Maya Vance", "Lim Siew Bee", "Syah", "Nick", "Hwee Li", "Izzy", "Bruce",
                "Jason", "Joe", "carol", "Nazil", "Naimah", "Lydia", "Lyn", "Edna", "Max", "CJ", "isma", "JJ",
                "Kai/Ifah", "Cayden", "Raymond", "Sherwin", "Rahul", "Jasmine Seah", "Safe travels, Mega",
-               "Sanga", "SANGAR", "SANGA", "Snoe", "by Snow", "Snow was", "Amy", "Ali", "Darrick"]
+               "Sanga", "SANGAR", "SANGA", "Snoe", "by Snow", "Snow was", "Amy", "Ali", "Darrick", "Sarah"]
 KNOWN_NAME = re.compile(r"(?<![\w\[])(?:" + "|".join(sorted(map(re.escape, KNOWN_NAMES), key=len, reverse=True)) + r")(?![\w])")
 
 

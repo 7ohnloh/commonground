@@ -1,0 +1,61 @@
+{
+ "_note": "Settings for the Suntec City case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Suntec City",
+ "building_id": "sunt",
+ "type": "building",
+ "out_dir": "src/artifact/data/sunt-case-study",
+ "public_only": true,
+ "features": [
+  {
+   "name": "Whole building (general)",
+   "description": "Comments about Suntec City as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Fountain of Wealth",
+   "description": "The bronze-ring fountain at the centre of the five towers, with dining around its lower ring",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "water"
+  },
+  {
+   "name": "Shopping mall",
+   "description": "The mall floors: shops, restaurants and seating",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "main"
+  },
+  {
+   "name": "Convention centre and events",
+   "description": "The convention centre and its fairs, festivals and conventions",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "roof"
+  },
+  {
+   "name": "Location and access",
+   "description": "MRT links and walking distance to nearby sights",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Suntec City\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole building (general), Fountain of Wealth, Shopping mall, Convention centre and events, Location and access"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole building (general)",
+   "Fountain of Wealth",
+   "Shopping mall",
+   "Convention centre and events",
+   "Location and access"
+  ]
+ },
+ "tier": 2
+}

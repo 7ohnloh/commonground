@@ -1,0 +1,638 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Badminton hall",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Renovated. Badminton courts is good. Shower is okay.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Badminton hall",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "they could have utilized the space to make 8 courts instead of 2 horizontal and 4 vertical courts (6 in total)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Pickleball and outdoor courts",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Played pickleball there multiple times. Great courts",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Pickleball and outdoor courts",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "court 2 needs some maintenance - surface is delaminating in patches, causing a few dead spots",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Fantastic facility. Perhaps the best ActiveSG facility I have been to.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "There are about 6 pickleball courts, a futsal court, a hockey pitch, fitness gym, full length swimming pool",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Pretty big gym on the 3rd floor of Delta sports complex with many different machines and weights for a full body workout.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are restrooms located right outside the gym, with shower cubicles and toilets to freshen up after your workout.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "The gym does stay consistently crowded throughout the day which isn’t surprising given how affordable it is ($2.50 a visit, less if you buy a pass)",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "during peak periods (8-10am; 5pm onwards; weekends) there will likely be a wait for the machines/treadmills",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "I saw mostly younger adults or seniors during my workout there.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There is also a work area with a water cooler just outside the gym",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Surprised to see that the female toilet was huge and clean.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "the treadmills were similar to those found at more expensive hotels",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "not everyone wiped down the equipment after use",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "all could swim already",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Location is central and accessible to all parts of Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Have been using all facilities for years",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "sheltered courts for futsal and pickleball, indoor badminton courts, sheltered swimming pools",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Pool facilities and infrastructure are pretty good with 1 Olympic lap pool and 1 teaching pool.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "for an entry price of $1 or monthly passes for $10, it is a pool accessible to the public",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The staff who man the entrance/exit are friendly and greet you when you enter/exit",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "The people using the pool on the other hand leave much to be desired.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "the pool crowd website is not accurate",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the pools get crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "In the 1990's this was only a sports hall for Badminton and a football pitch",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "was stunned at how the facilities have grown",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Place attachment": "+"
+    },
+    "quote": "with the old and new coming together, and constantly upgrading the facilities, never letting this get too run down",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Lockers and water coolers are also well situated",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A Gym above the pool this offering indoor pool condition.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Table tennis tables outdoor and changing facilities too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Technical": "+"
+    },
+    "quote": "Exceptionally clean and modern facilities.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "It cost me just over 1$ entry and locker hire was 60 cents.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Easy access from my hotel by public transport.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "there is no towel hire or soap in the shower",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "made me feel genuinely welcomed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "the swimming pool is well-maintained and clearly well taken care of",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It also feels safe to leave your belongings unattended",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "some of the showers in the female changing room are not functioning properly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "for just S$1, you can swim with peace of mind",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "The availability of two free table tennis games daily is a plus",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It's a functional space, nothing more, nothing less.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "this sports centre has much modern facilities compared to others",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Pickleball and outdoor courts",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "it's pretty well maintained",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Pickleball and outdoor courts",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "it's a shame that it's only partially sheltered",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are a lot of equipments to use and a good amount of treadmills and other machines.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "staff were friendly and helpful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "it was pretty crowded",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Technical": "-"
+    },
+    "quote": "I wasn’t the only one duped by the false information online!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Swimming pools",
+    "parts": [],
+    "values": {
+      "Social": "-"
+    },
+    "quote": "Your staff arrived but didn’t have the initiative to ask, check or inform us",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "I especially liked the functional training turf area",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Gym",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the staff was adamant about getting me to clamp in the weight during bench press, which is against general gym safety practice",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "-"
+    },
+    "quote": "for wheelchair users coming in from outside, have to use the road because the walkway isn't wheelchair friendly",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Amazing facilities, has everything from pickleball to hockey to badminton. Centrally located.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Environmental": "+"
+    },
+    "quote": "a successful adaptive reuse project that creates impactful outcomes for its surrounding communities by retaining and re-using existing structures",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Contextual": "+"
+    },
+    "quote": "creates impactful outcomes for its surrounding communities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-02",
+    "side": "Expert",
+    "feature": "Whole building (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "exemplary in the addressing and reutilisation of an existing structure, demonstrating a sensitive and thoughtful approach",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

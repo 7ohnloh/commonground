@@ -1,0 +1,952 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "These garden were Beautiful and very well put together. Clearly a lot of thought has been put into the displays.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "They also had spots specifically set up for photo opportunities which helps to reduce clogging on the paths.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are bathrooms and places to get refreshments near by.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "There are also shaded areas throughout the gardens where you can shelter from the rain or sun as needed.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Been here many times. Still think it is a good place to relax.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The garden is very well planned and full of greenery.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "There is also a new indoor garden air-conditioning space where you can enjoy completely different species of orchids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "If it rains, there are many places to hide.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It houses a collection of large variety of orchids in the environment of high altitudes forest (1000 to 2000m).",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Beautiful arranged flowers, ponds, running waters and air-conditioned room. The orchids are stunning and unusual.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "especially on a hot day as the air-con is nice!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Nice clean and there are food options nearby.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It's a good hiding spot for rainy days and usually where you can get a taxi pick up.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Wildlife",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "extremely protective of wild otters - for our safety and the otter's own",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Technical": "+"
+    },
+    "quote": "this place preserves and studies rare orchid species from high-altitude regions",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "it recreates the exact mountain climate",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it’s refreshingly cold inside and such a welcome break from the tropical heat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "Singapore's first UNESCO World Heritage Site",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "It serves as a premier destination for both leisure and botanical research, featuring a rich history dating back to 1859.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Well connected with the circle line MRT. It has plenty of parking & restaurants.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Lakes and ponds",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The walk thru the greens with the thurapatic sound of water fall is very relaxing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "In the morning one can see groups doing Tai chi or individuals walking, running is very motivating!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Calm, clean and awesome place.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Lakes and ponds",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Love the Swan Lake and lily pond.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Best place to go with any ages",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The mutation orchid garden is truly stunning and unique, filled with rare and vibrant blooms",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The garden is carefully arranged, allowing guests to walk through and admire the beauty up close.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "the strong sunlight makes the visit slightly tiring, especially during midday",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "the iconic shell-shaped stage overlooking Symphony Lake, surrounded by lush tropical greenery and peaceful walking paths",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "how relaxing and spacious the entire area feels",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The gently sloping lawn works perfectly as a natural amphitheatre",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It is also a fantastic place for a picnic, photography, or simply sitting on the grass",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Lakes and ponds",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "The nearby lily ponds and giant Victoria amazonica water lilies add even more charm to the experience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "feels very uniquely Singapore - a blend of nature, landscape design, and public space done right",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "A beautifully maintained gateway to the Singapore Botanic Gardens with stunning orchid arrangements",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+"
+    },
+    "quote": "The environment feels refreshing, organized, and thoughtfully designed.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The illuminated garden features and towering palm trees create a memorable experience that’s both relaxing and visually impressive.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Lots of beautiful plants and it cooling! Aircon is available when it's really hot outside.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "its greenhouse which offers a cold respite from the heat",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Many different types of flowers from cooler climates here",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "the sound system was so well done that we could hear every note clearly even though we were seated quite far from the stage",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "bring your own picnic mat as the grass can get a little wet",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It was lovely seeing everyone relaxing with their own picnic setups",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "The sloping lawn offers plenty of space to stretch out a picnic mat with family or a large group of friends",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "The acoustics and sound system are remarkably clear for an open-air venue",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Very easy to find with clear directional signage located throughout the gardens.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "certain spots near trees or ground contours might slightly obstruct your direct line of sight to the stage",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Definitely one of the best free outdoor music and picnic experiences in Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The gardens are beautiful, peaceful, and very well maintained.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Temperature control, nice and cool compared to outside.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Cool House",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Many types of moss and pitcher plants are available here also, and not only orchid.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The Orchid garden was absolutely beautiful",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "the landscaping awe inspiring",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "When the nightfall, the lights come on in the evening as this whole place created a peaceful ambience and calming surroundings for a walking trail.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "I recommend going as early in the morning as you can due to heat and humidity.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "It is a wonderful space full of beauty and a wide variety of trees and plants.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Incredible variety of orchids",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Only $S3 for over 60’s.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Lakes and ponds",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The Swan Lake was serene",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "It was lovely to see people practising t’ai chi",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The park never felt crowded and the atmosphere was tranquil and relaxing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The cleanliness was impeccable",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Free admission but you can donate via a QR code if you choose to",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The rainforest area was wonderful and authentic",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Went for the purple symphony on weekend, enjoyed so much with my friends.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Symphony Stage and lawn",
+    "parts": [],
+    "values": {
+      "Technical": "+"
+    },
+    "quote": "Luv the arena setup with excellent PA system",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "something for everyone, orchids, rainforest, and sections for a large variety of plants",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "the gardens themselves are free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "There are plenty of seats in shady places to rest as you walk around and at least 4 cafes to fuel up.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-21",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The park was very beautiful and peaceful...",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "Entry to the main gardens is free, which is rare for a place this well kept.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The paths are clean, shaded and easy to walk, even with kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The National Orchid Garden is worth the small ticket.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The orchid displays are colourful and very well arranged",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Lakes and ponds",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "The kids enjoyed the open lawns and the lakes, where you can spot swans, turtles and fish.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The Botanic Gardens MRT station drops you right at the entrance.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "A UNESCO World Heritage Site that feels peaceful and relaxing.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "This is a world heritage site with lots of old trees.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Wildlife",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "this is also a wildlife park with lots of wildlife around",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Wildlife",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "-"
+    },
+    "quote": "As I spoted a Paradise Tree Snake while walking.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "Always a pleasure to visit the gardens.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "National Orchid Garden",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The paid orchid garden is amazing",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Wildlife",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "resident squirrels, swans and lizards make up for it",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Contextual": "+"
+    },
+    "quote": "The architect’s thorough research of the historical narratives, site context and conserved buildings is evident, as every design intervention was introduced with sensitivity and restraint.",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

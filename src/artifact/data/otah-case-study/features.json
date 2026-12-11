@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about Our Tampines Hub as a whole, not one part",
+    "sources": "Drafted by Claude from 1 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Tampines Regional Library",
+    "description": "The public library on levels 2 to 6, with its children's floor and reading spaces",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Rooftop swimming complex",
+    "description": "The ActiveSG pools, kids' water play and jacuzzi on level 6",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Sports hall and auditorium",
+    "description": "The community auditorium that doubles as a badminton and table tennis hall",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Football field and running track",
+    "description": "The open football field at the centre and the running track around it",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Hawker centre",
+    "description": "The hawker centre and food stalls on the ground floor",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]

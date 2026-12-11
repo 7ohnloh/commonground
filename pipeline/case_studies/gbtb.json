@@ -1,0 +1,68 @@
+{
+ "_note": "Settings for the Gardens by the Bay case study. Started by pipeline/case_draft_features.py from cg.json; features drafted by Claude from the comments. Edit any of it and re-run pipeline/run_case.py.",
+ "building": "Gardens by the Bay",
+ "building_id": "gbtb",
+ "type": "park",
+ "out_dir": "src/artifact/data/gbtb-case-study",
+ "public_only": false,
+ "features": [
+  {
+   "name": "Whole park (general)",
+   "description": "Comments about Gardens by the Bay as a whole, not one part",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 1 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "Supertree Grove",
+   "description": "The grove of tall vertical-garden Supertrees and the gardens around them",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "structures"
+  },
+  {
+   "name": "Garden Rhapsody light show",
+   "description": "The free nightly light and music show in the Supertree Grove",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  },
+  {
+   "name": "OCBC Skyway and Supertree Observatory",
+   "description": "The paid walkway between the Supertrees and the observation deck on top of one",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "paths"
+  },
+  {
+   "name": "Cloud Forest and Flower Dome",
+   "description": "The two cooled glass conservatories with the indoor waterfall and flower displays",
+   "kind": "place",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+   "osm": "facilities"
+  },
+  {
+   "name": "Location and access",
+   "description": "Getting in and out, signs and finding entrances",
+   "kind": "aspect",
+   "source": "Drafted by Claude from 3 comment(s) (case_draft_features.py)"
+  }
+ ],
+ "feature_parts": {},
+ "photos": {
+  "search": "\"Gardens by the Bay\" Singapore",
+  "max": 5
+ },
+ "_review": [
+  "Drafted features: Whole park (general), Supertree Grove, Garden Rhapsody light show, OCBC Skyway and Supertree Observatory, Cloud Forest and Flower Dome, Location and access"
+ ],
+ "explorer_parts": {
+  "site": [
+   "Whole park (general)",
+   "Supertree Grove",
+   "Garden Rhapsody light show",
+   "OCBC Skyway and Supertree Observatory",
+   "Cloud Forest and Flower Dome",
+   "Location and access"
+  ]
+ },
+ "tier": 2
+}

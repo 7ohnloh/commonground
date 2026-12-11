@@ -1,0 +1,809 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Mountain bike trail",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Easy to find the way, some parts are very technical.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Environmental": "+"
+    },
+    "quote": "A single storey community nursery building, board walks, trails, opened-sided pavilions, quarry wetland landscape and open car park.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Mountain bike trail",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "One of the most challenging trails in Singapore but good fun!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the Visitor Centre is just OK",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "A bit of history and exhibits about the park fauna and flora on the second floor.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "And a convenient vending machines downstairs with cold drink.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "the color of the water is emerald green",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The tree roots extend into the lake, and I just love the shimmering water.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the summit of Bukit Timah Hill can be seen from this Look Out Point",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "Very serene Look Out Point with a view of the Bukit Timah Hill top and the Hindhede Quarry freshwater lake.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "The calm and reflective water of the freshwater lake is therapeutic.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "There is a lookout at the end of the trail which provides a nice view over the water filled quarry.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "There’s also some information placards along the fence line which give a historical account of the operational use of the quarry.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "It has a wonderful view of the Quarry from here.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It is a great place to relax after a tiring week at work.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It is also easy to get to, with it being about 20 minutes walk from Beauty World MRT station.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "But the view and calmness of this place is worth it. I am sure you will come back",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Place attachment": "+"
+    },
+    "quote": "It seems this is my favourite spot to hike and train myself for my next climb.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Wildlife and forest",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "Plenty of wild snakes and monkeys to look for.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Wildlife and forest",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "Lots of wildlife to see as well as the tallest heritage tree in Singapore!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Wildlife and forest",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Be aware of the many long tailed macaques that may snap your food up if you are not careful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are challenging slopes & steps, but there are also friendly sections to catch your breath.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "one can choose to walk from a short 3 KM route or a longer 6KM+ route",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Wildlife and forest",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "enjoy the greenery with some sightings of animals in the wild",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The trail was surrounded by tall trees and thick greenery, making the whole walk feel calm and peaceful.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Wildlife and forest",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "I could hear the sounds of nature all around me—birds, insects, and the rustling of leaves.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The hike wasn’t too easy, especially with the long paths and steps",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "it was a simple but meaningful experience—just being surrounded by nature, slowing down, and enjoying the moment",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the exhibition area is relatively small",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Cultural": "+",
+      "Environmental": "+"
+    },
+    "quote": "it provides a concise introduction to the history, wildlife, and ecological significance of one of Singapore’s oldest rainforest reserves",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "The main attraction is the display featuring preserved tiger specimens",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "there were monkeys in the surrounding trees and walkways, adding a real sense of connection to the reserve",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "the park packs in an impressive variety of rainforest scenery, peaceful walking trails",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "The trails are well-maintained and easy to follow, making the park suitable for families, seniors, and casual walkers.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "plenty of shaded paths that make for a relaxing stroll even on warmer days",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The shelters and lookout points are thoughtfully placed",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "The emerald-green water framed by dramatic rock cliffs creates a surprisingly scenic landscape that feels far removed from the city",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "A place to relax the mind and body, as a beginner, a very tough but doable track",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "it offers a perfect escape from the busy city while remaining easily accessible",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "The park is exceptionally clean, well maintained, and suitable for visitors of all ages.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "The park is surrounded by lush greenery, towering trees, and a variety of native plants that create a calm and refreshing atmosphere.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "visitors can enjoy breathtaking views of the tranquil quarry lake surrounded by dramatic rock cliffs and dense forest",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The park also features clean pathways, resting shelters, benches, and well-maintained facilities",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "I liked that the directions are easy to follow, and getting there by MRT or bus makes the visit straightforward.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-17",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+",
+      "Contextual": "+"
+    },
+    "quote": "It feels like a simple but refreshing break from the city.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "It is great place to enjoy nature, have some physical activity and learn a lot about this nature reserve.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-18",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Enjoyed nr3 a bit better, as it was less crowded and not paved.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "The initial climb or walk is rather steep",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-19",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "go early as it tend to get pretty after 9am",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Hindhede Nature Park is very small",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "ongoing construction work hindered any chance of spotting wildlife",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-20",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-",
+      "Contextual": "-"
+    },
+    "quote": "the haze caused by the many fires being set in the forests of Borneo and Sumatra completely ruined the experience",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There’s toilet at the entrance. The water fountain temperature is actually cold so that’s a refreshing surprise after a hike.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-22",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Social": "+"
+    },
+    "quote": "Kid friendly, very steep at the start but it’s a short hike",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Mountain bike trail",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Today’s trail ride was fun.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Mountain bike trail",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "The trail was a bit harder. I crashed there.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-23",
+    "side": "Public",
+    "feature": "Mountain bike trail",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "I Like the drops and downhill rock gardens there. Very fun.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Best place for walk.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-24",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "-",
+      "Environmental": "-"
+    },
+    "quote": "the drinks vending machine station does not have bottle refund machine",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Contextual": "+"
+    },
+    "quote": "A popular place for people that want to experience nature on a small island like Singapore.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Also popular with running enthusiasts for some hill training.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there are many side trails that offers well maintained trails with proper signages",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "Just prepare for some rough terrain and quite a bit of steps.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Visitor Centre",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "There are toilets and water fountains at the base of the hill.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-25",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "Can be crowded at times.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the telling routes were challenging and fun",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-26",
+    "side": "Public",
+    "feature": "Wildlife and forest",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the tall lush trees provided the shade",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Hindhede Nature Park and Quarry",
+    "parts": [],
+    "values": {
+      "Cultural": "+"
+    },
+    "quote": "a glimpse of mining activities in the past chapter of singapore",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-27",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "went there with campus christian fellowships and we really enjoy such a relaxed Sunday afternoon",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "a beautiful place with plenty of greenery and peaceful surroundings",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-28",
+    "side": "Public",
+    "feature": "Hiking trails and summit",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the walking trails are enjoyable",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

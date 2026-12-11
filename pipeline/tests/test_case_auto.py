@@ -193,6 +193,69 @@ class Building(unittest.TestCase):
         self.assertEqual(out["order"], ex["order"])
         self.assertIn("OpenStreetMap", out["aria"])
 
+    def test_campus_outline(self):
+        # Found as a campus outline (not a building): the buildings inside it are the place's own, the one outside is not
+        data = {"elements": [
+            {"type": "way", "id": 20, "tags": {"amenity": "university", "name": "Test Town"}, "geometry": square(1.300, 103.870, 0.002)},
+            {"type": "way", "id": 21, "tags": {"building": "yes", "building:levels": "20"}, "geometry": square(1.3005, 103.8705, 0.0002)},
+            {"type": "way", "id": 22, "tags": {"building": "yes", "building:levels": "4"}, "geometry": square(1.2995, 103.8695, 0.0002)},
+            {"type": "way", "id": 23, "tags": {"building": "yes", "height": "10"}, "geometry": square(1.3030, 103.8730, 0.0002)}]}
+        _, _, _, _, own, others = cps.shapes_from(data, {("way", 20)}, mode="building")
+        self.assertEqual(len(own), 2)
+        self.assertEqual(len(others), 1)
+        # a feature naming its buildings gets them as its own part, drawn whole; other campus buildings become context
+        st = {"building": "Test Town", "building_id": "tt", "type": "building", "features": [
+            {"name": "Whole place (general)", "kind": "aspect"},
+            {"name": "Halls", "kind": "place", "osm": "roof", "osm_buildings": ["Test Hall"]}]}
+        data["elements"][1]["tags"]["name"] = "Test Hall North"
+        site, ex, parts, notes = cps.build(st, data, {("way", 20)}, today="2026-12-11")
+        self.assertEqual(ex["order"], ["bldg1", "access"])
+        self.assertEqual(parts["bldg1"], ["Halls"])
+        hall = [x for x in site["shapes"] if x["part"] == "bldg1"]
+        self.assertEqual(len(hall), 1)
+        self.assertEqual(hall[0]["min_height_m"] < 1, True)                # drawn whole, from the ground
+        self.assertEqual(sum(x["part"] == "context" for x in site["shapes"]), 1)  # the other campus building; the far one is outside the box
+
+    def test_campus_auto_match(self):
+        # No osm_buildings: features get the campus buildings they name, by name start or in their description
+        data = {"elements": [
+            {"type": "way", "id": 20, "tags": {"amenity": "university", "name": "Test Town"}, "geometry": square(1.300, 103.870, 0.002)},
+            {"type": "way", "id": 21, "tags": {"building": "yes", "name": "Test Residence North", "building:levels": "20"}, "geometry": square(1.3005, 103.8705, 0.0002)},
+            {"type": "way", "id": 22, "tags": {"building": "yes", "name": "Learning Centre", "building:levels": "4"}, "geometry": square(1.2995, 103.8695, 0.0002)},
+            {"type": "way", "id": 24, "tags": {"building": "yes", "name": "Dining Hall"}, "geometry": square(1.2990, 103.8710, 0.0002)}]}
+        st = {"building": "Test Town", "building_id": "tt", "type": "building", "features": [
+            {"name": "Whole place (general)", "kind": "aspect"},
+            {"name": "Test Residence", "kind": "place", "osm": "roof"},
+            {"name": "Study spaces", "kind": "place", "osm": "main", "description": "Study rooms and the Learning Centre"}]}
+        site, ex, parts, _ = cps.build(st, data, {("way", 20)}, today="2026-12-11")
+        self.assertEqual(ex["order"], ["bldg1", "bldg2", "access"])
+        self.assertEqual(parts["bldg2"], ["Study spaces"])
+        self.assertEqual(sum(x["part"] == "context" for x in site["shapes"]), 1)  # the dining hall: no feature names it
+
+    def test_name_variants(self):
+        self.assertEqual(cps.name_variants("NUS University Town")[:2], ["NUS University Town", "University Town"])
+        self.assertIn("Gardens and Bay", cps.name_variants("Gardens & Bay"))
+        self.assertIn("Test Park", cps.name_variants("Test Park (East)"))
+        self.assertEqual(cps.rx("Heartbeat@Bedok (old)"), "Heartbeat@Bedok .old.")
+
+    def test_find_place(self):
+        calls = []
+        def fake(q):
+            calls.append(q)
+            if '"^University Town( |$)"' in q:  # only the simpler name is in OSM; one hit is a namesake 20 km away
+                return {"elements": [{"type": "way", "id": 1, "tags": {"amenity": "university"}, "center": {"lat": 1.3057, "lon": 103.7729}},
+                                     {"type": "way", "id": 2, "tags": {"amenity": "university"}, "center": {"lat": 1.4500, "lon": 103.9000}}]}
+            return {"elements": []}
+        old, cps.osm.overpass = cps.osm.overpass, fake
+        try:
+            found, how = cps.find_place(cps.name_variants("NUS University Town"), "building", (1.30575, 103.77291))
+            self.assertEqual([e["id"] for e in found], [1])
+            self.assertEqual(how, "name “University Town”")
+            found, how = cps.find_place(["Nowhere"], "building", None)
+            self.assertEqual(found, [])
+        finally:
+            cps.osm.overpass = old
+
     def test_no_model(self):
         data = {"elements": [{"type": "way", "id": 14, "tags": {"highway": "primary"}, "geometry": [node(1.299, 103.869), node(1.301, 103.869)]}]}
         with self.assertRaises(SystemExit) as e:
@@ -203,6 +266,16 @@ class Building(unittest.TestCase):
 class Runner(unittest.TestCase):
     def test_tiers(self):
         self.assertEqual([run_case.tier_for(n) for n in (0, 14, 15, 29, 30, 116)], [3, 3, 2, 2, 1, 1])
+
+    def test_busy_parts(self):
+        # Parts count distinct public comments on their features; the whole place ("site") and expert texts do not count
+        tags = [{"side": "Public", "comment_id": f"P-0{i}", "feature": "Roof"} for i in range(1, 4)] + \
+               [{"side": "Public", "comment_id": "P-01", "feature": "Roof"},
+                {"side": "Public", "comment_id": "P-01", "feature": "Gallery"}, {"side": "Public", "comment_id": "P-02", "feature": "Shop"},
+                {"side": "Expert", "comment_id": "E-01", "feature": "Gallery"}, {"side": "Expert", "comment_id": "E-02", "feature": "Gallery"},
+                {"side": "Public", "comment_id": "P-05", "feature": "Whole place"}] * 2
+        parts = {"roof": ["Roof"], "main": ["Gallery", "Shop"], "site": ["Whole place"], "access": []}
+        self.assertEqual(run_case.busy_parts(parts, tags), {"roof": 3})
 
     def test_answers_done(self):
         d = Path(tempfile.mkdtemp())

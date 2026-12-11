@@ -1,0 +1,592 @@
+[
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Best and biggest playground in Singapore maybe! Great for kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "There are dedicated areas for toddlers as well as school age kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "big kids also go in the toddler section so need to watch out if you have a young toddler",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "Beach is just across so can play out in the sand too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Washrooms with showers adjacent too.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-01",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "there is little breeze even though it is right next to ocean which I found surprising and was quite hot",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Environmental": "+"
+    },
+    "quote": "Beautiful large raintrees loom along the entire boardwalk.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Peaceful and nice albeit the nearby cafes and restaurants.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "The nearby newly renovated children's playground is also quite lovely",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "the gazebos are nice to sit under and relax",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-02",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Bbq pits nearby the gazebos can be rented for a nominal fee and it's a great way to spend time and enjoy with family and friends.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Kids love Marine cove play area. With such a big playground, there's always something for everyone.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The coffee shops and restaurants make it a complete deal however.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-03",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "Coffee bean, briyani house, McDonald's and the East commune (new addition) take your pick",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "Great place for kids to play and exhaust them out at zero cost",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The playground is kid safe.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-04",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "Slide is big enough for adults, you may have the urge to try",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "Large playground with tall slides, rope climbing structures, swings and a smaller children play area.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-05",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "Good place for children to mingle and have fun together!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "A treasure trove of fun for kids of all ages",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It’s impressively well-maintained for a playground that always looks overrun by kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The padded floors still look fresh and the three-story metal slide is a magnet for zooming kids.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Social": "+"
+    },
+    "quote": "There’s also a toddler-friendly zone where your 1-2 year old can explore safely.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-06",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "there’s a taller one, which looks easy but is deceptively high",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "The place is clean, spacious, and well-maintained.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "the beach is just a short walk away",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-07",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "Great place to relax, play, and spend quality time with the family.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "there’s a huge playground with bathing facility nearby",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Economic": "+"
+    },
+    "quote": "a row of restaurants like coffee Bean ,McDonald’s etc at affordable prices with many sitting areas",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-08",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+"
+    },
+    "quote": "It’s very easy accessible you can park at car park C.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "it stands out from all other playground you would usually see in the public",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-09",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Place attachment": "+",
+      "Social": "+"
+    },
+    "quote": "I noticed even adults having fun on certain sections",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Cycling and running paths",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "biked there for 8.6km was very nice sunset",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Cycling and running paths",
+    "parts": [],
+    "values": {
+      "Wellbeing": "-"
+    },
+    "quote": "remember to bring a hat or sunglasses",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-10",
+    "side": "Public",
+    "feature": "Cycling and running paths",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "There are also rentals for bikes and roller skates.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Food and facilities",
+    "parts": [],
+    "values": {
+      "Economic": "+"
+    },
+    "quote": "The playground and food and beverage options were good",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Beach and sea",
+    "parts": [],
+    "values": {
+      "Environmental": "-"
+    },
+    "quote": "It was visibly dirty and had a significant amount of litter",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-11",
+    "side": "Public",
+    "feature": "Beach and sea",
+    "parts": [],
+    "values": {
+      "Functional": "-"
+    },
+    "quote": "the beach area can be cleaned up and maintained better",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-12",
+    "side": "Public",
+    "feature": "Marine Cove Playground",
+    "parts": [],
+    "values": {
+      "Social": "-",
+      "Wellbeing": "-"
+    },
+    "quote": "being destroyed by irresponsible pet owners bringing their dogs here and creating health & safety risk for our kids",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "Best place away from city and crowd to get relax",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Beach and sea",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+",
+      "Contextual": "+"
+    },
+    "quote": "eye catching views to watch amazing sea and its surrounding",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-13",
+    "side": "Public",
+    "feature": "Cycling and running paths",
+    "parts": [],
+    "values": {
+      "Economic": "+",
+      "Technical": "+"
+    },
+    "quote": "For cycling you need to install HelloRide app in your phone",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Cycling and running paths",
+    "parts": [],
+    "values": {
+      "Wellbeing": "+"
+    },
+    "quote": "It's highly recommended for a morning run.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-14",
+    "side": "Public",
+    "feature": "Cycling and running paths",
+    "parts": [],
+    "values": {
+      "Contextual": "+"
+    },
+    "quote": "I had an amazing experience running along the coast",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+"
+    },
+    "quote": "The air is fresh!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Cultural": "+"
+    },
+    "quote": "I can experience how Singaporean do their activities on the weekends.",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-15",
+    "side": "Public",
+    "feature": "Beach and sea",
+    "parts": [],
+    "values": {
+      "Aesthetic": "+"
+    },
+    "quote": "Nice ocean views!",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "It’s a great spot for relaxing with family, friends, or even just enjoying some \"me time.\"",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Beach and sea",
+    "parts": [],
+    "values": {
+      "Social": "+",
+      "Economic": "+"
+    },
+    "quote": "You can sit by the beach for free",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Social": "+"
+    },
+    "quote": "a popular place for dog owners to bring their pets to play",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "P-16",
+    "side": "Public",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Environmental": "+",
+      "Wellbeing": "+"
+    },
+    "quote": "the area remains cool and comfortable thanks to the abundance of trees",
+    "tagged_by": "Claude (classify.py)"
+  },
+  {
+    "comment_id": "E-01",
+    "side": "Expert",
+    "feature": "Whole park (general)",
+    "parts": [],
+    "values": {
+      "Functional": "+",
+      "Contextual": "+"
+    },
+    "quote": "a master plan of East Coast Park with a strong planning strategy consisting of delightful nodes and paths",
+    "tagged_by": "Claude (classify.py)"
+  }
+]

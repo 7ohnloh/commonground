@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Whole building (general)",
+    "description": "Comments about the place as a whole, not one part",
+    "sources": "Template",
+    "parts": []
+  },
+  {
+    "name": "UTown Residence",
+    "description": "The student residence towers: rooms, pantries and how rooms are allocated",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Study spaces",
+    "description": "Study rooms, lecture theatres and the Education Resource Centre",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Food courts and eateries",
+    "description": "The two food courts, Starbucks and other places to eat",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Sports and culture venues",
+    "description": "The Stephen Riady Centre (pool, gym and halls) and the Cultural Centre with its auditorium",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  },
+  {
+    "name": "Town Green",
+    "description": "The big lawn at the centre of UTown, used for games, study and rest",
+    "sources": "Drafted by Claude from 3 comment(s) (case_draft_features.py)",
+    "parts": []
+  }
+]
