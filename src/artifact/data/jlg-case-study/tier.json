@@ -3,5 +3,8 @@
  "tier": 2,
  "reason": "comments",
  "public": 23,
- "tier1_min": 30
+ "tier1_min": 30,
+ "parts": null,
+ "parts_min": 5,
+ "part_min": 3
 }

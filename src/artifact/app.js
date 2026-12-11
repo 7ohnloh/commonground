@@ -915,10 +915,11 @@ export function initArtifact() {
     document.querySelector('#sentimentView .sv-head').after(findBox);
     // Key findings from the same case-study counts as the fingerprint below (RD.b is the case-study copy once loaded).
     // Key findings sentence for one side: its top values by share, which ones are almost all positive, which is most mixed.
-    function mbsOneLead(vals, side, and){
+    // few = the number of expert texts when there are some, but only 1-2: too few to compare shares with.
+    function mbsOneLead(vals, side, and, few){
       const u = side==='public' ? 'comments' : 'texts', who = side==='public' ? 'The public' : 'Experts';
-      const rows = vals.map(f=>({ v:f.value, cat:f.category, ...f[side] })).filter(o=>o.comments && o.cat!=='not_enough_data');
-      if (!rows.length) return `Only a few ${side} ${u} are tagged so far: too few to read a pattern.`;
+      const rows = vals.map(f=>({ v:f.value, cat:f.category, ...f[side] })).filter(o=>o.comments && (few || o.cat!=='not_enough_data'));
+      if (!rows.length) return `Each value is raised in fewer than 3 ${side} ${u}.`;
       const top = rows.slice().sort((a,b)=>b.share-a.share).slice(0,3);
       const pos = rows.filter(o=>o.comments>=5 && o.negative/o.comments<=.1).sort((a,b)=>b.comments-a.comments).slice(0,2).map(o=>o.v);
       const mix = rows.filter(o=>o.comments>=5 && o.negative/o.comments>=.3).sort((a,b)=>b.negative/b.comments-a.negative/a.comments)[0];
@@ -926,7 +927,10 @@ export function initArtifact() {
         mix ? `${esc(mix.v)} is the most mixed (${mix.negative} of ${mix.comments} negative)` : ''].filter(Boolean).join('; ');
       return `${who} mostly raise <b>${esc(and(top.map(o=>o.v)))}</b> (in ${and(top.map(o=>o.share+'%'))} of ${u}).` +
         (tone ? ` ${tone.charAt(0).toUpperCase()+tone.slice(1)}.` : '') +
-        ` No ${side==='public' ? 'expert texts' : 'public comments'} were found for this place, so this shows ${side==='public' ? 'the public’s' : 'experts’'} view only.`;
+        (few ? (() => { const ex = vals.filter(f=>f.expert && f.expert.comments).sort((a,b)=>b.expert.comments-a.expert.comments).slice(0,2).map(f=>f.value);
+          return ` ${few===1 ? 'One expert text was' : few+' expert texts were'} found, so shares are not compared with the public` +
+            (ex.length ? `; ${few===1 ? 'it raises' : 'they mostly raise'} <b>${esc(and(ex))}</b>.` : '.'); })() :
+        ` No ${side==='public' ? 'expert texts' : 'public comments'} were found for this place, so this shows ${side==='public' ? 'the public’s' : 'experts’'} view only.`);
     }
     function topFind(){
       const b = RD.b;
@@ -937,14 +941,23 @@ export function initArtifact() {
       const both = inG('shared').map(f=>f.value);
       // One side only (e.g. Fortune Centre: public comments, no expert texts): nothing to compare, so the sentence
       // describes what that side raises and how, and the columns that need both sides (Shared, the other side's) drop out.
-      const C = MBS.data.meta.counts, one = !C.expert_texts && C.public_comments ? 'public' : !C.public_comments && C.expert_texts ? 'expert' : null;
-      const lead = !C.public_comments && !C.expert_texts ? 'No comments are tagged yet.' : one ? mbsOneLead(vals, one, and) :
-        (both.length ? `Experts and the public both raise <b>${esc(and(both))}</b>.` : 'No value is clearly raised by both groups yet.') +
+      // Any deep dive with 1-2 expert texts (tier 2, and the manual Bishan-AMK): one text moves an expert share by 50-100 points,
+      // so shares are not compared (no "biggest gap"); the sentence reads as the public's view and says what those texts raise.
+      const C = MBS.data.meta.counts, T2 = !!(MBS.data.tier && MBS.data.tier.tier === 2);
+      const few = C.public_comments && C.expert_texts && C.expert_texts < 3 ? C.expert_texts : 0;
+      const one = (!C.expert_texts || few) && C.public_comments ? 'public' : !C.public_comments && C.expert_texts ? 'expert' : null;
+      const lead = !C.public_comments && !C.expert_texts ? 'No comments have been tagged for this place.' : one ? mbsOneLead(vals, one, and, few) :
+        (both.length ? `Experts and the public both raise <b>${esc(and(both))}</b>.` : 'Experts and the public do not single out the same values.') +
         (gap ? ` The biggest gap is <b>${esc(gap.value)}</b>: ${gap.gap} points more from ${gap.category==='mostly_public'?'the public':'experts'}.` : '');
       const col = g => `<div class="fc" style="--c:${g.c};--tc:${g.k==='exp'?'var(--exp-t)':g.c}"><span>${g.tag}</span><b>${inG(g.k).length ? esc(inG(g.k).map(mbsValName).join(', ')) : 'None'}</b></div>`;
       const keep = one ? [one==='public' ? 'pub' : 'exp'] : ['shared','pub','exp'];
+      // With few expert texts the sheet's groups lean on them, so the one column lists what the public raise (3+ comments).
+      const fewCol = () => { const v = vals.filter(f=>f.public && f.public.comments >= 3).sort((a,b)=>b.public.share-a.public.share).map(f=>f.value);
+        return `<div class="fc" style="--c:var(--pub);--tc:var(--pub)"><span>Raised by the public</span><b>${v.length ? esc(v.join(', ')) : 'None'}</b></div>`; };
+      // Tier 2: no "Rarely mentioned" column; with 15-29 comments several values fall under 3 by chance (they stay in the value list).
+      const extra = g => g.k!=='shared' && g.k!=='pub' && g.k!=='exp' && inG(g.k).length && !(T2 && g.k==='none') && !few;
       findBox.innerHTML = `<div class="k">Key findings</div><p class="lead">${lead}</p>
-        <div class="fcols">${MBSVG.filter(g=>keep.includes(g.k) || (g.k!=='shared' && g.k!=='pub' && g.k!=='exp' && inG(g.k).length)).map(col).join('')}</div>`;
+        <div class="fcols">${few ? fewCol() : MBSVG.filter(g=>keep.includes(g.k) || extra(g)).map(col).join('')}</div>`;
     }
     // "More details" as five columns (Why, What, Who, Where, When) from the case-study fact sheet; Where and the
     // card's awards are read back from the fact sheet the page has just rendered. Buildings without one keep the old sheet.
@@ -1068,7 +1081,7 @@ export function initArtifact() {
       topFind(); topCtx(b); topCrumb(b); setTop();
       // The building explorer: MBS's hand-drawn axonometric, or the drawing made from the building's 3D model (explorer.json).
       mbsData(b.id).then(d=>{ if (!RD.b || RD.b.id !== b.id) return; MBS.data = d; mbsFingerprint(b); topFind(); if (b.id !== 'mbs' && !d.explorer){ const t = d.tier;
-        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : t.reason === 'parts' ? `No part-by-part view: the comments single out ${t.parts} ${t.parts===1?'part':'parts'} with ${t.part_min}+ comments each (needs ${t.parts_min}).` : `Not enough comments for a part-by-part view: ${fmt(t.public)} public comments (needs ${t.tier1_min}+).`; mxNone.hidden = false; }
+        if (t && t.tier === 2){ mxNone.textContent = t.reason === 'no_model' ? 'No part-by-part view: a drawing of the building could not be made from OpenStreetMap.' : t.reason === 'parts' ? `No part-by-part view: the comments single out ${t.parts} ${t.parts===1?'part':'parts'} with ${t.part_min}+ comments each (needs ${t.parts_min}).` : `No part-by-part view: that needs ${t.tier1_min}+ public comments and ${t.parts_min || 5}+ parts with ${t.part_min || 3}+ comments each; this place has ${fmt(t.public)} public comments.`; mxNone.hidden = false; }
         return; } mxInit(b.id); $('mx').hidden = false; requestAnimationFrame(()=>mxApi.refresh()); }, err=>console.error(b.id+' case-study data failed to load', err));
     };
   })();
