@@ -74,7 +74,18 @@
  "feature_parts": {},
  "photos": {
   "search": "\"Marina Barrage\" Singapore",
-  "max": 5
+  "max": 5,
+  "_note": "Read by pipeline/case_fetch_photos.py. The team photo already in photos.json stays first; these Commons files (picked by looking at them) are added to its gallery.",
+  "files": [
+   "Marina_Barrage_Open_Field_300522.jpg",
+   "Marina_Barrage_Dam_11Jul2026_01.jpg",
+   "Marina_Barrage_Solar_Park.jpg"
+  ],
+  "captions": {
+   "Marina_Barrage_Open_Field_300522.jpg": "The green roof from above: a spiral lawn around the open courtyard",
+   "Marina_Barrage_Dam_11Jul2026_01.jpg": "The dam's crest gates across the mouth of Marina Bay, with the sea beyond",
+   "Marina_Barrage_Solar_Park.jpg": "The solar park on the roof, which helps power the building"
+  }
  },
  "_review": [
   "Drafted features: Whole building (general), Green roof and lawn, Sustainable Singapore Gallery, Dam, bridge and sea viewpoint, Water playground, Skyline and waterfront views, Water management and engineering, Location and access, Shared facilities, National Day and events"

@@ -1,7 +1,28 @@
 {
   "bamk": {
     "src": "photos/bamk.jpg",
-    "credit": "Team-supplied photo (source to confirm)"
+    "credit": "Team-supplied photo (source to confirm)",
+    "cap": "The park from above, a green strip between the estates of Bishan and Ang Mo Kio",
+    "gallery": [
+      {
+        "src": "photos/bamk-2.jpg",
+        "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Looking_north_up_Kallang_River_at_Bishan-Ang_Mo_Kio_Park.jpg",
+        "cap": "The Kallang River winding through the park between planted banks, looking north"
+      },
+      {
+        "src": "photos/bamk-3.jpg",
+        "credit": "Photo: Atelier Dreiseitl, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bishan_Park_vor_und_nach_renaturierung.jpg",
+        "cap": "The same stretch before (top: the concrete canal) and after it was turned back into a river (bottom)"
+      },
+      {
+        "src": "photos/bamk-4.jpg",
+        "credit": "Photo: GeorgeTan#5, CC0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Bishan-AMK_park_-_54384018810.jpg",
+        "cap": "A footbridge over the river, with flats beyond the park"
+      }
+    ]
   },
   "kadm": {
     "src": "photos/kadm.jpg",
@@ -74,7 +95,28 @@
   "espl": {
     "src": "photos/espl.jpg",
     "credit": "Photo: William Cho, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "cap": "The two domes at night, seen across Marina Bay",
+    "gallery": [
+      {
+        "src": "photos/espl-2.jpg",
+        "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Esplanade_-_Theatres_on_the_Bay_--_2019_--_4731.jpg",
+        "cap": "The two domes from above, with the outdoor theatre on the waterfront"
+      },
+      {
+        "src": "photos/espl-3.jpg",
+        "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Singapore_Esplanade-Theatres-on-the-Bay-02.jpg",
+        "cap": "Close-up of the spiky sunshades that cover the glass domes"
+      },
+      {
+        "src": "photos/espl-4.jpg",
+        "credit": "Photo: I luv erky (English Wikipedia), public domain, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Stage_of_the_Theatre,_Esplanade_%E2%80%93_Theatres_on_the_Bay,_Singapore,_during_rehearsals_-_20070119.jpg",
+        "cap": "Inside the Theatre: the stage during a rehearsal"
+      }
+    ]
   },
   "ktph": {
     "src": "photos/ktph.jpg",
@@ -141,7 +183,28 @@
   "mbar": {
     "src": "photos/mbar.jpg",
     "credit": "Photo: Bob Tan, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Closeup_300522.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Closeup_300522.jpg",
+    "cap": "The barrage from above: green roof, dam and the city behind",
+    "gallery": [
+      {
+        "src": "photos/mbar-2.jpg",
+        "credit": "Photo: Bob Tan, CC BY-SA 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Open_Field_300522.jpg",
+        "cap": "The green roof from above: a spiral lawn around the open courtyard"
+      },
+      {
+        "src": "photos/mbar-3.jpg",
+        "credit": "Photo: RFNirmala, CC BY 4.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Dam_11Jul2026_01.jpg",
+        "cap": "The dam's crest gates across the mouth of Marina Bay, with the sea beyond"
+      },
+      {
+        "src": "photos/mbar-4.jpg",
+        "credit": "Photo: TimLee90, CC BY-SA 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Solar_Park.jpg",
+        "cap": "The solar park on the roof, which helps power the building"
+      }
+    ]
   },
   "prpk": {
     "src": "photos/prpk.jpg",

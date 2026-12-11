@@ -50,7 +50,21 @@
  "feature_parts": {},
  "photos": {
   "search": "\"Esplanade\" Singapore",
-  "max": 5
+  "max": 5,
+  "_note": "Read by pipeline/case_fetch_photos.py. The team photo already in photos.json stays first; these Commons files (picked by looking at them) are added to its gallery.",
+  "files": [
+   "Singapore_(SG),_Esplanade_-_Theatres_on_the_Bay_--_2019_--_4731.jpg",
+   "Singapore_Esplanade-Theatres-on-the-Bay-02.jpg",
+   "Stage_of_the_Theatre,_Esplanade_–_Theatres_on_the_Bay,_Singapore,_during_rehearsals_-_20070119.jpg"
+  ],
+  "captions": {
+   "Singapore_(SG),_Esplanade_-_Theatres_on_the_Bay_--_2019_--_4731.jpg": "The two domes from above, with the outdoor theatre on the waterfront",
+   "Singapore_Esplanade-Theatres-on-the-Bay-02.jpg": "Close-up of the spiky sunshades that cover the glass domes",
+   "Stage_of_the_Theatre,_Esplanade_–_Theatres_on_the_Bay,_Singapore,_during_rehearsals_-_20070119.jpg": "Inside the Theatre: the stage during a rehearsal"
+  },
+  "credits": {
+   "Stage_of_the_Theatre,_Esplanade_–_Theatres_on_the_Bay,_Singapore,_during_rehearsals_-_20070119.jpg": "Photo: I luv erky (English Wikipedia), public domain, via Wikimedia Commons"
+  }
  },
  "_review": [
   "Drafted features: Whole building (general), Concert Hall and Theatre, Waterfront promenade, Esplanade Mall and food, Domes and facade, Location and access"
