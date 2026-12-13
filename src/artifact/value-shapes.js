@@ -751,7 +751,7 @@ function renderPanel() {
   $('fpX').onclick = () => select(null);
 }
 
-function select(b) { S.sel = b; S.hov = null; render(); if (b && S.view === 'grid' && matchMedia('(max-width:900px)').matches) $('fpPanel').scrollIntoView({behavior: 'smooth', block: 'start'}); }
+function select(b) { S.sel = b; S.hov = null; if (b && S.q) { S.q = ''; $('fpQ').value = ''; } render(); if (b && S.view === 'grid' && matchMedia('(max-width:900px)').matches) $('fpPanel').scrollIntoView({behavior: 'smooth', block: 'start'}); }
 function render() {
   [['fpSide', 'side'], ['fpSort', 'sort']].forEach(([id, k]) => $(id).querySelectorAll('button').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.v === S[k] && !(k === 'sort' && S.view === 'map')))));
   $('fpMapTg').setAttribute('aria-pressed', String(S.view === 'map'));
